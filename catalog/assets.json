@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:48:07Z",
+  "updated_at": "2026-12-19T22:48:46Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -7334,6 +7334,450 @@
         ]
       },
       "updated_at": "2026-12-19T11:07:21Z"
+    },
+    {
+      "id": "modular-container-popup-booth",
+      "index": 6,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "모듈형 컨테이너 팝업 부스",
+        "en": "Modular Shipping Container Pop-up Booth"
+      },
+      "description": "모듈형 컨테이너 팝업 부스(Modular Shipping Container Pop-up Booth) — Free 3D Model · Free 3D Asset. 3104 x 3391 x 2722 mm 20피트 스타일 컨테이너 팝업 부스입니다. 틸 컬러 골지 강판 외벽과 ISO 코너 캐스팅·코너 포스트·배수관·지게차 포켓, 가스 스트럿으로 위로 열린 gull-wing 서빙 해치, 알루미늄 창틀과 접이식 오크 바 선반, 카운터·종이컵·POS 태블릿(ui_pos)·재료병 선반·분필 메뉴 칠판·펜던트 램프가 있는 내부, 외부 포스터·파사드 간판·고넥 조명, 콘크리트 기초와 바 스툴 2개가 포함됩니다. 크기 3.104 x 3.391 x 2.722 m · 삼각형 43,618개 · 오브젝트 231개 · 재질 33개 · PBR 텍스처 16세트(alu_brushed·anodized·castcrete·chrome·cork·corrug·enamel_white·planks·powder_black·rubber·steel_brushed·sticker·ui_pos·walnut_veneer·warn·whiteoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-06-modular-container-popup-booth · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 팝업스토어·카페·행사 부스 아키비즈, 컨테이너 건축 시각화, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "컨테이너",
+        "팝업부스",
+        "팝업스토어",
+        "카페",
+        "컨테이너하우스",
+        "모듈러건축",
+        "행사부스",
+        "아키비즈",
+        "Shipping Container",
+        "Pop-up Booth",
+        "Container Cafe",
+        "Modular Building",
+        "Kiosk Booth",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modular-container-popup-booth",
+      "previews": [],
+      "specs": {
+        "triangles": 43618,
+        "objects": 231,
+        "materials": 33,
+        "dimensions_mm": [
+          3104,
+          3391,
+          2722
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "castcrete",
+          "chrome",
+          "cork",
+          "corrug",
+          "enamel_white",
+          "planks",
+          "powder_black",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "ui_pos",
+          "walnut_veneer",
+          "warn",
+          "whiteoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-06-modular-container-popup-booth",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-06-modular-container-popup-booth",
+        "release_id": 489517357,
+        "title": "모듈형 컨테이너 팝업 부스 (Modular Shipping Container Pop-up Booth) — 원본 43,618 tris · 2K PBR",
+        "published_at": "2026-12-19T22:48:22Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-06-modular-container-popup-booth.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 43,618 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth.glb",
+          "size": 9797272,
+          "sha256": "0ea13749cc9a46ebd7d4241b2c5ed2d72d4d9d481957fe91bd5a47b92f0645b6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/17e96be3-22b8-4224-807d-5d8817e2f261?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A29%3A20Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A29%3A14Z&ske=2026-12-19T23%3A29%3A20Z&sks=b&skv=2018-11-09&sig=nrek8k8MYzWkNc6c5hHrNzY%2Bk6EIOGFkBONtpgWAGjQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDgyMywibmJmIjoxNzk3NzIwNTIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.D21rPIf4TKRxhZDiXKaB4GM0quwQK02BF0gVTlkvPN0&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 9797272,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-06-modular-container-popup-booth_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth_gltf.zip",
+          "size": 9673149,
+          "sha256": "f3e6a2e491def258f30d15a48f338a05d08f1f8b09c1fa1bd221bc28784e52a6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bd92635b-3cdb-4353-b8ed-cc3f548e9b83?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A32%3A27Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A31%3A45Z&ske=2026-12-19T23%3A32%3A27Z&sks=b&skv=2018-11-09&sig=epND20FFuBsi4VzbSqUkL8%2B18yZmO2m94rQNhVG1HwA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDgyMywibmJmIjoxNzk3NzIwNTIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.D21rPIf4TKRxhZDiXKaB4GM0quwQK02BF0gVTlkvPN0&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9673149,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-06-modular-container-popup-booth.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 43,618 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth.blend",
+          "size": 8956427,
+          "sha256": "83ca21dd60bbe342ae2af461f50ab29a616d9806c18f57aa3b53d03ac72358ef",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/87c9b272-b708-4c23-aff7-3938d3ad5311?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A48%3A10Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A47%3A55Z&ske=2026-12-19T23%3A48%3A10Z&sks=b&skv=2018-11-09&sig=iS%2Fk617Q7cjxkSA4JkLy6uExt%2F1tNru9r10nZ5X5Eyg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDgyNCwibmJmIjoxNzk3NzIwNTI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uHB3CdwHFi2kNBKIinp_3YqYZAiz-W9VcJ1MMCrPksY&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 8956427,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-06-modular-container-popup-booth.fbx",
+          "format": "FBX",
+          "description": "FBX · 43,618 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth.fbx",
+          "size": 1450252,
+          "sha256": "638463457e0576e50c0141ee00d256cca583efd6dfa38c34d42d6c7175b77dda",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8d225c41-6255-442d-834a-2b4b05a884a5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A30%3A20Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A29%3A39Z&ske=2026-12-19T23%3A30%3A20Z&sks=b&skv=2018-11-09&sig=%2F9sLf1Wxob8ToqdFLwXY8MBYn6yp2Y0qydpbVnPLyoM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDgyNCwibmJmIjoxNzk3NzIwNTI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uHB3CdwHFi2kNBKIinp_3YqYZAiz-W9VcJ1MMCrPksY&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1450252,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:44Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-06-modular-container-popup-booth.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 43,618 삼각형 · UV/노멀 · mtllib arch-06-modular-container-popup-booth.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth.obj",
+          "size": 3326385,
+          "sha256": "714f40ec077947aa29787c51ed8267b88fbd0c5c2516dd2339073f4a5b46b01d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b24a8101-6417-4d3b-839a-e4b5f14ac6e7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A46%3A40Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A46%3A29Z&ske=2026-12-19T23%3A46%3A40Z&sks=b&skv=2018-11-09&sig=Yje2cAGrcTSCVoCdAeYkbEJCOja6BKOT5whNrqZnLYY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDgyNSwibmJmIjoxNzk3NzIwNTI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kxypFXi5d6WjRiIu-JhABKKBCBTxq9ISDMPYboK9pr8&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3326385,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:44Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-06-modular-container-popup-booth.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth.mtl",
+          "size": 6148,
+          "sha256": "ce4113daa60941b4b37aa0d483b211a312cfd176f0ab6cd0ce7382f1dba5818c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bfcc8e05-e9c5-4c86-9cfa-c4d10a5fe8a0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A26%3A15Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A26%3A01Z&ske=2026-12-19T23%3A26%3A15Z&sks=b&skv=2018-11-09&sig=ILkCTaqGjsDQvc36Qmd3tQbGYZXwzuFUj%2F0nhAkaG8U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDgyNSwibmJmIjoxNzk3NzIwNTI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kxypFXi5d6WjRiIu-JhABKKBCBTxq9ISDMPYboK9pr8&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6148,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:45Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-06-modular-container-popup-booth.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 43,618 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth.stl",
+          "size": 2180984,
+          "sha256": "fa081fac6314c6afbf9161568e60f3ebbf4b558e67da229c03949e994e0c3c41",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/63e9ef15-78f8-4d62-a05f-533b1811d350?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A25%3A38Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A25%3A37Z&ske=2026-12-19T23%3A25%3A38Z&sks=b&skv=2018-11-09&sig=3NTayi849rdIovKZnjnIBQxJtT7AzusJmOoll6%2FW%2BBg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDgyNSwibmJmIjoxNzk3NzIwNTI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kxypFXi5d6WjRiIu-JhABKKBCBTxq9ISDMPYboK9pr8&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2180984,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:45Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-06-modular-container-popup-booth_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth_textures_2k.zip",
+          "size": 9334123,
+          "sha256": "cbe404fa2e7b9f15aa33eabefdf1ef5a03ed16843e367539a14b99a450a2bdf8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d917b9c7-a1d3-4fb7-a7a7-07f713e62ffb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A25%3A18Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A24%3A45Z&ske=2026-12-19T23%3A25%3A18Z&sks=b&skv=2018-11-09&sig=px5SluxalHhzsftIzBvdJSI00eVUC5FP7XO%2F6wPA6k0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDgyNSwibmJmIjoxNzk3NzIwNTI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kxypFXi5d6WjRiIu-JhABKKBCBTxq9ISDMPYboK9pr8&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9334123,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:45Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-06-modular-container-popup-booth_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth_complete.zip",
+          "size": 28050951,
+          "sha256": "7ac29dd0afd4de3e7a484f3c12ba70d3f700ed34deea1eeb79b1231cfda87ae2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e06c827c-cd61-4a95-b2cc-36ca168b4741?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A21%3A55Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A21%3A54Z&ske=2026-12-19T23%3A21%3A55Z&sks=b&skv=2018-11-09&sig=eLlvohgnD0hL4m6mOFIq0Mw72KnZRUvtcr6eRp8lc7E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMjMyNiwibmJmIjoxNzk3NzIwNTI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.tXWnxBSzCnoKf-2epVi64FiUQgSwYqj5yzuhCBEYBAI&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 28050951,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:46Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-06-modular-container-popup-booth.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 43,618 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth.glb",
+            "size": 9797272,
+            "sha256": "0ea13749cc9a46ebd7d4241b2c5ed2d72d4d9d481957fe91bd5a47b92f0645b6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/17e96be3-22b8-4224-807d-5d8817e2f261?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A29%3A20Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A29%3A14Z&ske=2026-12-19T23%3A29%3A20Z&sks=b&skv=2018-11-09&sig=nrek8k8MYzWkNc6c5hHrNzY%2Bk6EIOGFkBONtpgWAGjQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDgyMywibmJmIjoxNzk3NzIwNTIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.D21rPIf4TKRxhZDiXKaB4GM0quwQK02BF0gVTlkvPN0&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 9797272,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-06-modular-container-popup-booth_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth_gltf.zip",
+            "size": 9673149,
+            "sha256": "f3e6a2e491def258f30d15a48f338a05d08f1f8b09c1fa1bd221bc28784e52a6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bd92635b-3cdb-4353-b8ed-cc3f548e9b83?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A32%3A27Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A31%3A45Z&ske=2026-12-19T23%3A32%3A27Z&sks=b&skv=2018-11-09&sig=epND20FFuBsi4VzbSqUkL8%2B18yZmO2m94rQNhVG1HwA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDgyMywibmJmIjoxNzk3NzIwNTIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.D21rPIf4TKRxhZDiXKaB4GM0quwQK02BF0gVTlkvPN0&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9673149,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-06-modular-container-popup-booth.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 43,618 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth.blend",
+            "size": 8956427,
+            "sha256": "83ca21dd60bbe342ae2af461f50ab29a616d9806c18f57aa3b53d03ac72358ef",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/87c9b272-b708-4c23-aff7-3938d3ad5311?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A48%3A10Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A47%3A55Z&ske=2026-12-19T23%3A48%3A10Z&sks=b&skv=2018-11-09&sig=iS%2Fk617Q7cjxkSA4JkLy6uExt%2F1tNru9r10nZ5X5Eyg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDgyNCwibmJmIjoxNzk3NzIwNTI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uHB3CdwHFi2kNBKIinp_3YqYZAiz-W9VcJ1MMCrPksY&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 8956427,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-06-modular-container-popup-booth.fbx",
+            "format": "FBX",
+            "description": "FBX · 43,618 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth.fbx",
+            "size": 1450252,
+            "sha256": "638463457e0576e50c0141ee00d256cca583efd6dfa38c34d42d6c7175b77dda",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8d225c41-6255-442d-834a-2b4b05a884a5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A30%3A20Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A29%3A39Z&ske=2026-12-19T23%3A30%3A20Z&sks=b&skv=2018-11-09&sig=%2F9sLf1Wxob8ToqdFLwXY8MBYn6yp2Y0qydpbVnPLyoM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDgyNCwibmJmIjoxNzk3NzIwNTI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uHB3CdwHFi2kNBKIinp_3YqYZAiz-W9VcJ1MMCrPksY&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1450252,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:44Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-06-modular-container-popup-booth.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 43,618 삼각형 · UV/노멀 · mtllib arch-06-modular-container-popup-booth.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth.obj",
+            "size": 3326385,
+            "sha256": "714f40ec077947aa29787c51ed8267b88fbd0c5c2516dd2339073f4a5b46b01d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b24a8101-6417-4d3b-839a-e4b5f14ac6e7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A46%3A40Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A46%3A29Z&ske=2026-12-19T23%3A46%3A40Z&sks=b&skv=2018-11-09&sig=Yje2cAGrcTSCVoCdAeYkbEJCOja6BKOT5whNrqZnLYY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDgyNSwibmJmIjoxNzk3NzIwNTI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kxypFXi5d6WjRiIu-JhABKKBCBTxq9ISDMPYboK9pr8&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3326385,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:44Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-06-modular-container-popup-booth.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth.mtl",
+            "size": 6148,
+            "sha256": "ce4113daa60941b4b37aa0d483b211a312cfd176f0ab6cd0ce7382f1dba5818c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bfcc8e05-e9c5-4c86-9cfa-c4d10a5fe8a0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A26%3A15Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A26%3A01Z&ske=2026-12-19T23%3A26%3A15Z&sks=b&skv=2018-11-09&sig=ILkCTaqGjsDQvc36Qmd3tQbGYZXwzuFUj%2F0nhAkaG8U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDgyNSwibmJmIjoxNzk3NzIwNTI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kxypFXi5d6WjRiIu-JhABKKBCBTxq9ISDMPYboK9pr8&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6148,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:45Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-06-modular-container-popup-booth.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 43,618 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth.stl",
+            "size": 2180984,
+            "sha256": "fa081fac6314c6afbf9161568e60f3ebbf4b558e67da229c03949e994e0c3c41",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/63e9ef15-78f8-4d62-a05f-533b1811d350?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A25%3A38Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A25%3A37Z&ske=2026-12-19T23%3A25%3A38Z&sks=b&skv=2018-11-09&sig=3NTayi849rdIovKZnjnIBQxJtT7AzusJmOoll6%2FW%2BBg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDgyNSwibmJmIjoxNzk3NzIwNTI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kxypFXi5d6WjRiIu-JhABKKBCBTxq9ISDMPYboK9pr8&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2180984,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:45Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-06-modular-container-popup-booth_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth_textures_2k.zip",
+            "size": 9334123,
+            "sha256": "cbe404fa2e7b9f15aa33eabefdf1ef5a03ed16843e367539a14b99a450a2bdf8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d917b9c7-a1d3-4fb7-a7a7-07f713e62ffb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A25%3A18Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A24%3A45Z&ske=2026-12-19T23%3A25%3A18Z&sks=b&skv=2018-11-09&sig=px5SluxalHhzsftIzBvdJSI00eVUC5FP7XO%2F6wPA6k0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDgyNSwibmJmIjoxNzk3NzIwNTI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kxypFXi5d6WjRiIu-JhABKKBCBTxq9ISDMPYboK9pr8&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9334123,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:45Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-06-modular-container-popup-booth_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-06-modular-container-popup-booth/arch-06-modular-container-popup-booth_complete.zip",
+            "size": 28050951,
+            "sha256": "7ac29dd0afd4de3e7a484f3c12ba70d3f700ed34deea1eeb79b1231cfda87ae2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e06c827c-cd61-4a95-b2cc-36ca168b4741?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A21%3A55Z&rscd=attachment%3B+filename%3Darch-06-modular-container-popup-booth_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A21%3A54Z&ske=2026-12-19T23%3A21%3A55Z&sks=b&skv=2018-11-09&sig=eLlvohgnD0hL4m6mOFIq0Mw72KnZRUvtcr6eRp8lc7E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMjMyNiwibmJmIjoxNzk3NzIwNTI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.tXWnxBSzCnoKf-2epVi64FiUQgSwYqj5yzuhCBEYBAI&response-content-disposition=attachment%3B%20filename%3Darch-06-modular-container-popup-booth_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 28050951,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:46Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T22:48:46Z"
     },
     {
       "id": "round-stone-cafe-table",
