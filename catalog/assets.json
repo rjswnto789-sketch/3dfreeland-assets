@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T12:49:45Z",
+  "updated_at": "2026-12-19T12:50:16Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -9825,6 +9825,439 @@
         ]
       },
       "updated_at": "2026-12-19T12:49:45Z"
+    },
+    {
+      "id": "standing-floor-air-conditioner",
+      "index": 13,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "스탠딩 에어컨",
+        "en": "Floor-Standing Inverter Air Conditioner"
+      },
+      "description": "스탠딩 에어컨(Floor-Standing Inverter Air Conditioner) — Free 3D Model · Free 3D Asset. 380 x 380 x 1834 mm 화이트 에나멜 라운드 타워형 스탠딩 인버터 에어컨입니다. 상부 토출구에는 수평 루버 7장과 좌우로 번갈아 기운 수직 베인 11장이 들어가고, 자체 발광 표시창(22°C · COOL · FAN AUTO)과 터치 키 4개, 하부에는 26장 루버 흡기 그릴이 있습니다. 상단 원형 배출 그릴과 LED 링, 플린스·캐스터·조절발, 후면 서비스 패널·냉매 밸브 커버·배관·배수 호스·전원 코드까지 모델링했습니다. 크기 0.495 x 0.518 x 1.834 m · 삼각형 24,220개 · 오브젝트 114개 · 재질 10개 · PBR 텍스처 6세트(enamel_white·anodized·alu_brushed·chrome·rubber·ui_ac). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-13-standing-floor-air-conditioner · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 거실·사무실·매장 냉방 설비 아키비즈, 가전 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "가전",
+        "에어컨",
+        "스탠딩에어컨",
+        "인버터에어컨",
+        "냉방",
+        "여름가전",
+        "거실가전",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Air Conditioner",
+        "Standing AC",
+        "Floor AC",
+        "Inverter AC",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/standing-floor-air-conditioner",
+      "previews": [],
+      "specs": {
+        "triangles": 24220,
+        "objects": 114,
+        "materials": 10,
+        "dimensions_mm": [
+          495,
+          518,
+          1834
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "enamel_white",
+          "anodized",
+          "alu_brushed",
+          "chrome",
+          "rubber",
+          "ui_ac"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-13-standing-floor-air-conditioner",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-13-standing-floor-air-conditioner",
+        "release_id": 489083465,
+        "title": "스탠딩 에어컨 (Floor-Standing Inverter Air Conditioner) — 원본 24,220 tris · 2K PBR",
+        "published_at": "2026-12-19T12:49:56Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-13-standing-floor-air-conditioner.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 24,220 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner.glb",
+          "size": 3482704,
+          "sha256": "01ffaf80012ac92c7d9d77e9d2767ad0c26a25122623460b312a485d126a5b8b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8236e687-7d93-415b-b8ff-783bd1058ba6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A49%3A32Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A48%3A38Z&ske=2026-12-19T13%3A49%3A32Z&sks=b&skv=2018-11-09&sig=jAS%2FQ7zc6ksNqz9%2FfjwYG84WpSCfExC1bHxd5OYs80U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxMywibmJmIjoxNzk3Njg0NjEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.T0rHl6c83Q9LXIvQ8XuY5Kyty2tP_bV1q3XD1SQAx7M&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 3482704,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:13Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-13-standing-floor-air-conditioner_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner_gltf.zip",
+          "size": 2698910,
+          "sha256": "1355fed2f7288d71d0c127b37a79576c61c4cc5b18b3ac1fa6941466667eb5e7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d0cce74c-61e6-487b-8bf5-371bb7ffd782?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A29%3A34Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A28%3A47Z&ske=2026-12-19T13%3A29%3A34Z&sks=b&skv=2018-11-09&sig=meLEdjLqTzTj%2Fs9i8MaK723Xmrsy5D%2FMBYmct85SRCE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxMywibmJmIjoxNzk3Njg0NjEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.T0rHl6c83Q9LXIvQ8XuY5Kyty2tP_bV1q3XD1SQAx7M&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 2698910,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:13Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-13-standing-floor-air-conditioner.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 24,220 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner.blend",
+          "size": 2984955,
+          "sha256": "81b39554290874bd051108815c737218806fb0ede400f5da1bafcd73b3522f60",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/979a8ec3-b3a3-4665-80bb-16fa44d2bd1f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A27%3A44Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A27%3A37Z&ske=2026-12-19T13%3A27%3A44Z&sks=b&skv=2018-11-09&sig=YtLHpsJDXwXS6KvI32JyZsrqq8cBjReYaw6bnYJGIRo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxNCwibmJmIjoxNzk3Njg0NjE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3gLI82pumbkaGW7X68D4cr1x3DmC_559FaZDe0712x4&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 2984955,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-13-standing-floor-air-conditioner.fbx",
+          "format": "FBX",
+          "description": "FBX · 24,220 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner.fbx",
+          "size": 813404,
+          "sha256": "e4866356eb66f1f70307e3895d35355cbb319fc27cb1683fb91e9962a8dc4d7d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1f3e0535-d0f1-46ac-973e-1d6c924603d8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A45%3A09Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A44%3A47Z&ske=2026-12-19T13%3A45%3A09Z&sks=b&skv=2018-11-09&sig=5XJrisFcyvmnpMvxDbfCs90%2BINrugQbUoZybN78ktyE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxNCwibmJmIjoxNzk3Njg0NjE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3gLI82pumbkaGW7X68D4cr1x3DmC_559FaZDe0712x4&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 813404,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-13-standing-floor-air-conditioner.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 24,220 삼각형 · UV/노멀 · mtllib props-13-standing-floor-air-conditioner.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner.obj",
+          "size": 2024216,
+          "sha256": "6f6e8f60423b257c331bf0c138dfbef26879982e71f462b375bd5f6eb2890b50",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e8e2e1e8-0897-4b94-b6b5-26ffb1704bb1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A47%3A13Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A46%3A34Z&ske=2026-12-19T13%3A47%3A13Z&sks=b&skv=2018-11-09&sig=20LgzFFkubD8mWrqZ%2B2X26v8Vo6isR8KEEctxaNJAuc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxNSwibmJmIjoxNzk3Njg0NjE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wYTe1OD9wRgqzULdPQZyUgxZsRLjJF-Tcd6CMd0LNYU&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2024216,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-13-standing-floor-air-conditioner.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner.mtl",
+          "size": 2000,
+          "sha256": "bd88e12875b3dd8ac95f0d2d3ac5ad17ddaadc39f2476098587c44ec3b4a53ff",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/663235f1-4f79-4296-841b-3001ebb7f55b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A26%3A38Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A26%3A33Z&ske=2026-12-19T13%3A26%3A38Z&sks=b&skv=2018-11-09&sig=d5l0Ocqau3lceYnyrmsTdMzi%2FLp6dJx6vkb2r30qyNk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxNSwibmJmIjoxNzk3Njg0NjE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wYTe1OD9wRgqzULdPQZyUgxZsRLjJF-Tcd6CMd0LNYU&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 2000,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-13-standing-floor-air-conditioner.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 24,220 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner.stl",
+          "size": 1211084,
+          "sha256": "f96baac6c8df4280c3e0867bdde9101582ca75d69e944cbab2eb6935a29c5f52",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d43453c4-31cd-4af2-ab3d-4ba73e581dd8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A40%3A38Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A40%3A26Z&ske=2026-12-19T13%3A40%3A38Z&sks=b&skv=2018-11-09&sig=uOnem7WDyRLSnWGkwBAL5Mh2YcDaOT0oXQ%2BJh1L2Yb8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxNSwibmJmIjoxNzk3Njg0NjE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wYTe1OD9wRgqzULdPQZyUgxZsRLjJF-Tcd6CMd0LNYU&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1211084,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-13-standing-floor-air-conditioner_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner_textures_2k.zip",
+          "size": 2516010,
+          "sha256": "668c1e18f97537f2ca48e4bd0d039c27cbf89c6b1f92a429d7c65fb49bbd325e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/effa0f80-a166-4039-b550-f57cf1a65773?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A43%3A04Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A43%3A02Z&ske=2026-12-19T13%3A43%3A04Z&sks=b&skv=2018-11-09&sig=hsUu5IGn0aiwYB1HWj1Y%2BbEMOnOXeAIvMJ58pUcpC48%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxNSwibmJmIjoxNzk3Njg0NjE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wYTe1OD9wRgqzULdPQZyUgxZsRLjJF-Tcd6CMd0LNYU&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 2516010,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-13-standing-floor-air-conditioner_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner_complete.zip",
+          "size": 9107821,
+          "sha256": "4f8b7d32e3e8a57a555a5827fc7228b4f2741540d434bf36fe16349007e5d48c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ac0cebb6-acb1-4ea1-9a1d-0acca0ce4a48?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A38%3A11Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A37%3A14Z&ske=2026-12-19T13%3A38%3A11Z&sks=b&skv=2018-11-09&sig=jIw1M5vZfsJo4BxzQXF%2FuxPFYb2opbUNMlaLuRqqFEA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxNiwibmJmIjoxNzk3Njg0NjE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Um-Y-bChK_cRuW4CKxOe8fkx7FHmTKgwg2nOjCS81qM&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9107821,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-13-standing-floor-air-conditioner.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 24,220 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner.glb",
+            "size": 3482704,
+            "sha256": "01ffaf80012ac92c7d9d77e9d2767ad0c26a25122623460b312a485d126a5b8b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8236e687-7d93-415b-b8ff-783bd1058ba6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A49%3A32Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A48%3A38Z&ske=2026-12-19T13%3A49%3A32Z&sks=b&skv=2018-11-09&sig=jAS%2FQ7zc6ksNqz9%2FfjwYG84WpSCfExC1bHxd5OYs80U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxMywibmJmIjoxNzk3Njg0NjEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.T0rHl6c83Q9LXIvQ8XuY5Kyty2tP_bV1q3XD1SQAx7M&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 3482704,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:13Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-13-standing-floor-air-conditioner_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner_gltf.zip",
+            "size": 2698910,
+            "sha256": "1355fed2f7288d71d0c127b37a79576c61c4cc5b18b3ac1fa6941466667eb5e7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d0cce74c-61e6-487b-8bf5-371bb7ffd782?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A29%3A34Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A28%3A47Z&ske=2026-12-19T13%3A29%3A34Z&sks=b&skv=2018-11-09&sig=meLEdjLqTzTj%2Fs9i8MaK723Xmrsy5D%2FMBYmct85SRCE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxMywibmJmIjoxNzk3Njg0NjEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.T0rHl6c83Q9LXIvQ8XuY5Kyty2tP_bV1q3XD1SQAx7M&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 2698910,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:13Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-13-standing-floor-air-conditioner.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 24,220 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner.blend",
+            "size": 2984955,
+            "sha256": "81b39554290874bd051108815c737218806fb0ede400f5da1bafcd73b3522f60",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/979a8ec3-b3a3-4665-80bb-16fa44d2bd1f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A27%3A44Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A27%3A37Z&ske=2026-12-19T13%3A27%3A44Z&sks=b&skv=2018-11-09&sig=YtLHpsJDXwXS6KvI32JyZsrqq8cBjReYaw6bnYJGIRo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxNCwibmJmIjoxNzk3Njg0NjE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3gLI82pumbkaGW7X68D4cr1x3DmC_559FaZDe0712x4&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 2984955,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-13-standing-floor-air-conditioner.fbx",
+            "format": "FBX",
+            "description": "FBX · 24,220 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner.fbx",
+            "size": 813404,
+            "sha256": "e4866356eb66f1f70307e3895d35355cbb319fc27cb1683fb91e9962a8dc4d7d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1f3e0535-d0f1-46ac-973e-1d6c924603d8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A45%3A09Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A44%3A47Z&ske=2026-12-19T13%3A45%3A09Z&sks=b&skv=2018-11-09&sig=5XJrisFcyvmnpMvxDbfCs90%2BINrugQbUoZybN78ktyE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxNCwibmJmIjoxNzk3Njg0NjE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3gLI82pumbkaGW7X68D4cr1x3DmC_559FaZDe0712x4&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 813404,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-13-standing-floor-air-conditioner.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 24,220 삼각형 · UV/노멀 · mtllib props-13-standing-floor-air-conditioner.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner.obj",
+            "size": 2024216,
+            "sha256": "6f6e8f60423b257c331bf0c138dfbef26879982e71f462b375bd5f6eb2890b50",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e8e2e1e8-0897-4b94-b6b5-26ffb1704bb1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A47%3A13Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A46%3A34Z&ske=2026-12-19T13%3A47%3A13Z&sks=b&skv=2018-11-09&sig=20LgzFFkubD8mWrqZ%2B2X26v8Vo6isR8KEEctxaNJAuc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxNSwibmJmIjoxNzk3Njg0NjE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wYTe1OD9wRgqzULdPQZyUgxZsRLjJF-Tcd6CMd0LNYU&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2024216,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-13-standing-floor-air-conditioner.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner.mtl",
+            "size": 2000,
+            "sha256": "bd88e12875b3dd8ac95f0d2d3ac5ad17ddaadc39f2476098587c44ec3b4a53ff",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/663235f1-4f79-4296-841b-3001ebb7f55b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A26%3A38Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A26%3A33Z&ske=2026-12-19T13%3A26%3A38Z&sks=b&skv=2018-11-09&sig=d5l0Ocqau3lceYnyrmsTdMzi%2FLp6dJx6vkb2r30qyNk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxNSwibmJmIjoxNzk3Njg0NjE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wYTe1OD9wRgqzULdPQZyUgxZsRLjJF-Tcd6CMd0LNYU&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 2000,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-13-standing-floor-air-conditioner.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 24,220 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner.stl",
+            "size": 1211084,
+            "sha256": "f96baac6c8df4280c3e0867bdde9101582ca75d69e944cbab2eb6935a29c5f52",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d43453c4-31cd-4af2-ab3d-4ba73e581dd8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A40%3A38Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A40%3A26Z&ske=2026-12-19T13%3A40%3A38Z&sks=b&skv=2018-11-09&sig=uOnem7WDyRLSnWGkwBAL5Mh2YcDaOT0oXQ%2BJh1L2Yb8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxNSwibmJmIjoxNzk3Njg0NjE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wYTe1OD9wRgqzULdPQZyUgxZsRLjJF-Tcd6CMd0LNYU&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1211084,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-13-standing-floor-air-conditioner_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner_textures_2k.zip",
+            "size": 2516010,
+            "sha256": "668c1e18f97537f2ca48e4bd0d039c27cbf89c6b1f92a429d7c65fb49bbd325e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/effa0f80-a166-4039-b550-f57cf1a65773?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A43%3A04Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A43%3A02Z&ske=2026-12-19T13%3A43%3A04Z&sks=b&skv=2018-11-09&sig=hsUu5IGn0aiwYB1HWj1Y%2BbEMOnOXeAIvMJ58pUcpC48%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxNSwibmJmIjoxNzk3Njg0NjE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wYTe1OD9wRgqzULdPQZyUgxZsRLjJF-Tcd6CMd0LNYU&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 2516010,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-13-standing-floor-air-conditioner_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-13-standing-floor-air-conditioner/props-13-standing-floor-air-conditioner_complete.zip",
+            "size": 9107821,
+            "sha256": "4f8b7d32e3e8a57a555a5827fc7228b4f2741540d434bf36fe16349007e5d48c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ac0cebb6-acb1-4ea1-9a1d-0acca0ce4a48?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A38%3A11Z&rscd=attachment%3B+filename%3Dprops-13-standing-floor-air-conditioner_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A37%3A14Z&ske=2026-12-19T13%3A38%3A11Z&sks=b&skv=2018-11-09&sig=jIw1M5vZfsJo4BxzQXF%2FuxPFYb2opbUNMlaLuRqqFEA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDkxNiwibmJmIjoxNzk3Njg0NjE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Um-Y-bChK_cRuW4CKxOe8fkx7FHmTKgwg2nOjCS81qM&response-content-disposition=attachment%3B%20filename%3Dprops-13-standing-floor-air-conditioner_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9107821,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T12:50:16Z"
     }
   ]
 }
