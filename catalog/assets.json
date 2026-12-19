@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T12:50:16Z",
+  "updated_at": "2026-12-19T12:50:49Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -10258,6 +10258,444 @@
         ]
       },
       "updated_at": "2026-12-19T12:50:16Z"
+    },
+    {
+      "id": "espresso-grinder-tamping-station",
+      "index": 14,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "에스프레소 커피 그라인더 & 탬핑 스테이션",
+        "en": "Espresso Coffee Grinder & Tamping Station"
+      },
+      "description": "에스프레소 커피 그라인더 & 탬핑 스테이션(Espresso Coffee Grinder & Tamping Station) — Free 3D Model · Free 3D Asset. 205 x 320 x 660 mm 싱글 도징 에스프레소 그라인더와 탬핑 스테이션 세트입니다. 그라인더는 아노다이즈 베이스와 매트 블랙 타워, 자체 발광 도징 표시창(18.0 g · TIME 27.4 s), 너얼링 세팅 다이얼, 포터필터 포크와 스테인리스 도징 컵, 스모크 유리 원두 호퍼(볶은 원두 46알)와 뚜껑으로 구성됩니다. 고무 탬핑 매트 위에는 스테인리스·화이트오크 탬퍼, 포터필터, 포슬린 에스프레소 컵과 받침이 놓여 있습니다. 크기 0.545 x 0.446 x 0.694 m · 삼각형 29,072개 · 오브젝트 97개 · 재질 12개 · PBR 텍스처 9세트(powder_black·anodized·chrome·steel_brushed·rubber·whiteoak·porcelain·coffeebean·ui_coffee). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-14-espresso-grinder-tamping-station · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 카페·홈카페·커피 바 아키비즈, 커피 장비 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "커피",
+        "그라인더",
+        "에스프레소",
+        "커피그라인더",
+        "탬퍼",
+        "포터필터",
+        "홈카페",
+        "카페",
+        "바리스타",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Coffee Grinder",
+        "Espresso Grinder",
+        "Tamper",
+        "Portafilter",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/espresso-grinder-tamping-station",
+      "previews": [],
+      "specs": {
+        "triangles": 29072,
+        "objects": 97,
+        "materials": 12,
+        "dimensions_mm": [
+          545,
+          446,
+          694
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "powder_black",
+          "anodized",
+          "chrome",
+          "steel_brushed",
+          "rubber",
+          "whiteoak",
+          "porcelain",
+          "coffeebean",
+          "ui_coffee"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-14-espresso-grinder-tamping-station",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-14-espresso-grinder-tamping-station",
+        "release_id": 489083847,
+        "title": "에스프레소 커피 그라인더 & 탬핑 스테이션 (Espresso Coffee Grinder & Tamping Station) — 원본 29,072 tris · 2K PBR",
+        "published_at": "2026-12-19T12:50:28Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-14-espresso-grinder-tamping-station.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 29,072 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station.glb",
+          "size": 5112100,
+          "sha256": "3198bba11ebdc0de961ec61eb99973221cbe18c63a51d7e1e2401475fd3acde7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/960784f1-43c6-4efb-9c80-a2433bf3d9ef?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A30%3A56Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A30%3A34Z&ske=2026-12-19T13%3A30%3A56Z&sks=b&skv=2018-11-09&sig=4O25klp4ohZp%2FzHTI1bw%2FPFvw88BykY6Y1GkiZcRcbU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDk0NiwibmJmIjoxNzk3Njg0NjQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VdbINF_z6ZnR9L0fcz-GxJoviCI1pC_QJVV_aik4QQI&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 5112100,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:46Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-14-espresso-grinder-tamping-station_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station_gltf.zip",
+          "size": 4299060,
+          "sha256": "1206077e7e258925f399423d5eec369f9a6a3fe9f089a0829b1cab3ada2891c6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/30d0f3b9-31aa-4a25-8587-21242c37e30f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A45%3A52Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A45%3A16Z&ske=2026-12-19T13%3A45%3A52Z&sks=b&skv=2018-11-09&sig=cPZAEMSo%2FIwAesiJu4gd3KXXUd%2F7d6AJ9HOeL4cYG1g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDk0NiwibmJmIjoxNzk3Njg0NjQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VdbINF_z6ZnR9L0fcz-GxJoviCI1pC_QJVV_aik4QQI&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4299060,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:46Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-14-espresso-grinder-tamping-station.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 29,072 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station.blend",
+          "size": 4577200,
+          "sha256": "62d8022767039f967679a88402ce0af0757fa65cc8cca7162a0ae15a2e55e054",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/68dddcaf-a116-4f32-bcfc-5e515e3abfca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A41%3A52Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A41%3A07Z&ske=2026-12-19T13%3A41%3A52Z&sks=b&skv=2018-11-09&sig=KFno7j1ytHg9Rl3B5c4RUIw5eoINTOICkYBW1fsDGyc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDk0NywibmJmIjoxNzk3Njg0NjQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.h6Qwh-fvIDd4wViJgGbB2K3rTlIn17_L1WE90L0QKzQ&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4577200,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:47Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-14-espresso-grinder-tamping-station.fbx",
+          "format": "FBX",
+          "description": "FBX · 29,072 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station.fbx",
+          "size": 873340,
+          "sha256": "24a431e989405813faa4d3b9f2842529629804c9b6e4ad832317f7238bca137a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7ff8dafc-4160-49ed-b424-b50e3f36efe4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A43%3A38Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A43%3A37Z&ske=2026-12-19T13%3A43%3A38Z&sks=b&skv=2018-11-09&sig=kf7Y10AveMrBspNcZJvKl7mf61R004GxklJ9%2BXDmEwc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDk0NywibmJmIjoxNzk3Njg0NjQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.h6Qwh-fvIDd4wViJgGbB2K3rTlIn17_L1WE90L0QKzQ&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 873340,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:47Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-14-espresso-grinder-tamping-station.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 29,072 삼각형 · UV/노멀 · mtllib props-14-espresso-grinder-tamping-station.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station.obj",
+          "size": 2362797,
+          "sha256": "8ad848cbe7c43dcbeceb1a09820f4472e5450f98b62aa7563f087bfadeb60056",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/38fb206e-d9af-4f8e-9e4d-21de92fa26e4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A29%3A29Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A28%3A42Z&ske=2026-12-19T13%3A29%3A29Z&sks=b&skv=2018-11-09&sig=vU0fjtL%2BEAQu%2Ffar7gOqxdNyAFIwg0qj43OJuaGsDZ0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDk0NywibmJmIjoxNzk3Njg0NjQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.h6Qwh-fvIDd4wViJgGbB2K3rTlIn17_L1WE90L0QKzQ&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2362797,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:47Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-14-espresso-grinder-tamping-station.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station.mtl",
+          "size": 2663,
+          "sha256": "33dcf3c4e6c24dc6e009ef65259e967da28714e1a5276c6097b15b1789625443",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/36d57e99-f92a-4daa-8ef3-78633dc3bff1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A24%3A41Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A24%3A28Z&ske=2026-12-19T13%3A24%3A41Z&sks=b&skv=2018-11-09&sig=Nk3zJEft907yx9tbTan33lsqLTqZvYusHybZqEBV5wg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDk0OCwibmJmIjoxNzk3Njg0NjQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hl_SzsCZ6qOuA3NangD1cLHbT3UkUKP5BzZL6Kq9RLc&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 2663,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:48Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-14-espresso-grinder-tamping-station.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 29,072 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station.stl",
+          "size": 1453684,
+          "sha256": "8c61eff15cb4b91fc8d0bb82d1b31765e07a030b1d9bbc16270ae5d623743d2c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6729cdc0-35c5-412e-96c0-d4241b9b1fd6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A33%3A08Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A33%3A03Z&ske=2026-12-19T13%3A33%3A08Z&sks=b&skv=2018-11-09&sig=VDTYnFR2JYR%2FCAWglF%2Bs2Ma%2By%2FnuDjsFIcJN7qJR%2F5Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDk0OCwibmJmIjoxNzk3Njg0NjQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hl_SzsCZ6qOuA3NangD1cLHbT3UkUKP5BzZL6Kq9RLc&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1453684,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:48Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-14-espresso-grinder-tamping-station_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station_textures_2k.zip",
+          "size": 3993061,
+          "sha256": "7f9f455b5acfe563d6ae764a0f4a0a780c0c29253be9bfeb3071c7bd47a818c6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f579fa85-37fe-4ffa-99de-087d5d4969f4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A39%3A33Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A39%3A27Z&ske=2026-12-19T13%3A39%3A33Z&sks=b&skv=2018-11-09&sig=n7iQ4zaIQwe%2BosQArg9aCjJxBAjY5wQjxr%2BxT5H6X6c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDk0OCwibmJmIjoxNzk3Njg0NjQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hl_SzsCZ6qOuA3NangD1cLHbT3UkUKP5BzZL6Kq9RLc&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3993061,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:48Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-14-espresso-grinder-tamping-station_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station_complete.zip",
+          "size": 14088316,
+          "sha256": "5be626bd569c85a44c7d6a7ed965f1b9fb86a40c419aaaa6c0351a264d5ce5a5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f2e6999e-598a-46f7-b6e6-433d62054ea9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A48%3A13Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A47%3A43Z&ske=2026-12-19T13%3A48%3A13Z&sks=b&skv=2018-11-09&sig=k6UJ7NlE7ZVFsSKjWU9R7bzNfe48bTsvBH6EjgeSj1A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NjQ0OSwibmJmIjoxNzk3Njg0NjQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JKX3sfbYeCYpdjO0ij3GvG-EzWzChoa48tYjT68nR4c&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 14088316,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:50:49Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-14-espresso-grinder-tamping-station.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 29,072 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station.glb",
+            "size": 5112100,
+            "sha256": "3198bba11ebdc0de961ec61eb99973221cbe18c63a51d7e1e2401475fd3acde7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/960784f1-43c6-4efb-9c80-a2433bf3d9ef?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A30%3A56Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A30%3A34Z&ske=2026-12-19T13%3A30%3A56Z&sks=b&skv=2018-11-09&sig=4O25klp4ohZp%2FzHTI1bw%2FPFvw88BykY6Y1GkiZcRcbU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDk0NiwibmJmIjoxNzk3Njg0NjQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VdbINF_z6ZnR9L0fcz-GxJoviCI1pC_QJVV_aik4QQI&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 5112100,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:46Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-14-espresso-grinder-tamping-station_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station_gltf.zip",
+            "size": 4299060,
+            "sha256": "1206077e7e258925f399423d5eec369f9a6a3fe9f089a0829b1cab3ada2891c6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/30d0f3b9-31aa-4a25-8587-21242c37e30f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A45%3A52Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A45%3A16Z&ske=2026-12-19T13%3A45%3A52Z&sks=b&skv=2018-11-09&sig=cPZAEMSo%2FIwAesiJu4gd3KXXUd%2F7d6AJ9HOeL4cYG1g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDk0NiwibmJmIjoxNzk3Njg0NjQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VdbINF_z6ZnR9L0fcz-GxJoviCI1pC_QJVV_aik4QQI&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4299060,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:46Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-14-espresso-grinder-tamping-station.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 29,072 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station.blend",
+            "size": 4577200,
+            "sha256": "62d8022767039f967679a88402ce0af0757fa65cc8cca7162a0ae15a2e55e054",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/68dddcaf-a116-4f32-bcfc-5e515e3abfca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A41%3A52Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A41%3A07Z&ske=2026-12-19T13%3A41%3A52Z&sks=b&skv=2018-11-09&sig=KFno7j1ytHg9Rl3B5c4RUIw5eoINTOICkYBW1fsDGyc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDk0NywibmJmIjoxNzk3Njg0NjQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.h6Qwh-fvIDd4wViJgGbB2K3rTlIn17_L1WE90L0QKzQ&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4577200,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:47Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-14-espresso-grinder-tamping-station.fbx",
+            "format": "FBX",
+            "description": "FBX · 29,072 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station.fbx",
+            "size": 873340,
+            "sha256": "24a431e989405813faa4d3b9f2842529629804c9b6e4ad832317f7238bca137a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7ff8dafc-4160-49ed-b424-b50e3f36efe4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A43%3A38Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A43%3A37Z&ske=2026-12-19T13%3A43%3A38Z&sks=b&skv=2018-11-09&sig=kf7Y10AveMrBspNcZJvKl7mf61R004GxklJ9%2BXDmEwc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDk0NywibmJmIjoxNzk3Njg0NjQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.h6Qwh-fvIDd4wViJgGbB2K3rTlIn17_L1WE90L0QKzQ&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 873340,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:47Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-14-espresso-grinder-tamping-station.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 29,072 삼각형 · UV/노멀 · mtllib props-14-espresso-grinder-tamping-station.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station.obj",
+            "size": 2362797,
+            "sha256": "8ad848cbe7c43dcbeceb1a09820f4472e5450f98b62aa7563f087bfadeb60056",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/38fb206e-d9af-4f8e-9e4d-21de92fa26e4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A29%3A29Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A28%3A42Z&ske=2026-12-19T13%3A29%3A29Z&sks=b&skv=2018-11-09&sig=vU0fjtL%2BEAQu%2Ffar7gOqxdNyAFIwg0qj43OJuaGsDZ0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDk0NywibmJmIjoxNzk3Njg0NjQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.h6Qwh-fvIDd4wViJgGbB2K3rTlIn17_L1WE90L0QKzQ&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2362797,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:47Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-14-espresso-grinder-tamping-station.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station.mtl",
+            "size": 2663,
+            "sha256": "33dcf3c4e6c24dc6e009ef65259e967da28714e1a5276c6097b15b1789625443",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/36d57e99-f92a-4daa-8ef3-78633dc3bff1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A24%3A41Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A24%3A28Z&ske=2026-12-19T13%3A24%3A41Z&sks=b&skv=2018-11-09&sig=Nk3zJEft907yx9tbTan33lsqLTqZvYusHybZqEBV5wg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDk0OCwibmJmIjoxNzk3Njg0NjQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hl_SzsCZ6qOuA3NangD1cLHbT3UkUKP5BzZL6Kq9RLc&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 2663,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:48Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-14-espresso-grinder-tamping-station.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 29,072 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station.stl",
+            "size": 1453684,
+            "sha256": "8c61eff15cb4b91fc8d0bb82d1b31765e07a030b1d9bbc16270ae5d623743d2c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6729cdc0-35c5-412e-96c0-d4241b9b1fd6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A33%3A08Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A33%3A03Z&ske=2026-12-19T13%3A33%3A08Z&sks=b&skv=2018-11-09&sig=VDTYnFR2JYR%2FCAWglF%2Bs2Ma%2By%2FnuDjsFIcJN7qJR%2F5Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDk0OCwibmJmIjoxNzk3Njg0NjQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hl_SzsCZ6qOuA3NangD1cLHbT3UkUKP5BzZL6Kq9RLc&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1453684,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:48Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-14-espresso-grinder-tamping-station_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station_textures_2k.zip",
+            "size": 3993061,
+            "sha256": "7f9f455b5acfe563d6ae764a0f4a0a780c0c29253be9bfeb3071c7bd47a818c6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f579fa85-37fe-4ffa-99de-087d5d4969f4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A39%3A33Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A39%3A27Z&ske=2026-12-19T13%3A39%3A33Z&sks=b&skv=2018-11-09&sig=n7iQ4zaIQwe%2BosQArg9aCjJxBAjY5wQjxr%2BxT5H6X6c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDk0OCwibmJmIjoxNzk3Njg0NjQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hl_SzsCZ6qOuA3NangD1cLHbT3UkUKP5BzZL6Kq9RLc&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3993061,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:48Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-14-espresso-grinder-tamping-station_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-14-espresso-grinder-tamping-station/props-14-espresso-grinder-tamping-station_complete.zip",
+            "size": 14088316,
+            "sha256": "5be626bd569c85a44c7d6a7ed965f1b9fb86a40c419aaaa6c0351a264d5ce5a5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f2e6999e-598a-46f7-b6e6-433d62054ea9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A48%3A13Z&rscd=attachment%3B+filename%3Dprops-14-espresso-grinder-tamping-station_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A47%3A43Z&ske=2026-12-19T13%3A48%3A13Z&sks=b&skv=2018-11-09&sig=k6UJ7NlE7ZVFsSKjWU9R7bzNfe48bTsvBH6EjgeSj1A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NjQ0OSwibmJmIjoxNzk3Njg0NjQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JKX3sfbYeCYpdjO0ij3GvG-EzWzChoa48tYjT68nR4c&response-content-disposition=attachment%3B%20filename%3Dprops-14-espresso-grinder-tamping-station_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 14088316,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:50:49Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T12:50:49Z"
     }
   ]
 }
