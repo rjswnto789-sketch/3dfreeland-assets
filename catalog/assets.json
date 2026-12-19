@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T15:56:50Z",
+  "updated_at": "2026-12-19T15:57:23Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -19947,6 +19947,450 @@
         ]
       },
       "updated_at": "2026-12-19T15:56:50Z"
+    },
+    {
+      "id": "aed-defibrillator-emergency-cart",
+      "index": 32,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "응급 제세동기(AED) & 모니터 크래시 카트",
+        "en": "Emergency Defibrillator & Patient Monitor Crash Cart"
+      },
+      "description": "응급 제세동기(AED) & 모니터 크래시 카트(Emergency Defibrillator & Patient Monitor Crash Cart) — Free 3D Model · Free 3D Asset. 750 x 676 x 1990 mm 응급 제세동기(AED) 크래시 카트입니다. 4개 스위블 캐스터 위 화이트 캐비닛에 레드 서랍 5개(스틸 손잡이·라벨 홀더·잠금), 코너 범퍼, 푸시 핸들을 달고 상판에 제세동기·모니터 유닛(자체 발광 ECG 화면 ui_aed·쇼크 버튼·에너지 다이얼·하드 패들 2개·패들 케이블)을 올렸습니다. 뒤쪽에는 산소 실린더(레귤레이터·게이지·호스)와 IV 폴(수액백·드립 챔버·튜브)이 장착되고, 상판에는 장갑 박스·약품 트레이·약병·테이프·커프가 배치됩니다. 크기 0.750 x 0.676 x 1.990 m · 삼각형 27,638개 · 오브젝트 174개 · 재질 27개 · PBR 텍스처 13세트(alu_brushed·anodized·chrome·clinic·enamel_white·hdpe·powder_black·powderw·rubber·steel_brushed·twill·ui_aed·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-32-aed-defibrillator-emergency-cart · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 병원·응급실·클리닉 아키비즈, 의료 장비 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "제세동기",
+        "AED",
+        "응급카트",
+        "크래시카트",
+        "환자모니터",
+        "의료장비",
+        "병원",
+        "응급실",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Defibrillator",
+        "AED",
+        "Crash Cart",
+        "Patient Monitor",
+        "Emergency Cart",
+        "Medical Equipment",
+        "Hospital",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/aed-defibrillator-emergency-cart",
+      "previews": [],
+      "specs": {
+        "triangles": 27638,
+        "objects": 174,
+        "materials": 27,
+        "dimensions_mm": [
+          750,
+          676,
+          1990
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "chrome",
+          "clinic",
+          "enamel_white",
+          "hdpe",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "steel_brushed",
+          "twill",
+          "ui_aed",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-32-aed-defibrillator-emergency-cart",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-32-aed-defibrillator-emergency-cart",
+        "release_id": 489223475,
+        "title": "응급 제세동기(AED) & 모니터 크래시 카트 (Emergency Defibrillator & Patient Monitor Crash Cart) — 원본 27,638 tris · 2K PBR",
+        "published_at": "2026-12-19T15:57:02Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-32-aed-defibrillator-emergency-cart.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 27,638 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart.glb",
+          "size": 5978248,
+          "sha256": "3f3aaca8ea4e530ae758f9fbf4b70ee7d53c759d7cfa5727a3234849c203e291",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c96cb487-4977-4d11-92a0-f084d1658060?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A40%3A56Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A40%3A01Z&ske=2026-12-19T16%3A40%3A56Z&sks=b&skv=2018-11-09&sig=kf68xLyR2jnEaRzZQ7mhzvLsHj16AIyzarmR4PCi19U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE0MCwibmJmIjoxNzk3Njk1ODQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.meJFhtJQCqfsBjNbPjGY1NTsLBlg4ql_qgepjaM2daQ&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 5978248,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:20Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-32-aed-defibrillator-emergency-cart_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart_gltf.zip",
+          "size": 6321609,
+          "sha256": "36a5ed7e1eab0d1522f04cd80f537f8fb52579b3ea89f5e65c1dd2fd7a13c0d8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a6ab1f3f-0235-4dea-9c51-bc1fa77c7cda?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A47%3A17Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A46%3A47Z&ske=2026-12-19T16%3A47%3A17Z&sks=b&skv=2018-11-09&sig=zASigylO18TTBrExxCfPc7576dF1cN1iZy5vxmj6eIo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE0MCwibmJmIjoxNzk3Njk1ODQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.meJFhtJQCqfsBjNbPjGY1NTsLBlg4ql_qgepjaM2daQ&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6321609,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:20Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-32-aed-defibrillator-emergency-cart.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 27,638 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart.blend",
+          "size": 5313181,
+          "sha256": "463327edd0b71d333dd1e1a87fd7999a86dec1788050f4eb0ba87c20cb9e7c56",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4d4fb031-abda-49b8-894a-4b3875372e26?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A40%3A45Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A40%3A05Z&ske=2026-12-19T16%3A40%3A45Z&sks=b&skv=2018-11-09&sig=K80fvy1K5D8XGoDKHf5ySXC1I9t8rVE1KAJ5x%2BknNKA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE0MCwibmJmIjoxNzk3Njk1ODQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.meJFhtJQCqfsBjNbPjGY1NTsLBlg4ql_qgepjaM2daQ&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5313181,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:20Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-32-aed-defibrillator-emergency-cart.fbx",
+          "format": "FBX",
+          "description": "FBX · 27,638 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart.fbx",
+          "size": 1014588,
+          "sha256": "4444b65ccf50058d033e3c52533191ecef1dfc6d4c4c700bbd1f12e65abd3609",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/78cf89dc-6b4a-4a48-9c6f-02df9d67b4e2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A46%3A26Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A46%3A06Z&ske=2026-12-19T16%3A46%3A26Z&sks=b&skv=2018-11-09&sig=jLZUqLJPcRQLEVXQMX3j4C4MMPFDoNsQDC1eMHRn5lU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE0MSwibmJmIjoxNzk3Njk1ODQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._bBTe1SP4oJRiQl68Xw65Fp1bE0X1QxTcKB-AK1MP1U&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1014588,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-32-aed-defibrillator-emergency-cart.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 27,638 삼각형 · UV/노멀 · mtllib props-32-aed-defibrillator-emergency-cart.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart.obj",
+          "size": 2249271,
+          "sha256": "3e2488697221ad5b6e924dc30e3da3e57cd8aac82b7b2381c55c9d193b041050",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/53a14d95-2756-464b-8fef-e02fc23fb5c3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A30%3A39Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A29%3A53Z&ske=2026-12-19T16%3A30%3A39Z&sks=b&skv=2018-11-09&sig=U9R6KeYgrAZd7NEn2eAVCfiUsAmJkgtx2hZ9xb8e1y8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE0MSwibmJmIjoxNzk3Njk1ODQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._bBTe1SP4oJRiQl68Xw65Fp1bE0X1QxTcKB-AK1MP1U&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2249271,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-32-aed-defibrillator-emergency-cart.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart.mtl",
+          "size": 5453,
+          "sha256": "b1bfb8ce1c655673c5a19b44009a2975c1035eeb8c584a304c5a2ed19dfa9163",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cdc0b001-4550-4c65-a5fa-8da8862706f0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A56%3A26Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A55%3A55Z&ske=2026-12-19T16%3A56%3A26Z&sks=b&skv=2018-11-09&sig=%2FQrfwA4cPz8D4Ow3Jy4UK%2FSaNZfTV4J6wFDL1hzDPHI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE0MSwibmJmIjoxNzk3Njk1ODQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._bBTe1SP4oJRiQl68Xw65Fp1bE0X1QxTcKB-AK1MP1U&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 5453,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-32-aed-defibrillator-emergency-cart.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 27,638 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart.stl",
+          "size": 1381984,
+          "sha256": "b3b2b9667119daeb407c78abe33616afe7d081ac958efc801b2de5280d1f9b52",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/02427398-bdda-41be-9c81-ed20e01666c0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A42%3A55Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A42%3A21Z&ske=2026-12-19T16%3A42%3A55Z&sks=b&skv=2018-11-09&sig=V2NrTXJvguQjP984%2B6lK1h7xjWlKhL91lZ9R%2FdcfVvU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE0MiwibmJmIjoxNzk3Njk1ODQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3WMaZH16yLmSXGTjX8tv5lZa5EtAv5y-askqJp7Jl20&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1381984,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-32-aed-defibrillator-emergency-cart_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart_textures_2k.zip",
+          "size": 6120519,
+          "sha256": "838262becacfd716bcca702341e2c730285dba5c9be59ff1a5aa77b7361185b6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3e1c1643-e2e7-40ed-9049-e34e786fc9fb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A56%3A44Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A56%3A44Z&ske=2026-12-19T16%3A56%3A44Z&sks=b&skv=2018-11-09&sig=%2Bz2pMPD1x%2BHedQDbivhu9N2zOc%2FL9IW%2FpeaIP7cdwJc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE0MiwibmJmIjoxNzk3Njk1ODQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3WMaZH16yLmSXGTjX8tv5lZa5EtAv5y-askqJp7Jl20&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6120519,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-32-aed-defibrillator-emergency-cart_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart_complete.zip",
+          "size": 17222540,
+          "sha256": "d6668ccf5e3c985d098aae252fbd0ca66fc7943d85c849cb507bce2035376b71",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9416a125-e4fe-4aea-8422-f5ac858626c9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A31%3A37Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A31%3A07Z&ske=2026-12-19T16%3A31%3A37Z&sks=b&skv=2018-11-09&sig=XPx90HW%2Bwsu1lL6RUdJDpmTqUuUqtPrR%2B%2FCtQuawiww%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NzY0MiwibmJmIjoxNzk3Njk1ODQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TKV9AeKrwuHNh6OgHsXDlLMEthMGu3Hbl2S6Yp3jqqA&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 17222540,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-32-aed-defibrillator-emergency-cart.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 27,638 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart.glb",
+            "size": 5978248,
+            "sha256": "3f3aaca8ea4e530ae758f9fbf4b70ee7d53c759d7cfa5727a3234849c203e291",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c96cb487-4977-4d11-92a0-f084d1658060?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A40%3A56Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A40%3A01Z&ske=2026-12-19T16%3A40%3A56Z&sks=b&skv=2018-11-09&sig=kf68xLyR2jnEaRzZQ7mhzvLsHj16AIyzarmR4PCi19U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE0MCwibmJmIjoxNzk3Njk1ODQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.meJFhtJQCqfsBjNbPjGY1NTsLBlg4ql_qgepjaM2daQ&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 5978248,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:20Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-32-aed-defibrillator-emergency-cart_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart_gltf.zip",
+            "size": 6321609,
+            "sha256": "36a5ed7e1eab0d1522f04cd80f537f8fb52579b3ea89f5e65c1dd2fd7a13c0d8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a6ab1f3f-0235-4dea-9c51-bc1fa77c7cda?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A47%3A17Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A46%3A47Z&ske=2026-12-19T16%3A47%3A17Z&sks=b&skv=2018-11-09&sig=zASigylO18TTBrExxCfPc7576dF1cN1iZy5vxmj6eIo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE0MCwibmJmIjoxNzk3Njk1ODQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.meJFhtJQCqfsBjNbPjGY1NTsLBlg4ql_qgepjaM2daQ&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6321609,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:20Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-32-aed-defibrillator-emergency-cart.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 27,638 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart.blend",
+            "size": 5313181,
+            "sha256": "463327edd0b71d333dd1e1a87fd7999a86dec1788050f4eb0ba87c20cb9e7c56",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4d4fb031-abda-49b8-894a-4b3875372e26?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A40%3A45Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A40%3A05Z&ske=2026-12-19T16%3A40%3A45Z&sks=b&skv=2018-11-09&sig=K80fvy1K5D8XGoDKHf5ySXC1I9t8rVE1KAJ5x%2BknNKA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE0MCwibmJmIjoxNzk3Njk1ODQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.meJFhtJQCqfsBjNbPjGY1NTsLBlg4ql_qgepjaM2daQ&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5313181,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:20Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-32-aed-defibrillator-emergency-cart.fbx",
+            "format": "FBX",
+            "description": "FBX · 27,638 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart.fbx",
+            "size": 1014588,
+            "sha256": "4444b65ccf50058d033e3c52533191ecef1dfc6d4c4c700bbd1f12e65abd3609",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/78cf89dc-6b4a-4a48-9c6f-02df9d67b4e2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A46%3A26Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A46%3A06Z&ske=2026-12-19T16%3A46%3A26Z&sks=b&skv=2018-11-09&sig=jLZUqLJPcRQLEVXQMX3j4C4MMPFDoNsQDC1eMHRn5lU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE0MSwibmJmIjoxNzk3Njk1ODQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._bBTe1SP4oJRiQl68Xw65Fp1bE0X1QxTcKB-AK1MP1U&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1014588,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-32-aed-defibrillator-emergency-cart.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 27,638 삼각형 · UV/노멀 · mtllib props-32-aed-defibrillator-emergency-cart.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart.obj",
+            "size": 2249271,
+            "sha256": "3e2488697221ad5b6e924dc30e3da3e57cd8aac82b7b2381c55c9d193b041050",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/53a14d95-2756-464b-8fef-e02fc23fb5c3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A30%3A39Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A29%3A53Z&ske=2026-12-19T16%3A30%3A39Z&sks=b&skv=2018-11-09&sig=U9R6KeYgrAZd7NEn2eAVCfiUsAmJkgtx2hZ9xb8e1y8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE0MSwibmJmIjoxNzk3Njk1ODQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._bBTe1SP4oJRiQl68Xw65Fp1bE0X1QxTcKB-AK1MP1U&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2249271,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-32-aed-defibrillator-emergency-cart.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart.mtl",
+            "size": 5453,
+            "sha256": "b1bfb8ce1c655673c5a19b44009a2975c1035eeb8c584a304c5a2ed19dfa9163",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cdc0b001-4550-4c65-a5fa-8da8862706f0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A56%3A26Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A55%3A55Z&ske=2026-12-19T16%3A56%3A26Z&sks=b&skv=2018-11-09&sig=%2FQrfwA4cPz8D4Ow3Jy4UK%2FSaNZfTV4J6wFDL1hzDPHI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE0MSwibmJmIjoxNzk3Njk1ODQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._bBTe1SP4oJRiQl68Xw65Fp1bE0X1QxTcKB-AK1MP1U&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 5453,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-32-aed-defibrillator-emergency-cart.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 27,638 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart.stl",
+            "size": 1381984,
+            "sha256": "b3b2b9667119daeb407c78abe33616afe7d081ac958efc801b2de5280d1f9b52",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/02427398-bdda-41be-9c81-ed20e01666c0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A42%3A55Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A42%3A21Z&ske=2026-12-19T16%3A42%3A55Z&sks=b&skv=2018-11-09&sig=V2NrTXJvguQjP984%2B6lK1h7xjWlKhL91lZ9R%2FdcfVvU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE0MiwibmJmIjoxNzk3Njk1ODQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3WMaZH16yLmSXGTjX8tv5lZa5EtAv5y-askqJp7Jl20&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1381984,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-32-aed-defibrillator-emergency-cart_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart_textures_2k.zip",
+            "size": 6120519,
+            "sha256": "838262becacfd716bcca702341e2c730285dba5c9be59ff1a5aa77b7361185b6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3e1c1643-e2e7-40ed-9049-e34e786fc9fb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A56%3A44Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A56%3A44Z&ske=2026-12-19T16%3A56%3A44Z&sks=b&skv=2018-11-09&sig=%2Bz2pMPD1x%2BHedQDbivhu9N2zOc%2FL9IW%2FpeaIP7cdwJc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE0MiwibmJmIjoxNzk3Njk1ODQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3WMaZH16yLmSXGTjX8tv5lZa5EtAv5y-askqJp7Jl20&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6120519,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-32-aed-defibrillator-emergency-cart_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-32-aed-defibrillator-emergency-cart/props-32-aed-defibrillator-emergency-cart_complete.zip",
+            "size": 17222540,
+            "sha256": "d6668ccf5e3c985d098aae252fbd0ca66fc7943d85c849cb507bce2035376b71",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9416a125-e4fe-4aea-8422-f5ac858626c9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A31%3A37Z&rscd=attachment%3B+filename%3Dprops-32-aed-defibrillator-emergency-cart_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A31%3A07Z&ske=2026-12-19T16%3A31%3A37Z&sks=b&skv=2018-11-09&sig=XPx90HW%2Bwsu1lL6RUdJDpmTqUuUqtPrR%2B%2FCtQuawiww%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NzY0MiwibmJmIjoxNzk3Njk1ODQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TKV9AeKrwuHNh6OgHsXDlLMEthMGu3Hbl2S6Yp3jqqA&response-content-disposition=attachment%3B%20filename%3Dprops-32-aed-defibrillator-emergency-cart_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 17222540,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T15:57:23Z"
     }
   ]
 }
