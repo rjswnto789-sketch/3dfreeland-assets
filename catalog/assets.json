@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:51:18Z",
+  "updated_at": "2026-12-19T22:51:55Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -8625,6 +8625,448 @@
         ]
       },
       "updated_at": "2026-12-19T11:12:03Z"
+    },
+    {
+      "id": "solar-carport-panel-array",
+      "index": 7,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "태양광 카포트 & 패널 어레이",
+        "en": "Solar Carport & PV Panel Array"
+      },
+      "description": "태양광 카포트 & 패널 어레이(Solar Carport & PV Panel Array) — Free 3D Model · Free 3D Asset. 5600 x 5200 x 2649 mm 강철 태양광 카포트입니다. 4개의 콘크리트 기초와 앵커 볼트 위에 파우더 블랙 H형 강철 포스트·무릎 브레이스를 세우고, 8도 경사의 서까래·퍼린에 12장(4x3) 태양광 패널을 알루미늄 프레임으로 얹었습니다. 전면 거터와 다운스파우트, 후면 정션박스·DC 케이블트레이, 후면 기둥에 장착된 발광 화면(ui_solar) 인버터 캐비닛·계량기 함, 캐노피 LED 스트립, 주차선·휠스톱·안내 사인이 포함됩니다. 크기 5.600 x 5.200 x 2.649 m · 삼각형 31,858개 · 오브젝트 288개 · 재질 22개 · PBR 텍스처 13세트(alu_brushed·anodized·castcrete·chrome·enamel_white·grille·powder_black·rubber·solar_cell·steel_brushed·sticker·ui_solar·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-07-solar-carport-panel-array · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 친환경 에너지·주차장·스마트시티 아키비즈, 태양광 설비 시각화, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "태양광",
+        "태양광카포트",
+        "솔라카포트",
+        "패널어레이",
+        "신재생에너지",
+        "인버터",
+        "주차장",
+        "아키비즈",
+        "Solar Carport",
+        "Solar Panel",
+        "PV Array",
+        "Solar Canopy",
+        "Inverter",
+        "Renewable Energy",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/solar-carport-panel-array",
+      "previews": [],
+      "specs": {
+        "triangles": 31858,
+        "objects": 288,
+        "materials": 22,
+        "dimensions_mm": [
+          5600,
+          5200,
+          2649
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "castcrete",
+          "chrome",
+          "enamel_white",
+          "grille",
+          "powder_black",
+          "rubber",
+          "solar_cell",
+          "steel_brushed",
+          "sticker",
+          "ui_solar",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-07-solar-carport-panel-array",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-07-solar-carport-panel-array",
+        "release_id": 489519328,
+        "title": "태양광 카포트 & 패널 어레이 (Solar Carport & PV Panel Array) — 원본 31,858 tris · 2K PBR",
+        "published_at": "2026-12-19T22:51:32Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-07-solar-carport-panel-array.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 31,858 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array.glb",
+          "size": 7742208,
+          "sha256": "c97dfd2656f1cc2238b13c396f7cfc416a4fb20a14dc045a8eb8472b08867644",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cf3576e2-cfcc-4e0a-b790-27a7b25d1e50?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A29%3A39Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A29%3A19Z&ske=2026-12-19T23%3A29%3A39Z&sks=b&skv=2018-11-09&sig=QpnNN8XgFWEG%2BluRBJu68xALZ6aWKwnONlLfUYCTecI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMTAxMSwibmJmIjoxNzk3NzIwNzExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ml59g1rQXaY0YEGiC_9dbz8YcBv0MrHcHRgIENlsi1s&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7742208,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-07-solar-carport-panel-array_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array_gltf.zip",
+          "size": 7239232,
+          "sha256": "f7908c5671e12ac00910927100b4c72d410ad892b33c5641e55983df2e546fd6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8a584c5d-3fc2-4582-b766-d57b3c246d41?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A49%3A35Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A01Z&ske=2026-12-19T23%3A49%3A35Z&sks=b&skv=2018-11-09&sig=DuEstlot0JBZPhhJ4fSkG6xznDZbZR6e%2Bd3PvIRe1a0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMTAxMiwibmJmIjoxNzk3NzIwNzEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SobCBax4_5b2R00W8qflKbohl1lCF5iaHKpUKRN9yrw&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7239232,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-07-solar-carport-panel-array.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 31,858 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array.blend",
+          "size": 6279275,
+          "sha256": "07c46a51dae5a17cb988bcf03c26330c4a73c8857bb545ca553ab8f4088aba3d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/33cee8cb-2755-410f-80d7-67ba691626ee?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A27%3A00Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A26%3A04Z&ske=2026-12-19T23%3A27%3A00Z&sks=b&skv=2018-11-09&sig=50kKF1Z2cvLM515Ifmj4xNlfbW4ZmSnkn6oGniQUAys%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMTAxMiwibmJmIjoxNzk3NzIwNzEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SobCBax4_5b2R00W8qflKbohl1lCF5iaHKpUKRN9yrw&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6279275,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-07-solar-carport-panel-array.fbx",
+          "format": "FBX",
+          "description": "FBX · 31,858 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array.fbx",
+          "size": 1490668,
+          "sha256": "cd89e8ceb4e7462887afa63a7d3d249fc7b3941cf15f7a551b2c367e35fdcf42",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3d7787bd-e362-4c37-a6d5-0261f68acc2c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A39Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A40Z&ske=2026-12-19T23%3A50%3A39Z&sks=b&skv=2018-11-09&sig=dA%2BTWth7p5MHTue8l3S4JSVdyEQGLslWR1UZw29caNc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMTAxMywibmJmIjoxNzk3NzIwNzEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.75ywvF4aXsuihJ0zRsDbjAIlaloVK3WL5gBhB-9GRP8&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1490668,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-07-solar-carport-panel-array.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 31,858 삼각형 · UV/노멀 · mtllib arch-07-solar-carport-panel-array.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array.obj",
+          "size": 2936713,
+          "sha256": "0185afddf58a6ff97ff8a6ee9a434bb13c56fd901ee7009c2e9c3a104fa4deb6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f0db684b-6a94-47da-b9f6-637cee02a720?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A48Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A50%3A21Z&ske=2026-12-19T23%3A50%3A48Z&sks=b&skv=2018-11-09&sig=3wxsTqTY38zuZi6%2Fmh7PmsEwEySOdHLc%2B46Axpb3HWU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMTAxMywibmJmIjoxNzk3NzIwNzEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.75ywvF4aXsuihJ0zRsDbjAIlaloVK3WL5gBhB-9GRP8&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2936713,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-07-solar-carport-panel-array.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array.mtl",
+          "size": 4097,
+          "sha256": "8741c30ec1dde0b80201a97082dc0a13349bbd7279a4f4304640d5a59b24caaa",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5983988a-3d80-4cf0-9eec-83bc87ed7445?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A26%3A42Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A25%3A47Z&ske=2026-12-19T23%3A26%3A42Z&sks=b&skv=2018-11-09&sig=zWjEjoIJDho%2BXWyB%2Fgjq2CgAHFYkRdYXsdNoKD0rFs0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMTAxNCwibmJmIjoxNzk3NzIwNzE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jEhvXV6dW9zlItgJ2HbqStMJVhIYMmxrX80tcUcBCfA&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4097,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-07-solar-carport-panel-array.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 31,858 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array.stl",
+          "size": 1592984,
+          "sha256": "e487c55c37a097e09c216a9563e0865da71ebb6e6999827ba4d25f19a6c7728e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/11ca2de1-4a8c-42aa-9860-b638ae501dca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A49%3A00Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A48%3A54Z&ske=2026-12-19T23%3A49%3A00Z&sks=b&skv=2018-11-09&sig=tL0bAconFQgFdhJieKVLPVHtcD%2FKkFo2PS%2FDevPVm6c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMTAxNCwibmJmIjoxNzk3NzIwNzE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jEhvXV6dW9zlItgJ2HbqStMJVhIYMmxrX80tcUcBCfA&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1592984,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-07-solar-carport-panel-array_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array_textures_2k.zip",
+          "size": 7077275,
+          "sha256": "8311b7d6ef3ac8b735b0aa05cc2403534a4730c40d8c3af897b9a30d68825bb2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c7daa356-9253-4da0-802d-1afb1e3e0ab7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A26%3A07Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A26%3A01Z&ske=2026-12-19T23%3A26%3A07Z&sks=b&skv=2018-11-09&sig=iyZlyOUXk5GxhO7vT2ChSoOw1faq%2Ft1AwqSOZGDZRSk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMTAxNCwibmJmIjoxNzk3NzIwNzE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jEhvXV6dW9zlItgJ2HbqStMJVhIYMmxrX80tcUcBCfA&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7077275,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-07-solar-carport-panel-array_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array_complete.zip",
+          "size": 20062419,
+          "sha256": "76c5b59d6a6693037108c50e694290417b5c85844e0d1ac30f7c97bb312c4bee",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1ff34458-63ee-43d9-a7c5-b82f21013b53?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A07Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A43Z&ske=2026-12-19T23%3A50%3A07Z&sks=b&skv=2018-11-09&sig=76nOMaFpAmJQrrH530ZE6U40KEHXOW47rSfpCS1JFsU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMjUxNSwibmJmIjoxNzk3NzIwNzE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uHyxk1diWETUT-3C0dFtIttHy7YLFReMcUbJADdzrwc&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 20062419,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-07-solar-carport-panel-array.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 31,858 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array.glb",
+            "size": 7742208,
+            "sha256": "c97dfd2656f1cc2238b13c396f7cfc416a4fb20a14dc045a8eb8472b08867644",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cf3576e2-cfcc-4e0a-b790-27a7b25d1e50?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A29%3A39Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A29%3A19Z&ske=2026-12-19T23%3A29%3A39Z&sks=b&skv=2018-11-09&sig=QpnNN8XgFWEG%2BluRBJu68xALZ6aWKwnONlLfUYCTecI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMTAxMSwibmJmIjoxNzk3NzIwNzExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ml59g1rQXaY0YEGiC_9dbz8YcBv0MrHcHRgIENlsi1s&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7742208,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-07-solar-carport-panel-array_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array_gltf.zip",
+            "size": 7239232,
+            "sha256": "f7908c5671e12ac00910927100b4c72d410ad892b33c5641e55983df2e546fd6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8a584c5d-3fc2-4582-b766-d57b3c246d41?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A49%3A35Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A01Z&ske=2026-12-19T23%3A49%3A35Z&sks=b&skv=2018-11-09&sig=DuEstlot0JBZPhhJ4fSkG6xznDZbZR6e%2Bd3PvIRe1a0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMTAxMiwibmJmIjoxNzk3NzIwNzEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SobCBax4_5b2R00W8qflKbohl1lCF5iaHKpUKRN9yrw&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7239232,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-07-solar-carport-panel-array.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 31,858 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array.blend",
+            "size": 6279275,
+            "sha256": "07c46a51dae5a17cb988bcf03c26330c4a73c8857bb545ca553ab8f4088aba3d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/33cee8cb-2755-410f-80d7-67ba691626ee?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A27%3A00Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A26%3A04Z&ske=2026-12-19T23%3A27%3A00Z&sks=b&skv=2018-11-09&sig=50kKF1Z2cvLM515Ifmj4xNlfbW4ZmSnkn6oGniQUAys%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMTAxMiwibmJmIjoxNzk3NzIwNzEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SobCBax4_5b2R00W8qflKbohl1lCF5iaHKpUKRN9yrw&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6279275,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-07-solar-carport-panel-array.fbx",
+            "format": "FBX",
+            "description": "FBX · 31,858 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array.fbx",
+            "size": 1490668,
+            "sha256": "cd89e8ceb4e7462887afa63a7d3d249fc7b3941cf15f7a551b2c367e35fdcf42",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3d7787bd-e362-4c37-a6d5-0261f68acc2c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A39Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A40Z&ske=2026-12-19T23%3A50%3A39Z&sks=b&skv=2018-11-09&sig=dA%2BTWth7p5MHTue8l3S4JSVdyEQGLslWR1UZw29caNc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMTAxMywibmJmIjoxNzk3NzIwNzEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.75ywvF4aXsuihJ0zRsDbjAIlaloVK3WL5gBhB-9GRP8&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1490668,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-07-solar-carport-panel-array.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 31,858 삼각형 · UV/노멀 · mtllib arch-07-solar-carport-panel-array.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array.obj",
+            "size": 2936713,
+            "sha256": "0185afddf58a6ff97ff8a6ee9a434bb13c56fd901ee7009c2e9c3a104fa4deb6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f0db684b-6a94-47da-b9f6-637cee02a720?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A48Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A50%3A21Z&ske=2026-12-19T23%3A50%3A48Z&sks=b&skv=2018-11-09&sig=3wxsTqTY38zuZi6%2Fmh7PmsEwEySOdHLc%2B46Axpb3HWU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMTAxMywibmJmIjoxNzk3NzIwNzEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.75ywvF4aXsuihJ0zRsDbjAIlaloVK3WL5gBhB-9GRP8&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2936713,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-07-solar-carport-panel-array.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array.mtl",
+            "size": 4097,
+            "sha256": "8741c30ec1dde0b80201a97082dc0a13349bbd7279a4f4304640d5a59b24caaa",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5983988a-3d80-4cf0-9eec-83bc87ed7445?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A26%3A42Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A25%3A47Z&ske=2026-12-19T23%3A26%3A42Z&sks=b&skv=2018-11-09&sig=zWjEjoIJDho%2BXWyB%2Fgjq2CgAHFYkRdYXsdNoKD0rFs0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMTAxNCwibmJmIjoxNzk3NzIwNzE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jEhvXV6dW9zlItgJ2HbqStMJVhIYMmxrX80tcUcBCfA&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4097,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-07-solar-carport-panel-array.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 31,858 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array.stl",
+            "size": 1592984,
+            "sha256": "e487c55c37a097e09c216a9563e0865da71ebb6e6999827ba4d25f19a6c7728e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/11ca2de1-4a8c-42aa-9860-b638ae501dca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A49%3A00Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A48%3A54Z&ske=2026-12-19T23%3A49%3A00Z&sks=b&skv=2018-11-09&sig=tL0bAconFQgFdhJieKVLPVHtcD%2FKkFo2PS%2FDevPVm6c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMTAxNCwibmJmIjoxNzk3NzIwNzE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jEhvXV6dW9zlItgJ2HbqStMJVhIYMmxrX80tcUcBCfA&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1592984,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-07-solar-carport-panel-array_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array_textures_2k.zip",
+            "size": 7077275,
+            "sha256": "8311b7d6ef3ac8b735b0aa05cc2403534a4730c40d8c3af897b9a30d68825bb2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c7daa356-9253-4da0-802d-1afb1e3e0ab7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A26%3A07Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A26%3A01Z&ske=2026-12-19T23%3A26%3A07Z&sks=b&skv=2018-11-09&sig=iyZlyOUXk5GxhO7vT2ChSoOw1faq%2Ft1AwqSOZGDZRSk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMTAxNCwibmJmIjoxNzk3NzIwNzE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jEhvXV6dW9zlItgJ2HbqStMJVhIYMmxrX80tcUcBCfA&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7077275,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-07-solar-carport-panel-array_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-07-solar-carport-panel-array/arch-07-solar-carport-panel-array_complete.zip",
+            "size": 20062419,
+            "sha256": "76c5b59d6a6693037108c50e694290417b5c85844e0d1ac30f7c97bb312c4bee",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1ff34458-63ee-43d9-a7c5-b82f21013b53?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A07Z&rscd=attachment%3B+filename%3Darch-07-solar-carport-panel-array_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A43Z&ske=2026-12-19T23%3A50%3A07Z&sks=b&skv=2018-11-09&sig=76nOMaFpAmJQrrH530ZE6U40KEHXOW47rSfpCS1JFsU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMjUxNSwibmJmIjoxNzk3NzIwNzE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uHyxk1diWETUT-3C0dFtIttHy7YLFReMcUbJADdzrwc&response-content-disposition=attachment%3B%20filename%3Darch-07-solar-carport-panel-array_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 20062419,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T22:51:55Z"
     },
     {
       "id": "king-wood-upholstered-bed",
