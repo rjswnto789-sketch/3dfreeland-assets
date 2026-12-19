@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:50:40Z",
+  "updated_at": "2026-12-19T22:51:18Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -24811,6 +24811,446 @@
         ]
       },
       "updated_at": "2026-12-19T22:50:40Z"
+    },
+    {
+      "id": "mobile-digital-xray-cart",
+      "index": 40,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "병원용 이동식 디지털 X선 촬영기 & 진단 카트",
+        "en": "Mobile Digital X-ray Machine & Diagnostic Cart"
+      },
+      "description": "병원용 이동식 디지털 X선 촬영기 & 진단 카트(Mobile Digital X-ray Machine & Diagnostic Cart) — Free 3D Model · Free 3D Asset. 955 x 969 x 1996 mm 이동식 디지털 X선(DR) 촬영기입니다. 대형 구동 바퀴와 스위블 캐스터가 달린 섀시·범퍼·배터리 LED, 텔레스코핑 컬럼과 높이 캐리지·푸시 핸들, 냉각핀 X선 튜브헤드와 필드라이트·레이저 크로스헤어·조리개 노브가 있는 콜리메이터, 좌측 도크에 거치된 평판 검출기, 흉부 X선 화면(ui_xray)이 표시된 조작 콘솔·키보드 선반·코일 코드 노출 스위치가 포함됩니다. 크기 0.955 x 0.969 x 1.996 m · 삼각형 35,342개 · 오브젝트 286개 · 재질 24개 · PBR 텍스처 12세트(alu_brushed·anodized·chrome·enamel_white·powder_black·powderw·rubber·steel_brushed·sticker·tread·ui_xray·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-40-mobile-digital-xray-cart · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 병원·의료기관·진단실 아키비즈, 의료 장비 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "X선",
+        "X레이",
+        "이동식X선",
+        "의료장비",
+        "병원",
+        "진단카트",
+        "의료기기",
+        "아키비즈",
+        "Mobile Xray",
+        "X-Ray Machine",
+        "Digital Radiography",
+        "Medical Cart",
+        "Hospital Equipment",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/mobile-digital-xray-cart",
+      "previews": [],
+      "specs": {
+        "triangles": 35342,
+        "objects": 286,
+        "materials": 24,
+        "dimensions_mm": [
+          955,
+          969,
+          1996
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "chrome",
+          "enamel_white",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "tread",
+          "ui_xray",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-40-mobile-digital-xray-cart",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-40-mobile-digital-xray-cart",
+        "release_id": 489518906,
+        "title": "병원용 이동식 디지털 X선 촬영기 & 진단 카트 (Mobile Digital X-ray Machine & Diagnostic Cart) — 원본 35,342 tris · 2K PBR",
+        "published_at": "2026-12-19T22:50:54Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-40-mobile-digital-xray-cart.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 35,342 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart.glb",
+          "size": 6183356,
+          "sha256": "032813b56bebe27b3271047dfcc2382d0ed2c3f8fd4cd28a2ae5a9cc2f0eaa63",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0d6f9d81-9442-486c-9b67-6ee3ea0873c4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A26%3A36Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A26%3A17Z&ske=2026-12-19T23%3A26%3A36Z&sks=b&skv=2018-11-09&sig=nDgg4LJotV3lfKuHZSOxjfagxGBs1nCSh7IiRVAiQJ8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDk3NCwibmJmIjoxNzk3NzIwNjc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.swTGMkBJ9xuhoDAULc632lC-RxcT42-rfvbTEmE-SIs&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6183356,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-40-mobile-digital-xray-cart_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart_gltf.zip",
+          "size": 5958855,
+          "sha256": "3aa9100c88f6dd7e68fe20902155e72e8f0b940fd7c4f1b5d4a3629c7fae1f8d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/daad69de-9dcd-46b4-a947-77fcdd69fae5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A23Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A50%3A12Z&ske=2026-12-19T23%3A50%3A23Z&sks=b&skv=2018-11-09&sig=NH%2Fy%2FFdz%2B57AGBcb%2FwTJbV4o05S9xeXTMoBrDVbiB6Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDk3NSwibmJmIjoxNzk3NzIwNjc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SSA8xUFjZeEhvo1IGjPx7C6jU4R1zjmFSEcpxVa6gwM&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5958855,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-40-mobile-digital-xray-cart.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 35,342 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart.blend",
+          "size": 5261931,
+          "sha256": "ab5e36022217ec8249676ab9a7926d3c6ba5fc4794381a96714ce43b53688f86",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ea108a50-4748-4bfd-9e82-2a503b65b183?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A49%3A34Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A48%3A54Z&ske=2026-12-19T23%3A49%3A34Z&sks=b&skv=2018-11-09&sig=cBWxwqHdvYZiIzT0fRLZ2J2PaVJaHCveIqyfUVfSmM4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDk3NSwibmJmIjoxNzk3NzIwNjc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SSA8xUFjZeEhvo1IGjPx7C6jU4R1zjmFSEcpxVa6gwM&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5261931,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-40-mobile-digital-xray-cart.fbx",
+          "format": "FBX",
+          "description": "FBX · 35,342 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart.fbx",
+          "size": 1489036,
+          "sha256": "10e2cbd586f58ca317428fe86214240464f57aafdcf5a111e036c8bd69dac675",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ccb0f4bb-e2f0-431d-b3cc-840e1a94053c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A49%3A58Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A49Z&ske=2026-12-19T23%3A49%3A58Z&sks=b&skv=2018-11-09&sig=eipdK2XAdpNReWc8akXr%2FtBw9Mf4nAOcLaZxGtvJQfE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDk3NiwibmJmIjoxNzk3NzIwNjc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nYWhPbxbO8kgv0zaXHrNA-nidTFWmlTCmNQcHzgogxg&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1489036,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-40-mobile-digital-xray-cart.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 35,342 삼각형 · UV/노멀 · mtllib props-40-mobile-digital-xray-cart.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart.obj",
+          "size": 3045202,
+          "sha256": "7040e849861857c22ba1d0acd0322fc5a904ba8df0f761bf86bac517703c3e4b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6585c444-e7a5-4117-a06e-8c1184e86ac8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A11Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A57Z&ske=2026-12-19T23%3A50%3A11Z&sks=b&skv=2018-11-09&sig=idWwTdy0Ur4jPtRo2UFWufu8g1VM3Hbbd%2BIL3GRvUyo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDk3NiwibmJmIjoxNzk3NzIwNjc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nYWhPbxbO8kgv0zaXHrNA-nidTFWmlTCmNQcHzgogxg&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3045202,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-40-mobile-digital-xray-cart.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart.mtl",
+          "size": 4443,
+          "sha256": "29d07e6f496f7dcc34217206eadb520f11b5efadf7264d5381254ddb0adac0e7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/71c65004-adf1-42ba-9786-ae6e3a7b36b6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A08Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A43Z&ske=2026-12-19T23%3A50%3A08Z&sks=b&skv=2018-11-09&sig=ysL97EeWft2WH9pTU5gHeqz0QOfUivHb5MG33MsRJDE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDk3NywibmJmIjoxNzk3NzIwNjc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.u7cHm482__liVRQgxXHr_cqJtsRXGQxnEbc20N4bpZI&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4443,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-40-mobile-digital-xray-cart.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 35,342 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart.stl",
+          "size": 1767184,
+          "sha256": "f3bc8d60efa18d5f7790c9926b7d2bdf962a81ff1a4c45cb5f5cef5889059479",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/da7a0c24-7672-4a43-80b6-f72de37c752b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A49%3A57Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A35Z&ske=2026-12-19T23%3A49%3A57Z&sks=b&skv=2018-11-09&sig=nMDHoDAYkdS1VTOBVVP%2FMvPYEfbi01MDz2ZkJsyejPM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDk3NywibmJmIjoxNzk3NzIwNjc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.u7cHm482__liVRQgxXHr_cqJtsRXGQxnEbc20N4bpZI&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1767184,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:17Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-40-mobile-digital-xray-cart_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart_textures_2k.zip",
+          "size": 5665263,
+          "sha256": "864aca766b5f921b695d56bb81c20e9d56c13294542527d88c9a48d3901dc45f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/82008eb8-db06-4955-85bc-48af1a4417fc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A44%3A06Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A43%3A52Z&ske=2026-12-19T23%3A44%3A06Z&sks=b&skv=2018-11-09&sig=8mpjzh%2BPOMFaxgpXDq65ivB6%2BdR2RwRZBABmknEQaY8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDk3NywibmJmIjoxNzk3NzIwNjc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.u7cHm482__liVRQgxXHr_cqJtsRXGQxnEbc20N4bpZI&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5665263,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:17Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-40-mobile-digital-xray-cart_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart_complete.zip",
+          "size": 17126869,
+          "sha256": "b32273d26330cf2249251218da92e727af367c6ccfadc6ad4234acc98d7978c2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b2fa92f1-08b8-4c1c-af2e-82089f9ae797?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A48%3A30Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A47%3A42Z&ske=2026-12-19T23%3A48%3A30Z&sks=b&skv=2018-11-09&sig=nYoVWCogBcVNIl0gOggpKZ6g1wEZAuoCREVcc8%2BWD5s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMjQ3OCwibmJmIjoxNzk3NzIwNjc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Sx0koHRFIYX7WhGdiPofwVGUq3zU_6efuETbHAy_Ieg&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 17126869,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:51:18Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-40-mobile-digital-xray-cart.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 35,342 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart.glb",
+            "size": 6183356,
+            "sha256": "032813b56bebe27b3271047dfcc2382d0ed2c3f8fd4cd28a2ae5a9cc2f0eaa63",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0d6f9d81-9442-486c-9b67-6ee3ea0873c4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A26%3A36Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A26%3A17Z&ske=2026-12-19T23%3A26%3A36Z&sks=b&skv=2018-11-09&sig=nDgg4LJotV3lfKuHZSOxjfagxGBs1nCSh7IiRVAiQJ8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDk3NCwibmJmIjoxNzk3NzIwNjc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.swTGMkBJ9xuhoDAULc632lC-RxcT42-rfvbTEmE-SIs&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6183356,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-40-mobile-digital-xray-cart_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart_gltf.zip",
+            "size": 5958855,
+            "sha256": "3aa9100c88f6dd7e68fe20902155e72e8f0b940fd7c4f1b5d4a3629c7fae1f8d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/daad69de-9dcd-46b4-a947-77fcdd69fae5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A23Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A50%3A12Z&ske=2026-12-19T23%3A50%3A23Z&sks=b&skv=2018-11-09&sig=NH%2Fy%2FFdz%2B57AGBcb%2FwTJbV4o05S9xeXTMoBrDVbiB6Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDk3NSwibmJmIjoxNzk3NzIwNjc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SSA8xUFjZeEhvo1IGjPx7C6jU4R1zjmFSEcpxVa6gwM&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5958855,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-40-mobile-digital-xray-cart.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 35,342 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart.blend",
+            "size": 5261931,
+            "sha256": "ab5e36022217ec8249676ab9a7926d3c6ba5fc4794381a96714ce43b53688f86",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ea108a50-4748-4bfd-9e82-2a503b65b183?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A49%3A34Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A48%3A54Z&ske=2026-12-19T23%3A49%3A34Z&sks=b&skv=2018-11-09&sig=cBWxwqHdvYZiIzT0fRLZ2J2PaVJaHCveIqyfUVfSmM4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDk3NSwibmJmIjoxNzk3NzIwNjc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SSA8xUFjZeEhvo1IGjPx7C6jU4R1zjmFSEcpxVa6gwM&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5261931,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-40-mobile-digital-xray-cart.fbx",
+            "format": "FBX",
+            "description": "FBX · 35,342 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart.fbx",
+            "size": 1489036,
+            "sha256": "10e2cbd586f58ca317428fe86214240464f57aafdcf5a111e036c8bd69dac675",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ccb0f4bb-e2f0-431d-b3cc-840e1a94053c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A49%3A58Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A49Z&ske=2026-12-19T23%3A49%3A58Z&sks=b&skv=2018-11-09&sig=eipdK2XAdpNReWc8akXr%2FtBw9Mf4nAOcLaZxGtvJQfE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDk3NiwibmJmIjoxNzk3NzIwNjc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nYWhPbxbO8kgv0zaXHrNA-nidTFWmlTCmNQcHzgogxg&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1489036,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-40-mobile-digital-xray-cart.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 35,342 삼각형 · UV/노멀 · mtllib props-40-mobile-digital-xray-cart.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart.obj",
+            "size": 3045202,
+            "sha256": "7040e849861857c22ba1d0acd0322fc5a904ba8df0f761bf86bac517703c3e4b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6585c444-e7a5-4117-a06e-8c1184e86ac8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A11Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A57Z&ske=2026-12-19T23%3A50%3A11Z&sks=b&skv=2018-11-09&sig=idWwTdy0Ur4jPtRo2UFWufu8g1VM3Hbbd%2BIL3GRvUyo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDk3NiwibmJmIjoxNzk3NzIwNjc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nYWhPbxbO8kgv0zaXHrNA-nidTFWmlTCmNQcHzgogxg&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3045202,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-40-mobile-digital-xray-cart.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart.mtl",
+            "size": 4443,
+            "sha256": "29d07e6f496f7dcc34217206eadb520f11b5efadf7264d5381254ddb0adac0e7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/71c65004-adf1-42ba-9786-ae6e3a7b36b6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A08Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A43Z&ske=2026-12-19T23%3A50%3A08Z&sks=b&skv=2018-11-09&sig=ysL97EeWft2WH9pTU5gHeqz0QOfUivHb5MG33MsRJDE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDk3NywibmJmIjoxNzk3NzIwNjc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.u7cHm482__liVRQgxXHr_cqJtsRXGQxnEbc20N4bpZI&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4443,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-40-mobile-digital-xray-cart.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 35,342 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart.stl",
+            "size": 1767184,
+            "sha256": "f3bc8d60efa18d5f7790c9926b7d2bdf962a81ff1a4c45cb5f5cef5889059479",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/da7a0c24-7672-4a43-80b6-f72de37c752b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A49%3A57Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A35Z&ske=2026-12-19T23%3A49%3A57Z&sks=b&skv=2018-11-09&sig=nMDHoDAYkdS1VTOBVVP%2FMvPYEfbi01MDz2ZkJsyejPM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDk3NywibmJmIjoxNzk3NzIwNjc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.u7cHm482__liVRQgxXHr_cqJtsRXGQxnEbc20N4bpZI&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1767184,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:17Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-40-mobile-digital-xray-cart_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart_textures_2k.zip",
+            "size": 5665263,
+            "sha256": "864aca766b5f921b695d56bb81c20e9d56c13294542527d88c9a48d3901dc45f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/82008eb8-db06-4955-85bc-48af1a4417fc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A44%3A06Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A43%3A52Z&ske=2026-12-19T23%3A44%3A06Z&sks=b&skv=2018-11-09&sig=8mpjzh%2BPOMFaxgpXDq65ivB6%2BdR2RwRZBABmknEQaY8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDk3NywibmJmIjoxNzk3NzIwNjc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.u7cHm482__liVRQgxXHr_cqJtsRXGQxnEbc20N4bpZI&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5665263,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:17Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-40-mobile-digital-xray-cart_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-40-mobile-digital-xray-cart/props-40-mobile-digital-xray-cart_complete.zip",
+            "size": 17126869,
+            "sha256": "b32273d26330cf2249251218da92e727af367c6ccfadc6ad4234acc98d7978c2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b2fa92f1-08b8-4c1c-af2e-82089f9ae797?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A48%3A30Z&rscd=attachment%3B+filename%3Dprops-40-mobile-digital-xray-cart_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A47%3A42Z&ske=2026-12-19T23%3A48%3A30Z&sks=b&skv=2018-11-09&sig=nYoVWCogBcVNIl0gOggpKZ6g1wEZAuoCREVcc8%2BWD5s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMjQ3OCwibmJmIjoxNzk3NzIwNjc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Sx0koHRFIYX7WhGdiPofwVGUq3zU_6efuETbHAy_Ieg&response-content-disposition=attachment%3B%20filename%3Dprops-40-mobile-digital-xray-cart_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 17126869,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:51:18Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T22:51:18Z"
     }
   ]
 }
