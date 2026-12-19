@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T01:06:30Z",
+  "updated_at": "2026-12-19T01:10:44Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -440,6 +440,425 @@
         ]
       },
       "updated_at": "2026-12-19T01:06:30Z"
+    },
+    {
+      "id": "modern-fullgrain-leather-sofa",
+      "index": 2,
+      "category": "furniture",
+      "category_ko": "가구",
+      "name": {
+        "ko": "모던 풀그레인 가죽 소파",
+        "en": "Modern Full-Grain Leather Sofa"
+      },
+      "description": "월넛 플린스 위에 가죽 베이스와 슬림 가죽 트랙 암, 시트 쿠션 3개와 등 쿠션 3개를 얹은 모던 3인 가죽 소파. 파이핑 코드·보더 그루브·세로 채널 봉제선·브라스 캡 다리.",
+      "tags": [
+        "가구",
+        "소파",
+        "가죽소파",
+        "풀그레인가죽",
+        "모던소파",
+        "3인소파",
+        "월넛",
+        "거실가구",
+        "인터리어",
+        "아키비즈"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modern-fullgrain-leather-sofa",
+      "previews": [],
+      "specs": {
+        "triangles": 101300,
+        "objects": 38,
+        "materials": 9,
+        "dimensions_mm": [
+          2024,
+          894,
+          730
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "leather_cognac",
+          "vegtan",
+          "walnut_veneer",
+          "brass",
+          "woolfelt"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "furniture-02-modern-fullgrain-leather-sofa",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-02-modern-fullgrain-leather-sofa",
+        "release_id": 488662089,
+        "title": "furniture-02 · 모던 풀그레인 가죽 소파 (Modern Full-Grain Leather Sofa)",
+        "published_at": "2026-12-19T01:10:20Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "furniture-02-modern-fullgrain-leather-sofa.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 101,300 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa.glb",
+          "size": 5978260,
+          "sha256": "5a8ef16bb01ecb6c410f283e04d9c8652877b8742cd23ca23632d5df99d6a542",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c00bed0e-ab3d-4c75-a4fe-c760ad2dcc2d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T01%3A50%3A04Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A49%3A46Z&ske=2026-12-19T01%3A50%3A04Z&sks=b&skv=2018-11-09&sig=P%2FZ6kheoJKShPU9wJdZ9LxPcuJBQ8xVdAf5STaBEu5w%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Mjk0MSwibmJmIjoxNzk3NjQyNjQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O2yJKCRZyc70RmYi-qvO23fcofYIWbNDE5rFUV8_kO0&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 5978260,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:10:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-02-modern-fullgrain-leather-sofa_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa_gltf.zip",
+          "size": 6406419,
+          "sha256": "418534310539059688132547ad725e0ceca252c08b048b67d9b8652c4cd61667",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/627aec4d-5c91-4763-9115-c0a5324dd391?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T01%3A59%3A28Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A58%3A37Z&ske=2026-12-19T01%3A59%3A28Z&sks=b&skv=2018-11-09&sig=8e6e5E%2BQcLdul0OReQq7MoQUMJIjWNM%2B0tvBb%2BKKPNA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Mjk0MSwibmJmIjoxNzk3NjQyNjQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O2yJKCRZyc70RmYi-qvO23fcofYIWbNDE5rFUV8_kO0&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6406419,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:10:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-02-modern-fullgrain-leather-sofa.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 101,300 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa.blend",
+          "size": 4670763,
+          "sha256": "b1318273f31ec7b14455a5a1951aac16ebad4a83ad8987f51d4d464cd2ce060c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/27a9d763-d3e7-4ef5-b876-0f25c9713f41?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T01%3A59%3A50Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A32Z&ske=2026-12-19T01%3A59%3A50Z&sks=b&skv=2018-11-09&sig=NsCdbhrSZUSuJBivbChf6%2FCyTGyCfdGGlTDXRisaCVc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Mjk0MSwibmJmIjoxNzk3NjQyNjQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O2yJKCRZyc70RmYi-qvO23fcofYIWbNDE5rFUV8_kO0&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4670763,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:10:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-02-modern-fullgrain-leather-sofa.fbx",
+          "format": "FBX",
+          "description": "FBX · 101,300 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa.fbx",
+          "size": 1937756,
+          "sha256": "847b3d463b8a8dd71bde635ab907c65bf1fc8eaa90429d1c7e8936e76ebde165",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/edf741a6-cb14-451b-9477-796df00d5c20?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T01%3A59%3A31Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A23Z&ske=2026-12-19T01%3A59%3A31Z&sks=b&skv=2018-11-09&sig=DWErLdF54AiowdtP3AYpaE4vOzPwD35lyjAIIeqNE3k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Mjk0MiwibmJmIjoxNzk3NjQyNjQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Tpx9tgqLa3-Zj2eMS2hp__58ujEeKqbSUa7-dOI6Rw0&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1937756,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:10:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-02-modern-fullgrain-leather-sofa.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 101,300 삼각형 · UV/노멀 · mtllib furniture-02-modern-fullgrain-leather-sofa.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa.obj",
+          "size": 8837520,
+          "sha256": "e8a77213c7ea95dd789e92a1503e033a4199896fb3c90cd3c6df818a5c2cf6c9",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/38add01c-9bbe-47ca-9e9e-7236a9b5aee7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A00%3A12Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A43Z&ske=2026-12-19T02%3A00%3A12Z&sks=b&skv=2018-11-09&sig=IK%2BEdgbM0cKgP%2FffHnxomktEtskeMmcZjLGg5SRpqQE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Mjk0MiwibmJmIjoxNzk3NjQyNjQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Tpx9tgqLa3-Zj2eMS2hp__58ujEeKqbSUa7-dOI6Rw0&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 8837520,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:10:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-02-modern-fullgrain-leather-sofa.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa.mtl",
+          "size": 1878,
+          "sha256": "122936e96d9ea5cbdece9849be0ed4d5fdd09c3001c05774d8a8d7fc9c9668b1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/56547061-e7d1-4102-97c5-e1bcf834963a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A04%3A11Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A03%3A12Z&ske=2026-12-19T02%3A04%3A11Z&sks=b&skv=2018-11-09&sig=YU%2FvXJlWior56Ycu6stKFMzeU4%2BC9XduE%2FnO1%2Fdouxw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Mjk0MywibmJmIjoxNzk3NjQyNjQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GeFLdY7WEFJEv7jLSezkmE2eGAM2yDfu5VVLCKB4Gxs&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 1878,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:10:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-02-modern-fullgrain-leather-sofa.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 101,300 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa.stl",
+          "size": 5065084,
+          "sha256": "292e5180e2842b4838672d4c12f5213bae263b1fcae2c506f4a30283a439d894",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bcaa6fdb-9ecb-4b0f-890d-3befc9801ca4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A03%3A08Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A02%3A29Z&ske=2026-12-19T02%3A03%3A08Z&sks=b&skv=2018-11-09&sig=L%2F5oSWg1dx8fmtJ2cskF3RRa6r%2F1Tgzunu%2B6MsIV8WE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Mjk0MywibmJmIjoxNzk3NjQyNjQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GeFLdY7WEFJEv7jLSezkmE2eGAM2yDfu5VVLCKB4Gxs&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 5065084,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:10:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-02-modern-fullgrain-leather-sofa_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa_textures_2k.zip",
+          "size": 5396617,
+          "sha256": "56257a66ca04b1d4f8317c6120b6c1497c50fa359c06f7e6fb484a99f2f0a282",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f7f216a5-4fde-4834-a120-5244999d4272?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A02%3A55Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A02%3A48Z&ske=2026-12-19T02%3A02%3A55Z&sks=b&skv=2018-11-09&sig=lBd%2FKnp83%2B03IQMa1MbyPiWvEdIXFV6I0G78XeJe%2BdA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Mjk0MywibmJmIjoxNzk3NjQyNjQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GeFLdY7WEFJEv7jLSezkmE2eGAM2yDfu5VVLCKB4Gxs&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5396617,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:10:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-02-modern-fullgrain-leather-sofa_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa_complete.zip",
+          "size": 20538185,
+          "sha256": "151bc1a68185bb40b5dad8a631b0643acfbfc22af69bcedaa3589e40634bbe34",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ce0900ed-131c-4c0c-a74f-9f5fb62fc1f2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A00%3A28Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A29Z&ske=2026-12-19T02%3A00%3A28Z&sks=b&skv=2018-11-09&sig=zhTvqI8Lmq6HoFDibpp06xJi0S57acojPXWoC3YXUqY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDQ0NCwibmJmIjoxNzk3NjQyNjQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Z5XSpqMo1f49ohIiDNXHwu4FYPmqPqPZHpHndwT4mlM&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 20538185,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:10:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "furniture-02-modern-fullgrain-leather-sofa.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 101,300 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa.glb",
+            "size": 5978260,
+            "sha256": "5a8ef16bb01ecb6c410f283e04d9c8652877b8742cd23ca23632d5df99d6a542",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c00bed0e-ab3d-4c75-a4fe-c760ad2dcc2d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T01%3A50%3A04Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A49%3A46Z&ske=2026-12-19T01%3A50%3A04Z&sks=b&skv=2018-11-09&sig=P%2FZ6kheoJKShPU9wJdZ9LxPcuJBQ8xVdAf5STaBEu5w%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Mjk0MSwibmJmIjoxNzk3NjQyNjQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O2yJKCRZyc70RmYi-qvO23fcofYIWbNDE5rFUV8_kO0&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 5978260,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:10:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "furniture-02-modern-fullgrain-leather-sofa_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa_gltf.zip",
+            "size": 6406419,
+            "sha256": "418534310539059688132547ad725e0ceca252c08b048b67d9b8652c4cd61667",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/627aec4d-5c91-4763-9115-c0a5324dd391?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T01%3A59%3A28Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A58%3A37Z&ske=2026-12-19T01%3A59%3A28Z&sks=b&skv=2018-11-09&sig=8e6e5E%2BQcLdul0OReQq7MoQUMJIjWNM%2B0tvBb%2BKKPNA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Mjk0MSwibmJmIjoxNzk3NjQyNjQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O2yJKCRZyc70RmYi-qvO23fcofYIWbNDE5rFUV8_kO0&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6406419,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:10:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "furniture-02-modern-fullgrain-leather-sofa.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 101,300 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa.blend",
+            "size": 4670763,
+            "sha256": "b1318273f31ec7b14455a5a1951aac16ebad4a83ad8987f51d4d464cd2ce060c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/27a9d763-d3e7-4ef5-b876-0f25c9713f41?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T01%3A59%3A50Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A32Z&ske=2026-12-19T01%3A59%3A50Z&sks=b&skv=2018-11-09&sig=NsCdbhrSZUSuJBivbChf6%2FCyTGyCfdGGlTDXRisaCVc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Mjk0MSwibmJmIjoxNzk3NjQyNjQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O2yJKCRZyc70RmYi-qvO23fcofYIWbNDE5rFUV8_kO0&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4670763,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:10:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "furniture-02-modern-fullgrain-leather-sofa.fbx",
+            "format": "FBX",
+            "description": "FBX · 101,300 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa.fbx",
+            "size": 1937756,
+            "sha256": "847b3d463b8a8dd71bde635ab907c65bf1fc8eaa90429d1c7e8936e76ebde165",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/edf741a6-cb14-451b-9477-796df00d5c20?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T01%3A59%3A31Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A23Z&ske=2026-12-19T01%3A59%3A31Z&sks=b&skv=2018-11-09&sig=DWErLdF54AiowdtP3AYpaE4vOzPwD35lyjAIIeqNE3k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Mjk0MiwibmJmIjoxNzk3NjQyNjQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Tpx9tgqLa3-Zj2eMS2hp__58ujEeKqbSUa7-dOI6Rw0&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1937756,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:10:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "furniture-02-modern-fullgrain-leather-sofa.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 101,300 삼각형 · UV/노멀 · mtllib furniture-02-modern-fullgrain-leather-sofa.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa.obj",
+            "size": 8837520,
+            "sha256": "e8a77213c7ea95dd789e92a1503e033a4199896fb3c90cd3c6df818a5c2cf6c9",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/38add01c-9bbe-47ca-9e9e-7236a9b5aee7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A00%3A12Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A43Z&ske=2026-12-19T02%3A00%3A12Z&sks=b&skv=2018-11-09&sig=IK%2BEdgbM0cKgP%2FffHnxomktEtskeMmcZjLGg5SRpqQE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Mjk0MiwibmJmIjoxNzk3NjQyNjQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Tpx9tgqLa3-Zj2eMS2hp__58ujEeKqbSUa7-dOI6Rw0&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 8837520,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:10:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "furniture-02-modern-fullgrain-leather-sofa.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa.mtl",
+            "size": 1878,
+            "sha256": "122936e96d9ea5cbdece9849be0ed4d5fdd09c3001c05774d8a8d7fc9c9668b1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/56547061-e7d1-4102-97c5-e1bcf834963a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A04%3A11Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A03%3A12Z&ske=2026-12-19T02%3A04%3A11Z&sks=b&skv=2018-11-09&sig=YU%2FvXJlWior56Ycu6stKFMzeU4%2BC9XduE%2FnO1%2Fdouxw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Mjk0MywibmJmIjoxNzk3NjQyNjQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GeFLdY7WEFJEv7jLSezkmE2eGAM2yDfu5VVLCKB4Gxs&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 1878,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:10:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "furniture-02-modern-fullgrain-leather-sofa.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 101,300 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa.stl",
+            "size": 5065084,
+            "sha256": "292e5180e2842b4838672d4c12f5213bae263b1fcae2c506f4a30283a439d894",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bcaa6fdb-9ecb-4b0f-890d-3befc9801ca4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A03%3A08Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A02%3A29Z&ske=2026-12-19T02%3A03%3A08Z&sks=b&skv=2018-11-09&sig=L%2F5oSWg1dx8fmtJ2cskF3RRa6r%2F1Tgzunu%2B6MsIV8WE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Mjk0MywibmJmIjoxNzk3NjQyNjQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GeFLdY7WEFJEv7jLSezkmE2eGAM2yDfu5VVLCKB4Gxs&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 5065084,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:10:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "furniture-02-modern-fullgrain-leather-sofa_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa_textures_2k.zip",
+            "size": 5396617,
+            "sha256": "56257a66ca04b1d4f8317c6120b6c1497c50fa359c06f7e6fb484a99f2f0a282",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f7f216a5-4fde-4834-a120-5244999d4272?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A02%3A55Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A02%3A48Z&ske=2026-12-19T02%3A02%3A55Z&sks=b&skv=2018-11-09&sig=lBd%2FKnp83%2B03IQMa1MbyPiWvEdIXFV6I0G78XeJe%2BdA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Mjk0MywibmJmIjoxNzk3NjQyNjQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GeFLdY7WEFJEv7jLSezkmE2eGAM2yDfu5VVLCKB4Gxs&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5396617,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:10:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "furniture-02-modern-fullgrain-leather-sofa_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-02-modern-fullgrain-leather-sofa/furniture-02-modern-fullgrain-leather-sofa_complete.zip",
+            "size": 20538185,
+            "sha256": "151bc1a68185bb40b5dad8a631b0643acfbfc22af69bcedaa3589e40634bbe34",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ce0900ed-131c-4c0c-a74f-9f5fb62fc1f2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A00%3A28Z&rscd=attachment%3B+filename%3Dfurniture-02-modern-fullgrain-leather-sofa_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A29Z&ske=2026-12-19T02%3A00%3A28Z&sks=b&skv=2018-11-09&sig=zhTvqI8Lmq6HoFDibpp06xJi0S57acojPXWoC3YXUqY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDQ0NCwibmJmIjoxNzk3NjQyNjQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Z5XSpqMo1f49ohIiDNXHwu4FYPmqPqPZHpHndwT4mlM&response-content-disposition=attachment%3B%20filename%3Dfurniture-02-modern-fullgrain-leather-sofa_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 20538185,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:10:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T01:10:44Z"
     }
   ]
 }
