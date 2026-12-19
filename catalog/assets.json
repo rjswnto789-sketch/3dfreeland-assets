@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T01:32:58Z",
+  "updated_at": "2026-12-19T01:40:50Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -1694,6 +1694,420 @@
         ]
       },
       "updated_at": "2026-12-19T01:32:58Z"
+    },
+    {
+      "id": "solid-oak-dining-chair",
+      "index": 5,
+      "category": "furniture",
+      "category_ko": "가구",
+      "name": {
+        "ko": "실사급 오크 원목 식탁 의자",
+        "en": "Solid White Oak Dining Chair"
+      },
+      "description": "화이트오크 원목 식탁 의자. 스쿱형 좌판과 앞모서리 라운드, 사각 테이퍼 앞다리, 뒤로 기운 뒷다리-스타일 일체 기둥, 스팀벤트 크레스트 레일과 썸 그루브, 스플랫 3개, 옆·앞·뒤 인방과 코너 블록, 목재 다월 플러그.",
+      "tags": [
+        "가구",
+        "의자",
+        "식탁의자",
+        "원목의자",
+        "오크",
+        "다이닝",
+        "인테리어"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/solid-oak-dining-chair",
+      "previews": [],
+      "specs": {
+        "triangles": 66740,
+        "objects": 27,
+        "materials": 4,
+        "dimensions_mm": [
+          467,
+          466,
+          984
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "whiteoak",
+          "endgrain",
+          "woolfelt"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "furniture-05-solid-oak-dining-chair",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-05-solid-oak-dining-chair",
+        "release_id": 488679784,
+        "title": "furniture-05 · 실사급 오크 원목 식탁 의자 (Solid White Oak Dining Chair)",
+        "published_at": "2026-12-19T01:40:29Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "furniture-05-solid-oak-dining-chair.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 66,740 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair.glb",
+          "size": 4680992,
+          "sha256": "b91f46d8934ec4e4f2ba6e960fa732e5e16bb2924ef78b1988a64bdac565e060",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f696b586-feaa-4d51-b73f-35fa00b79fd1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A23%3A24Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A21Z&ske=2026-12-19T02%3A23%3A24Z&sks=b&skv=2018-11-09&sig=eHQnDwoJmtufCbcG3dTK%2BpWyzhMwO%2FqDMEd42KbvFuM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDc0NywibmJmIjoxNzk3NjQ0NDQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.WmCpovXqH2CxeMPIdLNFgALC-Y68DS19WHOUfIP7QQ0&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 4680992,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:40:47Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-05-solid-oak-dining-chair_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair_gltf.zip",
+          "size": 4163018,
+          "sha256": "c9342289f8963185223cbf6cd1548a0fbf4ee64386f0446274b3ee39d2086629",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/579c333d-3e80-45b2-b9de-6d8e3bcae18e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A20%3A54Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A20%3A00Z&ske=2026-12-19T02%3A20%3A54Z&sks=b&skv=2018-11-09&sig=cv8yphslaRyHXN6ZLK3NOH3zwtSdSd1w0PY4m86RSf8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDc0NywibmJmIjoxNzk3NjQ0NDQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.WmCpovXqH2CxeMPIdLNFgALC-Y68DS19WHOUfIP7QQ0&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4163018,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:40:47Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-05-solid-oak-dining-chair.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 66,740 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair.blend",
+          "size": 4054578,
+          "sha256": "b765fb6f3968ef5065a932499dcf08963c2190cf5a0bd36e81b621027f468723",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2ef5653b-ea7c-4d65-9418-86a426753e61?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A20%3A19Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A20%3A00Z&ske=2026-12-19T02%3A20%3A19Z&sks=b&skv=2018-11-09&sig=gHEwBeG0Ho6K0ZbQT%2FmDqarniCPv5SVI5JghwGJUvck%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDc0OCwibmJmIjoxNzk3NjQ0NDQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.XhBFCtSB13Cslk8OCrnKz9gavVMAVsOKKhTeGVYwidU&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4054578,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:40:48Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-05-solid-oak-dining-chair.fbx",
+          "format": "FBX",
+          "description": "FBX · 66,740 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair.fbx",
+          "size": 1433292,
+          "sha256": "1b7383e4636b144bbe0284ad74e0b9aa24bf304710083f17c93f5bd858757fbe",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f33e1f08-d9cf-443d-879d-f1515e9074fd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A24%3A07Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A16Z&ske=2026-12-19T02%3A24%3A07Z&sks=b&skv=2018-11-09&sig=JFoT4eFSHAIvYuGCHfzyV2co%2FRFS4Iyf4rycz%2BZzAgo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDc0OCwibmJmIjoxNzk3NjQ0NDQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.XhBFCtSB13Cslk8OCrnKz9gavVMAVsOKKhTeGVYwidU&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1433292,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:40:48Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-05-solid-oak-dining-chair.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 66,740 삼각형 · UV/노멀 · mtllib furniture-05-solid-oak-dining-chair.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair.obj",
+          "size": 5530942,
+          "sha256": "9fd5a58f4c98f7e6c0273cbda4c7131ab6367da6299f8289870d8bccfba25de5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c16ff33e-9929-447c-a337-501f88df0651?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A23%3A55Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A12Z&ske=2026-12-19T02%3A23%3A55Z&sks=b&skv=2018-11-09&sig=PF1cAQf71%2FDSvqKGJDiHrkBYUmKd7gB%2B4R02%2FKvnoHc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDc0OSwibmJmIjoxNzk3NjQ0NDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4ect0eK1Rr3RymF6McrNaY1svTQ2VdSLPqmJxojydTw&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 5530942,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:40:48Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-05-solid-oak-dining-chair.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair.mtl",
+          "size": 971,
+          "sha256": "f651337b4c9d22016a6545985ae9c9a41649d94455b601833d2f2fb006199e45",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b2952d2e-f9ee-44f5-8c2a-f8f9b03a4952?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A19%3A08Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A18%3A56Z&ske=2026-12-19T02%3A19%3A08Z&sks=b&skv=2018-11-09&sig=DNQiwm6lxFJPZDavdn7eCbwjVft1Dc3gOQJGS%2FlZbSE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDc0OSwibmJmIjoxNzk3NjQ0NDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4ect0eK1Rr3RymF6McrNaY1svTQ2VdSLPqmJxojydTw&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 971,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:40:49Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-05-solid-oak-dining-chair.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 66,740 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair.stl",
+          "size": 3337084,
+          "sha256": "cd2f62a4b6da95ef932a433da27396100f29dc20252a8f26c593054a8492d5ce",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dbab597f-6f62-4442-9f6c-68624acfce8d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A23%3A24Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A03Z&ske=2026-12-19T02%3A23%3A24Z&sks=b&skv=2018-11-09&sig=OzyK5%2F5Cm3vAXgd047yqQryInZNX7xaecKkXzgzjbgw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDc0OSwibmJmIjoxNzk3NjQ0NDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4ect0eK1Rr3RymF6McrNaY1svTQ2VdSLPqmJxojydTw&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3337084,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:40:49Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-05-solid-oak-dining-chair_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair_textures_2k.zip",
+          "size": 3408839,
+          "sha256": "72a064d878b15f70553f9713d61da87dca1eec9a2481fa9ed8900ade1e8928c9",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/823bba6b-50b3-4228-8994-570364d4da19?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A19%3A40Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A19%3A01Z&ske=2026-12-19T02%3A19%3A40Z&sks=b&skv=2018-11-09&sig=ZLLsjzLhU6LH657Bfi0OGYM70CTO8LKeHAHi4FSnC6Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDc0OSwibmJmIjoxNzk3NjQ0NDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4ect0eK1Rr3RymF6McrNaY1svTQ2VdSLPqmJxojydTw&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3408839,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:40:49Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-05-solid-oak-dining-chair_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair_complete.zip",
+          "size": 15027173,
+          "sha256": "4b3d5e5379ee2b345ab62763573786bc8c0267dc7b35e7bf6bf0cacb5c8ce168",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/90ce9b0a-d344-4c37-a0e1-2893d1ef1c3f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A20%3A33Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A19%3A39Z&ske=2026-12-19T02%3A20%3A33Z&sks=b&skv=2018-11-09&sig=LWa9wj0ydqG2GUPxLeoEgN7SisePLGng7E3DA%2FMYSAU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjI1MCwibmJmIjoxNzk3NjQ0NDUwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.z0VAokC017P9BwYZiuXkEP5WYy_uW6O3ahQw6MDNisw&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 15027173,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:40:50Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "furniture-05-solid-oak-dining-chair.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 66,740 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair.glb",
+            "size": 4680992,
+            "sha256": "b91f46d8934ec4e4f2ba6e960fa732e5e16bb2924ef78b1988a64bdac565e060",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f696b586-feaa-4d51-b73f-35fa00b79fd1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A23%3A24Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A21Z&ske=2026-12-19T02%3A23%3A24Z&sks=b&skv=2018-11-09&sig=eHQnDwoJmtufCbcG3dTK%2BpWyzhMwO%2FqDMEd42KbvFuM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDc0NywibmJmIjoxNzk3NjQ0NDQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.WmCpovXqH2CxeMPIdLNFgALC-Y68DS19WHOUfIP7QQ0&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 4680992,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:40:47Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "furniture-05-solid-oak-dining-chair_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair_gltf.zip",
+            "size": 4163018,
+            "sha256": "c9342289f8963185223cbf6cd1548a0fbf4ee64386f0446274b3ee39d2086629",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/579c333d-3e80-45b2-b9de-6d8e3bcae18e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A20%3A54Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A20%3A00Z&ske=2026-12-19T02%3A20%3A54Z&sks=b&skv=2018-11-09&sig=cv8yphslaRyHXN6ZLK3NOH3zwtSdSd1w0PY4m86RSf8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDc0NywibmJmIjoxNzk3NjQ0NDQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.WmCpovXqH2CxeMPIdLNFgALC-Y68DS19WHOUfIP7QQ0&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4163018,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:40:47Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "furniture-05-solid-oak-dining-chair.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 66,740 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair.blend",
+            "size": 4054578,
+            "sha256": "b765fb6f3968ef5065a932499dcf08963c2190cf5a0bd36e81b621027f468723",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2ef5653b-ea7c-4d65-9418-86a426753e61?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A20%3A19Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A20%3A00Z&ske=2026-12-19T02%3A20%3A19Z&sks=b&skv=2018-11-09&sig=gHEwBeG0Ho6K0ZbQT%2FmDqarniCPv5SVI5JghwGJUvck%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDc0OCwibmJmIjoxNzk3NjQ0NDQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.XhBFCtSB13Cslk8OCrnKz9gavVMAVsOKKhTeGVYwidU&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4054578,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:40:48Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "furniture-05-solid-oak-dining-chair.fbx",
+            "format": "FBX",
+            "description": "FBX · 66,740 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair.fbx",
+            "size": 1433292,
+            "sha256": "1b7383e4636b144bbe0284ad74e0b9aa24bf304710083f17c93f5bd858757fbe",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f33e1f08-d9cf-443d-879d-f1515e9074fd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A24%3A07Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A16Z&ske=2026-12-19T02%3A24%3A07Z&sks=b&skv=2018-11-09&sig=JFoT4eFSHAIvYuGCHfzyV2co%2FRFS4Iyf4rycz%2BZzAgo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDc0OCwibmJmIjoxNzk3NjQ0NDQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.XhBFCtSB13Cslk8OCrnKz9gavVMAVsOKKhTeGVYwidU&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1433292,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:40:48Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "furniture-05-solid-oak-dining-chair.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 66,740 삼각형 · UV/노멀 · mtllib furniture-05-solid-oak-dining-chair.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair.obj",
+            "size": 5530942,
+            "sha256": "9fd5a58f4c98f7e6c0273cbda4c7131ab6367da6299f8289870d8bccfba25de5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c16ff33e-9929-447c-a337-501f88df0651?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A23%3A55Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A12Z&ske=2026-12-19T02%3A23%3A55Z&sks=b&skv=2018-11-09&sig=PF1cAQf71%2FDSvqKGJDiHrkBYUmKd7gB%2B4R02%2FKvnoHc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDc0OSwibmJmIjoxNzk3NjQ0NDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4ect0eK1Rr3RymF6McrNaY1svTQ2VdSLPqmJxojydTw&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 5530942,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:40:48Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "furniture-05-solid-oak-dining-chair.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair.mtl",
+            "size": 971,
+            "sha256": "f651337b4c9d22016a6545985ae9c9a41649d94455b601833d2f2fb006199e45",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b2952d2e-f9ee-44f5-8c2a-f8f9b03a4952?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A19%3A08Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A18%3A56Z&ske=2026-12-19T02%3A19%3A08Z&sks=b&skv=2018-11-09&sig=DNQiwm6lxFJPZDavdn7eCbwjVft1Dc3gOQJGS%2FlZbSE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDc0OSwibmJmIjoxNzk3NjQ0NDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4ect0eK1Rr3RymF6McrNaY1svTQ2VdSLPqmJxojydTw&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 971,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:40:49Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "furniture-05-solid-oak-dining-chair.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 66,740 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair.stl",
+            "size": 3337084,
+            "sha256": "cd2f62a4b6da95ef932a433da27396100f29dc20252a8f26c593054a8492d5ce",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dbab597f-6f62-4442-9f6c-68624acfce8d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A23%3A24Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A03Z&ske=2026-12-19T02%3A23%3A24Z&sks=b&skv=2018-11-09&sig=OzyK5%2F5Cm3vAXgd047yqQryInZNX7xaecKkXzgzjbgw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDc0OSwibmJmIjoxNzk3NjQ0NDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4ect0eK1Rr3RymF6McrNaY1svTQ2VdSLPqmJxojydTw&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3337084,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:40:49Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "furniture-05-solid-oak-dining-chair_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair_textures_2k.zip",
+            "size": 3408839,
+            "sha256": "72a064d878b15f70553f9713d61da87dca1eec9a2481fa9ed8900ade1e8928c9",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/823bba6b-50b3-4228-8994-570364d4da19?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A19%3A40Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A19%3A01Z&ske=2026-12-19T02%3A19%3A40Z&sks=b&skv=2018-11-09&sig=ZLLsjzLhU6LH657Bfi0OGYM70CTO8LKeHAHi4FSnC6Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDc0OSwibmJmIjoxNzk3NjQ0NDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4ect0eK1Rr3RymF6McrNaY1svTQ2VdSLPqmJxojydTw&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3408839,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:40:49Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "furniture-05-solid-oak-dining-chair_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-05-solid-oak-dining-chair/furniture-05-solid-oak-dining-chair_complete.zip",
+            "size": 15027173,
+            "sha256": "4b3d5e5379ee2b345ab62763573786bc8c0267dc7b35e7bf6bf0cacb5c8ce168",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/90ce9b0a-d344-4c37-a0e1-2893d1ef1c3f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A20%3A33Z&rscd=attachment%3B+filename%3Dfurniture-05-solid-oak-dining-chair_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A19%3A39Z&ske=2026-12-19T02%3A20%3A33Z&sks=b&skv=2018-11-09&sig=LWa9wj0ydqG2GUPxLeoEgN7SisePLGng7E3DA%2FMYSAU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjI1MCwibmJmIjoxNzk3NjQ0NDUwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.z0VAokC017P9BwYZiuXkEP5WYy_uW6O3ahQw6MDNisw&response-content-disposition=attachment%3B%20filename%3Dfurniture-05-solid-oak-dining-chair_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 15027173,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:40:50Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T01:40:50Z"
     }
   ]
 }
