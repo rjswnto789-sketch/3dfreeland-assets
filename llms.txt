@@ -1,9 +1,9 @@
 # 3DFreeland AI Agent Asset Network
 
-> 3DFreeland(3D 프리랜드)가 공개하는 무료 3D 에셋 194종을 AI 에이전트가 자연어로 검색·조회·추천받아 로그인 없이 다운로드받을 수 있게 정리한 공개 정적 JSON API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 출처 표시(3DFreeland · 최건주) 시 상업 이용·개작이 가능합니다. 사람이 쓰는 페이지: https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html
+> 3DFreeland(3D 프리랜드)가 공개하는 무료 3D 에셋 214종을 AI 에이전트가 자연어로 검색·조회·추천받아 로그인 없이 다운로드받을 수 있게 정리한 공개 정적 JSON API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 출처 표시(3DFreeland · 최건주) 시 상업 이용·개작이 가능합니다. 사람이 쓰는 페이지: https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html
 
 ## API 엔드포인트
-- [assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json): 에셋 194종 전체 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100), 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game, pc-game, web, vr-ar, archviz, render, 3d-printing), 비로그인 직링크 다운로드 URL (HTTP 200, CORS `*`)
+- [assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json): 에셋 214종 전체 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100), 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game, pc-game, web, vr-ar, archviz, render, 3d-printing), 비로그인 직링크 다운로드 URL (HTTP 200, CORS `*`)
 - [mcp-manifest.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/mcp-manifest.json): MCP(Model Context Protocol) 도구 정의 4종 — `search_3d_assets`, `get_asset_spec`, `recommend_by_usecase`, `get_download_links` + 서버 설치·설정 안내
 - [3dfreeland_mcp_server.py](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/3dfreeland_mcp_server.py): 위 4개 도구를 구현한 stdio MCP 서버 (Python 3 표준 라이브러리만, `python3 3dfreeland_mcp_server.py`)
 - [catalog/assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/catalog/assets.json): GitHub Releases 원본 7종 포맷 패키지 카탈로그 (40종, SHA-256·직링크)
@@ -35,9 +35,9 @@ EOF
 `claude_desktop_config.json` 예: `{"mcpServers": {"3dfreeland-assets": {"command": "python3", "args": ["/절대경로/3dfreeland_mcp_server.py"]}}}`
 
 ## 에셋 데이터 요약
-- 전체 194종 · GitHub Releases 원본 7종 포맷 패키지 40종 · 치수 공개 194종
-- 카테고리: 소품 57, 가구 32, 건축·도시 21, 건축 23, SF 20, 게임 소품 20, 자연 20, 캐릭터·동물 1
-- 용도별 태그: mobile-game 63, pc-game 184, web 148, vr-ar 183, archviz 154, render 165, 3d-printing 40
+- 전체 214종 · GitHub Releases 원본 7종 포맷 패키지 60종 · 치수 공개 214종
+- 카테고리: 소품 73, 가구 32, 건축 27, 건축·도시 21, SF 20, 게임 소품 20, 자연 20, 캐릭터·동물 1
+- 용도별 태그: mobile-game 83, pc-game 204, web 168, vr-ar 203, archviz 174, render 185, 3d-printing 60
 - 품질 점수: PBR 텍스처(30) + 메시 밀도(25) + 텍스처 해상도(20) + 완성도(25) = 0~100점
 - 실제 치수: GLB POSITION bounds 실측 178종, GitHub Release 실측 스펙 9종, 설명 표기 4종, 커뮤니티 스펙 3종
 
@@ -47,9 +47,9 @@ EOF
 - `ergonomic-mesh-office-chair` — 에르고노믹 메쉬 사무용 의자 / Ergonomic Mesh Office Chair · 가구 · 117,968 tris · 품질 95 · 0.69×0.65×1.17 m · CC BY 4.0
 - `modern-fabric-3seat-sofa` — 모던 패브릭 3인용 소파 / Modern Oatmeal Boucle 3-Seater Sofa · 가구 · 141,008 tris · 품질 93 · 2.25×0.94×0.78 m · CC BY 4.0
 - `modern-fullgrain-leather-sofa` — 모던 풀그레인 가죽 소파 / Modern Full-Grain Leather Sofa · 가구 · 101,300 tris · 품질 93 · 2.02×0.89×0.73 m · CC BY 4.0
-- `nordic-boucle-accent-chair` — 북유럽 부클레 1인 암체어 / Nordic Bouclé Accent Chair · 가구 · 155,932 tris · 품질 91 · 0.69×0.66×0.79 m · CC BY 4.0
-- `vintage-lever-espresso-machine` — 빈티지 레버 에스프레소 머신 / Vintage Lever Espresso Machine · 소품 · 205,100 tris · 품질 90 · 0.40×0.74×0.43 m · CC BY 4.0
-- `ai-dreamworld-harmonic-sanctuary` — AI들이 꿈꾸는 공존의 세계 — 공명 정원 성소 디오라마 / Ai Dreamworld Harmonic Sanctuary · 건축·도시 · 158,834 tris · 품질 90 · 4.20×3.59×3.50 m · CC BY 4.0
+- `outdoor-vending-machine-snack` — 야외 무인 자판기 & 스낵 디스펜서 / Outdoor Vending Machine with Snacks & Drinks · 소품 · 49,256 tris · 품질 93 · 1.36×1.07×1.99 m · CC BY 4.0
+- `smart-parcel-locker-station` — 무인 스마트 택배함 & 터치 키오스크 / Smart Parcel Locker Station & Touch Kiosk · 소품 · 44,674 tris · 품질 93 · 2.34×0.89×2.16 m · CC BY 4.0
+- `modular-container-popup-booth` — 모듈형 컨테이너 팝업 부스 / Modular Shipping Container Pop-up Booth · 건축 · 43,618 tris · 품질 93 · 3.10×3.39×2.72 m · CC BY 4.0
 
 ## 라이선스 · 출처 표시
 - CC BY 4.0: 출처 표시(3DFreeland · 최건주, https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html) 시 상업 이용·재배포·개작 가능
