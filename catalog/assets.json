@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T11:17:43Z",
+  "updated_at": "2026-12-19T11:23:14Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -7235,6 +7235,445 @@
         ]
       },
       "updated_at": "2026-12-19T02:10:08Z"
+    },
+    {
+      "id": "industrial-belt-conveyor",
+      "index": 9,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "산업용 벨트 컨베이어",
+        "en": "Industrial Belt Conveyor"
+      },
+      "description": "산업용 벨트 컨베이어(Industrial Belt Conveyor) — Free 3D Model · Free 3D Asset. 폭 420 mm, 길이 2.4 m 모듈형 플랫 벨트 컨베이어(2407 x 715 x 1190 mm)입니다. 고무 벨트 루프와 드럼 2개·축, 아이들러·리턴 롤러, 볼트 체결 스틸 측면 레일과 고무 가이드, 사각관 다리 4개와 조절 발·크로스바, 우측 하부의 사각 기어드 모터(냉각 팬·단자함), 비상정지·시작·정지 버튼이 있는 제어 포스트, 운송장과 테이프가 붙은 골판지 상자 3개가 포함됩니다. 크기 2.407 x 0.715 x 1.190 · 삼각형 25,078개 · 오브젝트 136개 · 재질 16개 · PBR 텍스처 10세트(rubber·steel_brushed·powder_black·anodized·alu_brushed·zinc·chrome·cardboard·sticker·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-09-industrial-belt-conveyor · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 공장·물류·창고 아키비즈, 산업 설비 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "산업",
+        "기계",
+        "컨베이어",
+        "컨베이어벨트",
+        "공장",
+        "물류",
+        "창고",
+        "생산설비",
+        "박스",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Conveyor Belt",
+        "Industrial Conveyor",
+        "Factory",
+        "Logistics",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/industrial-belt-conveyor",
+      "previews": [],
+      "specs": {
+        "triangles": 25078,
+        "objects": 136,
+        "materials": 16,
+        "dimensions_mm": [
+          2407,
+          715,
+          1190
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "rubber",
+          "steel_brushed",
+          "powder_black",
+          "anodized",
+          "alu_brushed",
+          "zinc",
+          "chrome",
+          "cardboard",
+          "sticker",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-09-industrial-belt-conveyor",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-09-industrial-belt-conveyor",
+        "release_id": 489024392,
+        "title": "산업용 벨트 컨베이어 (Industrial Belt Conveyor) — 원본 25,078 tris · 2K PBR",
+        "published_at": "2026-12-19T11:22:52Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-09-industrial-belt-conveyor.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 25,078 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor.glb",
+          "size": 5261808,
+          "sha256": "0c1a32439d23f012a4d55de7940e3b1ef43eb8e50311e8ab4a9de510b383142a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/87fc3ba5-9697-448a-b7d1-0978622d248a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A58%3A15Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A57%3A39Z&ske=2026-12-19T11%3A58%3A15Z&sks=b&skv=2018-11-09&sig=1%2FSYjZVr%2BRDQZx5Ch0oM85FVPHV2TJqX21BdMi%2B48rE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTY5MSwibmJmIjoxNzk3Njc5MzkxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.saWlL-Pc9vUwVtQZEDUMq_vpKR_yFO5IJA8AvR_mWvs&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 5261808,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:23:11Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-09-industrial-belt-conveyor_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor_gltf.zip",
+          "size": 4869798,
+          "sha256": "9d282ebdecabe3d9d12e9da96277a8f313aa558580264b5dd97de8423889c7ab",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1b613a2c-69b2-4480-82e1-2ec53dbe43f2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A02%3A39Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A02%3A04Z&ske=2026-12-19T12%3A02%3A39Z&sks=b&skv=2018-11-09&sig=TwzMd2VLAjPjdnURwLXGjpC7YEOaaOy4eL1YgKuBoXg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTY5MSwibmJmIjoxNzk3Njc5MzkxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.saWlL-Pc9vUwVtQZEDUMq_vpKR_yFO5IJA8AvR_mWvs&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4869798,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:23:11Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-09-industrial-belt-conveyor.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 25,078 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor.blend",
+          "size": 4665724,
+          "sha256": "83c0fabf24e854b142d881b34508db0f1a4718fb695b0ac76b7a3a2e6ec0ce37",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c6d9ac6f-36eb-48ca-b595-ab7e2494008e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A05%3A05Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A04%3A09Z&ske=2026-12-19T12%3A05%3A05Z&sks=b&skv=2018-11-09&sig=sJwhF%2Bq94%2B4%2B%2FcadATdqAum6nsaRNeVVKgXEbndMt7o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTY5MiwibmJmIjoxNzk3Njc5MzkyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.r4syZQAOT6X1hO4VDsQLPsAYBlWckmun7w2njy3yOvg&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4665724,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:23:11Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-09-industrial-belt-conveyor.fbx",
+          "format": "FBX",
+          "description": "FBX · 25,078 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor.fbx",
+          "size": 892140,
+          "sha256": "0fe565150bbef8d06d7143618df929589b55f24193dd014b07be9626e0892d8b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e6eb1357-9031-4a3a-b237-569b4c1acee2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A59%3A09Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A58%3A32Z&ske=2026-12-19T11%3A59%3A09Z&sks=b&skv=2018-11-09&sig=dC0VTOX7ZH09p6NdTnsK4noP8uPhX3vDmegiQaO1EpM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTY5MiwibmJmIjoxNzk3Njc5MzkyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.r4syZQAOT6X1hO4VDsQLPsAYBlWckmun7w2njy3yOvg&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 892140,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:23:12Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-09-industrial-belt-conveyor.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 25,078 삼각형 · UV/노멀 · mtllib props-09-industrial-belt-conveyor.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor.obj",
+          "size": 2134543,
+          "sha256": "0bd9a09d827409defd9b6448cd92a4f9b1acad5ac92bc69ebe30bb3b9c929a1c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/31291804-652c-4400-b3be-51c372b2c27a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A16%3A52Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A16%3A17Z&ske=2026-12-19T12%3A16%3A52Z&sks=b&skv=2018-11-09&sig=0mh5eeKMHsntSCm2mmaa6qL6YGXUoRtzv2ciYq0Fixw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTY5MiwibmJmIjoxNzk3Njc5MzkyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.r4syZQAOT6X1hO4VDsQLPsAYBlWckmun7w2njy3yOvg&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2134543,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:23:12Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-09-industrial-belt-conveyor.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor.mtl",
+          "size": 3545,
+          "sha256": "f9d48312c424b7506c389e1d327857edfffd30897ad1537cd275503f51d23fa9",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b030db48-9921-4260-bb96-cad635927cec?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A59%3A05Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A59%3A04Z&ske=2026-12-19T11%3A59%3A05Z&sks=b&skv=2018-11-09&sig=1jc8oocAIY5p15QyUuexQd9RcRYm7cR%2FJKXtDzVxcNk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTY5MywibmJmIjoxNzk3Njc5MzkzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.j-5xIOIcYNRFaaNko0AbrDjsDpAyMQQCdsjnfs5E0-Y&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3545,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:23:13Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-09-industrial-belt-conveyor.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 25,078 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor.stl",
+          "size": 1253984,
+          "sha256": "e1f1d20fd841824138a1fe7d653da455f65e221a55948ed93729ee02bb3de005",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3795145f-4e85-43b2-b8e2-1c0116bd4968?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A03%3A35Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A03%3A22Z&ske=2026-12-19T12%3A03%3A35Z&sks=b&skv=2018-11-09&sig=Y0PQbK9d2XbQO5GxV6vFf9mCz%2BVxBUqn3%2BkbBz6pscU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTY5MywibmJmIjoxNzk3Njc5MzkzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.j-5xIOIcYNRFaaNko0AbrDjsDpAyMQQCdsjnfs5E0-Y&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1253984,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:23:13Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-09-industrial-belt-conveyor_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor_textures_2k.zip",
+          "size": 4664557,
+          "sha256": "76bad93022e0b7f6f2b88f0fe1326e03f85f1566f1ea06686f9b5e701fdc4068",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/08ff38e0-69ae-435c-a4d8-03ba8283815a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A06%3A09Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A05%3A42Z&ske=2026-12-19T12%3A06%3A09Z&sks=b&skv=2018-11-09&sig=BEulA5uWPwiatY1gAMuEyIqIMqQJsVBUNQwfuVfZpos%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTY5MywibmJmIjoxNzk3Njc5MzkzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.j-5xIOIcYNRFaaNko0AbrDjsDpAyMQQCdsjnfs5E0-Y&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4664557,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:23:13Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-09-industrial-belt-conveyor_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor_complete.zip",
+          "size": 14418564,
+          "sha256": "fd9b0aea08bf8f64e9596fb82c69be355ba20a689a3224eeb3145112b9fd9651",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/98fd1945-cfc3-44c4-b37d-a04cb7e76b95?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A08%3A27Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A07%3A52Z&ske=2026-12-19T12%3A08%3A27Z&sks=b&skv=2018-11-09&sig=ZZYUNTitwaOd8tHMEK%2B2dFJNRLfjJt9ld3lpise9JDw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MTE5NCwibmJmIjoxNzk3Njc5Mzk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.T3n2mAAREILuTI5Od2RqdhtNidrDqfEW5YnPKHrcm7Q&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 14418564,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:23:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-09-industrial-belt-conveyor.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 25,078 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor.glb",
+            "size": 5261808,
+            "sha256": "0c1a32439d23f012a4d55de7940e3b1ef43eb8e50311e8ab4a9de510b383142a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/87fc3ba5-9697-448a-b7d1-0978622d248a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A58%3A15Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A57%3A39Z&ske=2026-12-19T11%3A58%3A15Z&sks=b&skv=2018-11-09&sig=1%2FSYjZVr%2BRDQZx5Ch0oM85FVPHV2TJqX21BdMi%2B48rE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTY5MSwibmJmIjoxNzk3Njc5MzkxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.saWlL-Pc9vUwVtQZEDUMq_vpKR_yFO5IJA8AvR_mWvs&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 5261808,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:23:11Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-09-industrial-belt-conveyor_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor_gltf.zip",
+            "size": 4869798,
+            "sha256": "9d282ebdecabe3d9d12e9da96277a8f313aa558580264b5dd97de8423889c7ab",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1b613a2c-69b2-4480-82e1-2ec53dbe43f2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A02%3A39Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A02%3A04Z&ske=2026-12-19T12%3A02%3A39Z&sks=b&skv=2018-11-09&sig=TwzMd2VLAjPjdnURwLXGjpC7YEOaaOy4eL1YgKuBoXg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTY5MSwibmJmIjoxNzk3Njc5MzkxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.saWlL-Pc9vUwVtQZEDUMq_vpKR_yFO5IJA8AvR_mWvs&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4869798,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:23:11Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-09-industrial-belt-conveyor.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 25,078 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor.blend",
+            "size": 4665724,
+            "sha256": "83c0fabf24e854b142d881b34508db0f1a4718fb695b0ac76b7a3a2e6ec0ce37",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c6d9ac6f-36eb-48ca-b595-ab7e2494008e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A05%3A05Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A04%3A09Z&ske=2026-12-19T12%3A05%3A05Z&sks=b&skv=2018-11-09&sig=sJwhF%2Bq94%2B4%2B%2FcadATdqAum6nsaRNeVVKgXEbndMt7o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTY5MiwibmJmIjoxNzk3Njc5MzkyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.r4syZQAOT6X1hO4VDsQLPsAYBlWckmun7w2njy3yOvg&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4665724,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:23:11Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-09-industrial-belt-conveyor.fbx",
+            "format": "FBX",
+            "description": "FBX · 25,078 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor.fbx",
+            "size": 892140,
+            "sha256": "0fe565150bbef8d06d7143618df929589b55f24193dd014b07be9626e0892d8b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e6eb1357-9031-4a3a-b237-569b4c1acee2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A59%3A09Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A58%3A32Z&ske=2026-12-19T11%3A59%3A09Z&sks=b&skv=2018-11-09&sig=dC0VTOX7ZH09p6NdTnsK4noP8uPhX3vDmegiQaO1EpM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTY5MiwibmJmIjoxNzk3Njc5MzkyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.r4syZQAOT6X1hO4VDsQLPsAYBlWckmun7w2njy3yOvg&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 892140,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:23:12Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-09-industrial-belt-conveyor.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 25,078 삼각형 · UV/노멀 · mtllib props-09-industrial-belt-conveyor.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor.obj",
+            "size": 2134543,
+            "sha256": "0bd9a09d827409defd9b6448cd92a4f9b1acad5ac92bc69ebe30bb3b9c929a1c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/31291804-652c-4400-b3be-51c372b2c27a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A16%3A52Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A16%3A17Z&ske=2026-12-19T12%3A16%3A52Z&sks=b&skv=2018-11-09&sig=0mh5eeKMHsntSCm2mmaa6qL6YGXUoRtzv2ciYq0Fixw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTY5MiwibmJmIjoxNzk3Njc5MzkyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.r4syZQAOT6X1hO4VDsQLPsAYBlWckmun7w2njy3yOvg&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2134543,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:23:12Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-09-industrial-belt-conveyor.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor.mtl",
+            "size": 3545,
+            "sha256": "f9d48312c424b7506c389e1d327857edfffd30897ad1537cd275503f51d23fa9",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b030db48-9921-4260-bb96-cad635927cec?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A59%3A05Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A59%3A04Z&ske=2026-12-19T11%3A59%3A05Z&sks=b&skv=2018-11-09&sig=1jc8oocAIY5p15QyUuexQd9RcRYm7cR%2FJKXtDzVxcNk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTY5MywibmJmIjoxNzk3Njc5MzkzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.j-5xIOIcYNRFaaNko0AbrDjsDpAyMQQCdsjnfs5E0-Y&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3545,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:23:13Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-09-industrial-belt-conveyor.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 25,078 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor.stl",
+            "size": 1253984,
+            "sha256": "e1f1d20fd841824138a1fe7d653da455f65e221a55948ed93729ee02bb3de005",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3795145f-4e85-43b2-b8e2-1c0116bd4968?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A03%3A35Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A03%3A22Z&ske=2026-12-19T12%3A03%3A35Z&sks=b&skv=2018-11-09&sig=Y0PQbK9d2XbQO5GxV6vFf9mCz%2BVxBUqn3%2BkbBz6pscU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTY5MywibmJmIjoxNzk3Njc5MzkzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.j-5xIOIcYNRFaaNko0AbrDjsDpAyMQQCdsjnfs5E0-Y&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1253984,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:23:13Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-09-industrial-belt-conveyor_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor_textures_2k.zip",
+            "size": 4664557,
+            "sha256": "76bad93022e0b7f6f2b88f0fe1326e03f85f1566f1ea06686f9b5e701fdc4068",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/08ff38e0-69ae-435c-a4d8-03ba8283815a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A06%3A09Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A05%3A42Z&ske=2026-12-19T12%3A06%3A09Z&sks=b&skv=2018-11-09&sig=BEulA5uWPwiatY1gAMuEyIqIMqQJsVBUNQwfuVfZpos%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTY5MywibmJmIjoxNzk3Njc5MzkzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.j-5xIOIcYNRFaaNko0AbrDjsDpAyMQQCdsjnfs5E0-Y&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4664557,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:23:13Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-09-industrial-belt-conveyor_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-09-industrial-belt-conveyor/props-09-industrial-belt-conveyor_complete.zip",
+            "size": 14418564,
+            "sha256": "fd9b0aea08bf8f64e9596fb82c69be355ba20a689a3224eeb3145112b9fd9651",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/98fd1945-cfc3-44c4-b37d-a04cb7e76b95?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A08%3A27Z&rscd=attachment%3B+filename%3Dprops-09-industrial-belt-conveyor_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A07%3A52Z&ske=2026-12-19T12%3A08%3A27Z&sks=b&skv=2018-11-09&sig=ZZYUNTitwaOd8tHMEK%2B2dFJNRLfjJt9ld3lpise9JDw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MTE5NCwibmJmIjoxNzk3Njc5Mzk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.T3n2mAAREILuTI5Od2RqdhtNidrDqfEW5YnPKHrcm7Q&response-content-disposition=attachment%3B%20filename%3Dprops-09-industrial-belt-conveyor_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 14418564,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:23:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T11:23:14Z"
     },
     {
       "id": "three-door-oak-wardrobe",
