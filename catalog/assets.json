@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:46:51Z",
+  "updated_at": "2026-12-19T22:47:31Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -22166,6 +22166,447 @@
         ]
       },
       "updated_at": "2026-12-19T22:46:51Z"
+    },
+    {
+      "id": "smart-parcel-locker-station",
+      "index": 35,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "무인 스마트 택배함 & 터치 키오스크",
+        "en": "Smart Parcel Locker Station & Touch Kiosk"
+      },
+      "description": "무인 스마트 택배함 & 터치 키오스크(Smart Parcel Locker Station & Touch Kiosk) — Free 3D Model · Free 3D Asset. 2343 x 886 x 2160 mm 무인 스마트 택배함입니다. 4열 x 5행 20문 사물함(오렌지 액센트 열 포함)과 세로형 터치 키오스크(자체 발광 ui_locker 화면·QR 스캐너·12키 금속 키패드·NFC 카드패드·영수증 슬롯·카메라 돔), 픽업 선반 위 테이핑된 골판지 택배 상자, LED 라이트바와 간판이 있는 캐노피, 콘크리트 기단과 앵커 볼트로 구성됩니다. 크기 2.343 x 0.886 x 2.160 m · 삼각형 44,674개 · 오브젝트 414개 · 재질 24개 · PBR 텍스처 13세트(alu_brushed·anodized·cardboard·castcrete·chrome·enamel_white·powder_black·powderw·rubber·steel_brushed·sticker·ui_locker·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-35-smart-parcel-locker-station · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 스마트시티·아파트·대학 캠퍼스 아키비즈, 무인 서비스 시각화, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "택배함",
+        "무인택배함",
+        "스마트라커",
+        "사물함",
+        "키오스크",
+        "무인서비스",
+        "스마트시티",
+        "아키비즈",
+        "Parcel Locker",
+        "Smart Locker",
+        "Touch Kiosk",
+        "Self Service",
+        "Locker",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/smart-parcel-locker-station",
+      "previews": [],
+      "specs": {
+        "triangles": 44674,
+        "objects": 414,
+        "materials": 24,
+        "dimensions_mm": [
+          2343,
+          886,
+          2160
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "cardboard",
+          "castcrete",
+          "chrome",
+          "enamel_white",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "ui_locker",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-35-smart-parcel-locker-station",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-35-smart-parcel-locker-station",
+        "release_id": 489516578,
+        "title": "무인 스마트 택배함 & 터치 키오스크 (Smart Parcel Locker Station & Touch Kiosk) — 원본 44,674 tris · 2K PBR",
+        "published_at": "2026-12-19T22:47:09Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-35-smart-parcel-locker-station.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 44,674 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station.glb",
+          "size": 7563236,
+          "sha256": "e7618e44df25980a94cbc6e030e062923ddeed85ca6f55bd443b8d8803342563",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/afbd965b-1bc8-4132-85ad-1a106c19a8aa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A26%3A58Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A26%3A17Z&ske=2026-12-19T23%3A26%3A58Z&sks=b&skv=2018-11-09&sig=RpRGZwmNFVuGXvZ1aOYYu%2BNOzAAdeFGsCthnTLfXqpE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc0OCwibmJmIjoxNzk3NzIwNDQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.njxwuZCo64xFCcCy2gPiCiKyK6m_fc9lp7DuzaCGZb0&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7563236,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:47:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-35-smart-parcel-locker-station_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station_gltf.zip",
+          "size": 7092573,
+          "sha256": "8e44c5a06de907476c65a2244b0a1de4ef031039297d3697210a2ffcd3dde780",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/14055318-70bd-460c-a8e8-bb3fd6c8cfdc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A25%3A40Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A25%3A37Z&ske=2026-12-19T23%3A25%3A40Z&sks=b&skv=2018-11-09&sig=BJu%2BobhVncAI4FmRMlkOIaK9%2BqlzjfTbJCl568wgzOo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc0OSwibmJmIjoxNzk3NzIwNDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dLcyr39Pq5vvchvM3CYlSmZDscuCdAQmGkNcJPJFsBE&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7092573,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:47:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-35-smart-parcel-locker-station.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 44,674 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station.blend",
+          "size": 6319790,
+          "sha256": "2a2c519d7901bf50132c939160b67bab71e5f5fa731a1bc31a123fd8454a9e02",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bc20e157-8d91-47ec-8ebf-7d01f60aaa0f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A22%3A04Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A21%3A26Z&ske=2026-12-19T23%3A22%3A04Z&sks=b&skv=2018-11-09&sig=e0tjPS%2Fc1N0uiMB0P9p6ZWr1Az7PZpZ%2Bl%2BC7scdoBEs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc0OSwibmJmIjoxNzk3NzIwNDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dLcyr39Pq5vvchvM3CYlSmZDscuCdAQmGkNcJPJFsBE&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6319790,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:47:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-35-smart-parcel-locker-station.fbx",
+          "format": "FBX",
+          "description": "FBX · 44,674 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station.fbx",
+          "size": 1990924,
+          "sha256": "2832997f265d66cdb72ad9e6ec293648c8f2712904f16b5ae6392606082f9780",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/02a30282-32d0-49b3-9d43-0586c6d74c26?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A27%3A17Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A26%3A52Z&ske=2026-12-19T23%3A27%3A17Z&sks=b&skv=2018-11-09&sig=yl22mlAIh6Y%2BZlEjkvbu5lAaQVko8QIAUDRkbTWF5a0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc0OSwibmJmIjoxNzk3NzIwNDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dLcyr39Pq5vvchvM3CYlSmZDscuCdAQmGkNcJPJFsBE&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1990924,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:47:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-35-smart-parcel-locker-station.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 44,674 삼각형 · UV/노멀 · mtllib props-35-smart-parcel-locker-station.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station.obj",
+          "size": 3731499,
+          "sha256": "3e8390d0aae55889ea264b41b2459ff0b632505b09d546e46b8bd9801a87a714",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7c6a1e3e-9322-4440-a191-1e9de7781a74?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A23%3A59Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A23%3A46Z&ske=2026-12-19T23%3A23%3A59Z&sks=b&skv=2018-11-09&sig=XmCc6GjPU%2FpV2CozRBF4DuLbKV3pXnj46geDszZPD78%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc1MCwibmJmIjoxNzk3NzIwNDUwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ShAMGymkvnXnsgJpCISVDh9R1gqaZ4bLfCvjlpuWB8I&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3731499,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:47:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-35-smart-parcel-locker-station.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station.mtl",
+          "size": 4690,
+          "sha256": "5e529e5cc775ef77f685344f780739f50b6b39649af13507f29f3f6cf73085e4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/258f9cfc-a631-4144-a093-70d3891b68c9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A45%3A06Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A44%3A30Z&ske=2026-12-19T23%3A45%3A06Z&sks=b&skv=2018-11-09&sig=bHo7DjZg3GKFK1QyMxuyU2Sa4EdgqUe3FvbhxHikPD8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc1MCwibmJmIjoxNzk3NzIwNDUwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ShAMGymkvnXnsgJpCISVDh9R1gqaZ4bLfCvjlpuWB8I&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4690,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:47:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-35-smart-parcel-locker-station.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 44,674 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station.stl",
+          "size": 2233784,
+          "sha256": "232de8a6935998353e021d1567e1dbd3102935e13b785dd701141fc20d5e8bdc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b92df31e-5c4e-481f-9626-d6a018b9b411?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A44%3A48Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A44%3A12Z&ske=2026-12-19T23%3A44%3A48Z&sks=b&skv=2018-11-09&sig=jKu61zg3EuU54TJFQVKbl1f3WQIIAWYSs7At%2B5hCqyA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc1MCwibmJmIjoxNzk3NzIwNDUwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ShAMGymkvnXnsgJpCISVDh9R1gqaZ4bLfCvjlpuWB8I&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2233784,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:47:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-35-smart-parcel-locker-station_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station_textures_2k.zip",
+          "size": 6734604,
+          "sha256": "3635f895c75b215739fd9489e74f0d78ae71d46d46b428b5304eb53908e0ac09",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cebd3e54-b927-4aed-a1ce-400c4723344c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A29%3A53Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A29%3A15Z&ske=2026-12-19T23%3A29%3A53Z&sks=b&skv=2018-11-09&sig=%2BCEt7x9dvPQQ7bxHODh09KQ0KnRxzMTc8lLFxqxCMYk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc1MSwibmJmIjoxNzk3NzIwNDUxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VwYUf17vwdkhvCzo_xEAMy8IhFZ3De7xJ3Slw3gtRd4&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6734604,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:47:31Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-35-smart-parcel-locker-station_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station_complete.zip",
+          "size": 20464031,
+          "sha256": "5212b3b002eea2b29f90a6f5bbbe189b5e1085afbb5217aaf51fe2badde922bc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3e01e200-2a05-4e78-846b-f7e99a270599?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A46%3A07Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A45%3A37Z&ske=2026-12-19T23%3A46%3A07Z&sks=b&skv=2018-11-09&sig=5fboMKgxVRurVAFYo50FLtbCPWsvITmqs%2FVHHQwSvL8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMjI1MSwibmJmIjoxNzk3NzIwNDUxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mWkPL12MAhb64ON5ryGMEZa-bd1_7tvoVLpjp263N3E&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 20464031,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:47:31Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-35-smart-parcel-locker-station.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 44,674 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station.glb",
+            "size": 7563236,
+            "sha256": "e7618e44df25980a94cbc6e030e062923ddeed85ca6f55bd443b8d8803342563",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/afbd965b-1bc8-4132-85ad-1a106c19a8aa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A26%3A58Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A26%3A17Z&ske=2026-12-19T23%3A26%3A58Z&sks=b&skv=2018-11-09&sig=RpRGZwmNFVuGXvZ1aOYYu%2BNOzAAdeFGsCthnTLfXqpE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc0OCwibmJmIjoxNzk3NzIwNDQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.njxwuZCo64xFCcCy2gPiCiKyK6m_fc9lp7DuzaCGZb0&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7563236,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:47:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-35-smart-parcel-locker-station_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station_gltf.zip",
+            "size": 7092573,
+            "sha256": "8e44c5a06de907476c65a2244b0a1de4ef031039297d3697210a2ffcd3dde780",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/14055318-70bd-460c-a8e8-bb3fd6c8cfdc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A25%3A40Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A25%3A37Z&ske=2026-12-19T23%3A25%3A40Z&sks=b&skv=2018-11-09&sig=BJu%2BobhVncAI4FmRMlkOIaK9%2BqlzjfTbJCl568wgzOo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc0OSwibmJmIjoxNzk3NzIwNDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dLcyr39Pq5vvchvM3CYlSmZDscuCdAQmGkNcJPJFsBE&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7092573,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:47:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-35-smart-parcel-locker-station.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 44,674 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station.blend",
+            "size": 6319790,
+            "sha256": "2a2c519d7901bf50132c939160b67bab71e5f5fa731a1bc31a123fd8454a9e02",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bc20e157-8d91-47ec-8ebf-7d01f60aaa0f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A22%3A04Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A21%3A26Z&ske=2026-12-19T23%3A22%3A04Z&sks=b&skv=2018-11-09&sig=e0tjPS%2Fc1N0uiMB0P9p6ZWr1Az7PZpZ%2Bl%2BC7scdoBEs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc0OSwibmJmIjoxNzk3NzIwNDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dLcyr39Pq5vvchvM3CYlSmZDscuCdAQmGkNcJPJFsBE&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6319790,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:47:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-35-smart-parcel-locker-station.fbx",
+            "format": "FBX",
+            "description": "FBX · 44,674 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station.fbx",
+            "size": 1990924,
+            "sha256": "2832997f265d66cdb72ad9e6ec293648c8f2712904f16b5ae6392606082f9780",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/02a30282-32d0-49b3-9d43-0586c6d74c26?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A27%3A17Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A26%3A52Z&ske=2026-12-19T23%3A27%3A17Z&sks=b&skv=2018-11-09&sig=yl22mlAIh6Y%2BZlEjkvbu5lAaQVko8QIAUDRkbTWF5a0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc0OSwibmJmIjoxNzk3NzIwNDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dLcyr39Pq5vvchvM3CYlSmZDscuCdAQmGkNcJPJFsBE&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1990924,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:47:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-35-smart-parcel-locker-station.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 44,674 삼각형 · UV/노멀 · mtllib props-35-smart-parcel-locker-station.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station.obj",
+            "size": 3731499,
+            "sha256": "3e8390d0aae55889ea264b41b2459ff0b632505b09d546e46b8bd9801a87a714",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7c6a1e3e-9322-4440-a191-1e9de7781a74?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A23%3A59Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A23%3A46Z&ske=2026-12-19T23%3A23%3A59Z&sks=b&skv=2018-11-09&sig=XmCc6GjPU%2FpV2CozRBF4DuLbKV3pXnj46geDszZPD78%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc1MCwibmJmIjoxNzk3NzIwNDUwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ShAMGymkvnXnsgJpCISVDh9R1gqaZ4bLfCvjlpuWB8I&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3731499,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:47:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-35-smart-parcel-locker-station.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station.mtl",
+            "size": 4690,
+            "sha256": "5e529e5cc775ef77f685344f780739f50b6b39649af13507f29f3f6cf73085e4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/258f9cfc-a631-4144-a093-70d3891b68c9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A45%3A06Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A44%3A30Z&ske=2026-12-19T23%3A45%3A06Z&sks=b&skv=2018-11-09&sig=bHo7DjZg3GKFK1QyMxuyU2Sa4EdgqUe3FvbhxHikPD8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc1MCwibmJmIjoxNzk3NzIwNDUwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ShAMGymkvnXnsgJpCISVDh9R1gqaZ4bLfCvjlpuWB8I&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4690,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:47:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-35-smart-parcel-locker-station.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 44,674 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station.stl",
+            "size": 2233784,
+            "sha256": "232de8a6935998353e021d1567e1dbd3102935e13b785dd701141fc20d5e8bdc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b92df31e-5c4e-481f-9626-d6a018b9b411?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A44%3A48Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A44%3A12Z&ske=2026-12-19T23%3A44%3A48Z&sks=b&skv=2018-11-09&sig=jKu61zg3EuU54TJFQVKbl1f3WQIIAWYSs7At%2B5hCqyA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc1MCwibmJmIjoxNzk3NzIwNDUwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ShAMGymkvnXnsgJpCISVDh9R1gqaZ4bLfCvjlpuWB8I&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2233784,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:47:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-35-smart-parcel-locker-station_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station_textures_2k.zip",
+            "size": 6734604,
+            "sha256": "3635f895c75b215739fd9489e74f0d78ae71d46d46b428b5304eb53908e0ac09",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cebd3e54-b927-4aed-a1ce-400c4723344c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A29%3A53Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A29%3A15Z&ske=2026-12-19T23%3A29%3A53Z&sks=b&skv=2018-11-09&sig=%2BCEt7x9dvPQQ7bxHODh09KQ0KnRxzMTc8lLFxqxCMYk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc1MSwibmJmIjoxNzk3NzIwNDUxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VwYUf17vwdkhvCzo_xEAMy8IhFZ3De7xJ3Slw3gtRd4&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6734604,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:47:31Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-35-smart-parcel-locker-station_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-35-smart-parcel-locker-station/props-35-smart-parcel-locker-station_complete.zip",
+            "size": 20464031,
+            "sha256": "5212b3b002eea2b29f90a6f5bbbe189b5e1085afbb5217aaf51fe2badde922bc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3e01e200-2a05-4e78-846b-f7e99a270599?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A46%3A07Z&rscd=attachment%3B+filename%3Dprops-35-smart-parcel-locker-station_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A45%3A37Z&ske=2026-12-19T23%3A46%3A07Z&sks=b&skv=2018-11-09&sig=5fboMKgxVRurVAFYo50FLtbCPWsvITmqs%2FVHHQwSvL8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMjI1MSwibmJmIjoxNzk3NzIwNDUxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mWkPL12MAhb64ON5ryGMEZa-bd1_7tvoVLpjp263N3E&response-content-disposition=attachment%3B%20filename%3Dprops-35-smart-parcel-locker-station_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 20464031,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:47:31Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T22:47:31Z"
     }
   ]
 }
