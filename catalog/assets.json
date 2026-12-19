@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T10:50:55Z",
+  "updated_at": "2026-12-19T10:56:10Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -2995,6 +2995,442 @@
         ]
       },
       "updated_at": "2026-12-19T01:32:58Z"
+    },
+    {
+      "id": "robot-vacuum-auto-empty-dock",
+      "index": 4,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "로봇 청소기 & 자동 비움 충전 도크",
+        "en": "Robot Vacuum & Auto-Empty Docking Station"
+      },
+      "description": "로봇 청소기 & 자동 비움 충전 도크(Robot Vacuum & Auto-Empty Docking Station) — Free 3D Model · Free 3D Asset. 지름 350 mm 그래파이트 로봇 청소기와 자동 비움 충전 도크(330 x 300 x 470 mm) 세트입니다. 로봇 본체에는 러버 범퍼, 브러시드 트림링 상판, LiDAR 터렛, 전원·홈 버튼과 LED 링, 집진함 이음선, 구동 휠·캐스터, 3갈래 사이드 브러시, 황동 충전 단자가 있습니다. 도크는 램프 베이스, 흡입구 루버, 투명창 집진 도어, 자체 발광 상태 표시창(82%), 측면 벤트, 전원 코드와 플러그를 갖췄습니다. 크기 0.435 x 0.768 x 0.466 · 삼각형 29,658개 · 오브젝트 106개 · 재질 11개 · PBR 텍스처 8세트(anodized·powder_black·alu_brushed·rubber·hdpe·enamel_white·ui_robot·brass). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-04-robot-vacuum-auto-empty-dock · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 스마트홈·거실 아키비즈, 전자제품 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "가전",
+        "로봇청소기",
+        "청소기",
+        "스마트홈",
+        "충전도크",
+        "집진도크",
+        "거실가전",
+        "인테리어",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Robot Vacuum",
+        "Robot Cleaner",
+        "Docking Station",
+        "Smart Home",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/robot-vacuum-auto-empty-dock",
+      "previews": [],
+      "specs": {
+        "triangles": 29658,
+        "objects": 106,
+        "materials": 11,
+        "dimensions_mm": [
+          435,
+          768,
+          466
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "anodized",
+          "powder_black",
+          "alu_brushed",
+          "rubber",
+          "hdpe",
+          "enamel_white",
+          "ui_robot",
+          "brass"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-04-robot-vacuum-auto-empty-dock",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-04-robot-vacuum-auto-empty-dock",
+        "release_id": 489006234,
+        "title": "로봇 청소기 & 자동 비움 충전 도크 (Robot Vacuum & Auto-Empty Docking Station) — 원본 29,658 tris · 2K PBR",
+        "published_at": "2026-12-19T10:55:49Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-04-robot-vacuum-auto-empty-dock.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 29,658 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock.glb",
+          "size": 4112892,
+          "sha256": "37833cfc82966cc4ce3ad4d58addb8b5d8a118418819b410891017eeb5cea5b0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/37af723a-b478-4fa2-9513-65a1724f1b8d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A45%3A05Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A44%3A07Z&ske=2026-12-19T11%3A45%3A05Z&sks=b&skv=2018-11-09&sig=Gypkt6v6sPs4vwTERo14TizFJKfzA8K9A3FIUKmVwL8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODA2NywibmJmIjoxNzk3Njc3NzY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ym2ZluUzMmbJJmcCWJdipx4MoaG1i39aUf0k4XBKUHQ&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 4112892,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:56:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-04-robot-vacuum-auto-empty-dock_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock_gltf.zip",
+          "size": 3897352,
+          "sha256": "b4543e10d887ecbd23236d7eea8fe43b07a165f18eb060af2b5989c7dd99a072",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8fe1b239-f4cc-4099-aa4c-78a380e06725?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A32%3A24Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A32%3A04Z&ske=2026-12-19T11%3A32%3A24Z&sks=b&skv=2018-11-09&sig=mAybxZroHe2bnLqsMS3Xft3hqcdJD7cORTnPD1ExHj4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODA2NywibmJmIjoxNzk3Njc3NzY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ym2ZluUzMmbJJmcCWJdipx4MoaG1i39aUf0k4XBKUHQ&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3897352,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:56:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-04-robot-vacuum-auto-empty-dock.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 29,658 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock.blend",
+          "size": 3871315,
+          "sha256": "fafc2cf8e115ef37010aade2c18afa66af97b3b5d1ee32c8fce05ef2c6460726",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/08b8d787-040d-4a84-bdc1-1d0fb7f8488e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A32%3A30Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A32%3A12Z&ske=2026-12-19T11%3A32%3A30Z&sks=b&skv=2018-11-09&sig=qZHIlmXzYJGWoYxo59TQCb2cZYV%2Bb%2FXdteSyrBDFnDA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODA2OCwibmJmIjoxNzk3Njc3NzY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C7PrrRoQ7VmVg1Fy6kNrqShN-OWEak9v0wSG2iY5jOM&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 3871315,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:56:08Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-04-robot-vacuum-auto-empty-dock.fbx",
+          "format": "FBX",
+          "description": "FBX · 29,658 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock.fbx",
+          "size": 877868,
+          "sha256": "9c5f88ae169c9e20e0f22042f85a78780c164db5ff596bcf9a7cd56e69836342",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2721bb1a-bbda-4c5d-b5fb-6e5d154234fa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A54%3A54Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A54%3A10Z&ske=2026-12-19T11%3A54%3A54Z&sks=b&skv=2018-11-09&sig=e6VQBcIYo16uQuIigcOJVMMwZE67ejPOshbXrsgO2Pw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODA2OCwibmJmIjoxNzk3Njc3NzY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C7PrrRoQ7VmVg1Fy6kNrqShN-OWEak9v0wSG2iY5jOM&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 877868,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:56:08Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-04-robot-vacuum-auto-empty-dock.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 29,658 삼각형 · UV/노멀 · mtllib props-04-robot-vacuum-auto-empty-dock.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock.obj",
+          "size": 2426136,
+          "sha256": "2441bf317b4fcbe3f99acf723739dc9f4fd367a558df78c29c286705d1efdf06",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/19f96a2e-1fd4-4826-84c3-cca222821040?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A39%3A34Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A38%3A53Z&ske=2026-12-19T11%3A39%3A34Z&sks=b&skv=2018-11-09&sig=5NULjYg0S68YkFOHBVrqsj0x7WKOvBsT0CMdBA9%2FAqA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODA2OSwibmJmIjoxNzk3Njc3NzY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LvpUxuEgEAig1H6btO8hHtecqn-pOrpNYSGmhJt8dvM&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2426136,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:56:08Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-04-robot-vacuum-auto-empty-dock.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock.mtl",
+          "size": 2457,
+          "sha256": "92c793c341b2eb577eb1288515c363c693030958f1e3c14001a983e40f7bbea7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f098ab3e-9e2b-4a21-853f-c32fbfdfc9d3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A53%3A52Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A53%3A12Z&ske=2026-12-19T11%3A53%3A52Z&sks=b&skv=2018-11-09&sig=zqwGpGFl7bpBPdASNZV2M6%2FJNR%2BYYHIkvzr7nvzhtUA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODA2OSwibmJmIjoxNzk3Njc3NzY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LvpUxuEgEAig1H6btO8hHtecqn-pOrpNYSGmhJt8dvM&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 2457,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:56:09Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-04-robot-vacuum-auto-empty-dock.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 29,658 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock.stl",
+          "size": 1482984,
+          "sha256": "0ea03de24707d279e8ac993e3ee2e2de4c183cf49357e176fe4e86b9bf73d752",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/af55a8ed-fe13-4164-913c-1c779f6d6671?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A47%3A07Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A46%3A33Z&ske=2026-12-19T11%3A47%3A07Z&sks=b&skv=2018-11-09&sig=seSCe3aESpoSVwedf4MD7e%2B37JMmxIttDyX%2BDJhLkJQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODA2OSwibmJmIjoxNzk3Njc3NzY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LvpUxuEgEAig1H6btO8hHtecqn-pOrpNYSGmhJt8dvM&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1482984,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:56:09Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-04-robot-vacuum-auto-empty-dock_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock_textures_2k.zip",
+          "size": 3577088,
+          "sha256": "8239138d05ac445b20d7082f0d50062d5f585b5a286fde6e216002457f7d2f00",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6c6ba561-a422-4b91-b9ca-535a1ac2c594?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A37%3A36Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A37%3A06Z&ske=2026-12-19T11%3A37%3A36Z&sks=b&skv=2018-11-09&sig=kPZrIjaTPNGmvywmopurp3mIJggdST%2B9HahrCo9%2B1Q0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODA3MCwibmJmIjoxNzk3Njc3NzcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.afCh_hybmbiSQCtIJAnBix6EBTKJLSrLJOasS2L-I_Y&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3577088,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:56:09Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-04-robot-vacuum-auto-empty-dock_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock_complete.zip",
+          "size": 12247365,
+          "sha256": "21915ff66549927e350e67aafc895854e459a6fb69ba1acb944dd04c656fbd8d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b521d001-0dc4-460f-aba8-d18279824290?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A53%3A43Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A52%3A48Z&ske=2026-12-19T11%3A53%3A43Z&sks=b&skv=2018-11-09&sig=rRU0VglUdKskNzEKQ8xLbF2G5SQlMrEo%2FPj1TsCCIww%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTU3MCwibmJmIjoxNzk3Njc3NzcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CFRZ2dwJ9_CJt2NLXVFavuSiBxw1I6703iIcHOtVJhE&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 12247365,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:56:10Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-04-robot-vacuum-auto-empty-dock.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 29,658 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock.glb",
+            "size": 4112892,
+            "sha256": "37833cfc82966cc4ce3ad4d58addb8b5d8a118418819b410891017eeb5cea5b0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/37af723a-b478-4fa2-9513-65a1724f1b8d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A45%3A05Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A44%3A07Z&ske=2026-12-19T11%3A45%3A05Z&sks=b&skv=2018-11-09&sig=Gypkt6v6sPs4vwTERo14TizFJKfzA8K9A3FIUKmVwL8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODA2NywibmJmIjoxNzk3Njc3NzY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ym2ZluUzMmbJJmcCWJdipx4MoaG1i39aUf0k4XBKUHQ&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 4112892,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:56:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-04-robot-vacuum-auto-empty-dock_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock_gltf.zip",
+            "size": 3897352,
+            "sha256": "b4543e10d887ecbd23236d7eea8fe43b07a165f18eb060af2b5989c7dd99a072",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8fe1b239-f4cc-4099-aa4c-78a380e06725?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A32%3A24Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A32%3A04Z&ske=2026-12-19T11%3A32%3A24Z&sks=b&skv=2018-11-09&sig=mAybxZroHe2bnLqsMS3Xft3hqcdJD7cORTnPD1ExHj4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODA2NywibmJmIjoxNzk3Njc3NzY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ym2ZluUzMmbJJmcCWJdipx4MoaG1i39aUf0k4XBKUHQ&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3897352,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:56:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-04-robot-vacuum-auto-empty-dock.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 29,658 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock.blend",
+            "size": 3871315,
+            "sha256": "fafc2cf8e115ef37010aade2c18afa66af97b3b5d1ee32c8fce05ef2c6460726",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/08b8d787-040d-4a84-bdc1-1d0fb7f8488e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A32%3A30Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A32%3A12Z&ske=2026-12-19T11%3A32%3A30Z&sks=b&skv=2018-11-09&sig=qZHIlmXzYJGWoYxo59TQCb2cZYV%2Bb%2FXdteSyrBDFnDA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODA2OCwibmJmIjoxNzk3Njc3NzY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C7PrrRoQ7VmVg1Fy6kNrqShN-OWEak9v0wSG2iY5jOM&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 3871315,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:56:08Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-04-robot-vacuum-auto-empty-dock.fbx",
+            "format": "FBX",
+            "description": "FBX · 29,658 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock.fbx",
+            "size": 877868,
+            "sha256": "9c5f88ae169c9e20e0f22042f85a78780c164db5ff596bcf9a7cd56e69836342",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2721bb1a-bbda-4c5d-b5fb-6e5d154234fa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A54%3A54Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A54%3A10Z&ske=2026-12-19T11%3A54%3A54Z&sks=b&skv=2018-11-09&sig=e6VQBcIYo16uQuIigcOJVMMwZE67ejPOshbXrsgO2Pw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODA2OCwibmJmIjoxNzk3Njc3NzY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C7PrrRoQ7VmVg1Fy6kNrqShN-OWEak9v0wSG2iY5jOM&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 877868,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:56:08Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-04-robot-vacuum-auto-empty-dock.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 29,658 삼각형 · UV/노멀 · mtllib props-04-robot-vacuum-auto-empty-dock.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock.obj",
+            "size": 2426136,
+            "sha256": "2441bf317b4fcbe3f99acf723739dc9f4fd367a558df78c29c286705d1efdf06",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/19f96a2e-1fd4-4826-84c3-cca222821040?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A39%3A34Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A38%3A53Z&ske=2026-12-19T11%3A39%3A34Z&sks=b&skv=2018-11-09&sig=5NULjYg0S68YkFOHBVrqsj0x7WKOvBsT0CMdBA9%2FAqA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODA2OSwibmJmIjoxNzk3Njc3NzY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LvpUxuEgEAig1H6btO8hHtecqn-pOrpNYSGmhJt8dvM&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2426136,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:56:08Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-04-robot-vacuum-auto-empty-dock.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock.mtl",
+            "size": 2457,
+            "sha256": "92c793c341b2eb577eb1288515c363c693030958f1e3c14001a983e40f7bbea7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f098ab3e-9e2b-4a21-853f-c32fbfdfc9d3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A53%3A52Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A53%3A12Z&ske=2026-12-19T11%3A53%3A52Z&sks=b&skv=2018-11-09&sig=zqwGpGFl7bpBPdASNZV2M6%2FJNR%2BYYHIkvzr7nvzhtUA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODA2OSwibmJmIjoxNzk3Njc3NzY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LvpUxuEgEAig1H6btO8hHtecqn-pOrpNYSGmhJt8dvM&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 2457,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:56:09Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-04-robot-vacuum-auto-empty-dock.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 29,658 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock.stl",
+            "size": 1482984,
+            "sha256": "0ea03de24707d279e8ac993e3ee2e2de4c183cf49357e176fe4e86b9bf73d752",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/af55a8ed-fe13-4164-913c-1c779f6d6671?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A47%3A07Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A46%3A33Z&ske=2026-12-19T11%3A47%3A07Z&sks=b&skv=2018-11-09&sig=seSCe3aESpoSVwedf4MD7e%2B37JMmxIttDyX%2BDJhLkJQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODA2OSwibmJmIjoxNzk3Njc3NzY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LvpUxuEgEAig1H6btO8hHtecqn-pOrpNYSGmhJt8dvM&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1482984,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:56:09Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-04-robot-vacuum-auto-empty-dock_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock_textures_2k.zip",
+            "size": 3577088,
+            "sha256": "8239138d05ac445b20d7082f0d50062d5f585b5a286fde6e216002457f7d2f00",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6c6ba561-a422-4b91-b9ca-535a1ac2c594?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A37%3A36Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A37%3A06Z&ske=2026-12-19T11%3A37%3A36Z&sks=b&skv=2018-11-09&sig=kPZrIjaTPNGmvywmopurp3mIJggdST%2B9HahrCo9%2B1Q0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODA3MCwibmJmIjoxNzk3Njc3NzcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.afCh_hybmbiSQCtIJAnBix6EBTKJLSrLJOasS2L-I_Y&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3577088,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:56:09Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-04-robot-vacuum-auto-empty-dock_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-04-robot-vacuum-auto-empty-dock/props-04-robot-vacuum-auto-empty-dock_complete.zip",
+            "size": 12247365,
+            "sha256": "21915ff66549927e350e67aafc895854e459a6fb69ba1acb944dd04c656fbd8d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b521d001-0dc4-460f-aba8-d18279824290?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A53%3A43Z&rscd=attachment%3B+filename%3Dprops-04-robot-vacuum-auto-empty-dock_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A52%3A48Z&ske=2026-12-19T11%3A53%3A43Z&sks=b&skv=2018-11-09&sig=rRU0VglUdKskNzEKQ8xLbF2G5SQlMrEo%2FPj1TsCCIww%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTU3MCwibmJmIjoxNzk3Njc3NzcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CFRZ2dwJ9_CJt2NLXVFavuSiBxw1I6703iIcHOtVJhE&response-content-disposition=attachment%3B%20filename%3Dprops-04-robot-vacuum-auto-empty-dock_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 12247365,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:56:10Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T10:56:10Z"
     },
     {
       "id": "solid-oak-dining-chair",
