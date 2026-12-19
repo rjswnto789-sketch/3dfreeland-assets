@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:50:02Z",
+  "updated_at": "2026-12-19T22:50:40Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -24372,6 +24372,445 @@
         ]
       },
       "updated_at": "2026-12-19T22:50:02Z"
+    },
+    {
+      "id": "desktop-3d-scanner-turntable",
+      "index": 39,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "데스크톱 3D 스캐너 & 터닝테이블",
+        "en": "Desktop Structured-Light 3D Scanner & Turntable"
+      },
+      "description": "데스크톱 3D 스캐너 & 터닝테이블(Desktop Structured-Light 3D Scanner & Turntable) — Free 3D Model · Free 3D Asset. 560 x 556 x 736 mm 데스크톱 구조광 3D 스캐너입니다. 블랙 베이스와 고무발, 교정 눈금과 LED 링이 있는 모터 구동 터닝테이블 위에 도자기 화병·크롬 구·알루미늄 큐브가 놓여 있고, 슬롯 알루미늄 컬럼과 높이 캐리지·스윙암이 듀얼 카메라 렌즈·중앙 프로젝터·발광 LED 링이 달린 스캔 헤드를 받치고 있습니다. 컬럼 전면 콘솔의 자체 발광 화면(ui_scanner)·버튼·상태 LED와 USB 케이블이 포함됩니다. 크기 0.560 x 0.556 x 0.736 m · 삼각형 17,458개 · 오브젝트 136개 · 재질 20개 · PBR 텍스처 11세트(alu_brushed·anodized·chrome·enamel_white·porcelain·powder_black·rubber·steel_brushed·sticker·ui_scanner·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-39-desktop-3d-scanner-turntable · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 3D 스캔·메이커·디자인 스튜디오 시각화, 테크 장비 아키비즈, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "3D스캐너",
+        "스캐너",
+        "터닝테이블",
+        "3D스캔",
+        "메이커",
+        "테크",
+        "장비",
+        "아키비즈",
+        "3D Scanner",
+        "Turntable",
+        "Structured Light",
+        "Desktop Scanner",
+        "Photogrammetry",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/desktop-3d-scanner-turntable",
+      "previews": [],
+      "specs": {
+        "triangles": 17458,
+        "objects": 136,
+        "materials": 20,
+        "dimensions_mm": [
+          560,
+          556,
+          736
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "chrome",
+          "enamel_white",
+          "porcelain",
+          "powder_black",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "ui_scanner",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-39-desktop-3d-scanner-turntable",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-39-desktop-3d-scanner-turntable",
+        "release_id": 489518518,
+        "title": "데스크톱 3D 스캐너 & 터닝테이블 (Desktop Structured-Light 3D Scanner & Turntable) — 원본 17,458 tris · 2K PBR",
+        "published_at": "2026-12-19T22:50:18Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-39-desktop-3d-scanner-turntable.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 17,458 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable.glb",
+          "size": 4972016,
+          "sha256": "81769d7225174dcb1547d1ea1287175f1265aedc07e532a7183d2f35be4fa865",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/edf5ad14-e2a0-4ace-bd60-7ad967a863cb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A44%3A46Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A44%3A30Z&ske=2026-12-19T23%3A44%3A46Z&sks=b&skv=2018-11-09&sig=ur9HNZ5%2BrVgBdZoBg0STW2JN55kRiNa8RtG1qM7eV%2FA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDkzNiwibmJmIjoxNzk3NzIwNjM2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2eg-DwnMiyvVOsYrupFcJtPeyV8maY8u94DonCXe2p4&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 4972016,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:50:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-39-desktop-3d-scanner-turntable_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable_gltf.zip",
+          "size": 4608524,
+          "sha256": "63c88cca4e39c831ecbad12010681585ea4e8168c05ebea467629a139aed33a3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ba9ad670-410d-42e3-8834-8c7d77e93bc7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A27%3A58Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A27%3A00Z&ske=2026-12-19T23%3A27%3A58Z&sks=b&skv=2018-11-09&sig=x60QNcUmGD0UQgG7IwTUtuOok%2FVKH5iNwmV%2B%2BzFl97M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDkzNywibmJmIjoxNzk3NzIwNjM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ey_ElgXZocWayuQ2B-bLTdjo7Ijd-INOio-J6aC5wgI&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4608524,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:50:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-39-desktop-3d-scanner-turntable.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 17,458 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable.blend",
+          "size": 4466774,
+          "sha256": "42736f1e16823d5d141487773f1195d2fc791a80a92323db53dc9cef4756bdde",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a31d5422-a2b3-48f7-ab16-cfcbd7dab7e1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A32Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A36Z&ske=2026-12-19T23%3A50%3A32Z&sks=b&skv=2018-11-09&sig=9HYQYwYJeOrS8371imIFEQBdIzK%2BckNSdeAmjhaqv3c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDkzNywibmJmIjoxNzk3NzIwNjM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ey_ElgXZocWayuQ2B-bLTdjo7Ijd-INOio-J6aC5wgI&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4466774,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:50:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-39-desktop-3d-scanner-turntable.fbx",
+          "format": "FBX",
+          "description": "FBX · 17,458 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable.fbx",
+          "size": 739676,
+          "sha256": "6f333276b7ee79abb04bdca32bdde27646a202a84a09c3ab354466dfc16b9d36",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3d74c720-bee1-4b4e-bb22-c57c40558fe3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A29%3A07Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A28%3A13Z&ske=2026-12-19T23%3A29%3A07Z&sks=b&skv=2018-11-09&sig=jVfMdy3n%2F2KvwDE10Nuakb5hPhknRzgM6BN0z8IH%2BFI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDkzNywibmJmIjoxNzk3NzIwNjM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ey_ElgXZocWayuQ2B-bLTdjo7Ijd-INOio-J6aC5wgI&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 739676,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:50:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-39-desktop-3d-scanner-turntable.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 17,458 삼각형 · UV/노멀 · mtllib props-39-desktop-3d-scanner-turntable.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable.obj",
+          "size": 1416235,
+          "sha256": "6a99d200c20b396c1564971358dfbd6950c166dff9e61732a9558fe3884114c4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ab25d163-d26b-47be-ada1-b585d1dd70b7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A13Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A43Z&ske=2026-12-19T23%3A50%3A13Z&sks=b&skv=2018-11-09&sig=wrDKYMOstt3kLeyu53sqJ%2FiClBOBc84vwkfWE7%2BtdRc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDkzOCwibmJmIjoxNzk3NzIwNjM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7Q5LE6sky4Yx-BGgsOrCABPtWXY3wEee9pxTSIaLGJc&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 1416235,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:50:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-39-desktop-3d-scanner-turntable.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable.mtl",
+          "size": 3649,
+          "sha256": "34a549f7117c46aedbd95cee15f7d0607479a9853f1c0047534b9ece86f27fa4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/37a13d67-c28d-41a8-915c-5db7535e2d71?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A01Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A49Z&ske=2026-12-19T23%3A50%3A01Z&sks=b&skv=2018-11-09&sig=Lqul7jGDEMGHb6Sq9ut2HgkVg3lHR8R5a0oBx7FP010%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDkzOCwibmJmIjoxNzk3NzIwNjM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7Q5LE6sky4Yx-BGgsOrCABPtWXY3wEee9pxTSIaLGJc&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3649,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:50:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-39-desktop-3d-scanner-turntable.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 17,458 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable.stl",
+          "size": 872984,
+          "sha256": "6e91189c8bcabb89a6993d52c9a43c89b3da3bc59b3ee5925c457d33d522e5a4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e7bd5501-8399-457f-846f-4e4dde7e89f4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A30%3A40Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A29%3A53Z&ske=2026-12-19T23%3A30%3A40Z&sks=b&skv=2018-11-09&sig=hPt6%2BtSKuJxM3d%2BJhLvVQ%2B9r5BCaFB5%2F8I8JW9Y%2Fb9U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDkzOSwibmJmIjoxNzk3NzIwNjM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.igIkwhiuuPMu3XjkzH6zUA-6RQMOzeek8_2hq-Ysnjc&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 872984,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:50:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-39-desktop-3d-scanner-turntable_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable_textures_2k.zip",
+          "size": 4440169,
+          "sha256": "5a8e25e8dc866a0d3a9882f992329a2ad0957ad171e06f478ee600ae44493f5f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1952cc44-8682-4db2-8db6-d409326488de?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A49%3A50Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A47Z&ske=2026-12-19T23%3A49%3A50Z&sks=b&skv=2018-11-09&sig=qXUWyMfbCAvAN%2BaIcHG0K5MI3va3o9GamHSdECogZeg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDkzOSwibmJmIjoxNzk3NzIwNjM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.igIkwhiuuPMu3XjkzH6zUA-6RQMOzeek8_2hq-Ysnjc&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4440169,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:50:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-39-desktop-3d-scanner-turntable_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable_complete.zip",
+          "size": 13561995,
+          "sha256": "19168e5afeccee64d0aa93318aa88cad832820df533c56679a2655d29ca9da22",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d1d25d33-4dde-47f6-b0f8-996355e3659a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A46Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A59Z&ske=2026-12-19T23%3A50%3A46Z&sks=b&skv=2018-11-09&sig=66kcF1HRz6T8vHeLFlUD%2FSKvxHkNosuSR1OD1VD7Aas%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMjQzOSwibmJmIjoxNzk3NzIwNjM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dyd_r4dTE-oMA7p3YPVmtyRQHVNoH4Ciuq8R1eCagIY&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 13561995,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:50:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-39-desktop-3d-scanner-turntable.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 17,458 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable.glb",
+            "size": 4972016,
+            "sha256": "81769d7225174dcb1547d1ea1287175f1265aedc07e532a7183d2f35be4fa865",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/edf5ad14-e2a0-4ace-bd60-7ad967a863cb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A44%3A46Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A44%3A30Z&ske=2026-12-19T23%3A44%3A46Z&sks=b&skv=2018-11-09&sig=ur9HNZ5%2BrVgBdZoBg0STW2JN55kRiNa8RtG1qM7eV%2FA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDkzNiwibmJmIjoxNzk3NzIwNjM2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2eg-DwnMiyvVOsYrupFcJtPeyV8maY8u94DonCXe2p4&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 4972016,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:50:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-39-desktop-3d-scanner-turntable_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable_gltf.zip",
+            "size": 4608524,
+            "sha256": "63c88cca4e39c831ecbad12010681585ea4e8168c05ebea467629a139aed33a3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ba9ad670-410d-42e3-8834-8c7d77e93bc7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A27%3A58Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A27%3A00Z&ske=2026-12-19T23%3A27%3A58Z&sks=b&skv=2018-11-09&sig=x60QNcUmGD0UQgG7IwTUtuOok%2FVKH5iNwmV%2B%2BzFl97M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDkzNywibmJmIjoxNzk3NzIwNjM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ey_ElgXZocWayuQ2B-bLTdjo7Ijd-INOio-J6aC5wgI&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4608524,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:50:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-39-desktop-3d-scanner-turntable.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 17,458 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable.blend",
+            "size": 4466774,
+            "sha256": "42736f1e16823d5d141487773f1195d2fc791a80a92323db53dc9cef4756bdde",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a31d5422-a2b3-48f7-ab16-cfcbd7dab7e1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A32Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A36Z&ske=2026-12-19T23%3A50%3A32Z&sks=b&skv=2018-11-09&sig=9HYQYwYJeOrS8371imIFEQBdIzK%2BckNSdeAmjhaqv3c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDkzNywibmJmIjoxNzk3NzIwNjM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ey_ElgXZocWayuQ2B-bLTdjo7Ijd-INOio-J6aC5wgI&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4466774,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:50:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-39-desktop-3d-scanner-turntable.fbx",
+            "format": "FBX",
+            "description": "FBX · 17,458 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable.fbx",
+            "size": 739676,
+            "sha256": "6f333276b7ee79abb04bdca32bdde27646a202a84a09c3ab354466dfc16b9d36",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3d74c720-bee1-4b4e-bb22-c57c40558fe3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A29%3A07Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A28%3A13Z&ske=2026-12-19T23%3A29%3A07Z&sks=b&skv=2018-11-09&sig=jVfMdy3n%2F2KvwDE10Nuakb5hPhknRzgM6BN0z8IH%2BFI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDkzNywibmJmIjoxNzk3NzIwNjM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ey_ElgXZocWayuQ2B-bLTdjo7Ijd-INOio-J6aC5wgI&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 739676,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:50:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-39-desktop-3d-scanner-turntable.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 17,458 삼각형 · UV/노멀 · mtllib props-39-desktop-3d-scanner-turntable.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable.obj",
+            "size": 1416235,
+            "sha256": "6a99d200c20b396c1564971358dfbd6950c166dff9e61732a9558fe3884114c4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ab25d163-d26b-47be-ada1-b585d1dd70b7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A13Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A43Z&ske=2026-12-19T23%3A50%3A13Z&sks=b&skv=2018-11-09&sig=wrDKYMOstt3kLeyu53sqJ%2FiClBOBc84vwkfWE7%2BtdRc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDkzOCwibmJmIjoxNzk3NzIwNjM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7Q5LE6sky4Yx-BGgsOrCABPtWXY3wEee9pxTSIaLGJc&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 1416235,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:50:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-39-desktop-3d-scanner-turntable.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable.mtl",
+            "size": 3649,
+            "sha256": "34a549f7117c46aedbd95cee15f7d0607479a9853f1c0047534b9ece86f27fa4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/37a13d67-c28d-41a8-915c-5db7535e2d71?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A01Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A49Z&ske=2026-12-19T23%3A50%3A01Z&sks=b&skv=2018-11-09&sig=Lqul7jGDEMGHb6Sq9ut2HgkVg3lHR8R5a0oBx7FP010%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDkzOCwibmJmIjoxNzk3NzIwNjM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7Q5LE6sky4Yx-BGgsOrCABPtWXY3wEee9pxTSIaLGJc&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3649,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:50:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-39-desktop-3d-scanner-turntable.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 17,458 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable.stl",
+            "size": 872984,
+            "sha256": "6e91189c8bcabb89a6993d52c9a43c89b3da3bc59b3ee5925c457d33d522e5a4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e7bd5501-8399-457f-846f-4e4dde7e89f4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A30%3A40Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A29%3A53Z&ske=2026-12-19T23%3A30%3A40Z&sks=b&skv=2018-11-09&sig=hPt6%2BtSKuJxM3d%2BJhLvVQ%2B9r5BCaFB5%2F8I8JW9Y%2Fb9U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDkzOSwibmJmIjoxNzk3NzIwNjM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.igIkwhiuuPMu3XjkzH6zUA-6RQMOzeek8_2hq-Ysnjc&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 872984,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:50:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-39-desktop-3d-scanner-turntable_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable_textures_2k.zip",
+            "size": 4440169,
+            "sha256": "5a8e25e8dc866a0d3a9882f992329a2ad0957ad171e06f478ee600ae44493f5f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1952cc44-8682-4db2-8db6-d409326488de?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A49%3A50Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A47Z&ske=2026-12-19T23%3A49%3A50Z&sks=b&skv=2018-11-09&sig=qXUWyMfbCAvAN%2BaIcHG0K5MI3va3o9GamHSdECogZeg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDkzOSwibmJmIjoxNzk3NzIwNjM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.igIkwhiuuPMu3XjkzH6zUA-6RQMOzeek8_2hq-Ysnjc&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4440169,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:50:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-39-desktop-3d-scanner-turntable_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-39-desktop-3d-scanner-turntable/props-39-desktop-3d-scanner-turntable_complete.zip",
+            "size": 13561995,
+            "sha256": "19168e5afeccee64d0aa93318aa88cad832820df533c56679a2655d29ca9da22",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d1d25d33-4dde-47f6-b0f8-996355e3659a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A50%3A46Z&rscd=attachment%3B+filename%3Dprops-39-desktop-3d-scanner-turntable_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A49%3A59Z&ske=2026-12-19T23%3A50%3A46Z&sks=b&skv=2018-11-09&sig=66kcF1HRz6T8vHeLFlUD%2FSKvxHkNosuSR1OD1VD7Aas%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMjQzOSwibmJmIjoxNzk3NzIwNjM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dyd_r4dTE-oMA7p3YPVmtyRQHVNoH4Ciuq8R1eCagIY&response-content-disposition=attachment%3B%20filename%3Dprops-39-desktop-3d-scanner-turntable_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 13561995,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:50:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T22:50:40Z"
     }
   ]
 }
