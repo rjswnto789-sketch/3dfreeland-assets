@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T11:23:14Z",
+  "updated_at": "2026-12-19T11:28:31Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -872,6 +872,442 @@
         ]
       },
       "updated_at": "2026-12-19T10:39:24Z"
+    },
+    {
+      "id": "brick-pallet-cement-sacks",
+      "index": 1,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "적재된 점토벽돌 팔레트 & 시멘트 포대",
+        "en": "Pallet of Clay Bricks & Cement Sacks"
+      },
+      "description": "적재된 점토벽돌 팔레트 & 시멘트 포대(Pallet of Clay Bricks & Cement Sacks) — Free 3D Model · Free 3D Asset. 종이 1200 x 800 mm 목재 팔레트(상판 보드 7개·스트링어 3개·바닥 보드 3개·못머리) 위에 190 x 90 x 57 mm 점토벽돌 288장을 번갈아 쌓은 6단 적재 팔레트(1743 x 841 x 563 mm)입니다. 상단 한 켜는 부분 개방되어 있고 느슨한 벽돌 2장과 검은 결속 밴드 2줄이 있으며, 옆에는 'CEMENT 25 kg' 인쇄가 있는 크라프트 시멘트 포대 2개가 놓여 있습니다. 크기 1.743 x 0.841 x 0.563 · 삼각형 64,884개 · 오브젝트 372개 · 재질 10개 · PBR 텍스처 6세트(clay_brick·planks·endgrain·iron·cardboard·sticker). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-01-brick-pallet-cement-sacks · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 건설 현장·자재 창고·도시 조경 아키비즈, 시공 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "건축",
+        "건축자재",
+        "벽돌",
+        "점토벽돌",
+        "팔레트",
+        "시멘트",
+        "자재",
+        "건설",
+        "공사현장",
+        "적재",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Bricks",
+        "Brick Pallet",
+        "Cement Bag",
+        "Construction",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/brick-pallet-cement-sacks",
+      "previews": [],
+      "specs": {
+        "triangles": 64884,
+        "objects": 372,
+        "materials": 10,
+        "dimensions_mm": [
+          1743,
+          841,
+          563
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "clay_brick",
+          "planks",
+          "endgrain",
+          "iron",
+          "cardboard",
+          "sticker"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-01-brick-pallet-cement-sacks",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-01-brick-pallet-cement-sacks",
+        "release_id": 489028080,
+        "title": "적재된 점토벽돌 팔레트 & 시멘트 포대 (Pallet of Clay Bricks & Cement Sacks) — 원본 64,884 tris · 2K PBR",
+        "published_at": "2026-12-19T11:28:09Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-01-brick-pallet-cement-sacks.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 64,884 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks.glb",
+          "size": 5018404,
+          "sha256": "18ce65691aac6997e7fb4b8dcda3a29e40e556444debc4edaf97fc3df5fbaac4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1ae9ac8f-ff1d-4188-9f03-564bca79f2b2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A21%3A21Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A20%3A33Z&ske=2026-12-19T12%3A21%3A21Z&sks=b&skv=2018-11-09&sig=lpYK0Ud8kYoi5ZwLHSa97U7iKtjCJMRsN0wFHEn4KvY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MDAwOCwibmJmIjoxNzk3Njc5NzA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ahnHbi7mbXcfxQAPcG3VZLLk870wG-u5f8VJ_2i31bo&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 5018404,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:28:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-01-brick-pallet-cement-sacks_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks_gltf.zip",
+          "size": 3611020,
+          "sha256": "0bb587999803eae98f11eaf89688a7b45d510ae9d3d9189d5d8cd15cc98918a7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c417da15-2823-4629-bf9e-743df8de0aed?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A22%3A07Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A21%3A41Z&ske=2026-12-19T12%3A22%3A07Z&sks=b&skv=2018-11-09&sig=qQq%2B6LAgKW%2BzIxmF7pDYbZ8sw5qH24FdJR7GkqBCSdA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MDAwOCwibmJmIjoxNzk3Njc5NzA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ahnHbi7mbXcfxQAPcG3VZLLk870wG-u5f8VJ_2i31bo&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3611020,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:28:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-01-brick-pallet-cement-sacks.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 64,884 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks.blend",
+          "size": 3264367,
+          "sha256": "e12ab6cb026bd40c82871db93dd9dff2254d5a4009871f8efdd2e41c47419c56",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/70f1f1d2-81e7-497b-975a-04b27e739a52?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A20%3A56Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A20%3A54Z&ske=2026-12-19T12%3A20%3A56Z&sks=b&skv=2018-11-09&sig=yqSaY3TPUmaUZMrYrW8zHe4zuiUnZF2QcDAc%2BEEdya4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MDAwOCwibmJmIjoxNzk3Njc5NzA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ahnHbi7mbXcfxQAPcG3VZLLk870wG-u5f8VJ_2i31bo&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 3264367,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:28:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-01-brick-pallet-cement-sacks.fbx",
+          "format": "FBX",
+          "description": "FBX · 64,884 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks.fbx",
+          "size": 2212140,
+          "sha256": "f719ba096e89c15e552fdbfe8df3b960a590bf90ffc5ab1693a86ad2ca46945e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fb954427-c1b7-43a6-b67b-2b1c5595b151?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A26%3A31Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A26%3A22Z&ske=2026-12-19T12%3A26%3A31Z&sks=b&skv=2018-11-09&sig=ocrzU25WMhQbOqncxOfig8xR8xMsHeGlIE56S5EEaNE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MDAwOSwibmJmIjoxNzk3Njc5NzA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FsUxGNRvGUkcLKPng2lAksNDLfJCev_-0IKGWAyVm7s&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2212140,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:28:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-01-brick-pallet-cement-sacks.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 64,884 삼각형 · UV/노멀 · mtllib arch-01-brick-pallet-cement-sacks.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks.obj",
+          "size": 5972072,
+          "sha256": "683c0c0057a3ca3a4bcb5c6d67c8d343bde6101efd9e84f95227ce50df931187",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8bc67d77-f1ec-4d5a-8117-f28185729f4b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A14%3A18Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A13%3A38Z&ske=2026-12-19T12%3A14%3A18Z&sks=b&skv=2018-11-09&sig=TPicq7VMTBvcQS99zyodtys8COGn8h9iJcAsiuZZJHQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MDAwOSwibmJmIjoxNzk3Njc5NzA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FsUxGNRvGUkcLKPng2lAksNDLfJCev_-0IKGWAyVm7s&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 5972072,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:28:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-01-brick-pallet-cement-sacks.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks.mtl",
+          "size": 2025,
+          "sha256": "001e9e86be48a5027dd61c808905b27c29225feff1860d5a28a07daa4a597147",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1a1ccea7-7142-4a19-b5fe-2e5190cd748a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A24%3A21Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A24%3A12Z&ske=2026-12-19T12%3A24%3A21Z&sks=b&skv=2018-11-09&sig=%2BYmkR0eRdf5BHUd9IstjhvIQzONHzAtQxR5fA9Ge7g8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MDAxMCwibmJmIjoxNzk3Njc5NzEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BW5p99nsWIvZSDZxvLg8CKDZSaVLwd2c8ToU83mX9WI&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 2025,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:28:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-01-brick-pallet-cement-sacks.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 64,884 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks.stl",
+          "size": 3244284,
+          "sha256": "65277c216194da9f46831fa6bb907dfd13364aa040f6deb8872c33c1abf482b3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/eb57cb18-a09e-4534-9353-0491887fe4db?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A23%3A16Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A22%3A26Z&ske=2026-12-19T12%3A23%3A16Z&sks=b&skv=2018-11-09&sig=0%2BO1OlSH4e7C%2F1Se%2FgtQYj%2BAIwzJLpH7ioLewMIX%2FmI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MDAxMCwibmJmIjoxNzk3Njc5NzEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BW5p99nsWIvZSDZxvLg8CKDZSaVLwd2c8ToU83mX9WI&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3244284,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:28:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-01-brick-pallet-cement-sacks_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks_textures_2k.zip",
+          "size": 3523810,
+          "sha256": "0459cca4a0bca87b1f1eb2eb96c86e088cf4f700c4d8a455d18ea68d78b3151b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e75dc790-7048-4618-8796-6a5d5eef5d09?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A12%3A19Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A11%3A21Z&ske=2026-12-19T12%3A12%3A19Z&sks=b&skv=2018-11-09&sig=ecPzaPsnsYoHJXjbEBLQfOcEFquAXZDMzAX%2F%2BG5EVr4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MDAxMCwibmJmIjoxNzk3Njc5NzEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BW5p99nsWIvZSDZxvLg8CKDZSaVLwd2c8ToU83mX9WI&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3523810,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:28:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-01-brick-pallet-cement-sacks_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks_complete.zip",
+          "size": 11891743,
+          "sha256": "e549fcd6403ae173318acf98bfc7a05620b27ac8451d353a123c7a5e4cf3e3d5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/eb51a222-f754-4a94-988f-09f3486c8b44?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A27%3A05Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A26%3A42Z&ske=2026-12-19T12%3A27%3A05Z&sks=b&skv=2018-11-09&sig=%2BLpPHawJq8jbcClQke%2FCIN%2B05a6RnSsIW8iH6Gcb63Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MTUxMSwibmJmIjoxNzk3Njc5NzExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3jYEmioFXlQRHDt_vyZnFiLiZQHtkJprSGMAPlKhQZQ&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 11891743,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:28:31Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-01-brick-pallet-cement-sacks.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 64,884 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks.glb",
+            "size": 5018404,
+            "sha256": "18ce65691aac6997e7fb4b8dcda3a29e40e556444debc4edaf97fc3df5fbaac4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1ae9ac8f-ff1d-4188-9f03-564bca79f2b2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A21%3A21Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A20%3A33Z&ske=2026-12-19T12%3A21%3A21Z&sks=b&skv=2018-11-09&sig=lpYK0Ud8kYoi5ZwLHSa97U7iKtjCJMRsN0wFHEn4KvY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MDAwOCwibmJmIjoxNzk3Njc5NzA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ahnHbi7mbXcfxQAPcG3VZLLk870wG-u5f8VJ_2i31bo&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 5018404,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:28:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-01-brick-pallet-cement-sacks_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks_gltf.zip",
+            "size": 3611020,
+            "sha256": "0bb587999803eae98f11eaf89688a7b45d510ae9d3d9189d5d8cd15cc98918a7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c417da15-2823-4629-bf9e-743df8de0aed?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A22%3A07Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A21%3A41Z&ske=2026-12-19T12%3A22%3A07Z&sks=b&skv=2018-11-09&sig=qQq%2B6LAgKW%2BzIxmF7pDYbZ8sw5qH24FdJR7GkqBCSdA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MDAwOCwibmJmIjoxNzk3Njc5NzA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ahnHbi7mbXcfxQAPcG3VZLLk870wG-u5f8VJ_2i31bo&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3611020,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:28:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-01-brick-pallet-cement-sacks.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 64,884 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks.blend",
+            "size": 3264367,
+            "sha256": "e12ab6cb026bd40c82871db93dd9dff2254d5a4009871f8efdd2e41c47419c56",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/70f1f1d2-81e7-497b-975a-04b27e739a52?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A20%3A56Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A20%3A54Z&ske=2026-12-19T12%3A20%3A56Z&sks=b&skv=2018-11-09&sig=yqSaY3TPUmaUZMrYrW8zHe4zuiUnZF2QcDAc%2BEEdya4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MDAwOCwibmJmIjoxNzk3Njc5NzA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ahnHbi7mbXcfxQAPcG3VZLLk870wG-u5f8VJ_2i31bo&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 3264367,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:28:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-01-brick-pallet-cement-sacks.fbx",
+            "format": "FBX",
+            "description": "FBX · 64,884 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks.fbx",
+            "size": 2212140,
+            "sha256": "f719ba096e89c15e552fdbfe8df3b960a590bf90ffc5ab1693a86ad2ca46945e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fb954427-c1b7-43a6-b67b-2b1c5595b151?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A26%3A31Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A26%3A22Z&ske=2026-12-19T12%3A26%3A31Z&sks=b&skv=2018-11-09&sig=ocrzU25WMhQbOqncxOfig8xR8xMsHeGlIE56S5EEaNE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MDAwOSwibmJmIjoxNzk3Njc5NzA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FsUxGNRvGUkcLKPng2lAksNDLfJCev_-0IKGWAyVm7s&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2212140,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:28:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-01-brick-pallet-cement-sacks.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 64,884 삼각형 · UV/노멀 · mtllib arch-01-brick-pallet-cement-sacks.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks.obj",
+            "size": 5972072,
+            "sha256": "683c0c0057a3ca3a4bcb5c6d67c8d343bde6101efd9e84f95227ce50df931187",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8bc67d77-f1ec-4d5a-8117-f28185729f4b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A14%3A18Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A13%3A38Z&ske=2026-12-19T12%3A14%3A18Z&sks=b&skv=2018-11-09&sig=TPicq7VMTBvcQS99zyodtys8COGn8h9iJcAsiuZZJHQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MDAwOSwibmJmIjoxNzk3Njc5NzA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FsUxGNRvGUkcLKPng2lAksNDLfJCev_-0IKGWAyVm7s&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 5972072,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:28:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-01-brick-pallet-cement-sacks.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks.mtl",
+            "size": 2025,
+            "sha256": "001e9e86be48a5027dd61c808905b27c29225feff1860d5a28a07daa4a597147",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1a1ccea7-7142-4a19-b5fe-2e5190cd748a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A24%3A21Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A24%3A12Z&ske=2026-12-19T12%3A24%3A21Z&sks=b&skv=2018-11-09&sig=%2BYmkR0eRdf5BHUd9IstjhvIQzONHzAtQxR5fA9Ge7g8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MDAxMCwibmJmIjoxNzk3Njc5NzEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BW5p99nsWIvZSDZxvLg8CKDZSaVLwd2c8ToU83mX9WI&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 2025,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:28:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-01-brick-pallet-cement-sacks.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 64,884 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks.stl",
+            "size": 3244284,
+            "sha256": "65277c216194da9f46831fa6bb907dfd13364aa040f6deb8872c33c1abf482b3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/eb57cb18-a09e-4534-9353-0491887fe4db?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A23%3A16Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A22%3A26Z&ske=2026-12-19T12%3A23%3A16Z&sks=b&skv=2018-11-09&sig=0%2BO1OlSH4e7C%2F1Se%2FgtQYj%2BAIwzJLpH7ioLewMIX%2FmI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MDAxMCwibmJmIjoxNzk3Njc5NzEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BW5p99nsWIvZSDZxvLg8CKDZSaVLwd2c8ToU83mX9WI&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3244284,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:28:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-01-brick-pallet-cement-sacks_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks_textures_2k.zip",
+            "size": 3523810,
+            "sha256": "0459cca4a0bca87b1f1eb2eb96c86e088cf4f700c4d8a455d18ea68d78b3151b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e75dc790-7048-4618-8796-6a5d5eef5d09?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A12%3A19Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A11%3A21Z&ske=2026-12-19T12%3A12%3A19Z&sks=b&skv=2018-11-09&sig=ecPzaPsnsYoHJXjbEBLQfOcEFquAXZDMzAX%2F%2BG5EVr4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MDAxMCwibmJmIjoxNzk3Njc5NzEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BW5p99nsWIvZSDZxvLg8CKDZSaVLwd2c8ToU83mX9WI&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3523810,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:28:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-01-brick-pallet-cement-sacks_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-01-brick-pallet-cement-sacks/arch-01-brick-pallet-cement-sacks_complete.zip",
+            "size": 11891743,
+            "sha256": "e549fcd6403ae173318acf98bfc7a05620b27ac8451d353a123c7a5e4cf3e3d5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/eb51a222-f754-4a94-988f-09f3486c8b44?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A27%3A05Z&rscd=attachment%3B+filename%3Darch-01-brick-pallet-cement-sacks_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A26%3A42Z&ske=2026-12-19T12%3A27%3A05Z&sks=b&skv=2018-11-09&sig=%2BLpPHawJq8jbcClQke%2FCIN%2B05a6RnSsIW8iH6Gcb63Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4MTUxMSwibmJmIjoxNzk3Njc5NzExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3jYEmioFXlQRHDt_vyZnFiLiZQHtkJprSGMAPlKhQZQ&response-content-disposition=attachment%3B%20filename%3Darch-01-brick-pallet-cement-sacks_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 11891743,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:28:31Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T11:28:31Z"
     },
     {
       "id": "modern-fullgrain-leather-sofa",
