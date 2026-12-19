@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T15:55:37Z",
+  "updated_at": "2026-12-19T15:56:10Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -19054,6 +19054,453 @@
         ]
       },
       "updated_at": "2026-12-19T15:55:37Z"
+    },
+    {
+      "id": "modular-self-service-kiosk-pos",
+      "index": 30,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "모듈형 무인 셀프 키오스크 & POS 단말기 세트",
+        "en": "Modular Self-Service Kiosk & POS Terminal Set"
+      },
+      "description": "모듈형 무인 셀프 키오스크 & POS 단말기 세트(Modular Self-Service Kiosk & POS Terminal Set) — Free 3D Model · Free 3D Asset. 1083 x 485 x 1860 mm 무인 셀프 키오스크와 POS 체크아웃 카운터 세트입니다. 키오스크는 가중 베이스·기둥·화이트 패널 헤드에 세로형 자체 발광 터치스크린(ui_kiosk), 영수증 슬롯과 종이, NFC 패드(LED 링), 바코드 스캐너 창, 상단 센서 바·LED 스트립을 갖췄습니다. 오크 상판 카운터에는 금전함 서랍, POS 태블릿(ui_pos), 영수증 프린터(종이 롤·커터), 핸드헬드 바코드 스캐너 크래들, 12키 카드 단말기가 놓여 있습니다. 크기 1.083 x 0.485 x 1.860 m · 삼각형 14,440개 · 오브젝트 147개 · 재질 23개 · PBR 텍스처 16세트(alu_brushed·anodized·canvas_white·carbon·cardboard·chrome·enamel_white·grille·powder_black·powderw·rubber·steel_brushed·ui_kiosk·ui_pos·warn·whiteoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-30-modular-self-service-kiosk-pos · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 리테일 매장·카페·편의점·무인 매장 아키비즈, POS 기기 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "키오스크",
+        "무인키오스크",
+        "셀프주문",
+        "POS",
+        "포스단말기",
+        "카운터",
+        "금전함",
+        "리테일",
+        "카페",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Self-Service Kiosk",
+        "POS Terminal",
+        "Point of Sale",
+        "Checkout Counter",
+        "Cash Drawer",
+        "Barcode Scanner",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modular-self-service-kiosk-pos",
+      "previews": [],
+      "specs": {
+        "triangles": 14440,
+        "objects": 147,
+        "materials": 23,
+        "dimensions_mm": [
+          1083,
+          485,
+          1860
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "canvas_white",
+          "carbon",
+          "cardboard",
+          "chrome",
+          "enamel_white",
+          "grille",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "steel_brushed",
+          "ui_kiosk",
+          "ui_pos",
+          "warn",
+          "whiteoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-30-modular-self-service-kiosk-pos",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-30-modular-self-service-kiosk-pos",
+        "release_id": 489222560,
+        "title": "모듈형 무인 셀프 키오스크 & POS 단말기 세트 (Modular Self-Service Kiosk & POS Terminal Set) — 원본 14,440 tris · 2K PBR",
+        "published_at": "2026-12-19T15:55:50Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-30-modular-self-service-kiosk-pos.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 14,440 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos.glb",
+          "size": 6251900,
+          "sha256": "be0c8ac4ff2600277d15794820660f8ecfea566178a382f38fe9dbec574f6718",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/685c7877-5f21-4e2e-808a-36041160d93c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A39%3A52Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A39%3A41Z&ske=2026-12-19T16%3A39%3A52Z&sks=b&skv=2018-11-09&sig=Tbko293ezh6EPMvPsqSteOp%2BDc7U6E%2Fmtho1axmYl8E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjA2NywibmJmIjoxNzk3Njk1NzY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qzwBU76pIW-BNSSAcN__4XBJIXg61u1VBYbCWaxvz-k&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6251900,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:56:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-30-modular-self-service-kiosk-pos_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos_gltf.zip",
+          "size": 7859591,
+          "sha256": "22b5095096779facf7eeff7780c38eaaec35ad5674e9e6cff993fad6442d3868",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2166a4f5-93c7-48ec-89f7-90c2a080f830?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A34%3A01Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A33%3A31Z&ske=2026-12-19T16%3A34%3A01Z&sks=b&skv=2018-11-09&sig=nRnfJeqYex%2B57LATlBicmsAW2ZyGPtQyoDce9Kvm770%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjA2OCwibmJmIjoxNzk3Njk1NzY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dfuXqHC06KN-3teExC5prE5aJWm_cKUU_UMp6qksA9I&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7859591,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:56:08Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-30-modular-self-service-kiosk-pos.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 14,440 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos.blend",
+          "size": 5796504,
+          "sha256": "1d93fc68527878b37ed9f2f971cd2a5e86798492d5dfc517495a5d6a5b8c59d3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2d7b7113-a7e6-487f-b81b-48d22ebd728a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A40%3A51Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A40%3A39Z&ske=2026-12-19T16%3A40%3A51Z&sks=b&skv=2018-11-09&sig=5%2BVVDro04SVLfQ2fUI9N1YCR8ulNklzvvR%2Bj9pRPn90%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjA2OCwibmJmIjoxNzk3Njk1NzY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dfuXqHC06KN-3teExC5prE5aJWm_cKUU_UMp6qksA9I&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5796504,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:56:08Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-30-modular-self-service-kiosk-pos.fbx",
+          "format": "FBX",
+          "description": "FBX · 14,440 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos.fbx",
+          "size": 726028,
+          "sha256": "0317b35cca611decff573b0f0379ce346a78007b0caa49ab43ab2ce595308774",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/016a4e8e-1164-4f4b-a82c-a3a1b971bf2c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A48%3A14Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A47%3A41Z&ske=2026-12-19T16%3A48%3A14Z&sks=b&skv=2018-11-09&sig=lGqSjU%2BJP3hpCWnz9gwbjy2o4Nw%2B55YCxn%2BregmdyvI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjA2OSwibmJmIjoxNzk3Njk1NzY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pX2pOvLe1D5EFFnLydMMiR7KKeBVp8E6Bn1ip1qTyRA&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 726028,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:56:08Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-30-modular-self-service-kiosk-pos.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 14,440 삼각형 · UV/노멀 · mtllib props-30-modular-self-service-kiosk-pos.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos.obj",
+          "size": 1229700,
+          "sha256": "454cc9d8862b57ebb6155b67dab24fae714ba47d93c7731ea240819c3f54a228",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2951c928-175b-4449-afe6-fcd70c9efff7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A46%3A33Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A46%3A02Z&ske=2026-12-19T16%3A46%3A33Z&sks=b&skv=2018-11-09&sig=IyYRbHBSDSQCwLMvXQX4Hp9QVAZxpfQ%2F6g5PYzIsiZ0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjA2OSwibmJmIjoxNzk3Njk1NzY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pX2pOvLe1D5EFFnLydMMiR7KKeBVp8E6Bn1ip1qTyRA&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 1229700,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:56:09Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-30-modular-self-service-kiosk-pos.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos.mtl",
+          "size": 4244,
+          "sha256": "be37ebe9f1acc260dee8458eab1ad4dc5d398efa167f25223b0a6aa8c9f5b23b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/eebf3f5c-0908-4fda-828a-0af2d411cca7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A32%3A39Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A32%3A03Z&ske=2026-12-19T16%3A32%3A39Z&sks=b&skv=2018-11-09&sig=fNBKxEfd18jqZbzHmxrBlNkzFp3Lqfwv6MM25ImwWEc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjA2OSwibmJmIjoxNzk3Njk1NzY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pX2pOvLe1D5EFFnLydMMiR7KKeBVp8E6Bn1ip1qTyRA&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4244,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:56:09Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-30-modular-self-service-kiosk-pos.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 14,440 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos.stl",
+          "size": 722084,
+          "sha256": "9346752e88d3a5f54cda85cb32cc774f04d2d143eeeb356cf5b557b383e4c92b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ae83b22f-f7be-4f1d-833e-f5aa54d0c55b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A33%3A15Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A33%3A01Z&ske=2026-12-19T16%3A33%3A15Z&sks=b&skv=2018-11-09&sig=NvdpyvVmwyJg0Jt1SNXbVpuv8LT0vr67ayZ%2FsEwAexQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjA3MCwibmJmIjoxNzk3Njk1NzcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C6Htd1kq7OpXWssmEWJmiUg6b8ifGpxw3ZyXEMwLwOw&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 722084,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:56:09Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-30-modular-self-service-kiosk-pos_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos_textures_2k.zip",
+          "size": 7728394,
+          "sha256": "ff711498d1ed13dd6aa07a7509f29c370cc63ce1b953bf14dc082eda54c649c1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b8eb3050-f781-4416-8d71-5221422b523d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A48%3A03Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A47%3A36Z&ske=2026-12-19T16%3A48%3A03Z&sks=b&skv=2018-11-09&sig=lOhRkWRfpkcr815T7JkCZhBx1ieMx9hzd9drQCZG8NE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjA3MCwibmJmIjoxNzk3Njk1NzcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C6Htd1kq7OpXWssmEWJmiUg6b8ifGpxw3ZyXEMwLwOw&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7728394,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:56:10Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-30-modular-self-service-kiosk-pos_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos_complete.zip",
+          "size": 19228631,
+          "sha256": "fa5639fcd83efab5dbc5f6baac77401baa45f3b5897b7ebdcbca66070013502f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a445bc36-f0e9-4207-9904-2d66d86456a5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A53%3A46Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A53%3A25Z&ske=2026-12-19T16%3A53%3A46Z&sks=b&skv=2018-11-09&sig=J4eix4w3Uvff%2BC4eGUSvxobJr2In0RLr7d0Lu7UT%2FEo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NzU3MCwibmJmIjoxNzk3Njk1NzcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JGBvaW30eMObwP7AO3x964NR4GnpLjzk_0GXfXh0yHo&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 19228631,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:56:10Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-30-modular-self-service-kiosk-pos.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 14,440 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos.glb",
+            "size": 6251900,
+            "sha256": "be0c8ac4ff2600277d15794820660f8ecfea566178a382f38fe9dbec574f6718",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/685c7877-5f21-4e2e-808a-36041160d93c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A39%3A52Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A39%3A41Z&ske=2026-12-19T16%3A39%3A52Z&sks=b&skv=2018-11-09&sig=Tbko293ezh6EPMvPsqSteOp%2BDc7U6E%2Fmtho1axmYl8E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjA2NywibmJmIjoxNzk3Njk1NzY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qzwBU76pIW-BNSSAcN__4XBJIXg61u1VBYbCWaxvz-k&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6251900,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:56:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-30-modular-self-service-kiosk-pos_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos_gltf.zip",
+            "size": 7859591,
+            "sha256": "22b5095096779facf7eeff7780c38eaaec35ad5674e9e6cff993fad6442d3868",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2166a4f5-93c7-48ec-89f7-90c2a080f830?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A34%3A01Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A33%3A31Z&ske=2026-12-19T16%3A34%3A01Z&sks=b&skv=2018-11-09&sig=nRnfJeqYex%2B57LATlBicmsAW2ZyGPtQyoDce9Kvm770%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjA2OCwibmJmIjoxNzk3Njk1NzY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dfuXqHC06KN-3teExC5prE5aJWm_cKUU_UMp6qksA9I&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7859591,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:56:08Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-30-modular-self-service-kiosk-pos.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 14,440 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos.blend",
+            "size": 5796504,
+            "sha256": "1d93fc68527878b37ed9f2f971cd2a5e86798492d5dfc517495a5d6a5b8c59d3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2d7b7113-a7e6-487f-b81b-48d22ebd728a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A40%3A51Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A40%3A39Z&ske=2026-12-19T16%3A40%3A51Z&sks=b&skv=2018-11-09&sig=5%2BVVDro04SVLfQ2fUI9N1YCR8ulNklzvvR%2Bj9pRPn90%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjA2OCwibmJmIjoxNzk3Njk1NzY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dfuXqHC06KN-3teExC5prE5aJWm_cKUU_UMp6qksA9I&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5796504,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:56:08Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-30-modular-self-service-kiosk-pos.fbx",
+            "format": "FBX",
+            "description": "FBX · 14,440 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos.fbx",
+            "size": 726028,
+            "sha256": "0317b35cca611decff573b0f0379ce346a78007b0caa49ab43ab2ce595308774",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/016a4e8e-1164-4f4b-a82c-a3a1b971bf2c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A48%3A14Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A47%3A41Z&ske=2026-12-19T16%3A48%3A14Z&sks=b&skv=2018-11-09&sig=lGqSjU%2BJP3hpCWnz9gwbjy2o4Nw%2B55YCxn%2BregmdyvI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjA2OSwibmJmIjoxNzk3Njk1NzY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pX2pOvLe1D5EFFnLydMMiR7KKeBVp8E6Bn1ip1qTyRA&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 726028,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:56:08Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-30-modular-self-service-kiosk-pos.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 14,440 삼각형 · UV/노멀 · mtllib props-30-modular-self-service-kiosk-pos.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos.obj",
+            "size": 1229700,
+            "sha256": "454cc9d8862b57ebb6155b67dab24fae714ba47d93c7731ea240819c3f54a228",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2951c928-175b-4449-afe6-fcd70c9efff7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A46%3A33Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A46%3A02Z&ske=2026-12-19T16%3A46%3A33Z&sks=b&skv=2018-11-09&sig=IyYRbHBSDSQCwLMvXQX4Hp9QVAZxpfQ%2F6g5PYzIsiZ0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjA2OSwibmJmIjoxNzk3Njk1NzY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pX2pOvLe1D5EFFnLydMMiR7KKeBVp8E6Bn1ip1qTyRA&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 1229700,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:56:09Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-30-modular-self-service-kiosk-pos.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos.mtl",
+            "size": 4244,
+            "sha256": "be37ebe9f1acc260dee8458eab1ad4dc5d398efa167f25223b0a6aa8c9f5b23b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/eebf3f5c-0908-4fda-828a-0af2d411cca7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A32%3A39Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A32%3A03Z&ske=2026-12-19T16%3A32%3A39Z&sks=b&skv=2018-11-09&sig=fNBKxEfd18jqZbzHmxrBlNkzFp3Lqfwv6MM25ImwWEc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjA2OSwibmJmIjoxNzk3Njk1NzY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pX2pOvLe1D5EFFnLydMMiR7KKeBVp8E6Bn1ip1qTyRA&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4244,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:56:09Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-30-modular-self-service-kiosk-pos.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 14,440 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos.stl",
+            "size": 722084,
+            "sha256": "9346752e88d3a5f54cda85cb32cc774f04d2d143eeeb356cf5b557b383e4c92b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ae83b22f-f7be-4f1d-833e-f5aa54d0c55b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A33%3A15Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A33%3A01Z&ske=2026-12-19T16%3A33%3A15Z&sks=b&skv=2018-11-09&sig=NvdpyvVmwyJg0Jt1SNXbVpuv8LT0vr67ayZ%2FsEwAexQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjA3MCwibmJmIjoxNzk3Njk1NzcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C6Htd1kq7OpXWssmEWJmiUg6b8ifGpxw3ZyXEMwLwOw&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 722084,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:56:09Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-30-modular-self-service-kiosk-pos_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos_textures_2k.zip",
+            "size": 7728394,
+            "sha256": "ff711498d1ed13dd6aa07a7509f29c370cc63ce1b953bf14dc082eda54c649c1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b8eb3050-f781-4416-8d71-5221422b523d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A48%3A03Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A47%3A36Z&ske=2026-12-19T16%3A48%3A03Z&sks=b&skv=2018-11-09&sig=lOhRkWRfpkcr815T7JkCZhBx1ieMx9hzd9drQCZG8NE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjA3MCwibmJmIjoxNzk3Njk1NzcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C6Htd1kq7OpXWssmEWJmiUg6b8ifGpxw3ZyXEMwLwOw&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7728394,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:56:10Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-30-modular-self-service-kiosk-pos_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-30-modular-self-service-kiosk-pos/props-30-modular-self-service-kiosk-pos_complete.zip",
+            "size": 19228631,
+            "sha256": "fa5639fcd83efab5dbc5f6baac77401baa45f3b5897b7ebdcbca66070013502f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a445bc36-f0e9-4207-9904-2d66d86456a5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A53%3A46Z&rscd=attachment%3B+filename%3Dprops-30-modular-self-service-kiosk-pos_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A53%3A25Z&ske=2026-12-19T16%3A53%3A46Z&sks=b&skv=2018-11-09&sig=J4eix4w3Uvff%2BC4eGUSvxobJr2In0RLr7d0Lu7UT%2FEo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NzU3MCwibmJmIjoxNzk3Njk1NzcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JGBvaW30eMObwP7AO3x964NR4GnpLjzk_0GXfXh0yHo&response-content-disposition=attachment%3B%20filename%3Dprops-30-modular-self-service-kiosk-pos_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 19228631,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:56:10Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T15:56:10Z"
     }
   ]
 }
