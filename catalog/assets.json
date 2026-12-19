@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T01:10:44Z",
+  "updated_at": "2026-12-19T01:22:21Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -859,6 +859,422 @@
         ]
       },
       "updated_at": "2026-12-19T01:10:44Z"
+    },
+    {
+      "id": "nordic-boucle-accent-chair",
+      "index": 3,
+      "category": "furniture",
+      "category_ko": "가구",
+      "name": {
+        "ko": "북유럽 부클레 1인 암체어",
+        "en": "Nordic Bouclé Accent Chair"
+      },
+      "description": "몰딩 업홀스터드 셸 하나로 좌판과 감싸는 등받이를 만든 북유럽 라운지 암체어. 부클레 셸·파이핑·시트 채널 봉제선·세이지 린넨 럼바 쿠션·화이트오크 테이퍼 다리·브라스 페룰.",
+      "tags": [
+        "가구",
+        "의자",
+        "암체어",
+        "부클레",
+        "북유럽",
+        "거실가구",
+        "인테리어"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/nordic-boucle-accent-chair",
+      "previews": [],
+      "specs": {
+        "triangles": 155932,
+        "objects": 27,
+        "materials": 8,
+        "dimensions_mm": [
+          685,
+          663,
+          794
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "boucle",
+          "linen",
+          "whiteoak",
+          "brass",
+          "woolfelt"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "furniture-03-nordic-boucle-accent-chair",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-03-nordic-boucle-accent-chair",
+        "release_id": 488669066,
+        "title": "furniture-no · 북유럽 부클레 1인 암체어 (Nordic Bouclé Accent Chair)",
+        "published_at": "2026-12-19T01:21:52Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "furniture-03-nordic-boucle-accent-chair.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 155,932 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair.glb",
+          "size": 8843888,
+          "sha256": "5e9f14e3e77ad8389b9ecf635e7be1def041a59f969d14fd6431056c27126962",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1737e5f1-4b40-44ef-86a6-b80f17ca48c4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A19%3A47Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A19%3A43Z&ske=2026-12-19T02%3A19%3A47Z&sks=b&skv=2018-11-09&sig=eKeGLCYKrkAKqmKknR3Vnh33bo0k9%2F2ohZShlMsscT8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MzYzNywibmJmIjoxNzk3NjQzMzM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.g7HNFwKFJJqndmOLFXX2P7QeqYYvY72yFemNETaphH0&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 8843888,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:22:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-03-nordic-boucle-accent-chair_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair_gltf.zip",
+          "size": 6489044,
+          "sha256": "e0b07bae2dd3c1f6e876325f57b34e23b9afb8813ebf8447c06739a8d6f4cbed",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2ec364cd-ba3b-4844-afe2-edbc777190e5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A02%3A31Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A02%3A27Z&ske=2026-12-19T02%3A02%3A31Z&sks=b&skv=2018-11-09&sig=4tkxvQo4d%2B9aCLqFFJJr%2Fd95wA0n5c4dePKr4AJepsE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MzYzNywibmJmIjoxNzk3NjQzMzM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.g7HNFwKFJJqndmOLFXX2P7QeqYYvY72yFemNETaphH0&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6489044,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:22:17Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-03-nordic-boucle-accent-chair.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 155,932 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair.blend",
+          "size": 7313710,
+          "sha256": "ca69f44a797d2964d5f7a48e921c973173cdad6ad6bf20d7de0b585ecab2e850",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/803f26ea-99ec-46fa-aced-497827704642?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T01%3A59%3A43Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A38Z&ske=2026-12-19T01%3A59%3A43Z&sks=b&skv=2018-11-09&sig=qPsk8TKAvrUChHKCzlbdM2xPSwpF3leMlnkPQ0SGsHE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MzYzOCwibmJmIjoxNzk3NjQzMzM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FylCncOHXO_4EpwKOFGzwI8di9kfB1JmHEC0OI8gqbs&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 7313710,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:22:17Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-03-nordic-boucle-accent-chair.fbx",
+          "format": "FBX",
+          "description": "FBX · 155,932 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair.fbx",
+          "size": 3541292,
+          "sha256": "5cbf9ea597a357aea140d1e9da509c777416e6d11378835cfcad8c3b33d07df4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/66d8223f-77ae-493b-b660-501d0a1a02a8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A19%3A56Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A19%3A53Z&ske=2026-12-19T02%3A19%3A56Z&sks=b&skv=2018-11-09&sig=Q1mvlkzT0fyjSnJHjxq2YvY%2FA3PokGUM%2B4bbfjhI39E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MzYzOCwibmJmIjoxNzk3NjQzMzM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FylCncOHXO_4EpwKOFGzwI8di9kfB1JmHEC0OI8gqbs&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 3541292,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:22:18Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-03-nordic-boucle-accent-chair.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 155,932 삼각형 · UV/노멀 · mtllib furniture-03-nordic-boucle-accent-chair.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair.obj",
+          "size": 13670800,
+          "sha256": "bc4ecd6428a121220b943535a1c049f011712d079928c4aa9c6ce487fe40aebc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b111b9bd-a89e-464e-9ce6-9f1ae69f2b54?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A20%3A44Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A20%3A00Z&ske=2026-12-19T02%3A20%3A44Z&sks=b&skv=2018-11-09&sig=MM4Zp%2BnHRH9pFA2%2FOPp2rZTCBHR3kGQAfGtECF343Yo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTEzOSwibmJmIjoxNzk3NjQzMzM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OxvcbsyUfBhO44b0272wT1kP7l0_hxZ_FwZB3CsnJcE&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 13670800,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:22:19Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-03-nordic-boucle-accent-chair.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair.mtl",
+          "size": 1640,
+          "sha256": "6a6f907888da9df5167d1aec1073fbaea0bc436b2cc677fe21ac7720b27a042f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/55b334f4-cbfb-4021-9409-5777f6aa7cd1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A13%3A20Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A12%3A23Z&ske=2026-12-19T02%3A13%3A20Z&sks=b&skv=2018-11-09&sig=On%2FT7ymPyhKoDT48jISSeLDtaWFoMsn%2FSu1wOn1lA1U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MzY0MCwibmJmIjoxNzk3NjQzMzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.8DlQOR_0ZOtrQHs1pd8DliwQcPV7FHdbY5pURj9qrQo&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 1640,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:22:19Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-03-nordic-boucle-accent-chair.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 155,932 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair.stl",
+          "size": 7796684,
+          "sha256": "e094ac704c8770218909ae31c00a55c102de666e86641c51a7496755a91e966c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/48a42e57-a528-4335-9eea-10155e520483?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A19%3A49Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A19%3A44Z&ske=2026-12-19T02%3A19%3A49Z&sks=b&skv=2018-11-09&sig=HpTOxSKXLNJ5uvgfiuIe66EFv2KFJ0yjx9jESgDpPCg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MzY0MCwibmJmIjoxNzk3NjQzMzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.8DlQOR_0ZOtrQHs1pd8DliwQcPV7FHdbY5pURj9qrQo&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 7796684,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:22:20Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-03-nordic-boucle-accent-chair_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair_textures_2k.zip",
+          "size": 4577663,
+          "sha256": "3999b45355bfe7ba0995aa0f598a46e53c207a049be4eda7169dca06d9fc000b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e1e95fbb-5e21-42e8-9027-8533a692774b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A03%3A36Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A02%3A44Z&ske=2026-12-19T02%3A03%3A36Z&sks=b&skv=2018-11-09&sig=AF2pnNAgfA616%2F9YQuWQeebKyJQL2UgGncLk%2FTjNocI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MzY0MSwibmJmIjoxNzk3NjQzMzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RTNUwfPL0iZOELI7l1AAofEbdDZMxXNump-UdOAjuUU&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4577663,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:22:20Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-03-nordic-boucle-accent-chair_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair_complete.zip",
+          "size": 28959624,
+          "sha256": "582738a8390aa6294605043f396119a170165c252af6902efd0fd614a95e3bd3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7c39ca69-f0fb-4642-b612-742df9294f68?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A20%3A28Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A19%3A49Z&ske=2026-12-19T02%3A20%3A28Z&sks=b&skv=2018-11-09&sig=Jg2Me3HyyedxyGKZv0gVpFGJWDbvjxswksKrLiMEmdU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTE0MSwibmJmIjoxNzk3NjQzMzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.v9IU3yJDXorSHmWnsiz0KHxo7ob07zFBZlKM2vUYdgM&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 28959624,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:22:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "furniture-03-nordic-boucle-accent-chair.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 155,932 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair.glb",
+            "size": 8843888,
+            "sha256": "5e9f14e3e77ad8389b9ecf635e7be1def041a59f969d14fd6431056c27126962",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1737e5f1-4b40-44ef-86a6-b80f17ca48c4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A19%3A47Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A19%3A43Z&ske=2026-12-19T02%3A19%3A47Z&sks=b&skv=2018-11-09&sig=eKeGLCYKrkAKqmKknR3Vnh33bo0k9%2F2ohZShlMsscT8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MzYzNywibmJmIjoxNzk3NjQzMzM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.g7HNFwKFJJqndmOLFXX2P7QeqYYvY72yFemNETaphH0&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 8843888,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:22:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "furniture-03-nordic-boucle-accent-chair_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair_gltf.zip",
+            "size": 6489044,
+            "sha256": "e0b07bae2dd3c1f6e876325f57b34e23b9afb8813ebf8447c06739a8d6f4cbed",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2ec364cd-ba3b-4844-afe2-edbc777190e5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A02%3A31Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A02%3A27Z&ske=2026-12-19T02%3A02%3A31Z&sks=b&skv=2018-11-09&sig=4tkxvQo4d%2B9aCLqFFJJr%2Fd95wA0n5c4dePKr4AJepsE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MzYzNywibmJmIjoxNzk3NjQzMzM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.g7HNFwKFJJqndmOLFXX2P7QeqYYvY72yFemNETaphH0&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6489044,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:22:17Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "furniture-03-nordic-boucle-accent-chair.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 155,932 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair.blend",
+            "size": 7313710,
+            "sha256": "ca69f44a797d2964d5f7a48e921c973173cdad6ad6bf20d7de0b585ecab2e850",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/803f26ea-99ec-46fa-aced-497827704642?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T01%3A59%3A43Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A38Z&ske=2026-12-19T01%3A59%3A43Z&sks=b&skv=2018-11-09&sig=qPsk8TKAvrUChHKCzlbdM2xPSwpF3leMlnkPQ0SGsHE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MzYzOCwibmJmIjoxNzk3NjQzMzM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FylCncOHXO_4EpwKOFGzwI8di9kfB1JmHEC0OI8gqbs&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 7313710,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:22:17Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "furniture-03-nordic-boucle-accent-chair.fbx",
+            "format": "FBX",
+            "description": "FBX · 155,932 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair.fbx",
+            "size": 3541292,
+            "sha256": "5cbf9ea597a357aea140d1e9da509c777416e6d11378835cfcad8c3b33d07df4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/66d8223f-77ae-493b-b660-501d0a1a02a8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A19%3A56Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A19%3A53Z&ske=2026-12-19T02%3A19%3A56Z&sks=b&skv=2018-11-09&sig=Q1mvlkzT0fyjSnJHjxq2YvY%2FA3PokGUM%2B4bbfjhI39E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MzYzOCwibmJmIjoxNzk3NjQzMzM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FylCncOHXO_4EpwKOFGzwI8di9kfB1JmHEC0OI8gqbs&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 3541292,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:22:18Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "furniture-03-nordic-boucle-accent-chair.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 155,932 삼각형 · UV/노멀 · mtllib furniture-03-nordic-boucle-accent-chair.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair.obj",
+            "size": 13670800,
+            "sha256": "bc4ecd6428a121220b943535a1c049f011712d079928c4aa9c6ce487fe40aebc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b111b9bd-a89e-464e-9ce6-9f1ae69f2b54?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A20%3A44Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A20%3A00Z&ske=2026-12-19T02%3A20%3A44Z&sks=b&skv=2018-11-09&sig=MM4Zp%2BnHRH9pFA2%2FOPp2rZTCBHR3kGQAfGtECF343Yo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTEzOSwibmJmIjoxNzk3NjQzMzM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OxvcbsyUfBhO44b0272wT1kP7l0_hxZ_FwZB3CsnJcE&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 13670800,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:22:19Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "furniture-03-nordic-boucle-accent-chair.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair.mtl",
+            "size": 1640,
+            "sha256": "6a6f907888da9df5167d1aec1073fbaea0bc436b2cc677fe21ac7720b27a042f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/55b334f4-cbfb-4021-9409-5777f6aa7cd1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A13%3A20Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A12%3A23Z&ske=2026-12-19T02%3A13%3A20Z&sks=b&skv=2018-11-09&sig=On%2FT7ymPyhKoDT48jISSeLDtaWFoMsn%2FSu1wOn1lA1U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MzY0MCwibmJmIjoxNzk3NjQzMzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.8DlQOR_0ZOtrQHs1pd8DliwQcPV7FHdbY5pURj9qrQo&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 1640,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:22:19Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "furniture-03-nordic-boucle-accent-chair.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 155,932 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair.stl",
+            "size": 7796684,
+            "sha256": "e094ac704c8770218909ae31c00a55c102de666e86641c51a7496755a91e966c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/48a42e57-a528-4335-9eea-10155e520483?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A19%3A49Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A19%3A44Z&ske=2026-12-19T02%3A19%3A49Z&sks=b&skv=2018-11-09&sig=HpTOxSKXLNJ5uvgfiuIe66EFv2KFJ0yjx9jESgDpPCg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MzY0MCwibmJmIjoxNzk3NjQzMzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.8DlQOR_0ZOtrQHs1pd8DliwQcPV7FHdbY5pURj9qrQo&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 7796684,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:22:20Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "furniture-03-nordic-boucle-accent-chair_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair_textures_2k.zip",
+            "size": 4577663,
+            "sha256": "3999b45355bfe7ba0995aa0f598a46e53c207a049be4eda7169dca06d9fc000b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e1e95fbb-5e21-42e8-9027-8533a692774b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A03%3A36Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A02%3A44Z&ske=2026-12-19T02%3A03%3A36Z&sks=b&skv=2018-11-09&sig=AF2pnNAgfA616%2F9YQuWQeebKyJQL2UgGncLk%2FTjNocI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MzY0MSwibmJmIjoxNzk3NjQzMzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RTNUwfPL0iZOELI7l1AAofEbdDZMxXNump-UdOAjuUU&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4577663,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:22:20Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "furniture-03-nordic-boucle-accent-chair_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-03-nordic-boucle-accent-chair/furniture-03-nordic-boucle-accent-chair_complete.zip",
+            "size": 28959624,
+            "sha256": "582738a8390aa6294605043f396119a170165c252af6902efd0fd614a95e3bd3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7c39ca69-f0fb-4642-b612-742df9294f68?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A20%3A28Z&rscd=attachment%3B+filename%3Dfurniture-03-nordic-boucle-accent-chair_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A19%3A49Z&ske=2026-12-19T02%3A20%3A28Z&sks=b&skv=2018-11-09&sig=Jg2Me3HyyedxyGKZv0gVpFGJWDbvjxswksKrLiMEmdU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTE0MSwibmJmIjoxNzk3NjQzMzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.v9IU3yJDXorSHmWnsiz0KHxo7ob07zFBZlKM2vUYdgM&response-content-disposition=attachment%3B%20filename%3Dfurniture-03-nordic-boucle-accent-chair_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 28959624,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:22:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T01:22:21Z"
     }
   ]
 }
