@@ -1,0 +1,808 @@
+<section id="df-agent">
+<style>
+body:has(#df-agent) .post-title,
+body:has(#df-agent) .comments,
+body:has(#df-agent) .hanpan-detail-breadcrumb{display:none!important}
+body:has(#df-agent) .post-outer-container{padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important}
+#df-agent{width:calc(100vw - 40px);max-width:1180px;position:relative;left:50%;transform:translateX(-50%);box-sizing:border-box;color:#18232b;text-align:left;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic",sans-serif}
+#df-agent *{box-sizing:border-box}
+#df-agent [hidden]{display:none!important}
+#df-agent h1{font-size:clamp(26px,3.3vw,38px);line-height:1.25;letter-spacing:-.02em;color:#10282c;margin:0 0 10px}
+#df-agent h2{font-size:21px;line-height:1.35;color:#10282c;margin:0 0 12px}
+#df-agent h3{font-size:16px;line-height:1.4;color:#10282c;margin:0 0 6px}
+#df-agent p{margin:0 0 8px;font-size:15px;line-height:1.7;color:#3c4c56}
+#df-agent a{color:#0b6e68}
+#df-agent code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;background:#eef4f5;border:1px solid #dbe6e8;border-radius:5px;padding:1px 5px;color:#14343a;overflow-wrap:anywhere}
+#df-agent .an-head{background:#fff;border:1px solid #dce2e8;border-radius:18px;padding:26px 28px 22px;margin-bottom:14px}
+#df-agent .an-eyebrow{margin:0 0 8px;font-size:12px;font-weight:800;letter-spacing:.12em;color:#0b7772}
+#df-agent .an-lead{font-size:16px;color:#35464f;max-width:980px}
+#df-agent .an-lead strong{color:#0c5f5b}
+#df-agent .an-lead-en{font-size:14px;color:#5b6b76}
+#df-agent .an-badges{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;padding:0}
+#df-agent .an-badges li{font-size:12px;font-weight:700;color:#0b5e5a;background:#e8f5f3;border:1px solid #c4e5e1;border-radius:999px;padding:5px 11px}
+#df-agent .an-block{background:#fff;border:1px solid #dce2e8;border-radius:18px;padding:22px 26px;margin-top:14px}
+#df-agent .an-btn{min-height:42px;padding:9px 16px;border-radius:10px;border:1px solid #b7c9d1;background:#fff;color:#173a3e;font-size:14px;font-weight:700;cursor:pointer;font-family:inherit;line-height:1.25}
+#df-agent .an-btn:hover{border-color:#0b7772;color:#0b7772}
+#df-agent .an-btn-main{background:#0b7772;border-color:#0b7772;color:#fff}
+#df-agent .an-btn-main:hover{background:#095f5b;border-color:#095f5b;color:#fff}
+#df-agent .an-btn-small{min-height:34px;padding:5px 10px;font-size:12.5px;border-radius:8px}
+#df-agent .an-btn:focus-visible,#df-agent select:focus-visible,#df-agent input:focus-visible,#df-agent textarea:focus-visible,#df-agent a:focus-visible{outline:3px solid #e2b04a;outline-offset:2px}
+#df-agent select,#df-agent input[type="text"],#df-agent input[type="number"],#df-agent input[type="search"]{width:100%;min-height:40px;padding:7px 10px;border:1px solid #b7c9d1;border-radius:9px;background:#fff;color:#12303a;font-size:13.5px;font-family:inherit}
+#df-agent .an-field{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:800;color:#12303a}
+#df-agent .an-field small{font-weight:600;color:#6b7b86;font-size:11.5px}
+#df-agent .an-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:10px}
+#df-agent .an-grid2{display:grid;grid-template-columns:2fr 1fr;gap:10px}
+#df-agent .an-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+#df-agent .an-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+#df-agent .an-chip{font-size:12.5px;padding:6px 11px;border-radius:999px;border:1px solid #cfe0e3;background:#f5faf9;color:#0b5e5a;cursor:pointer;font-family:inherit;font-weight:700}
+#df-agent .an-chip:hover{border-color:#0b7772;background:#e8f5f3}
+#df-agent .an-status{margin:12px 0 0;font-size:13px;line-height:1.55;color:#415560;min-height:1.2em;overflow-wrap:anywhere}
+#df-agent .an-status.is-ok{color:#0b6e53}
+#df-agent .an-status.is-error{color:#b3261e}
+#df-agent .an-summary{margin-top:10px;font-size:13px;color:#33474f;line-height:1.6}
+#df-agent .an-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+#df-agent .an-card{display:flex;gap:12px;border:1px solid #dce2e8;border-radius:14px;padding:12px;background:#fff}
+#df-agent .an-thumb{flex:0 0 112px;width:112px;height:112px;border-radius:10px;background:#eef4f5 center/cover no-repeat;border:1px solid #e1e8ec;overflow:hidden}
+#df-agent .an-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+#df-agent .an-body{flex:1;min-width:0}
+#df-agent .an-title{margin:0;font-size:15.5px;font-weight:800;color:#10282c;line-height:1.35}
+#df-agent .an-title a{color:#10282c;text-decoration:none}
+#df-agent .an-title a:hover{color:#0b7772;text-decoration:underline}
+#df-agent .an-title-en{font-size:12px;color:#6b7b86;margin:2px 0 6px}
+#df-agent .an-pills{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 6px}
+#df-agent .an-pill{display:inline-block;font-size:11px;font-weight:800;padding:2px 8px;border-radius:999px;background:#eef4f5;border:1px solid #d4e0e3;color:#2b4a53;white-space:nowrap}
+#df-agent .an-pill-score{background:#e8f5f3;border-color:#9fd9d2;color:#0a5b57}
+#df-agent .an-pill-uc{background:#eef2fb;border-color:#cdd7f0;color:#324a8a}
+#df-agent .an-pill-lic{background:#fff4e3;border-color:#efd6ab;color:#845a12}
+#df-agent .an-pill-warn{background:#fdecea;border-color:#efb8b1;color:#9b2a20}
+#df-agent .an-pill-fmt{background:#f2f7ec;border-color:#cfe1b8;color:#39621c}
+#df-agent .an-specs{font-size:12px;color:#3c4c56;line-height:1.6;margin:0 0 6px}
+#df-agent .an-specs b{color:#14343a;font-weight:800}
+#df-agent .an-mini{display:flex;gap:4px;margin:4px 0 8px;flex-wrap:wrap}
+#df-agent .an-mini span{font-size:10.5px;color:#57707a;background:#f3f7f8;border:1px solid #e0e9ec;border-radius:6px;padding:2px 6px}
+#df-agent .an-actions-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+#df-agent .an-linkbtn{display:inline-flex;align-items:center;min-height:32px;padding:4px 10px;font-size:12.3px;font-weight:800;border-radius:8px;border:1px solid #b7c9d1;background:#fff;color:#173a3e;text-decoration:none;line-height:1.2}
+#df-agent .an-linkbtn:hover{border-color:#0b7772;color:#0b7772}
+#df-agent .an-linkbtn-main{background:#0b7772;border-color:#0b7772;color:#fff}
+#df-agent .an-linkbtn-main:hover{background:#095f5b;color:#fff}
+#df-agent .an-muted{color:#6b7b86;font-size:12px}
+#df-agent .an-note{font-size:12px;color:#70828d;line-height:1.6;margin:8px 0}
+#df-agent .an-endpoint{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;border:1px solid #d6e3e6;background:#f7fbfb;border-radius:10px;margin:8px 0}
+#df-agent .an-endpoint code{background:#fff;flex:1 1 320px}
+#df-agent .an-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 8px}
+#df-agent .an-tab{font-size:12.5px;font-weight:800;padding:6px 12px;border-radius:999px;border:1px solid #cfe0e3;background:#fff;color:#17434a;cursor:pointer;font-family:inherit}
+#df-agent .an-tab.is-active{background:#0b7772;border-color:#0b7772;color:#fff}
+#df-agent .an-pre{margin:0;padding:12px 14px;border-radius:10px;background:#0f2126;color:#d9f2ee;font-size:12px;line-height:1.6;overflow:auto;max-height:340px;white-space:pre;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+#df-agent .an-pre code{background:transparent;border:0;color:inherit;padding:0;font-size:12px}
+#df-agent .an-console{margin-top:16px;padding:14px;border:1px solid #d6e3e6;border-radius:12px;background:#fbfdfd}
+#df-agent .an-console-row{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}
+#df-agent .an-console-row .an-field{flex:1 1 220px}
+#df-agent .an-console-meta{font-size:12.5px;color:#2b4a53;margin:10px 0 6px;line-height:1.6;overflow-wrap:anywhere}
+#df-agent .an-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:8px}
+#df-agent .an-tool{border:1px solid #dce2e8;border-radius:12px;padding:12px 14px;background:#fff}
+#df-agent .an-tool code{font-size:12px}
+#df-agent .an-tool p{font-size:12.5px;margin:4px 0 0;color:#4a5c66}
+#df-agent .an-steps{margin:8px 0 0;padding-left:20px;font-size:13.5px;color:#3c4c56;line-height:1.75}
+#df-agent .an-steps li{margin-bottom:4px}
+#df-agent .an-faq{list-style:none;margin:0;padding:0}
+#df-agent .an-faq li{border-top:1px solid #e6eced;padding:10px 0}
+#df-agent .an-faq li:first-child{border-top:0}
+#df-agent .an-faq h3{font-size:15px;margin:0 0 4px}
+#df-agent .an-faq p{font-size:13.5px;margin:0;color:#4a5c66}
+#df-agent .an-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;font-size:13px}
+#df-agent .an-links a{padding:8px 12px;border:1px solid #cfdfe2;border-radius:10px;background:#fff;text-decoration:none;font-weight:700}
+#df-agent .an-toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#0f2126;color:#fff;font-size:13px;font-weight:700;padding:9px 16px;border-radius:999px;z-index:9999;opacity:0;pointer-events:none;transition:opacity .18s}
+#df-agent .an-toast.is-on{opacity:.95}
+@media (max-width:860px){
+  #df-agent .an-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #df-agent .an-grid2{grid-template-columns:1fr}
+  #df-agent .an-results,#df-agent .an-tools{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  #df-agent .an-grid{grid-template-columns:1fr}
+  #df-agent .an-head,#df-agent .an-block{padding:18px 16px}
+  #df-agent .an-card{flex-direction:column}
+  #df-agent .an-thumb{width:100%;flex-basis:auto;height:168px}
+}
+</style>
+
+<div class="an-head">
+<p class="an-eyebrow">AI AGENT ASSET NETWORK &#183; NATURAL LANGUAGE SEARCH &#183; MCP TOOLS &#183; DIRECT DOWNLOAD API</p>
+<h1>AI 에이전트 &#8212; 3D 에셋 자연어 검색 &#183; 용도 추천 &#183; 직링크 다운로드 API</h1>
+<p class="an-lead">AI 에이전트와 개발자를 위한 <strong>3DFreeland 공개 에셋 API</strong>입니다. <strong>자연어 검색</strong>(한/영)과 <strong>용도별 추천</strong>(모바일 게임 &#183; PC 게임 &#183; 웹 &#183; VR/AR &#183; 건축 시각화 &#183; 렌더링 &#183; 3D 프린팅), 에셋별 <strong>실제 치수 X/Y/Z(m) &#183; 삼각형&#183;정점&#183;메시 수 &#183; 품질 점수(0&#126;100) &#183; 지원 포맷 &#183; 라이선스</strong>, 비로그인 <strong>직링크 다운로드 URL</strong>, <strong>MCP(Model Context Protocol) 도구 4종</strong>과 실시간 JSON 응답 콘솔을 한 페이지에서 바로 쓸 수 있습니다.</p>
+<p class="an-lead an-lead-en" lang="en">Free AI Agent Asset Network for 3DFreeland: natural-language search (Korean/English) across free 3D assets, use-case recommendations (mobile game, PC game, web, VR/AR, archviz, render, 3D printing), real dimensions X/Y/Z in meters, triangle/vertex/mesh counts, a 0-100 quality score, formats, license and no-login direct download URLs &#8212; plus an MCP tool manifest and a live JSON console. Data is fetched in real time from the public GitHub JSON API.</p>
+<ul class="an-badges"><li>공개 정적 JSON API</li><li>CORS 허용 (allow-origin: *)</li><li>로그인&#183;키 불필요</li><li>194종 무료 3D 에셋</li><li>실제 GLB 치수 실측</li><li>품질 점수 0&#126;100</li><li>MCP 도구 4종</li><li>CC BY 4.0 중심</li></ul>
+</div>
+
+<div class="an-block" id="an-search-block">
+<h2>1&#41; 자연어 에셋 검색 &amp; 사용 목적별 추천 <span style="font-size:14px;font-weight:600;color:#6b7b86" lang="en">Natural-language search &amp; use-case recommendation</span></h2>
+<p>예: &#8220;모바일 게임용 주방 가전 5만 트라이 이하 CC BY&#8221;, &#8220;outdoor bbq CC BY&#8221;, &#8220;VR 건축 배경&#8221;처럼 문장을 그대로 입력하세요. 쿼리에서 <strong>용도 &#183; 삼각형 상한 &#183; 라이선스</strong>를 자동으로 해석하고, <code>raw.githubusercontent.com/.../api/v1/assets.json</code>을 실시간으로 받아 토큰 일치도 &#183; 용도 적합도 &#183; 품질 점수 순으로 랭킹합니다.</p>
+<form class="an-form" id="an-form" autocomplete="off" role="search">
+  <div class="an-grid2">
+    <label class="an-field" for="an-query">자연어 검색어 <small lang="en">Natural-language query (한/영)</small>
+      <input id="an-query" type="search" placeholder="예: 모바일 게임용 주방 가전 5만 트라이 이하 CC BY" enterkeyhint="search"/>
+    </label>
+    <label class="an-field" for="an-usecase">사용 목적 <small lang="en">Use case</small>
+      <select id="an-usecase"><option value="">전체 (용도 미지정)</option></select>
+    </label>
+  </div>
+  <div class="an-grid">
+    <label class="an-field" for="an-license">라이선스 <small lang="en">License</small>
+      <select id="an-license">
+        <option value="">전체</option>
+        <option value="CC BY">CC BY (상업&#183;개작 가능)</option>
+        <option value="CC BY-SA">CC BY-SA</option>
+        <option value="restricted">참고 이미지 기반(비상업)만</option>
+      </select>
+    </label>
+    <label class="an-field" for="an-maxtri">최대 삼각형 수 <small lang="en">Max triangles (비우면 쿼리에서 해석)</small>
+      <input id="an-maxtri" type="number" min="0" step="1000" placeholder="예: 50000"/>
+    </label>
+    <label class="an-field" for="an-cat">카테고리 <small lang="en">Category</small>
+      <select id="an-cat"><option value="">전체</option></select>
+    </label>
+    <label class="an-field" for="an-sort">정렬 <small lang="en">Sort</small>
+      <select id="an-sort">
+        <option value="relevance">관련도 &#183; 용도 적합도 &#183; 품질</option>
+        <option value="quality">품질 점수 높은 순</option>
+        <option value="triangles_asc">삼각형 적은 순 (가벼운 순)</option>
+        <option value="newest">최신 등록 순</option>
+      </select>
+    </label>
+  </div>
+  <div class="an-actions">
+    <button class="an-btn an-btn-main" id="an-search-btn" type="submit">에셋 검색</button>
+    <button class="an-btn" id="an-reset-btn" type="button">초기화</button>
+    <button class="an-btn" id="an-reload-btn" type="button">assets.json 다시 불러오기</button>
+  </div>
+</form>
+<div class="an-chips" id="an-examples" aria-label="예시 검색어">
+  <button class="an-chip" type="button" data-q="모바일 게임용 주방 가전 5만 트라이 이하 CC BY" data-uc="mobile-game">모바일 게임용 주방 가전 5만 트라이 이하 CC BY</button>
+  <button class="an-chip" type="button" data-q="모바일 게임 냉장고" data-uc="mobile-game">모바일 게임 냉장고</button>
+  <button class="an-chip" type="button" data-q="outdoor bbq CC BY">outdoor bbq CC BY</button>
+  <button class="an-chip" type="button" data-q="VR 건축 배경" data-uc="vr-ar">VR 건축 배경</button>
+  <button class="an-chip" type="button" data-q="3D 프린팅 소품" data-uc="3d-printing">3D 프린팅 소품</button>
+  <button class="an-chip" type="button" data-q="웹 WebGL 가구" data-uc="web">웹 WebGL 가구</button>
+</div>
+<p aria-live="polite" class="an-status" id="an-status" role="status">assets.json을 불러오는 중입니다…</p>
+<div class="an-summary" id="an-summary"></div>
+<div class="an-results" id="an-results"></div>
+<div class="an-actions" id="an-more-wrap" hidden="hidden"><button class="an-btn" id="an-more-btn" type="button">결과 더 보기</button></div>
+</div>
+
+<div class="an-block" id="an-api-block">
+<h2>2&#41; 자동 다운로드 API &#183; MCP 연동 가이드 <span style="font-size:14px;font-weight:600;color:#6b7b86" lang="en">Download API &amp; MCP integration guide</span></h2>
+<p>모든 API 파일은 공개 GitHub 저장소의 정적 파일이라 인증 &#183; API 키 없이 <code>curl</code> 한 줄로 받을 수 있고, 브라우저에서도 CORS로 바로 읽힙니다.</p>
+<div class="an-endpoint">
+  <span class="an-muted">GET</span>
+  <code id="an-assets-url">https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json</code>
+  <button class="an-btn an-btn-small" data-copy-target="an-assets-url" type="button">URL 복사</button>
+</div>
+<div class="an-endpoint">
+  <span class="an-muted">GET</span>
+  <code id="an-mcp-url">https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/mcp-manifest.json</code>
+  <button class="an-btn an-btn-small" data-copy-target="an-mcp-url" type="button">URL 복사</button>
+</div>
+<div class="an-endpoint">
+  <span class="an-muted">GET</span>
+  <code id="an-llms-url">https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/llms.txt</code>
+  <button class="an-btn an-btn-small" data-copy-target="an-llms-url" type="button">URL 복사</button>
+</div>
+
+<h3 style="margin-top:16px">복사해서 바로 쓰는 스니펫 <span class="an-muted" lang="en">Copy-ready snippets</span></h3>
+<div class="an-tabs" id="an-snippet-tabs" role="tablist">
+  <button class="an-tab is-active" data-snippet="curl" type="button" role="tab">curl</button>
+  <button class="an-tab" data-snippet="python" type="button" role="tab">Python</button>
+  <button class="an-tab" data-snippet="js" type="button" role="tab">JavaScript fetch</button>
+  <button class="an-tab" data-snippet="mcp" type="button" role="tab">MCP &#40;claude_desktop_config.json&#41;</button>
+  <button class="an-tab" data-snippet="mcp-server" type="button" role="tab">MCP 서버 설치</button>
+</div>
+<div style="position:relative">
+<pre class="an-pre" id="an-snippet-pre"><code id="an-snippet-code"></code></pre>
+<div class="an-actions"><button class="an-btn an-btn-small" id="an-copy-snippet" type="button">스니펫 복사</button></div>
+</div>
+
+<div class="an-console" id="an-console">
+  <h3>실시간 JSON 응답 미리보기 테스트 콘솔 <span class="an-muted" lang="en">Live API test console</span></h3>
+  <p class="an-note">실제 URL을 지금 이 브라우저에서 fetch해 HTTP 상태 &#183; 응답 시간 &#183; 용량 &#183; 본문을 그대로 보여줍니다. &#8220;MCP get_asset_spec&#8221;과 &#8220;MCP search_3d_assets&#8221;는 MCP 서버와 같은 로직을 이 페이지에서 실행합니다.</p>
+  <div class="an-console-row">
+    <label class="an-field" for="an-console-target">요청 대상 <small lang="en">Endpoint</small>
+      <select id="an-console-target">
+        <option value="assets">api/v1/assets.json (전체 &#183; 실시간 HTTP)</option>
+        <option value="mcp">api/v1/mcp-manifest.json (실시간 HTTP)</option>
+        <option value="llms">llms.txt (실시간 HTTP)</option>
+        <option value="spec">MCP 도구 get_asset_spec &#40;id 지정&#41;</option>
+        <option value="search">MCP 도구 search_3d_assets &#40;위 검색어 사용&#41;</option>
+        <option value="recommend">MCP 도구 recommend_by_usecase &#40;위 목적 사용&#41;</option>
+        <option value="links">MCP 도구 get_download_links &#40;id 지정&#41;</option>
+      </select>
+    </label>
+    <label class="an-field" for="an-console-id">에셋 id <small lang="en">for get_asset_spec / get_download_links</small>
+      <input id="an-console-id" type="text" placeholder="예: modern-fabric-3seat-sofa" value="modern-fabric-3seat-sofa"/>
+    </label>
+    <button class="an-btn an-btn-main" id="an-console-run" type="button">요청 실행</button>
+  </div>
+  <div class="an-console-meta" id="an-console-meta">요청을 실행하면 상태 &#183; 시간 &#183; 용량이 여기에 표시됩니다.</div>
+  <pre class="an-pre" id="an-console-out"><code>// 응답 본문 미리보기</code></pre>
+</div>
+
+<h3 style="margin-top:18px">MCP 도구 정의 <span class="an-muted" lang="en">MCP tools in mcp-manifest.json</span></h3>
+<div class="an-tools" id="an-tools"></div>
+<p class="an-note" id="an-tools-note">MCP 매니페스트를 불러오는 중입니다…</p>
+</div>
+
+<div class="an-block">
+<h2>3&#41; 이용 방법 <span style="font-size:14px;font-weight:600;color:#6b7b86" lang="en">How to use</span></h2>
+<ol class="an-steps">
+<li><strong>자연어로 검색</strong> &#8212; 한국어&#183;영어 문장을 입력하면 동의어(냉장고&#8596;refrigerator, 그릴&#8596;grill&#183;bbq, 야외&#8596;outdoor 등)와 &#8220;5만 트라이 이하&#8221; 같은 제약, 라이선스 조건을 함께 해석합니다.</li>
+<li><strong>용도 선택</strong> &#8212; 모바일 게임 &#183; PC 게임 &#183; 웹 &#183; VR/AR &#183; 건축 시각화 &#183; 렌더링 &#183; 3D 프린팅 중 목적을 고르면 용도 적합도 &#183; 품질 점수 순으로 추천합니다.</li>
+<li><strong>규격 확인</strong> &#8212; 결과 카드에서 실제 치수 X/Y/Z(m) &#183; 삼각형&#183;메시&#183;재질 수 &#183; 텍스처 해상도 &#183; 품질 점수 세부 산정 &#183; 포맷 배지 &#183; 라이선스를 확인합니다.</li>
+<li><strong>바로 다운로드</strong> &#8212; &#8216;GLB 직링크&#8217; 또는 &#8216;작품 페이지&#8217;에서 로그인 없이 내려받고, 원본 7종 포맷(GLB&#183;GLTF&#183;BLEND&#183;FBX&#183;OBJ&#183;STL&#183;2K 텍스처)은 &#8216;GitHub Releases&#8217;에서 받습니다.</li>
+<li><strong>이어서 가공</strong> &#8212; &#8216;Optimizer로 목적 최적화&#8217;로 폴리곤&#183;텍스처를 줄이거나 &#8216;Git에서 파생 시작&#8217;으로 버전 관리&#183;파생 작업을 시작합니다.</li>
+<li><strong>에이전트 연동</strong> &#8212; curl &#183; Python &#183; JavaScript 또는 MCP 서버(도구 4종)를 에이전트에 연결해 자동으로 검색&#183;선택&#183;다운로드하게 합니다.</li>
+</ol>
+</div>
+
+<div class="an-block">
+<h2>자주 묻는 질문 <span style="font-size:14px;font-weight:600;color:#6b7b86">FAQ</span></h2>
+<ul class="an-faq">
+<li><h3>AI 에이전트 에셋 API는 무료인가요?</h3><p>네. 3DFreeland AI Agent Asset Network의 검색&#183;추천 API와 MCP 도구는 완전 무료이며 회원가입이나 API 키가 필요 없습니다.</p></li>
+<li><h3>API 데이터는 어디에서 오나요?</h3><p>GitHub 저장소 rjswnto789-sketch/3dfreeland-assets의 api/v1/assets.json을 실시간으로 읽습니다. 이 파일은 최신 catalog/assets.json(GitHub Releases 원본 패키지)과 라이브 3DFreeland 사이트 /api/assets 메타데이터를 통합해 만든 정적 JSON입니다.</p></li>
+<li><h3>치수 X/Y/Z(m)는 어떻게 구했나요?</h3><p>에셋의 실제 GLB 파일에서 POSITION bounds를 읽어 실측한 값을 씁니다. GitHub Release 실측 스펙&#183;설명 표기&#183;커뮤니티 스펙을 보완값으로 사용하며, 각 에셋의 specs.dimensions_source에 출처가 기록됩니다.</p></li>
+<li><h3>품질 점수(0~100)는 어떻게 산정하나요?</h3><p>PBR 텍스처 세트(30점) + 메시 밀도/삼각형 수(25점) + 텍스처 해상도 2K&#183;1024(20점) + 완성도(7종 포맷 원본 패키지&#183;검증&#183;미리보기&#183;설명&#183;리깅, 25점)의 합으로 계산하고 quality.breakdown에 세부 점수를 함께 제공합니다.</p></li>
+<li><h3>자연어 검색은 어떤 문장을 이해하나요?</h3><p>&#8220;모바일 게임용 주방 가전 5만 트라이 이하 CC BY&#8221;, &#8220;outdoor bbq CC BY&#8221;처럼 한국어&#183;영어 문장을 이해합니다. 용도&#183;삼각형 상한(만&#183;천&#183;k)&#183;라이선스(CC BY 등)를 자동으로 해석하고 동의어 사전으로 한/영 키워드를 확장합니다.</p></li>
+<li><h3>로그인 없이 바로 다운로드할 수 있나요?</h3><p>네. 모든 다운로드 링크는 비로그인 직링크입니다. 웹 GLB는 /api/media/... 직링크나 /model/{id} 페이지에서, 원본 7종 포맷 패키지는 GitHub Releases 직링크에서 내려받습니다.</p></li>
+<li><h3>지원 포맷은 몇 종인가요?</h3><p>원본 고밀도 패키지는 GLB &#183; GLTF &#183; BLEND &#183; FBX &#183; OBJ &#183; STL &#183; 2K PBR 텍스처 ZIP의 7종 포맷을 지원합니다(통합 키트 포함). 에셋별 실제 제공 포맷 목록은 formats 필드를 확인하세요.</p></li>
+<li><h3>MCP(Model Context Protocol)는 어떻게 연결하나요?</h3><p>api/v1/mcp-manifest.json의 안내대로 3dfreeland_mcp_server.py를 내려받아 claude_desktop_config.json의 mcpServers에 command: python3, args: [서버 파일 절대경로]로 추가하면 search_3d_assets &#183; get_asset_spec &#183; recommend_by_usecase &#183; get_download_links 도구 4종을 쓸 수 있습니다.</p></li>
+<li><h3>어떤 용도 태그가 있나요?</h3><p>mobile-game &#183; pc-game &#183; web &#183; vr-ar &#183; archviz &#183; render &#183; 3d-printing의 7가지가 있으며 각 에셋의 usecases(추천 태그)와 usecase_scores(0~100 적합도)&#183;usecase_scores에 기록됩니다.</p></li>
+<li><h3>라이선스 표기를 지켜야 하나요?</h3><p>대부분 CC BY 4.0으로 출처 표시(3DFreeland &#183; 최건주) 시 상업 이용과 개작이 가능합니다. 일부 참고 이미지 기반 재구성 에셋은 비상업 조건이므로 license.commercial&#183;redistribution 값을 확인하세요.</p></li>
+</ul>
+<ul class="an-faq" lang="en">
+<li><h3>Is the AI agent asset API free?</h3><p>Yes. The 3DFreeland AI Agent Asset Network search/recommend API and MCP tools are completely free, with no sign-up and no API key.</p></li>
+<li><h3>Where does the data come from?</h3><p>The page fetches api/v1/assets.json from the public repo rjswnto789-sketch/3dfreeland-assets in real time. It merges the GitHub release catalog with the live site /api/assets metadata.</p></li>
+<li><h3>How are dimensions X/Y/Z in meters obtained?</h3><p>From the actual GLB POSITION bounds (specs.dimensions_source = glb_bounds), with release specs, stated sizes and community specs as fallbacks.</p></li>
+<li><h3>How is the quality score calculated?</h3><p>PBR texture sets (30) + mesh density (25) + texture resolution (20) + completeness (25) = 0-100, with a full breakdown per asset.</p></li>
+<li><h3>How do I download without login?</h3><p>Every link is a no-login direct link: the web GLB via /api/media/... or the /model/{id} page, and the original 7-format package via GitHub Releases.</p></li>
+<li><h3>How do I connect the MCP server?</h3><p>Download 3dfreeland_mcp_server.py, add {"mcpServers":{"3dfreeland-assets":{"command":"python3","args":["/absolute/path/3dfreeland_mcp_server.py"]}}} to claude_desktop_config.json and restart your MCP client.</p></li>
+<li><h3>What use-case tags exist?</h3><p>Seven: mobile-game, pc-game, web, vr-ar, archviz, render and 3d-printing, with per-asset fit scores.</p></li>
+<li><h3>What license applies?</h3><p>Mostly CC BY 4.0 (attribution to 3DFreeland / 최건주); some reference-image reconstructions are non-commercial — check license.commercial and redistribution.</p></li>
+</ul>
+</div>
+
+<div class="an-links">
+<a href="https://hanpan-rest-arcade.blogspot.com/">3DFreeland 홈</a>
+<a href="https://hanpan-rest-arcade.blogspot.com/p/3d-model-optimizer.html">3D 모델 옵티마이저</a>
+<a href="https://hanpan-rest-arcade.blogspot.com/p/3d-model-git.html">3D Model Git</a>
+<a href="https://hanpan-rest-arcade.blogspot.com/p/3d-model-doctor.html">3D 모델 닥터 (진단 &#183; 복구)</a>
+<a href="https://hanpan-rest-arcade.blogspot.com/p/3d-converter.html">3D 뷰어 &#183; 변환기</a>
+<a href="https://hanpan-rest-arcade.blogspot.com/p/3d-studio.html">3D 제작실</a>
+<a href="https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/" lang="en">3DFreeland Asset Library</a>
+<a href="https://github.com/rjswnto789-sketch/3dfreeland-assets" lang="en" rel="noopener" target="_blank">GitHub JSON API repository</a>
+<a href="https://hanpan-rest-arcade.blogspot.com/p/privacy.html">개인정보 안내</a>
+</div>
+<div class="an-toast" id="an-toast" role="status" aria-live="polite"></div>
+</section>
+<script type="module">
+const API = 'https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json';
+const MCP_URL = 'https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/mcp-manifest.json';
+const LLMS_URL = 'https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/llms.txt';
+const MCP_SERVER_URL = 'https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/3dfreeland_mcp_server.py';
+const OPT_URL = 'https://hanpan-rest-arcade.blogspot.com/p/3d-model-optimizer.html';
+const GIT_URL = 'https://hanpan-rest-arcade.blogspot.com/p/3d-model-git.html';
+const PAGE_URL = 'https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html';
+
+const $ = (id) => document.getElementById(id);
+const el = (tag, attrs, ...kids) => {
+  const n = document.createElement(tag);
+  if (attrs) for (const k in attrs) {
+    const v = attrs[k];
+    if (v === null || v === undefined || v === false) continue;
+    if (k === 'class') n.className = v;
+    else if (k === 'text') n.textContent = v;
+    else if (k === 'onclick') n.addEventListener('click', v);
+    else n.setAttribute(k, v === true ? '' : String(v));
+  }
+  for (const k of kids) { if (k === null || k === undefined) continue; if (typeof k === 'string' || typeof k === 'number') n.appendChild(document.createTextNode(String(k))); else n.appendChild(k); }
+  return n;
+};
+const fmtN = (v) => (v === null || v === undefined || isNaN(v)) ? '\u2014' : Number(v).toLocaleString('ko-KR');
+const fmtDim = (d) => d ? (Math.round(d.x * 1000) === d.x * 1000 ? d.x.toFixed(3) : d.x.toFixed(3)) + ' \u00d7 ' + d.y.toFixed(3) + ' \u00d7 ' + d.z.toFixed(3) + ' m' : '치수 미공개';
+const fmtBytes = (b) => b === null || b === undefined ? '\u2014' : (b >= 1048576 ? (b / 1048576).toFixed(2) + ' MB' : (b >= 1024 ? (b / 1024).toFixed(1) + ' KB' : b + ' B'));
+
+const STOP = new Set(['용', '게임용', '게임', '에', 'for', 'with', 'and', 'the', 'a', 'an', 'of', 'in', 'on', 'to', 'or', 'by', 'under', 'below', 'over', 'max', 'maximum', 'up', '이하', '미만', '이상', '트라이', '삼각형', '폴리곤', '폴리', '모델', ' 모델용', 'model', 'models', '3d', 'asset', 'assets', 'free', '무료', '추천', '찾아줘', '보여줘', '해줘', '줘', '으로', '로서', 'cc', 'cc-by', 'cc-by-4.0', '4.0', 'tris', 'tri', 'triangle', 'triangles', 'k', '천', '만']);
+const SYN = [
+  ['냉장고', 'refrigerator', 'fridge'], ['주방', 'kitchen'], ['가전', 'appliance', 'appliances'], ['그릴', 'grill', 'bbq', 'barbecue', '바비큐', '바베큐'],
+  ['야외', 'outdoor', 'outside', 'patio', 'garden', '정원', '캠핑', 'camping'], ['의자', 'chair', 'seat'], ['테이블', 'table', 'desk'], ['소파', 'sofa', 'couch'],
+  ['침대', 'bed'], ['책장', 'bookshelf', 'shelf', '선반'], ['수납', 'cabinet', 'wardrobe', '옷장'], ['조명', 'lamp', 'light', '랜턴', 'lantern'], ['문', 'door'], ['창', 'window'],
+  ['계단', 'stairs', 'staircase'], ['집', 'house', 'home'], ['건물', 'building', 'architecture'], ['나무', 'tree', 'wood', 'timber'], ['바위', 'rock', 'stone', 'boulder'],
+  ['풀', 'grass', 'plant', '식물'], ['우주', 'space', 'sci-fi', 'scifi', 'sf'], ['로봇', 'robot'], ['선박', 'ship', 'boat'], ['우주선', 'spacecraft', 'spaceship'], ['차', 'car', 'vehicle'],
+  ['기차', 'train'], ['비행기', 'airplane', 'plane'], ['무기', 'weapon', 'sword', '칼', '검'], ['상자', 'box', 'crate', 'chest', '보물'], ['화분', 'planter', 'pot'], ['시계', 'clock', 'watch'],
+  ['카메라', 'camera'], ['커피', 'coffee', 'espresso'], ['프린터', 'printer'], ['모니터', 'monitor'], ['세탁기', 'washing', 'washer'], ['에어컨', 'air conditioner', 'aircon'], ['청소기', 'vacuum'],
+  ['오디오', 'audio', 'speaker', '스피커'], ['악기', 'instrument', 'guitar', '드럼', 'drum', '피아노', 'piano']
+];
+const SYNMAP = {};
+for (const g of SYN) for (const w of g) { const k = w.toLowerCase(); if (!SYNMAP[k]) SYNMAP[k] = new Set(); for (const x of g) SYNMAP[k].add(x.toLowerCase()); }
+const UC_HINTS = {
+  'mobile-game': ['mobile', '모바일', '핸드폰', 'android', 'ios', '안드로이드'],
+  'pc-game': ['pc', '콘솔', 'console', 'steam', '스팀', '데스크톱'],
+  'web': ['web', '웹', 'webgl', '웹게임', '브라우저', 'three.js', 'threejs'],
+  'vr-ar': ['vr', 'ar', 'xr', 'mr', '메타버스', 'metaverse'],
+  'archviz': ['archviz', '건축시각화', '아키비즈', '인테리어', 'interior', '건축 시각화'],
+  'render': ['render', 'rendering', '렌더링', '렌더', '시네마틱', 'cinematic', 'blender'],
+  '3d-printing': ['3d printing', '3d print', '3d프린팅', '3d 프린팅', '프린팅', 'printing', 'print', 'stl']
+};
+const UC_HINT_WORDS = new Set();
+for (const k in UC_HINTS) for (const h of UC_HINTS[k]) UC_HINT_WORDS.add(h);
+
+const state = { data: null, byId: null, view: [], page: 1, pageSize: 12, parsed: null, loadedAt: 0, loadMs: 0, mcp: null };
+
+function setStatus(msg, kind) {
+  const s = $('an-status');
+  if (!s) return;
+  s.textContent = msg;
+  s.className = 'an-status' + (kind === 'ok' ? ' is-ok' : kind === 'error' ? ' is-error' : '');
+}
+function toast(msg) {
+  const t = $('an-toast');
+  if (!t) return;
+  t.textContent = msg;
+  t.classList.add('is-on');
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => t.classList.remove('is-on'), 1400);
+}
+async function copyText(text, okMsg) {
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(text); }
+    else {
+      const ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+    }
+    toast(okMsg || '복사됨 ✓');
+  } catch (e) { toast('복사 실패: 브라우저가 클립보드를 막았습니다'); }
+}
+
+function prepare(data) {
+  state.data = data;
+  state.byId = {};
+  for (const a of data.assets) {
+    state.byId[a.id] = a;
+    a._hay = {
+      title: ((a.titles.ko || '') + ' ' + (a.titles.en || '')).toLowerCase(),
+      tags: (a.tags || []).join(' ').toLowerCase(),
+      cat: ((a.category.ko || '') + ' ' + (a.category.en || '') + ' ' + (a.category.id || '')).toLowerCase(),
+      desc: (a.descriptions.ko || '').toLowerCase(),
+      id: (a.id || '').toLowerCase(),
+      uc: ((a.usecases || []).join(' ') + ' ' + Object.keys(a.usecase_scores || {}).join(' ')).toLowerCase()
+    };
+  }
+  const ucSel = $('an-usecase');
+  while (ucSel.options.length > 1) ucSel.remove(1);
+  for (const u of data.usecases) ucSel.appendChild(el('option', { value: u.id, text: u.ko + ' (' + u.en + ')' }));
+  const catSel = $('an-cat');
+  while (catSel.options.length > 1) catSel.remove(1);
+  for (const c of data.categories) catSel.appendChild(el('option', { value: c.ko, text: c.ko + ' (' + c.count + ')' }));
+}
+
+async function loadAssets() {
+  setStatus('assets.json을 실시간으로 불러오는 중입니다\u2026');
+  const t0 = performance.now();
+  try {
+    const r = await fetch(API, { cache: 'no-store' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const buf = await r.arrayBuffer();
+    const data = JSON.parse(new TextDecoder('utf-8').decode(buf));
+    state.loadMs = Math.round(performance.now() - t0);
+    state.loadedAt = Date.now();
+    prepare(data);
+    setStatus('assets.json 로드 완료 \u00b7 ' + data.counts.total + '종 (GitHub Releases 7종 포맷 ' + data.counts.with_github_release_7formats + '종 \u00b7 치수 공개 ' + data.counts.with_dimensions + '종) \u00b7 ' + fmtBytes(buf.byteLength) + ' \u00b7 ' + state.loadMs + ' ms \u00b7 생성 ' + data.generated_at + ' \u00b7 CORS OK', 'ok');
+    runSearch(false);
+    renderTools();
+  } catch (e) {
+    setStatus('assets.json 로드 실패: ' + (e && e.message ? e.message : e) + ' \u2014 GitHub raw URL을 확인하거나 "assets.json 다시 불러오기"를 누르세요.', 'error');
+    renderTools();
+  }
+}
+
+function parseQuery(text) {
+  const low = (text || '').toLowerCase();
+  const out = { tokens: [], usecases: [], maxTri: null, license: null, raw: text || '' };
+  let m = low.match(/(\d+(?:\.\d+)?)\s*만/);
+  if (m) out.maxTri = Math.round(parseFloat(m[1]) * 10000);
+  if (out.maxTri === null) { m = low.match(/(\d[\d,]*(?:\.\d+)?)\s*(k|천)\s*(?:tri|tris|triangle|triangles|폴리|삼각형|개)?/); if (m) out.maxTri = Math.round(parseFloat(m[1].replace(/,/g, '')) * 1000); }
+  if (out.maxTri === null) { m = low.match(/(\d[\d,]{2,})\s*(?:tri|tris|triangles|triangle|삼각형)/); if (m) out.maxTri = parseInt(m[1].replace(/,/g, ''), 10); }
+  if (/cc\s*[-‑]?\s*by\s*[-‑]?\s*sa/.test(low)) out.license = 'CC BY-SA';
+  else if (/cc\s*[-‑]?\s*by|ccby|씨씨비와이/.test(low)) out.license = 'CC BY';
+  else if (/cc0|public domain|퍼블릭 도메인/.test(low)) out.license = 'CC0';
+  for (const uc in UC_HINTS) for (const h of UC_HINTS[uc]) { if (low.indexOf(h) >= 0) { if (out.usecases.indexOf(uc) < 0) out.usecases.push(uc); break; } }
+  const raw = low.match(/[0-9a-z가-힣\-]+/g) || [];
+  const toks = [];
+  for (let t of raw) {
+    t = t.replace(/^-+|-+$/g, '');
+    if (!t || STOP.has(t) || UC_HINT_WORDS.has(t)) continue;
+    if (/^[\d,.]+$/.test(t)) continue;
+    if (/^\d+(\.\d+)?(만|천|k)$/.test(t)) continue;
+    if (toks.indexOf(t) < 0) toks.push(t);
+    if (SYNMAP[t]) { for (const s of SYNMAP[t]) { if (toks.indexOf(s) < 0 && !STOP.has(s) && !UC_HINT_WORDS.has(s)) toks.push(s); } }
+  }
+  out.tokens = toks;
+  return out;
+}
+
+function scoreAsset(a, tokens, ucs) {
+  const h = a._hay; let s = 0, hits = 0;
+  for (const t of tokens) {
+    let base = t; const forms = [base];
+    for (const suf of ['용', '의', '를', '을', '에', '에서', '으로', '로', '가', '이', '은', '는', '도', '와', '과']) {
+      if (base.length - suf.length >= 2 && base.slice(-suf.length) === suf) forms.push(base.slice(0, -suf.length));
+    }
+    let best = 0;
+    for (const f of forms) {
+      if (!f) continue;
+      if (h.title.indexOf(f) >= 0) best = Math.max(best, 10);
+      if (h.tags.indexOf(f) >= 0) best = Math.max(best, 6);
+      if (h.cat.indexOf(f) >= 0) best = Math.max(best, 4.5);
+      if (h.id.indexOf(f) >= 0) best = Math.max(best, 4);
+      if (h.uc.indexOf(f) >= 0) best = Math.max(best, 2.5);
+      if (h.desc.indexOf(f) >= 0) best = Math.max(best, 1.2);
+    }
+    s += best; if (best > 0) hits++;
+  }
+  if (tokens.length) s = s / tokens.length;
+  for (const uc of ucs) s += ((a.usecase_scores || {})[uc] || 0) / 100 * 3;
+  s += ((a.quality || {}).score || 0) / 100;
+  return { score: Math.round(s * 10000) / 10000, hits };
+}
+
+function passes(a, f) {
+  const tri = (a.specs && a.specs.triangles) || 0;
+  if (f.maxTri !== null && f.maxTri !== undefined && f.maxTri !== '' && tri > Number(f.maxTri)) return false;
+  if (f.license === 'restricted') { if (/cc by/i.test(a.license.id || '')) return false; }
+  else if (f.license === 'CC BY') { if (!/^cc by/i.test(a.license.id || '')) return false; }
+  else if (f.license === 'CC BY-SA') { if (!/^cc by[- ]sa/i.test(a.license.id || '')) return false; }
+  else if (f.license === 'CC0') { if (!/cc0/i.test(a.license.id || '')) return false; }
+  if (f.cat && a.category.ko !== f.cat) return false;
+  if (f.format) { const fl = (a.formats.list || []).map((x) => x.toUpperCase()); if (fl.indexOf(f.format.toUpperCase()) < 0) return false; }
+  return true;
+}
+
+function runSearch(resetPage) {
+  if (!state.data) return;
+  const q = $('an-query').value || '';
+  const parsed = parseQuery(q);
+  const ucSel = $('an-usecase').value;
+  const ucs = parsed.usecases.slice();
+  if (ucSel && ucs.indexOf(ucSel) < 0) ucs.unshift(ucSel);
+  const maxField = $('an-maxtri').value;
+  const maxTri = (maxField !== '' && maxField !== null) ? Number(maxField) : parsed.maxTri;
+  let lic = $('an-license').value;
+  if (!lic && parsed.license) lic = parsed.license;
+  const cat = $('an-cat').value;
+  const sort = $('an-sort').value;
+  const f = { maxTri, license: lic, cat, format: null };
+  const rows = [];
+  for (const a of state.data.assets) {
+    if (!passes(a, f)) continue;
+    const sc = scoreAsset(a, parsed.tokens, ucs);
+    if (parsed.tokens.length && sc.hits === 0) continue;
+    rows.push({ a, score: sc.score, hits: sc.hits });
+  }
+  if (sort === 'quality') rows.sort((x, y) => (y.a.quality.score - x.a.quality.score) || (y.score - x.score));
+  else if (sort === 'triangles_asc') rows.sort((x, y) => ((x.a.specs.triangles || 0) - (y.a.specs.triangles || 0)) || (y.score - x.score));
+  else if (sort === 'newest') rows.sort((x, y) => String(y.a.updated_at || '').localeCompare(String(x.a.updated_at || '')) || (y.a.quality.score - x.a.quality.score));
+  else rows.sort((x, y) => (y.score - x.score) || (y.a.quality.score - x.a.quality.score));
+  state.view = rows; state.parsed = { query: q, parsed: { tokens: parsed.tokens, usecases: ucs, max_triangles: maxTri, license: lic } };
+  state.page = 1;
+  renderSummary(ucs, maxTri, lic, cat, sort, rows.length);
+  renderResults(resetPage === false ? false : true);
+}
+
+function renderSummary(ucs, maxTri, lic, cat, sort, count) {
+  const box = $('an-summary');
+  box.textContent = '';
+  const p = state.parsed.parsed;
+  const parts = ['결과 ' + fmtN(count) + '종'];
+  if (p.usecases.length) parts.push('용도 ' + p.usecases.join(', '));
+  if (p.max_triangles !== null && p.max_triangles !== undefined) parts.push('최대 ' + fmtN(p.max_triangles) + ' tris');
+  if (p.license) parts.push('라이선스 ' + p.license);
+  if (cat) parts.push('카테고리 ' + cat);
+  if (p.tokens.length) parts.push('토큰 ' + p.tokens.slice(0, 12).join(', ') + (p.tokens.length > 12 ? ' \u2026' : ''));
+  parts.push('정렬 ' + ({ relevance: '관련도\u00b7적합도\u00b7품질', quality: '품질 점수', triangles_asc: '삼각형 적은 순', newest: '최신' }[sort] || sort));
+  box.appendChild(el('span', { text: parts.join(' \u00b7 ') }));
+  if (ucs.length) {
+    box.appendChild(el('span', { text: '  ' }));
+    for (const uc of ucs) box.appendChild(el('span', { class: 'an-pill an-pill-uc', text: '적합도 ' + uc + ' ' + (state.view[0] ? ((state.view[0].a.usecase_scores || {})[uc] || 0) : '\u2014') + '/100 (1위 기준)' }));
+  }
+}
+
+function pillFmt(f) { const fl = (f || '').toUpperCase(); return fl === 'TEXTURE_2K' ? '2K TEXTURE' : fl; }
+
+function renderResults(reset) {
+  const wrap = $('an-results');
+  if (reset) wrap.textContent = '';
+  if (!state.view.length) {
+    wrap.appendChild(el('p', { class: 'an-note', text: '조건에 맞는 에셋이 없습니다. 검색어\u00b7라이선스\u00b7삼각형 상한\u00b7용도를 완화해 보세요.' }));
+    $('an-more-wrap').hidden = true;
+    return;
+  }
+  const start = reset ? 0 : wrap.childElementCount;
+  const end = Math.min(state.view.length, start + state.pageSize);
+  for (let i = start; i < end; i++) wrap.appendChild(card(state.view[i].a, i));
+  $('an-more-wrap').hidden = end >= state.view.length;
+  const mb = $('an-more-btn'); if (mb) mb.textContent = '결과 더 보기 (' + Math.min(12, state.view.length - end) + '종 더 \u00b7 남은 ' + (state.view.length - end) + '종)';
+  if (reset) wrap.scrollIntoView && null;
+}
+
+function addMiniPill(parent, cls, text) { const s = el('span', { class: cls, text: text }); parent.appendChild(s); return s; }
+
+function card(a, idx) {
+  const d = a.specs.dimensions_m;
+  const thumb = el('div', { class: 'an-thumb' });
+  const imgUrl = a.preview && a.preview.image_url ? a.preview.image_url : '';
+  if (imgUrl) {
+    const img = el('img', { loading: 'lazy', alt: a.titles.ko, src: imgUrl });
+    img.addEventListener('error', () => { img.remove(); });
+    thumb.appendChild(img);
+  }
+  const pills = el('div', { class: 'an-pills' });
+  pills.appendChild(el('span', { class: 'an-pill an-pill-score', text: '품질 ' + a.quality.score + '/100' }));
+  pills.appendChild(el('span', { class: 'an-pill', text: a.category.ko }));
+  pills.appendChild(el('span', { class: 'an-pill' + (/^cc by/i.test(a.license.id) ? ' an-pill-lic' : ' an-pill-warn'), text: a.license.id }));
+  const scores = a.usecase_scores || {};
+  const ucs = (a.usecases || []).slice(0, 3);
+  for (const uc of ucs) pills.appendChild(el('span', { class: 'an-pill an-pill-uc', text: uc + ' ' + (scores[uc] || 0) }));
+
+  const specLine = el('p', { class: 'an-specs' });
+  specLine.appendChild(el('b', { text: fmtDim(d) }));
+  specLine.appendChild(document.createTextNode(' \u00b7 ' + fmtN(a.specs.triangles) + ' tris'));
+  if (a.specs.meshes) specLine.appendChild(document.createTextNode(' \u00b7 ' + fmtN(a.specs.meshes) + ' 메시'));
+  if (a.specs.materials) specLine.appendChild(document.createTextNode(' \u00b7 ' + fmtN(a.specs.materials) + ' 재질'));
+  if (a.specs.vertices) specLine.appendChild(document.createTextNode(' \u00b7 ' + fmtN(a.specs.vertices) + ' 정점'));
+  specLine.appendChild(document.createTextNode(' \u00b7 텍스처 ' + (a.specs.texture_resolution === 'none' ? '단색' : a.specs.texture_resolution) + (a.specs.texture_sets_count !== null && a.specs.texture_sets_count !== undefined ? ' ' + a.specs.texture_sets_count + '세트' : '')));
+  if (a.specs.rigged) specLine.appendChild(document.createTextNode(' \u00b7 리깅'));
+  if (a.specs.animations && a.specs.animations.length) specLine.appendChild(document.createTextNode(' \u00b7 애니메이션 ' + a.specs.animations.length));
+
+  const bd = a.quality.breakdown;
+  const mini = el('div', { class: 'an-mini' });
+  mini.appendChild(el('span', { text: 'PBR ' + bd.pbr_texture + '/30' }));
+  mini.appendChild(el('span', { text: '메시 ' + bd.mesh_density + '/25' }));
+  mini.appendChild(el('span', { text: '해상도 ' + bd.texture_resolution + '/20' }));
+  mini.appendChild(el('span', { text: '완성도 ' + bd.completeness + '/25' }));
+  mini.appendChild(el('span', { text: '치수 출처 ' + (a.specs.dimensions_source || '\u2014') }));
+  if (a.specs.web_glb_bytes) mini.appendChild(el('span', { text: '웹 GLB ' + fmtBytes(a.specs.web_glb_bytes) }));
+
+  const fpills = el('div', { class: 'an-pills' });
+  for (const f of a.formats.list) fpills.appendChild(el('span', { class: 'an-pill an-pill-fmt', text: pillFmt(f) }));
+
+  const acts = el('div', { class: 'an-actions-row' });
+  const dl = a.download || {};
+  if (dl.web_glb_url) acts.appendChild(el('a', { class: 'an-linkbtn an-linkbtn-main', href: dl.web_glb_url, target: '_blank', rel: 'noopener', text: 'GLB 직링크' }));
+  if (dl.page_url) acts.appendChild(el('a', { class: 'an-linkbtn', href: dl.page_url, target: '_blank', rel: 'noopener', text: '작품 페이지' }));
+  if (dl.github_release_url) acts.appendChild(el('a', { class: 'an-linkbtn', href: dl.github_release_url, target: '_blank', rel: 'noopener', text: 'GitHub Releases 7종 포맷' }));
+  acts.appendChild(el('a', { class: 'an-linkbtn', href: OPT_URL, target: '_blank', rel: 'noopener', text: 'Optimizer로 목적 최적화' }));
+  acts.appendChild(el('a', { class: 'an-linkbtn', href: GIT_URL, target: '_blank', rel: 'noopener', text: 'Git에서 파생 시작' }));
+  acts.appendChild(el('button', { class: 'an-linkbtn', type: 'button', text: '스펙 JSON', onclick: () => { $('an-console-id').value = a.id; $('an-console-target').value = 'spec'; runConsole(); const c = $('an-console'); if (c && c.scrollIntoView) c.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }));
+
+  const title = el('p', { class: 'an-title' }, el('a', { href: dl.page_url || '#', target: '_blank', rel: 'noopener', text: a.titles.ko }));
+  const titleEn = el('p', { class: 'an-title-en', text: a.titles.en + ' \u00b7 ' + a.id });
+
+  const body = el('div', { class: 'an-body' }, title, titleEn, pills, specLine, mini, fpills, acts);
+  return el('article', { class: 'an-card', 'data-asset-id': a.id }, thumb, body);
+}
+
+function renderTools() {
+  const box = $('an-tools'); const note = $('an-tools-note');
+  if (!box) return;
+  if (!state.mcp) {
+    fetch(MCP_URL, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then((m) => { state.mcp = m; renderTools(); }).catch((e) => { if (note) note.textContent = 'MCP 매니페스트를 불러오지 못했습니다: ' + e.message; });
+    return;
+  }
+  box.textContent = '';
+  for (const t of state.mcp.tools) {
+    const props = (t.inputSchema && t.inputSchema.properties) ? Object.keys(t.inputSchema.properties) : [];
+    const req = (t.inputSchema && t.inputSchema.required) || [];
+    const sig = props.map((p) => (req.indexOf(p) >= 0 ? p : p + '?')).join(', ');
+    box.appendChild(el('div', { class: 'an-tool' },
+      el('h3', null, el('code', { text: t.name })),
+      el('p', { class: 'an-muted', text: '인자: ' + (sig || '없음') }),
+      el('p', { text: t.description.length > 220 ? t.description.slice(0, 220) + '\u2026' : t.description })
+    ));
+  }
+  if (note) note.textContent = 'mcp-manifest.json \u00b7 MCP 프로토콜 ' + (state.mcp.mcp_protocol_version || '') + ' \u00b7 도구 ' + state.mcp.tools.length + '종 \u00b7 서버: ' + state.mcp.transport.server.command + ' ' + (state.mcp.transport.server.args || []).join(' ') + ' (표준 라이브러리만) \u00b7 데이터 ' + state.mcp.data_source.asset_count + '종';
+}
+
+const SNIPPETS = {
+  'curl': () => [
+    '# 1) 전체 요약 (에셋 수 \u00b7 카테고리 \u00b7 상위 에셋)',
+    'curl -fsSL "' + API + '" | python3 -c "import json,sys; d=json.load(sys.stdin); print(d[\'counts\']); [print(a[\'id\'], a[\'titles\'][\'ko\'], a[\'specs\'][\'triangles\'], \'tris\', a[\'quality\'][\'score\'], \'pts\', (a[\'download\'][\'web_glb_url\'] or a[\'download\'][\'page_url\'])) for a in d[\'assets\'][:5]]"',
+    '',
+    '# 2) 자연어 검색 예: 모바일 게임용 주방 가전 5만 트라이 이하 CC BY',
+    'curl -fsSL "' + API + '" > assets.json',
+    'python3 - <<\'EOF\'',
+    'import json',
+    'd = json.load(open("assets.json"))',
+    'q = "모바일 게임 냉장고"',
+    'for a in d["assets"]:',
+    '    txt = (a["titles"]["ko"] + a["titles"]["en"] + " ".join(a["tags"]) + " ".join(a["usecases"])).lower()',
+    '    if ("냉장고" in txt or "refrigerator" in txt or "fridge" in txt) and (a["specs"]["triangles"] or 0) <= 50000:',
+    '        print(a["id"], a["specs"]["dimensions_m"], a["quality"]["score"], a["download"]["web_glb_url"])',
+    'EOF',
+    '',
+    '# 3) MCP 도구 정의 매니페스트',
+    'curl -fsSL "' + MCP_URL + '" | python3 -m json.tool | head -40'
+  ].join('\n'),
+  'python': () => [
+    '# Python 3 (표준 라이브러리만) \u00b7 3DFreeland Asset Network API',
+    'import json, urllib.request',
+    '',
+    'API = "' + API + '"',
+    'data = json.load(urllib.request.urlopen(API))',
+    'print(data["counts"])          # {"total": 194, ...}',
+    '',
+    'def search(query, usecase=None, max_triangles=None, license_="CC BY", limit=5):',
+    '    words = [w for w in query.lower().split() if w]',
+    '    hits = []',
+    '    for a in data["assets"]:',
+    '        tri = a["specs"]["triangles"] or 0',
+    '        if max_triangles and tri > max_triangles: continue',
+    '        if license_ and not a["license"]["id"].lower().startswith(license_.lower().replace("-", " ")): continue',
+    '        hay = (a["titles"]["ko"] + " " + a["titles"]["en"] + " " + " ".join(a["tags"]) + " " + " ".join(a["usecases"])).lower()',
+    '        score = sum(hay.count(w) for w in words)',
+    '        if score == 0: continue',
+    '        fit = (a["usecase_scores"].get(usecase, 0) if usecase else 0)',
+    '        hits.append((score * 10 + fit + a["quality"]["score"] * 0.5, a))',
+    '    hits.sort(key=lambda x: -x[0])',
+    '    return [a for _, a in hits[:limit]]',
+    '',
+    'for a in search("주방 가전", usecase="mobile-game", max_triangles=50000):',
+    '    d = a["specs"]["dimensions_m"]',
+    '    print(a["id"], "%.3f x %.3f x %.3f m" % (d["x"], d["y"], d["z"]), a["specs"]["triangles"], "tris", a["quality"]["score"], "pts")',
+    '    print("   GLB:", a["download"]["web_glb_url"] or a["download"]["page_url"])',
+    '    print("   페이지:", a["download"]["page_url"])'
+  ].join('\n'),
+  'js': () => [
+    '// Browser / Node 18+ \u2014 assets.json을 실시간으로 받아 자연어로 필터\u00b7랭킹',
+    'const API = "' + API + '";',
+    'const data = await (await fetch(API)).json();',
+    'console.log(data.counts); // total 194',
+    '',
+    'function search(query, usecase = "mobile-game") {',
+    '  const tokens = query.toLowerCase().split(/\\s+/).filter(Boolean);',
+    '  return data.assets',
+    '    .filter((a) => (a.specs.triangles || 0) <= 50000)',
+    '    .map((a) => {',
+    '      const hay = (a.titles.ko + " " + a.titles.en + " " + a.tags.join(" ") + " " + a.usecases.join(" ")).toLowerCase();',
+    '      const score = tokens.reduce((s, t) => s + (hay.includes(t) ? 1 : 0), 0);',
+    '      return { a, score: score * 10 + (a.usecase_scores[usecase] || 0) + a.quality.score * 0.5 };',
+    '    })',
+    '    .filter((r) => r.score > 5)',
+    '    .sort((x, y) => y.score - x.score)',
+    '    .slice(0, 5)',
+    '    .map((r) => r.a);',
+    '}',
+    'for (const a of search("모바일 게임 냉장고")) {',
+    '  console.log(a.id, a.specs.dimensions_m, a.quality.score, a.download.web_glb_url || a.download.page_url);',
+    '}'
+  ].join('\n'),
+  'mcp': () => JSON.stringify({
+    mcpServers: {
+      '3dfreeland-assets': { command: 'python3', args: ['/absolute/path/to/3dfreeland_mcp_server.py'] }
+    }
+  }, null, 2) + '\n\n// 위치: macOS ~/Library/Application Support/Claude/claude_desktop_config.json\n//       Windows %APPDATA%\\Claude\\claude_desktop_config.json\n//       Linux ~/.config/Claude/claude_desktop_config.json\n// 서버 스크립트 다운로드: ' + MCP_SERVER_URL + '\n// 도구 4종: search_3d_assets \u00b7 get_asset_spec \u00b7 recommend_by_usecase \u00b7 get_download_links\n// 매니페스트(도구 스펙): ' + MCP_URL,
+  'mcp-server': () => [
+    '# 1) MCP 서버 스크립트 내려받기 (Python 3.8+ 표준 라이브러리만 \u00b7 추가 설치 없음)',
+    'curl -fsSL -o 3dfreeland_mcp_server.py "' + MCP_SERVER_URL + '"',
+    '',
+    '# 2) 로컬 테스트 (JSON-RPC 2.0 stdio)',
+    'printf \'%s\\n\' \\',
+    '  \'{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"cli","version":"1"}}}\' \\',
+    '  \'{"jsonrpc":"2.0","id":2,"method":"tools/list"}\' \\',
+    '  \'{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"search_3d_assets","arguments":{"query":"모바일 게임 냉장고"}}}\' \\',
+    '  | python3 3dfreeland_mcp_server.py',
+    '',
+    '# 3) claude_desktop_config.json 에 추가',
+    '# {"mcpServers":{"3dfreeland-assets":{"command":"python3","args":["<절대경로>/3dfreeland_mcp_server.py"]}}}',
+    '',
+    '# 에이전트/크롤러용 안내 문서: ' + LLMS_URL
+  ].join('\n')
+};
+let currentSnippet = 'curl';
+function renderSnippet() {
+  const code = $('an-snippet-code');
+  if (!code) return;
+  code.textContent = SNIPPETS[currentSnippet] ? SNIPPETS[currentSnippet]() : '';
+  for (const b of document.querySelectorAll('#an-snippet-tabs .an-tab')) b.classList.toggle('is-active', b.getAttribute('data-snippet') === currentSnippet);
+}
+
+function truncateText(t, n) { return t.length > n ? t.slice(0, n) + '\n\u2026 (truncated: ' + t.length.toLocaleString() + ' chars total)' : t; }
+
+async function runConsole() {
+  const target = $('an-console-target').value;
+  const meta = $('an-console-meta'); const out = $('an-console-out').querySelector('code') || $('an-console-out');
+  meta.textContent = '요청 중\u2026'; out.textContent = '';
+  try {
+    if (target === 'assets' || target === 'mcp' || target === 'llms') {
+      const url = target === 'assets' ? API : target === 'mcp' ? MCP_URL : LLMS_URL;
+      const t0 = performance.now();
+      const r = await fetch(url, { cache: 'no-store' });
+      const buf = await r.arrayBuffer();
+      const ms = Math.round(performance.now() - t0);
+      const text = new TextDecoder('utf-8').decode(buf);
+      meta.textContent = 'GET ' + url + ' \u2192 HTTP ' + r.status + ' \u00b7 ' + fmtBytes(buf.byteLength) + ' (' + buf.byteLength.toLocaleString() + ' bytes) \u00b7 ' + ms + ' ms \u00b7 ' + (r.headers.get('content-type') || 'unknown') + ' \u00b7 access-control-allow-origin: ' + (r.headers.get('access-control-allow-origin') || '\u2014');
+      if (target === 'llms') { out.textContent = truncateText(text, 5000); return; }
+      const obj = JSON.parse(text);
+      let pretty = JSON.stringify(obj, null, 2);
+      out.textContent = truncateText(pretty, 6000);
+      return;
+    }
+    const id = ($('an-console-id').value || '').trim().toLowerCase();
+    if (target === 'spec') {
+      const a = state.byId && state.byId[id];
+      if (!a) throw new Error('에셋 id를 찾을 수 없습니다: ' + id + ' \u2014 검색 결과의 "스펙 JSON" 버튼으로 선택하세요');
+      const copy = JSON.parse(JSON.stringify(a)); delete copy._hay;
+      meta.textContent = 'MCP 도구 get_asset_spec({ id: "' + id + '" }) \u2192 OK \u00b7 로드된 assets.json 기준 (MCP 서버와 같은 데이터)';
+      out.textContent = truncateText(JSON.stringify(copy, null, 2), 6000);
+      return;
+    }
+    if (target === 'links') {
+      const a = state.byId && state.byId[id];
+      if (!a) throw new Error('에셋 id를 찾을 수 없습니다: ' + id);
+      const dl = a.download;
+      const res = { id: a.id, title_ko: a.titles.ko, title_en: a.titles.en, page_url: dl.page_url, web_glb_url: dl.web_glb_url, github_release_url: dl.github_release_url, license: a.license.id, attribution: '3DFreeland \u2014 최건주 (3DFreeland), CC BY 4.0', files: dl.github_files || [] };
+      meta.textContent = 'MCP 도구 get_download_links({ id: "' + id + '" }) \u2192 ' + (res.files.length ? 'GitHub Release 파일 ' + res.files.length + '개 + 웹 GLB 직링크' : '웹 GLB 직링크 + 작품 페이지 (GitHub Release 원본 패키지 없음)');
+      out.textContent = truncateText(JSON.stringify(res, null, 2), 6000);
+      return;
+    }
+    if (target === 'search') {
+      runSearch(true);
+      const r = { query: state.parsed.query, parsed: state.parsed.parsed, count: state.view.length, results: state.view.slice(0, 8).map((x) => ({ id: x.a.id, title_ko: x.a.titles.ko, title_en: x.a.titles.en, category: x.a.category.ko, dimensions_m: x.a.specs.dimensions_m, triangles: x.a.specs.triangles, quality_score: x.a.quality.score, formats: x.a.formats.list, license: x.a.license.id, usecases: x.a.usecases, relevance: x.score, download: { page_url: x.a.download.page_url, web_glb_url: x.a.download.web_glb_url, github_release_url: x.a.download.github_release_url } })) };
+      meta.textContent = 'MCP 도구 search_3d_assets({ query: "' + r.query + '" }) \u2192 count ' + r.count + ' \u00b7 상위 8종 \u00b7 이 페이지 검색과 같은 로직';
+      out.textContent = truncateText(JSON.stringify(r, null, 2), 6000);
+      return;
+    }
+    if (target === 'recommend') {
+      const uc = $('an-usecase').value || (state.parsed && state.parsed.parsed.usecases[0]) || 'mobile-game';
+      const rows = state.data.assets.map((a) => ({ a, fit: (a.usecase_scores || {})[uc] || 0 })).sort((x, y) => (y.fit - x.fit) || (y.a.quality.score - x.a.quality.score)).slice(0, 5);
+      const res = { usecase: uc, recommendations: rows.map((r) => ({ id: r.a.id, title_ko: r.a.titles.ko, fit_score: r.fit, quality_score: r.a.quality.score, dimensions_m: r.a.specs.dimensions_m, triangles: r.a.specs.triangles, license: r.a.license.id, reason: uc + ' 용도 적합도 ' + r.fit + '/100 \u00b7 품질 ' + r.a.quality.score + '/100 \u00b7 ' + fmtN(r.a.specs.triangles) + ' tris', download: { page_url: r.a.download.page_url, web_glb_url: r.a.download.web_glb_url, github_release_url: r.a.download.github_release_url } })) };
+      meta.textContent = 'MCP 도구 recommend_by_usecase({ usecase: "' + uc + '", limit: 5 }) \u2192 상위 5종';
+      out.textContent = truncateText(JSON.stringify(res, null, 2), 6000);
+      return;
+    }
+  } catch (e) {
+    meta.textContent = '오류: ' + (e && e.message ? e.message : e);
+    out.textContent = '';
+  }
+}
+
+function bind() {
+  const form = $('an-form');
+  if (form) form.addEventListener('submit', (e) => { e.preventDefault(); runSearch(true); });
+  $('an-reset-btn').addEventListener('click', () => { $('an-query').value = ''; $('an-usecase').value = ''; $('an-license').value = ''; $('an-maxtri').value = ''; $('an-cat').value = ''; $('an-sort').value = 'relevance'; runSearch(true); });
+  $('an-reload-btn').addEventListener('click', () => loadAssets());
+  for (const c of document.querySelectorAll('#an-examples .an-chip')) {
+    c.addEventListener('click', () => { $('an-query').value = c.getAttribute('data-q') || ''; const uc = c.getAttribute('data-uc'); if (uc) $('an-usecase').value = uc; runSearch(true); });
+  }
+  $('an-usecase').addEventListener('change', () => { if (state.data) runSearch(true); });
+  $('an-license').addEventListener('change', () => { if (state.data) runSearch(true); });
+  $('an-cat').addEventListener('change', () => { if (state.data) runSearch(true); });
+  $('an-sort').addEventListener('change', () => { if (state.data) runSearch(true); });
+  $('an-maxtri').addEventListener('change', () => { if (state.data) runSearch(true); });
+  $('an-more-btn').addEventListener('click', () => { renderResults(false); });
+  for (const b of document.querySelectorAll('[data-copy-target]')) {
+    b.addEventListener('click', () => { const t = $(b.getAttribute('data-copy-target')); if (t) copyText(t.textContent.trim(), 'URL 복사됨 ✓'); });
+  }
+  for (const b of document.querySelectorAll('#an-snippet-tabs .an-tab')) {
+    b.addEventListener('click', () => { currentSnippet = b.getAttribute('data-snippet') || 'curl'; renderSnippet(); });
+  }
+  $('an-copy-snippet').addEventListener('click', () => { const c = $('an-snippet-code'); if (c) copyText(c.textContent, '스니펫 복사됨 ✓'); });
+  $('an-console-run').addEventListener('click', runConsole);
+  $('an-console-target').addEventListener('change', () => { if ($('an-console-target').value !== 'assets') runConsole(); });
+  $('an-mcp-url').textContent = MCP_URL;
+  $('an-llms-url').textContent = LLMS_URL;
+  $('an-assets-url').textContent = API;
+  renderSnippet();
+  const sp = new URLSearchParams(location.search);
+  if (sp.get('q')) { $('an-query').value = sp.get('q'); if (sp.get('usecase')) $('an-usecase').value = sp.get('usecase'); }
+  loadAssets();
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bind); else bind();
+</script>
