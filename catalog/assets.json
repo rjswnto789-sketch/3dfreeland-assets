@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T10:56:10Z",
+  "updated_at": "2026-12-19T11:01:29Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -3845,6 +3845,444 @@
         ]
       },
       "updated_at": "2026-12-19T01:40:50Z"
+    },
+    {
+      "id": "desktop-fdm-3d-printer",
+      "index": 5,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "데스크톱 FDM 3D 프린터",
+        "en": "Desktop FDM 3D Printer"
+      },
+      "description": "데스크톱 FDM 3D 프린터(Desktop FDM 3D Printer) — Free 3D Model · Free 3D Asset. 오픈 프레임 베드슬링어 방식 데스크톱 FDM 3D 프린터(440 x 420 x 746 mm)입니다. 블랙 4040 알루미늄 압출 갠트리와 그래파이트 베이스, LCD 컨트롤러(자체 발광 화면·노브·SD/USB 슬롯), 골드 PEI 텍스처 빌드 플레이트와 스프링 4개 레벨링 노브, 히트싱크 핀·황동 노즐·쿨링 팬 가드가 있는 프린트 헤드, Z 리드 스크류 2개와 스텝모터, 상단 필라멘트 스풀과 PTFE 보우덴 튜브가 들어 있습니다. 베드 위에는 리브가 있는 오렌지 PLA 나선 꽃병이 출력 중인 상태로 놓여 있습니다. 크기 0.444 x 0.452 x 0.746 · 삼각형 28,672개 · 오브젝트 151개 · 재질 14개 · PBR 텍스처 10세트(anodized·powder_black·alu_brushed·steel_brushed·granite·rubber·hdpe·brass·mesh·ui_printer). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-05-desktop-fdm-3d-printer · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 제조·교육·창업 공간 아키비즈, 3D 프린팅 관련 시각화·게임 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "3D프린팅",
+        "3D프린터",
+        "FDM프린터",
+        "데스크톱프린터",
+        "메이커",
+        "교육",
+        "제조",
+        "작업실",
+        "산업",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "3D Printer",
+        "FDM 3D Printer",
+        "Maker",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/desktop-fdm-3d-printer",
+      "previews": [],
+      "specs": {
+        "triangles": 28672,
+        "objects": 151,
+        "materials": 14,
+        "dimensions_mm": [
+          444,
+          452,
+          746
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "anodized",
+          "powder_black",
+          "alu_brushed",
+          "steel_brushed",
+          "granite",
+          "rubber",
+          "hdpe",
+          "brass",
+          "mesh",
+          "ui_printer"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-05-desktop-fdm-3d-printer",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-05-desktop-fdm-3d-printer",
+        "release_id": 489009737,
+        "title": "데스크톱 FDM 3D 프린터 (Desktop FDM 3D Printer) — 원본 28,672 tris · 2K PBR",
+        "published_at": "2026-12-19T11:01:07Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-05-desktop-fdm-3d-printer.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 28,672 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer.glb",
+          "size": 6219008,
+          "sha256": "210eaae741a95136d2a97eec8e17af3d50eae9d8efd3a0683b087dd7a9f8592d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fff81e0a-a56c-472f-b20a-dbbb5541856f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A55%3A56Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A55%3A41Z&ske=2026-12-19T11%3A55%3A56Z&sks=b&skv=2018-11-09&sig=nanrb0bmj3Elca%2FMUTBLQyOJoNqL0bqnisqHYFDcchc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODM4NiwibmJmIjoxNzk3Njc4MDg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.M7TrMqeOSE8BttIBsNpD3uptHzzQ1bCq3Hu6VzCPpwE&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6219008,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:01:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-05-desktop-fdm-3d-printer_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer_gltf.zip",
+          "size": 5936794,
+          "sha256": "ced75e774443f657a336c50b25ea8cedf5cf7ef14426290b5aff129676212409",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fbf70d6c-9213-4d79-8008-b3563324da12?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A34%3A53Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A34%3A02Z&ske=2026-12-19T11%3A34%3A53Z&sks=b&skv=2018-11-09&sig=SUPC1V5Gyuj3QxObAdNm0P0q8%2FrnQ7dj03u6VIv5NyE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODM4NiwibmJmIjoxNzk3Njc4MDg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.M7TrMqeOSE8BttIBsNpD3uptHzzQ1bCq3Hu6VzCPpwE&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5936794,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:01:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-05-desktop-fdm-3d-printer.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 28,672 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer.blend",
+          "size": 5738637,
+          "sha256": "f3479514b9106d825153960dfc968a7ddfe04037cce331f23a65a24148451b45",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e71f9855-c7a1-45de-b102-e5cd952f5e4d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A49%3A55Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A49%3A03Z&ske=2026-12-19T11%3A49%3A55Z&sks=b&skv=2018-11-09&sig=c4dCLMI5oH8sYeePqDuEvZEL%2FlsrHi%2Brn0UfO0e970g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODM4NiwibmJmIjoxNzk3Njc4MDg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.M7TrMqeOSE8BttIBsNpD3uptHzzQ1bCq3Hu6VzCPpwE&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5738637,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:01:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-05-desktop-fdm-3d-printer.fbx",
+          "format": "FBX",
+          "description": "FBX · 28,672 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer.fbx",
+          "size": 979436,
+          "sha256": "a3ae272f70e761f80d1df5a075ef6a7c0d5391ea21724feaee859c5d61a37389",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ecbd7061-7233-44a3-99c8-3e735e2ab55b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A44%3A01Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A43%3A47Z&ske=2026-12-19T11%3A44%3A01Z&sks=b&skv=2018-11-09&sig=kddTtiw8OkSPUHK9vC9QMopBFtYydQyikp8nCSnE9Ew%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODM4NywibmJmIjoxNzk3Njc4MDg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pDbsktLRTWEF8boHjzCS4usX_hcslX3VzdQL7ZkLphk&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 979436,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:01:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-05-desktop-fdm-3d-printer.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 28,672 삼각형 · UV/노멀 · mtllib props-05-desktop-fdm-3d-printer.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer.obj",
+          "size": 2297604,
+          "sha256": "6a691c24cefe0ff4f8d6a6257429fadb065547c692fa6735b59f5bba252816c4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e38b7008-e96a-4924-92e8-f13550e9eb06?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A51%3A55Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A51%3A11Z&ske=2026-12-19T11%3A51%3A55Z&sks=b&skv=2018-11-09&sig=kW46ACtie%2F572exmXqoIj%2BHQeB5ABUT0wtmVmPd5QA4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODM4NywibmJmIjoxNzk3Njc4MDg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pDbsktLRTWEF8boHjzCS4usX_hcslX3VzdQL7ZkLphk&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2297604,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:01:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-05-desktop-fdm-3d-printer.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer.mtl",
+          "size": 3062,
+          "sha256": "3595cad398332954b9849c7fd7dc854c875e530061e4d0a032b04c162ffd0ff6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/89a4b2db-da25-48dd-9df8-acb889038942?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A36%3A27Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A36%3A20Z&ske=2026-12-19T11%3A36%3A27Z&sks=b&skv=2018-11-09&sig=I%2FotWDhmiTv1tbKgPMeXdV%2BU8O4H6kf99QixIQmW4Zs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODM4NywibmJmIjoxNzk3Njc4MDg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pDbsktLRTWEF8boHjzCS4usX_hcslX3VzdQL7ZkLphk&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3062,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:01:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-05-desktop-fdm-3d-printer.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 28,672 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer.stl",
+          "size": 1433684,
+          "sha256": "8bb758e4e88595d99641c4ab0ebd054b63c822708e3dfe8ce58dfba87f326d44",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bb6b3ed3-6ce3-4714-bf04-9f0f1a6ff8e8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A57%3A10Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A57%3A06Z&ske=2026-12-19T11%3A57%3A10Z&sks=b&skv=2018-11-09&sig=dWmQRugzAnVkyvbPDm5v1L9%2BDEgIXt%2B1ueJ%2BMZy0gWs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODM4OCwibmJmIjoxNzk3Njc4MDg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AvhV-riN3KTORYAlXVroTlcuAqRtibX3CD9_R6SHU7s&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1433684,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:01:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-05-desktop-fdm-3d-printer_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer_textures_2k.zip",
+          "size": 5702688,
+          "sha256": "eb368ebdc37118cc595e118fa928288e7e0201bca02e1f706a88f52414b087d4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/de6a7ab7-2b66-4895-9de4-148063a3a3e0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A55%3A59Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A55%3A42Z&ske=2026-12-19T11%3A55%3A59Z&sks=b&skv=2018-11-09&sig=Pj6RZKeyyIRFP8fQR95RipUJNHr4156%2BFePrIwzGQ%2BI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODM4OCwibmJmIjoxNzk3Njc4MDg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AvhV-riN3KTORYAlXVroTlcuAqRtibX3CD9_R6SHU7s&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5702688,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:01:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-05-desktop-fdm-3d-printer_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer_complete.zip",
+          "size": 17792932,
+          "sha256": "6d67b792b8cc319b492723a46773944c3b2e05e89679bc6f65e0207892346cd6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a642147a-f0b0-4e15-97f1-44902127527a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A57%3A00Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A56%3A37Z&ske=2026-12-19T11%3A57%3A00Z&sks=b&skv=2018-11-09&sig=Mvy%2F3%2BHGtgEfaiYo3JeeI9gYvDWQD5A531jLvtT6uEk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTg4OSwibmJmIjoxNzk3Njc4MDg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2VZI6DVXaeaSfgaqNUJ0wR7ccwkxY2eo-8rIKhYSpnI&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 17792932,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:01:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-05-desktop-fdm-3d-printer.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 28,672 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer.glb",
+            "size": 6219008,
+            "sha256": "210eaae741a95136d2a97eec8e17af3d50eae9d8efd3a0683b087dd7a9f8592d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fff81e0a-a56c-472f-b20a-dbbb5541856f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A55%3A56Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A55%3A41Z&ske=2026-12-19T11%3A55%3A56Z&sks=b&skv=2018-11-09&sig=nanrb0bmj3Elca%2FMUTBLQyOJoNqL0bqnisqHYFDcchc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODM4NiwibmJmIjoxNzk3Njc4MDg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.M7TrMqeOSE8BttIBsNpD3uptHzzQ1bCq3Hu6VzCPpwE&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6219008,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:01:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-05-desktop-fdm-3d-printer_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer_gltf.zip",
+            "size": 5936794,
+            "sha256": "ced75e774443f657a336c50b25ea8cedf5cf7ef14426290b5aff129676212409",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fbf70d6c-9213-4d79-8008-b3563324da12?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A34%3A53Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A34%3A02Z&ske=2026-12-19T11%3A34%3A53Z&sks=b&skv=2018-11-09&sig=SUPC1V5Gyuj3QxObAdNm0P0q8%2FrnQ7dj03u6VIv5NyE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODM4NiwibmJmIjoxNzk3Njc4MDg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.M7TrMqeOSE8BttIBsNpD3uptHzzQ1bCq3Hu6VzCPpwE&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5936794,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:01:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-05-desktop-fdm-3d-printer.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 28,672 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer.blend",
+            "size": 5738637,
+            "sha256": "f3479514b9106d825153960dfc968a7ddfe04037cce331f23a65a24148451b45",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e71f9855-c7a1-45de-b102-e5cd952f5e4d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A49%3A55Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A49%3A03Z&ske=2026-12-19T11%3A49%3A55Z&sks=b&skv=2018-11-09&sig=c4dCLMI5oH8sYeePqDuEvZEL%2FlsrHi%2Brn0UfO0e970g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODM4NiwibmJmIjoxNzk3Njc4MDg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.M7TrMqeOSE8BttIBsNpD3uptHzzQ1bCq3Hu6VzCPpwE&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5738637,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:01:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-05-desktop-fdm-3d-printer.fbx",
+            "format": "FBX",
+            "description": "FBX · 28,672 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer.fbx",
+            "size": 979436,
+            "sha256": "a3ae272f70e761f80d1df5a075ef6a7c0d5391ea21724feaee859c5d61a37389",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ecbd7061-7233-44a3-99c8-3e735e2ab55b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A44%3A01Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A43%3A47Z&ske=2026-12-19T11%3A44%3A01Z&sks=b&skv=2018-11-09&sig=kddTtiw8OkSPUHK9vC9QMopBFtYydQyikp8nCSnE9Ew%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODM4NywibmJmIjoxNzk3Njc4MDg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pDbsktLRTWEF8boHjzCS4usX_hcslX3VzdQL7ZkLphk&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 979436,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:01:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-05-desktop-fdm-3d-printer.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 28,672 삼각형 · UV/노멀 · mtllib props-05-desktop-fdm-3d-printer.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer.obj",
+            "size": 2297604,
+            "sha256": "6a691c24cefe0ff4f8d6a6257429fadb065547c692fa6735b59f5bba252816c4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e38b7008-e96a-4924-92e8-f13550e9eb06?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A51%3A55Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A51%3A11Z&ske=2026-12-19T11%3A51%3A55Z&sks=b&skv=2018-11-09&sig=kW46ACtie%2F572exmXqoIj%2BHQeB5ABUT0wtmVmPd5QA4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODM4NywibmJmIjoxNzk3Njc4MDg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pDbsktLRTWEF8boHjzCS4usX_hcslX3VzdQL7ZkLphk&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2297604,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:01:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-05-desktop-fdm-3d-printer.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer.mtl",
+            "size": 3062,
+            "sha256": "3595cad398332954b9849c7fd7dc854c875e530061e4d0a032b04c162ffd0ff6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/89a4b2db-da25-48dd-9df8-acb889038942?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A36%3A27Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A36%3A20Z&ske=2026-12-19T11%3A36%3A27Z&sks=b&skv=2018-11-09&sig=I%2FotWDhmiTv1tbKgPMeXdV%2BU8O4H6kf99QixIQmW4Zs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODM4NywibmJmIjoxNzk3Njc4MDg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pDbsktLRTWEF8boHjzCS4usX_hcslX3VzdQL7ZkLphk&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3062,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:01:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-05-desktop-fdm-3d-printer.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 28,672 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer.stl",
+            "size": 1433684,
+            "sha256": "8bb758e4e88595d99641c4ab0ebd054b63c822708e3dfe8ce58dfba87f326d44",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bb6b3ed3-6ce3-4714-bf04-9f0f1a6ff8e8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A57%3A10Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A57%3A06Z&ske=2026-12-19T11%3A57%3A10Z&sks=b&skv=2018-11-09&sig=dWmQRugzAnVkyvbPDm5v1L9%2BDEgIXt%2B1ueJ%2BMZy0gWs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODM4OCwibmJmIjoxNzk3Njc4MDg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AvhV-riN3KTORYAlXVroTlcuAqRtibX3CD9_R6SHU7s&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1433684,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:01:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-05-desktop-fdm-3d-printer_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer_textures_2k.zip",
+            "size": 5702688,
+            "sha256": "eb368ebdc37118cc595e118fa928288e7e0201bca02e1f706a88f52414b087d4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/de6a7ab7-2b66-4895-9de4-148063a3a3e0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A55%3A59Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A55%3A42Z&ske=2026-12-19T11%3A55%3A59Z&sks=b&skv=2018-11-09&sig=Pj6RZKeyyIRFP8fQR95RipUJNHr4156%2BFePrIwzGQ%2BI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODM4OCwibmJmIjoxNzk3Njc4MDg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AvhV-riN3KTORYAlXVroTlcuAqRtibX3CD9_R6SHU7s&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5702688,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:01:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-05-desktop-fdm-3d-printer_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-05-desktop-fdm-3d-printer/props-05-desktop-fdm-3d-printer_complete.zip",
+            "size": 17792932,
+            "sha256": "6d67b792b8cc319b492723a46773944c3b2e05e89679bc6f65e0207892346cd6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a642147a-f0b0-4e15-97f1-44902127527a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A57%3A00Z&rscd=attachment%3B+filename%3Dprops-05-desktop-fdm-3d-printer_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A56%3A37Z&ske=2026-12-19T11%3A57%3A00Z&sks=b&skv=2018-11-09&sig=Mvy%2F3%2BHGtgEfaiYo3JeeI9gYvDWQD5A531jLvtT6uEk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTg4OSwibmJmIjoxNzk3Njc4MDg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2VZI6DVXaeaSfgaqNUJ0wR7ccwkxY2eo-8rIKhYSpnI&response-content-disposition=attachment%3B%20filename%3Dprops-05-desktop-fdm-3d-printer_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 17792932,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:01:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T11:01:29Z"
     },
     {
       "id": "solid-oak-6seat-dining-table",
