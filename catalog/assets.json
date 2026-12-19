@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T11:12:03Z",
+  "updated_at": "2026-12-19T11:17:43Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -6389,6 +6389,441 @@
           "note": "P1 fix: upholstered headboard channels rebuilt (vertical 1060mm x7); posters re-rendered with lower exposure; release assets replaced"
         }
       ]
+    },
+    {
+      "id": "popup-event-canopy-tent",
+      "index": 8,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "접이식 행사 캐노피 텐트",
+        "en": "Pop-Up Event Canopy Tent"
+      },
+      "description": "접이식 행사 캐노피 텐트(Pop-Up Event Canopy Tent) — Free 3D Model · Free 3D Asset. 3 x 3 m 접이식 행사 캐노피 텐트(높이 3.28 m)입니다. 4장의 팽팽한 힙 지붕 패널과 롤 힙 봉제선, 처마 단, 270 mm 발란스 스커트, 피크 캡이 흰색 PVC 캔버스 재질로 모델링되었고, 프레임은 텔레스코픽 레그 4개(높이 조절 구멍·핀·풋 플레이트), 상단 주변 레일, 4면 스커서 크로스 브레이스, 지붕 서까래 4개와 중앙 허브로 구성됩니다. 크기 3.027 x 3.027 x 3.282 · 삼각형 46,688개 · 오브젝트 126개 · 재질 7개 · PBR 텍스처 6세트(canvas_white·powder_black·steel_brushed·chrome·rubber·anodized). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-08-popup-event-canopy-tent · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 행사·축제·장터·전시 부스 레이아웃, 야외 이벤트 아키비즈, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "행사",
+        "천막",
+        "캐노피",
+        "텐트",
+        "부스",
+        "야외행사",
+        "축제",
+        "장터",
+        "전시부스",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Canopy Tent",
+        "Event Tent",
+        "Marquee",
+        "Pop Up Tent",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/popup-event-canopy-tent",
+      "previews": [],
+      "specs": {
+        "triangles": 46688,
+        "objects": 126,
+        "materials": 7,
+        "dimensions_mm": [
+          3027,
+          3027,
+          3282
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "canvas_white",
+          "powder_black",
+          "steel_brushed",
+          "chrome",
+          "rubber",
+          "anodized"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-08-popup-event-canopy-tent",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-08-popup-event-canopy-tent",
+        "release_id": 489020724,
+        "title": "접이식 행사 캐노피 텐트 (Pop-Up Event Canopy Tent) — 원본 46,688 tris · 2K PBR",
+        "published_at": "2026-12-19T11:17:22Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-08-popup-event-canopy-tent.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 46,688 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent.glb",
+          "size": 3749524,
+          "sha256": "d26a0622fa483854cd42fe48b99caaefb93d96671556fcb0dc461d48d7404208",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c2dee41b-927d-4376-86e6-d7bfbe54a7a7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A14%3A45Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A14%3A42Z&ske=2026-12-19T12%3A14%3A45Z&sks=b&skv=2018-11-09&sig=DzRJvp0FmVZsnkf68iCSZGj8m1q110FkEhvfJ%2Bk9law%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MCwibmJmIjoxNzk3Njc5MDYwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lT_0btjwLdv790kfk3B9uJSFlBjNn5F-G52ajFmjD3k&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 3749524,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:17:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-08-popup-event-canopy-tent_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent_gltf.zip",
+          "size": 3052044,
+          "sha256": "3cb1fc2ec95247cf55ae95b62a09f4e774c497d5acb674074d0f07ac5b04e2e1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0810d179-7654-4669-a49e-8a68b3e7cdc2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A57%3A48Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A57%3A19Z&ske=2026-12-19T11%3A57%3A48Z&sks=b&skv=2018-11-09&sig=xFQ9ZKZiiKa0SI5B89jjdpdi02JjgakP3Rc%2BXtxmx9U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MCwibmJmIjoxNzk3Njc5MDYwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lT_0btjwLdv790kfk3B9uJSFlBjNn5F-G52ajFmjD3k&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3052044,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:17:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-08-popup-event-canopy-tent.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 46,688 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent.blend",
+          "size": 2884518,
+          "sha256": "bbf5ede8abcf2ced64e9928490eee7aca106cf4099667b83a6c2a6f5d82be2d6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8b49db69-10e8-4215-9921-d5856c0a623d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A05%3A34Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A05%3A18Z&ske=2026-12-19T12%3A05%3A34Z&sks=b&skv=2018-11-09&sig=6c3mG%2FbkYDbk38TMOa8ydIUv58kV1mhdSyQc0yog19k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MSwibmJmIjoxNzk3Njc5MDYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nb7Y2qD8-Zx2Au_z9ekmkyApTEVksRyNGh3yJi8sk14&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 2884518,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:17:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-08-popup-event-canopy-tent.fbx",
+          "format": "FBX",
+          "description": "FBX · 46,688 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent.fbx",
+          "size": 1228300,
+          "sha256": "d0241322cf8905747db67fe60eb81d3cc354d928d365b1c6d78d006bf0315867",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6d5f9257-eb66-4f05-9e22-6c75f2e81fb2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A06%3A55Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A05%3A57Z&ske=2026-12-19T12%3A06%3A55Z&sks=b&skv=2018-11-09&sig=9VbO2LJAdC7O20IRhQ6ODXbvw%2FJZwvbEms40D9Z%2FixI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MSwibmJmIjoxNzk3Njc5MDYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nb7Y2qD8-Zx2Au_z9ekmkyApTEVksRyNGh3yJi8sk14&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1228300,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:17:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-08-popup-event-canopy-tent.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 46,688 삼각형 · UV/노멀 · mtllib props-08-popup-event-canopy-tent.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent.obj",
+          "size": 4002816,
+          "sha256": "7b799e7d8075dfbe21f5ca05d6b3450576b09b793580aef4cc0ebbd884d8f39a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/abc21111-0ddc-4f7c-aa51-c478b87e0fa5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A00%3A04Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A59%3A46Z&ske=2026-12-19T12%3A00%3A04Z&sks=b&skv=2018-11-09&sig=gjAF8H38Tu5ybD%2Ff6rVKteta4h75qhUunfg85a%2BqAV4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MiwibmJmIjoxNzk3Njc5MDYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6vApfiMc0yFw078_CYl1yLAkvIqEorsisatz2UuGefY&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4002816,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:17:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-08-popup-event-canopy-tent.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent.mtl",
+          "size": 1664,
+          "sha256": "9aa765fa5172f173d72be1b75acb90000d29b8647fe7d4ca6094c78164f2f075",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1ad8c715-84e1-455f-ae67-f6ab7dbf2d3c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A09%3A31Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A09%3A14Z&ske=2026-12-19T12%3A09%3A31Z&sks=b&skv=2018-11-09&sig=4VYMLCjPcKMse7uGBYiJywp4kBIrxTbLHdPAHRCQRDs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MiwibmJmIjoxNzk3Njc5MDYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6vApfiMc0yFw078_CYl1yLAkvIqEorsisatz2UuGefY&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 1664,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:17:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-08-popup-event-canopy-tent.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 46,688 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent.stl",
+          "size": 2334484,
+          "sha256": "d5dd17bb77eb037599d454b71d131e69b41112b47d6b4d5593825928ddc77da0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c4977048-ad01-4e6f-b23c-2a133afc9f89?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A15%3A47Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A15%3A41Z&ske=2026-12-19T12%3A15%3A47Z&sks=b&skv=2018-11-09&sig=XVusJYtyIUV0xTp1s6xUFTj7brrUB5lXtdwG3dJgkcY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MiwibmJmIjoxNzk3Njc5MDYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6vApfiMc0yFw078_CYl1yLAkvIqEorsisatz2UuGefY&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2334484,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:17:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-08-popup-event-canopy-tent_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent_textures_2k.zip",
+          "size": 2675271,
+          "sha256": "f4fe38445a0ce2911cf32bda22b9cff10ad9bd7c6be30ee0f368b46b913163e8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f9ccbc07-fb0c-498b-a297-88c3801a9516?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A56%3A48Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A56%3A46Z&ske=2026-12-19T11%3A56%3A48Z&sks=b&skv=2018-11-09&sig=Uxm29fVqmnjyuY3CBcR9gomCLBx9nbMSDhhFbaPrrtU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MywibmJmIjoxNzk3Njc5MDYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QEabVgswJ_OM7hCIOxogmURk5p0oIvgq_C9KTWcfD8A&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 2675271,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:17:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-08-popup-event-canopy-tent_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent_complete.zip",
+          "size": 10321773,
+          "sha256": "17bbf7a14e19437f7a603e16a4ad65a4c09fce020084404dc9cb13417c01d18b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/de610be0-d06a-4ba0-bdb8-15c10a7c7bd1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A54%3A40Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A54%3A00Z&ske=2026-12-19T11%3A54%3A40Z&sks=b&skv=2018-11-09&sig=43rDTWSs5cG0Vhm552iH7yg6wwji4LfcxnAsB05T3uM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MywibmJmIjoxNzk3Njc5MDYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QEabVgswJ_OM7hCIOxogmURk5p0oIvgq_C9KTWcfD8A&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 10321773,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:17:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-08-popup-event-canopy-tent.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 46,688 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent.glb",
+            "size": 3749524,
+            "sha256": "d26a0622fa483854cd42fe48b99caaefb93d96671556fcb0dc461d48d7404208",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c2dee41b-927d-4376-86e6-d7bfbe54a7a7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A14%3A45Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A14%3A42Z&ske=2026-12-19T12%3A14%3A45Z&sks=b&skv=2018-11-09&sig=DzRJvp0FmVZsnkf68iCSZGj8m1q110FkEhvfJ%2Bk9law%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MCwibmJmIjoxNzk3Njc5MDYwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lT_0btjwLdv790kfk3B9uJSFlBjNn5F-G52ajFmjD3k&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 3749524,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:17:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-08-popup-event-canopy-tent_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent_gltf.zip",
+            "size": 3052044,
+            "sha256": "3cb1fc2ec95247cf55ae95b62a09f4e774c497d5acb674074d0f07ac5b04e2e1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0810d179-7654-4669-a49e-8a68b3e7cdc2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A57%3A48Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A57%3A19Z&ske=2026-12-19T11%3A57%3A48Z&sks=b&skv=2018-11-09&sig=xFQ9ZKZiiKa0SI5B89jjdpdi02JjgakP3Rc%2BXtxmx9U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MCwibmJmIjoxNzk3Njc5MDYwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lT_0btjwLdv790kfk3B9uJSFlBjNn5F-G52ajFmjD3k&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3052044,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:17:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-08-popup-event-canopy-tent.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 46,688 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent.blend",
+            "size": 2884518,
+            "sha256": "bbf5ede8abcf2ced64e9928490eee7aca106cf4099667b83a6c2a6f5d82be2d6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8b49db69-10e8-4215-9921-d5856c0a623d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A05%3A34Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A05%3A18Z&ske=2026-12-19T12%3A05%3A34Z&sks=b&skv=2018-11-09&sig=6c3mG%2FbkYDbk38TMOa8ydIUv58kV1mhdSyQc0yog19k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MSwibmJmIjoxNzk3Njc5MDYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nb7Y2qD8-Zx2Au_z9ekmkyApTEVksRyNGh3yJi8sk14&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 2884518,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:17:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-08-popup-event-canopy-tent.fbx",
+            "format": "FBX",
+            "description": "FBX · 46,688 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent.fbx",
+            "size": 1228300,
+            "sha256": "d0241322cf8905747db67fe60eb81d3cc354d928d365b1c6d78d006bf0315867",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6d5f9257-eb66-4f05-9e22-6c75f2e81fb2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A06%3A55Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A05%3A57Z&ske=2026-12-19T12%3A06%3A55Z&sks=b&skv=2018-11-09&sig=9VbO2LJAdC7O20IRhQ6ODXbvw%2FJZwvbEms40D9Z%2FixI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MSwibmJmIjoxNzk3Njc5MDYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nb7Y2qD8-Zx2Au_z9ekmkyApTEVksRyNGh3yJi8sk14&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1228300,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:17:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-08-popup-event-canopy-tent.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 46,688 삼각형 · UV/노멀 · mtllib props-08-popup-event-canopy-tent.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent.obj",
+            "size": 4002816,
+            "sha256": "7b799e7d8075dfbe21f5ca05d6b3450576b09b793580aef4cc0ebbd884d8f39a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/abc21111-0ddc-4f7c-aa51-c478b87e0fa5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A00%3A04Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A59%3A46Z&ske=2026-12-19T12%3A00%3A04Z&sks=b&skv=2018-11-09&sig=gjAF8H38Tu5ybD%2Ff6rVKteta4h75qhUunfg85a%2BqAV4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MiwibmJmIjoxNzk3Njc5MDYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6vApfiMc0yFw078_CYl1yLAkvIqEorsisatz2UuGefY&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4002816,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:17:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-08-popup-event-canopy-tent.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent.mtl",
+            "size": 1664,
+            "sha256": "9aa765fa5172f173d72be1b75acb90000d29b8647fe7d4ca6094c78164f2f075",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1ad8c715-84e1-455f-ae67-f6ab7dbf2d3c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A09%3A31Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A09%3A14Z&ske=2026-12-19T12%3A09%3A31Z&sks=b&skv=2018-11-09&sig=4VYMLCjPcKMse7uGBYiJywp4kBIrxTbLHdPAHRCQRDs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MiwibmJmIjoxNzk3Njc5MDYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6vApfiMc0yFw078_CYl1yLAkvIqEorsisatz2UuGefY&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 1664,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:17:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-08-popup-event-canopy-tent.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 46,688 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent.stl",
+            "size": 2334484,
+            "sha256": "d5dd17bb77eb037599d454b71d131e69b41112b47d6b4d5593825928ddc77da0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c4977048-ad01-4e6f-b23c-2a133afc9f89?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A15%3A47Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A15%3A41Z&ske=2026-12-19T12%3A15%3A47Z&sks=b&skv=2018-11-09&sig=XVusJYtyIUV0xTp1s6xUFTj7brrUB5lXtdwG3dJgkcY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MiwibmJmIjoxNzk3Njc5MDYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6vApfiMc0yFw078_CYl1yLAkvIqEorsisatz2UuGefY&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2334484,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:17:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-08-popup-event-canopy-tent_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent_textures_2k.zip",
+            "size": 2675271,
+            "sha256": "f4fe38445a0ce2911cf32bda22b9cff10ad9bd7c6be30ee0f368b46b913163e8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f9ccbc07-fb0c-498b-a297-88c3801a9516?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A56%3A48Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A56%3A46Z&ske=2026-12-19T11%3A56%3A48Z&sks=b&skv=2018-11-09&sig=Uxm29fVqmnjyuY3CBcR9gomCLBx9nbMSDhhFbaPrrtU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MywibmJmIjoxNzk3Njc5MDYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QEabVgswJ_OM7hCIOxogmURk5p0oIvgq_C9KTWcfD8A&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 2675271,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:17:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-08-popup-event-canopy-tent_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-08-popup-event-canopy-tent/props-08-popup-event-canopy-tent_complete.zip",
+            "size": 10321773,
+            "sha256": "17bbf7a14e19437f7a603e16a4ad65a4c09fce020084404dc9cb13417c01d18b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/de610be0-d06a-4ba0-bdb8-15c10a7c7bd1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A54%3A40Z&rscd=attachment%3B+filename%3Dprops-08-popup-event-canopy-tent_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A54%3A00Z&ske=2026-12-19T11%3A54%3A40Z&sks=b&skv=2018-11-09&sig=43rDTWSs5cG0Vhm552iH7yg6wwji4LfcxnAsB05T3uM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTM2MywibmJmIjoxNzk3Njc5MDYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QEabVgswJ_OM7hCIOxogmURk5p0oIvgq_C9KTWcfD8A&response-content-disposition=attachment%3B%20filename%3Dprops-08-popup-event-canopy-tent_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 10321773,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:17:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T11:17:43Z"
     },
     {
       "id": "five-tier-oak-library-shelf",
