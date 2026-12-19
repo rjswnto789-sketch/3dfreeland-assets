@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T14:17:42Z",
+  "updated_at": "2026-12-19T14:18:16Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -15967,6 +15967,443 @@
         ]
       },
       "updated_at": "2026-12-19T14:17:42Z"
+    },
+    {
+      "id": "dental-chair-delivery-unit",
+      "index": 24,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "치과 체어 & 델리버리 유닛",
+        "en": "Dental Chair & Delivery Unit"
+      },
+      "description": "치과 체어 & 델리버리 유닛(Dental Chair & Delivery Unit) — Free 3D Model · Free 3D Asset. 1600 x 1105 x 1856 mm 치과 진료 세트입니다. 유압 컬럼과 플로어 베이스 위에 시트·등받이·헤드레스트·레그레스트·풋레스트·암레스트를 갖춘 가죽 체어(화이트 쉘·리클라이닝 힌지), 알루미늄 아티큘레이티드 암의 델리버리 유닛(터빈·저속·에어워터 시린지 2개·광중합기·스케일러 핸드피스 6개와 컬러 링·처짐 튜브, 자체 발광 컨트롤 패널, 물병), 어시스턴트 석션 암, 팬토그래프 암의 LED 수술등(발광 렌즈 3클러스터·핸들), 포슬린 스피툰 볼과 수전·컵필러·배수관, 5발 캐스터 의사 스툴, 플로어 풋컨트롤과 보조 트레이가 포함됩니다. 크기 1.600 x 1.105 x 1.856 m · 삼각형 24,376개 · 오브젝트 142개 · 재질 24개 · PBR 텍스처 9세트(leather·enamel_white·powder_black·alu_brushed·chrome·steel_brushed·porcelain·rubber·ui_dental). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-24-dental-chair-delivery-unit · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 치과·병원·클리닉 아키비즈, 의료 장비 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "치과",
+        "의료",
+        "병원",
+        "클리닉",
+        "치과체어",
+        "진료의자",
+        "핸드피스",
+        "의료장비",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Dental Chair",
+        "Dental Unit",
+        "Dental Clinic",
+        "Medical Equipment",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/dental-chair-delivery-unit",
+      "previews": [],
+      "specs": {
+        "triangles": 24376,
+        "objects": 142,
+        "materials": 24,
+        "dimensions_mm": [
+          1600,
+          1105,
+          1856
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "leather",
+          "enamel_white",
+          "powder_black",
+          "alu_brushed",
+          "chrome",
+          "steel_brushed",
+          "porcelain",
+          "rubber",
+          "ui_dental"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-24-dental-chair-delivery-unit",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-24-dental-chair-delivery-unit",
+        "release_id": 489147000,
+        "title": "치과 체어 & 델리버리 유닛 (Dental Chair & Delivery Unit) — 원본 24,376 tris · 2K PBR",
+        "published_at": "2026-12-19T14:17:54Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-24-dental-chair-delivery-unit.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 24,376 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit.glb",
+          "size": 4320772,
+          "sha256": "2a1341a9ce341eabe72673bed73f354e3f69c8ebecbbcbe5c4f8ee2b4dbe09ab",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c96fe164-24d4-4cfc-af48-141a4e3e5011?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T15%3A08%3A21Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T14%3A07%3A23Z&ske=2026-12-19T15%3A08%3A21Z&sks=b&skv=2018-11-09&sig=v1xpb0T7UWLwPGIarchU1297S2Kn%2F6UFC1Sw5J%2BNsdE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MDE5MywibmJmIjoxNzk3Njg5ODkzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4PmBQqCWNAhkrXeOk4SHWLApps_xeTcrDge5cqKFUs0&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 4320772,
+            "size_matches": true,
+            "checked_at": "2026-12-19T14:18:13Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-24-dental-chair-delivery-unit_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit_gltf.zip",
+          "size": 3867279,
+          "sha256": "e57cea47310b2a47b71cea3b7eee8e4782414f0d3ba9033ecfb63e901d61ca2e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/033885e9-18fb-41e1-a4e7-02a8221c596f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T15%3A14%3A55Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T14%3A14%3A28Z&ske=2026-12-19T15%3A14%3A55Z&sks=b&skv=2018-11-09&sig=jN%2BXd%2FaiGUaRp2YB4CkSsVFfcCfDSIS08Ndw8PtzKS8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MDE5MywibmJmIjoxNzk3Njg5ODkzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4PmBQqCWNAhkrXeOk4SHWLApps_xeTcrDge5cqKFUs0&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3867279,
+            "size_matches": true,
+            "checked_at": "2026-12-19T14:18:13Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-24-dental-chair-delivery-unit.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 24,376 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit.blend",
+          "size": 3701507,
+          "sha256": "dfb25f36623e8ab5be292c0d183b13cffee872ef216121a442529e4471643ebe",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f67e38c2-dd1c-4a87-a1e4-0c0f83744d52?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T14%3A54%3A26Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T13%3A54%3A09Z&ske=2026-12-19T14%3A54%3A26Z&sks=b&skv=2018-11-09&sig=jxuw4ldkXwVHhLLjObezwJmd7xeqpcpVgfiQz2Xfhb8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MDE5NCwibmJmIjoxNzk3Njg5ODk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.52lfIHSHtd94K-2mJAoTnEgvOwGHtN3OjEFqPadK4Ok&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 3701507,
+            "size_matches": true,
+            "checked_at": "2026-12-19T14:18:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-24-dental-chair-delivery-unit.fbx",
+          "format": "FBX",
+          "description": "FBX · 24,376 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit.fbx",
+          "size": 929036,
+          "sha256": "f228e8aa1f77237cba1df995be0525894f0c97dbc2e996db7c01be4cdd10bd26",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5aafd0d9-91c3-4de6-845e-3c0d310a9220?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T14%3A54%3A55Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T13%3A54%3A38Z&ske=2026-12-19T14%3A54%3A55Z&sks=b&skv=2018-11-09&sig=1wJqm7%2F54KkEL1MekvkfEpIMU0L1xTW5fWsODHLeDfw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MDE5NCwibmJmIjoxNzk3Njg5ODk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.52lfIHSHtd94K-2mJAoTnEgvOwGHtN3OjEFqPadK4Ok&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 929036,
+            "size_matches": true,
+            "checked_at": "2026-12-19T14:18:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-24-dental-chair-delivery-unit.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 24,376 삼각형 · UV/노멀 · mtllib props-24-dental-chair-delivery-unit.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit.obj",
+          "size": 2124258,
+          "sha256": "e3e1269874c1ca16e0c266ed773cffc2a218c321f51bfb589e2943c270bd3dc9",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cf4c40ec-a219-49ad-b0a3-4efbac4eef61?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T15%3A10%3A00Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T14%3A09%3A50Z&ske=2026-12-19T15%3A10%3A00Z&sks=b&skv=2018-11-09&sig=Aq3h6NRhAe8X1I6lC7%2Bcbw7W6WjXMqW7JcfwHGaaCDk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MDE5NCwibmJmIjoxNzk3Njg5ODk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.52lfIHSHtd94K-2mJAoTnEgvOwGHtN3OjEFqPadK4Ok&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2124258,
+            "size_matches": true,
+            "checked_at": "2026-12-19T14:18:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-24-dental-chair-delivery-unit.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit.mtl",
+          "size": 4799,
+          "sha256": "845d729467bd5e7d470d93bcb2a809a729ac18268b9edd903a4145a3b38f64f1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cd35076e-e553-4e69-b60c-e34f39a2de06?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T14%3A53%3A33Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T13%3A53%3A24Z&ske=2026-12-19T14%3A53%3A33Z&sks=b&skv=2018-11-09&sig=g5cdyR536Kiqoutd1tIeP4N7cy72usfPi%2F3m7QASuCA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MDE5NSwibmJmIjoxNzk3Njg5ODk1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AZ1i-FgyFHctxKeQyXzCImAaOgIh1Oz_QowLyemwNDw&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4799,
+            "size_matches": true,
+            "checked_at": "2026-12-19T14:18:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-24-dental-chair-delivery-unit.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 24,376 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit.stl",
+          "size": 1218884,
+          "sha256": "2c15c48b2c44c944284ffacbda8bd6362d5ab58cd4081f29729eaf2947ae5b5a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/90d1453c-f6bd-4399-a8a5-d1ca0339bbd9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T14%3A51%3A22Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T13%3A50%3A52Z&ske=2026-12-19T14%3A51%3A22Z&sks=b&skv=2018-11-09&sig=XeRXL%2B6IYOW0AhO1qEjwCPXnmfMUOCR9fR03G1eKxcQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MDE5NSwibmJmIjoxNzk3Njg5ODk1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AZ1i-FgyFHctxKeQyXzCImAaOgIh1Oz_QowLyemwNDw&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1218884,
+            "size_matches": true,
+            "checked_at": "2026-12-19T14:18:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-24-dental-chair-delivery-unit_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit_textures_2k.zip",
+          "size": 3608652,
+          "sha256": "f54e7ac0d6cb27306239080e7b8f929314ec3aaffb87217f12b4001744f72067",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/72d07e13-99f1-46a7-a12a-061b02e72937?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T15%3A09%3A49Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T14%3A09%3A41Z&ske=2026-12-19T15%3A09%3A49Z&sks=b&skv=2018-11-09&sig=ykMAxiEV%2FtnNgxBtx2zxaaiPTMoMvifR9a5LRsmOu5w%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MDE5NSwibmJmIjoxNzk3Njg5ODk1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AZ1i-FgyFHctxKeQyXzCImAaOgIh1Oz_QowLyemwNDw&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3608652,
+            "size_matches": true,
+            "checked_at": "2026-12-19T14:18:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-24-dental-chair-delivery-unit_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit_complete.zip",
+          "size": 11975897,
+          "sha256": "250d19b540b90050189bfcc230008ab8568f6c8534288cb8a6e327fc0bba06c8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7dc51500-ab27-43d1-9545-7aceb2260051?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T15%3A15%3A12Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T14%3A15%3A08Z&ske=2026-12-19T15%3A15%3A12Z&sks=b&skv=2018-11-09&sig=LpSPHwChyCYaAuUYmpBx%2FbDM7gFctP8zg1THUKV1d5c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MTY5NiwibmJmIjoxNzk3Njg5ODk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0u55zg1p9uS3M8eHjCZbBEq8ODdg1qlCxZmn4vqkVng&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 11975897,
+            "size_matches": true,
+            "checked_at": "2026-12-19T14:18:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-24-dental-chair-delivery-unit.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 24,376 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit.glb",
+            "size": 4320772,
+            "sha256": "2a1341a9ce341eabe72673bed73f354e3f69c8ebecbbcbe5c4f8ee2b4dbe09ab",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c96fe164-24d4-4cfc-af48-141a4e3e5011?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T15%3A08%3A21Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T14%3A07%3A23Z&ske=2026-12-19T15%3A08%3A21Z&sks=b&skv=2018-11-09&sig=v1xpb0T7UWLwPGIarchU1297S2Kn%2F6UFC1Sw5J%2BNsdE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MDE5MywibmJmIjoxNzk3Njg5ODkzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4PmBQqCWNAhkrXeOk4SHWLApps_xeTcrDge5cqKFUs0&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 4320772,
+              "size_matches": true,
+              "checked_at": "2026-12-19T14:18:13Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-24-dental-chair-delivery-unit_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit_gltf.zip",
+            "size": 3867279,
+            "sha256": "e57cea47310b2a47b71cea3b7eee8e4782414f0d3ba9033ecfb63e901d61ca2e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/033885e9-18fb-41e1-a4e7-02a8221c596f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T15%3A14%3A55Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T14%3A14%3A28Z&ske=2026-12-19T15%3A14%3A55Z&sks=b&skv=2018-11-09&sig=jN%2BXd%2FaiGUaRp2YB4CkSsVFfcCfDSIS08Ndw8PtzKS8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MDE5MywibmJmIjoxNzk3Njg5ODkzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4PmBQqCWNAhkrXeOk4SHWLApps_xeTcrDge5cqKFUs0&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3867279,
+              "size_matches": true,
+              "checked_at": "2026-12-19T14:18:13Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-24-dental-chair-delivery-unit.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 24,376 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit.blend",
+            "size": 3701507,
+            "sha256": "dfb25f36623e8ab5be292c0d183b13cffee872ef216121a442529e4471643ebe",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f67e38c2-dd1c-4a87-a1e4-0c0f83744d52?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T14%3A54%3A26Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T13%3A54%3A09Z&ske=2026-12-19T14%3A54%3A26Z&sks=b&skv=2018-11-09&sig=jxuw4ldkXwVHhLLjObezwJmd7xeqpcpVgfiQz2Xfhb8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MDE5NCwibmJmIjoxNzk3Njg5ODk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.52lfIHSHtd94K-2mJAoTnEgvOwGHtN3OjEFqPadK4Ok&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 3701507,
+              "size_matches": true,
+              "checked_at": "2026-12-19T14:18:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-24-dental-chair-delivery-unit.fbx",
+            "format": "FBX",
+            "description": "FBX · 24,376 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit.fbx",
+            "size": 929036,
+            "sha256": "f228e8aa1f77237cba1df995be0525894f0c97dbc2e996db7c01be4cdd10bd26",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5aafd0d9-91c3-4de6-845e-3c0d310a9220?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T14%3A54%3A55Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T13%3A54%3A38Z&ske=2026-12-19T14%3A54%3A55Z&sks=b&skv=2018-11-09&sig=1wJqm7%2F54KkEL1MekvkfEpIMU0L1xTW5fWsODHLeDfw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MDE5NCwibmJmIjoxNzk3Njg5ODk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.52lfIHSHtd94K-2mJAoTnEgvOwGHtN3OjEFqPadK4Ok&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 929036,
+              "size_matches": true,
+              "checked_at": "2026-12-19T14:18:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-24-dental-chair-delivery-unit.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 24,376 삼각형 · UV/노멀 · mtllib props-24-dental-chair-delivery-unit.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit.obj",
+            "size": 2124258,
+            "sha256": "e3e1269874c1ca16e0c266ed773cffc2a218c321f51bfb589e2943c270bd3dc9",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cf4c40ec-a219-49ad-b0a3-4efbac4eef61?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T15%3A10%3A00Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T14%3A09%3A50Z&ske=2026-12-19T15%3A10%3A00Z&sks=b&skv=2018-11-09&sig=Aq3h6NRhAe8X1I6lC7%2Bcbw7W6WjXMqW7JcfwHGaaCDk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MDE5NCwibmJmIjoxNzk3Njg5ODk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.52lfIHSHtd94K-2mJAoTnEgvOwGHtN3OjEFqPadK4Ok&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2124258,
+              "size_matches": true,
+              "checked_at": "2026-12-19T14:18:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-24-dental-chair-delivery-unit.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit.mtl",
+            "size": 4799,
+            "sha256": "845d729467bd5e7d470d93bcb2a809a729ac18268b9edd903a4145a3b38f64f1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cd35076e-e553-4e69-b60c-e34f39a2de06?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T14%3A53%3A33Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T13%3A53%3A24Z&ske=2026-12-19T14%3A53%3A33Z&sks=b&skv=2018-11-09&sig=g5cdyR536Kiqoutd1tIeP4N7cy72usfPi%2F3m7QASuCA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MDE5NSwibmJmIjoxNzk3Njg5ODk1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AZ1i-FgyFHctxKeQyXzCImAaOgIh1Oz_QowLyemwNDw&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4799,
+              "size_matches": true,
+              "checked_at": "2026-12-19T14:18:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-24-dental-chair-delivery-unit.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 24,376 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit.stl",
+            "size": 1218884,
+            "sha256": "2c15c48b2c44c944284ffacbda8bd6362d5ab58cd4081f29729eaf2947ae5b5a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/90d1453c-f6bd-4399-a8a5-d1ca0339bbd9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T14%3A51%3A22Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T13%3A50%3A52Z&ske=2026-12-19T14%3A51%3A22Z&sks=b&skv=2018-11-09&sig=XeRXL%2B6IYOW0AhO1qEjwCPXnmfMUOCR9fR03G1eKxcQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MDE5NSwibmJmIjoxNzk3Njg5ODk1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AZ1i-FgyFHctxKeQyXzCImAaOgIh1Oz_QowLyemwNDw&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1218884,
+              "size_matches": true,
+              "checked_at": "2026-12-19T14:18:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-24-dental-chair-delivery-unit_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit_textures_2k.zip",
+            "size": 3608652,
+            "sha256": "f54e7ac0d6cb27306239080e7b8f929314ec3aaffb87217f12b4001744f72067",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/72d07e13-99f1-46a7-a12a-061b02e72937?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T15%3A09%3A49Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T14%3A09%3A41Z&ske=2026-12-19T15%3A09%3A49Z&sks=b&skv=2018-11-09&sig=ykMAxiEV%2FtnNgxBtx2zxaaiPTMoMvifR9a5LRsmOu5w%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MDE5NSwibmJmIjoxNzk3Njg5ODk1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AZ1i-FgyFHctxKeQyXzCImAaOgIh1Oz_QowLyemwNDw&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3608652,
+              "size_matches": true,
+              "checked_at": "2026-12-19T14:18:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-24-dental-chair-delivery-unit_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-24-dental-chair-delivery-unit/props-24-dental-chair-delivery-unit_complete.zip",
+            "size": 11975897,
+            "sha256": "250d19b540b90050189bfcc230008ab8568f6c8534288cb8a6e327fc0bba06c8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7dc51500-ab27-43d1-9545-7aceb2260051?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T15%3A15%3A12Z&rscd=attachment%3B+filename%3Dprops-24-dental-chair-delivery-unit_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T14%3A15%3A08Z&ske=2026-12-19T15%3A15%3A12Z&sks=b&skv=2018-11-09&sig=LpSPHwChyCYaAuUYmpBx%2FbDM7gFctP8zg1THUKV1d5c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5MTY5NiwibmJmIjoxNzk3Njg5ODk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0u55zg1p9uS3M8eHjCZbBEq8ODdg1qlCxZmn4vqkVng&response-content-disposition=attachment%3B%20filename%3Dprops-24-dental-chair-delivery-unit_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 11975897,
+              "size_matches": true,
+              "checked_at": "2026-12-19T14:18:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T14:18:16Z"
     }
   ]
 }
