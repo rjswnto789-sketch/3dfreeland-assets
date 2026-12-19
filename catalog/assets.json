@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T01:40:50Z",
+  "updated_at": "2026-12-19T01:49:27Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -2108,6 +2108,420 @@
         ]
       },
       "updated_at": "2026-12-19T01:40:50Z"
+    },
+    {
+      "id": "solid-oak-6seat-dining-table",
+      "index": 6,
+      "category": "furniture",
+      "category_ko": "가구",
+      "name": {
+        "ko": "실사급 오크 6인용 식탁",
+        "en": "Solid White Oak 6-Seat Dining Table"
+      },
+      "description": "화이트오크 6인용 식탁. 2100 mm 플랭크 상판과 마구리 보드, 확장 버튼, 사각 테이퍼 다리 4개, 아치형 마구리 인방과 긴 인방, 중앙 가로대와 턴드 비드.",
+      "tags": [
+        "가구",
+        "식탁",
+        "6인용식탁",
+        "원목식탁",
+        "오크",
+        "다이닝",
+        "인테리어"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/solid-oak-6seat-dining-table",
+      "previews": [],
+      "specs": {
+        "triangles": 33316,
+        "objects": 28,
+        "materials": 4,
+        "dimensions_mm": [
+          2102,
+          982,
+          799
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "whiteoak",
+          "endgrain",
+          "woolfelt"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "furniture-06-solid-oak-6seat-dining-table",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-06-solid-oak-6seat-dining-table",
+        "release_id": 488684405,
+        "title": "furniture-06 · 실사급 오크 6인용 식탁 (Solid White Oak 6-Seat Dining Table)",
+        "published_at": "2026-12-19T01:49:06Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "furniture-06-solid-oak-6seat-dining-table.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 33,316 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table.glb",
+          "size": 3952488,
+          "sha256": "809bb6950ebba23cbe8c9ceb786df09791af2e4479d794cd3dfaf8d56452d5c1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/813b0a4b-ba96-4f73-8b61-bac611a0c235?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A36%3A05Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A35%3A35Z&ske=2026-12-19T02%3A36%3A05Z&sks=b&skv=2018-11-09&sig=ZyhVeAcJvqSl2f%2BLpBnNOgf3dzQ9Bao13Z0FHBrUOGQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTI2NCwibmJmIjoxNzk3NjQ0OTY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gHfZlrteqTlGtfD_ClWF5yDeOuCQKeu28vdsNBPVhQA&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 3952488,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:49:24Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-06-solid-oak-6seat-dining-table_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table_gltf.zip",
+          "size": 3735454,
+          "sha256": "0fc0fa2c26e19af7f717906cbbc78494ab3e1976a6e4928fe567c7e9ef4667ed",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dc1a92c9-b836-4a0f-aebd-ea3f8531fb68?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A34%3A33Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A33%3A51Z&ske=2026-12-19T02%3A34%3A33Z&sks=b&skv=2018-11-09&sig=kE5qsnjN8%2BJKagl918N7CBPisCbqub5qSetgzfabBu4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTI2NSwibmJmIjoxNzk3NjQ0OTY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.76EwBjo0qD4yZVgfkV25oGYLbV8-nhLmATeiTqI0hM8&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3735454,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:49:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-06-solid-oak-6seat-dining-table.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 33,316 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table.blend",
+          "size": 3702400,
+          "sha256": "316a183442f5c7222cd1ef6ed587d65bf60fb144dca264278885d35c199dfe8d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9754c034-c52e-47cb-8f74-b6cd513ec6ba?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A50Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A33Z&ske=2026-12-19T02%3A47%3A50Z&sks=b&skv=2018-11-09&sig=lrgmSPnc1brg7srNaothy9Fnu1BtEyjUWd95O4zvlFQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTI2NSwibmJmIjoxNzk3NjQ0OTY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.76EwBjo0qD4yZVgfkV25oGYLbV8-nhLmATeiTqI0hM8&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 3702400,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:49:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-06-solid-oak-6seat-dining-table.fbx",
+          "format": "FBX",
+          "description": "FBX · 33,316 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table.fbx",
+          "size": 699932,
+          "sha256": "a8ae47934b7e7bd783c93305f934c7a7ec030472cce79252b572f755824117ce",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3c6ffab4-a299-4d60-86b4-b96c414ac921?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A53Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A18Z&ske=2026-12-19T02%3A47%3A53Z&sks=b&skv=2018-11-09&sig=qQVnHbYs749UYQujuxatt5ROqxsX0%2BE81rVMXTYNVT0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTI2NiwibmJmIjoxNzk3NjQ0OTY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZJf9TYKkt2p-4AuBB07muh8M9B8m7XgeNQY8vT6atlo&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 699932,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:49:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-06-solid-oak-6seat-dining-table.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 33,316 삼각형 · UV/노멀 · mtllib furniture-06-solid-oak-6seat-dining-table.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table.obj",
+          "size": 2688521,
+          "sha256": "11bc896a1848b03cfaf40b84d526c6bd94c3e6856d51d462c1ae5760d258f41c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/13d0f15a-2091-4cc7-b0a5-9fdee596cb91?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A49Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A28Z&ske=2026-12-19T02%3A47%3A49Z&sks=b&skv=2018-11-09&sig=q4uw16GdHCR02oOJcJMp%2FoqxlPEFd%2BLYRPllUniS38U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTI2NiwibmJmIjoxNzk3NjQ0OTY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZJf9TYKkt2p-4AuBB07muh8M9B8m7XgeNQY8vT6atlo&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2688521,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:49:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-06-solid-oak-6seat-dining-table.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table.mtl",
+          "size": 972,
+          "sha256": "68970fe9a074b717cf16275067fb871b7cb436d108a7628b324fa91d321576ca",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9b5a622d-d883-4215-a1ec-b1a22aed0397?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A49%3A54Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A49%3A09Z&ske=2026-12-19T02%3A49%3A54Z&sks=b&skv=2018-11-09&sig=NsIr1cQiC1yPST3odKj0LCn9cqW5QyTK4wBac0vh8qA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTI2NiwibmJmIjoxNzk3NjQ0OTY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZJf9TYKkt2p-4AuBB07muh8M9B8m7XgeNQY8vT6atlo&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 972,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:49:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-06-solid-oak-6seat-dining-table.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 33,316 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table.stl",
+          "size": 1665884,
+          "sha256": "659ac6c87469dcaa77a6c5191a22ecc95a47325a6e5fb2b391209b32bd3993a9",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4e82bf42-e5ab-468f-9f44-c248d5eec833?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A17Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A13Z&ske=2026-12-19T02%3A47%3A17Z&sks=b&skv=2018-11-09&sig=KKVkOHr94D6lC7DV9lTM8pW90IyiSKwQjISDHz4c8Yg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTI2NywibmJmIjoxNzk3NjQ0OTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.eRDCLvOhzAWGlPaHI9MF9RhJ0r6qUMbFVCxBpz9yyeg&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1665884,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:49:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-06-solid-oak-6seat-dining-table_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table_textures_2k.zip",
+          "size": 3408839,
+          "sha256": "d8e035a5341d9e7ebda5e10c597ff41b124e3dfe32e311f42413b91ad51b2b07",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/be05aa66-c257-470e-8475-d753115ccc4d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A12Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A07Z&ske=2026-12-19T02%3A47%3A12Z&sks=b&skv=2018-11-09&sig=4ih3G1yUUmIIW3%2BO182ki8PeliP7IhkoFyqYVForraQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTI2NywibmJmIjoxNzk3NjQ0OTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.eRDCLvOhzAWGlPaHI9MF9RhJ0r6qUMbFVCxBpz9yyeg&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3408839,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:49:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-06-solid-oak-6seat-dining-table_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table_complete.zip",
+          "size": 12153699,
+          "sha256": "0dc8f52ba99264ed30f7419a1be47d97fdba834e889f360191a78a39502d0e38",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0fbd3d7f-3e31-4b66-b511-1cbd7c1189be?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A23%3A39Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A09Z&ske=2026-12-19T02%3A23%3A39Z&sks=b&skv=2018-11-09&sig=nPUqahhlsmWgJQFMN%2BI47ur9Ue3F3ZHxLccWXK5RCOE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Njc2NywibmJmIjoxNzk3NjQ0OTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.J_UR-6JL47lOX6O4TxOvbtjSDIgz40untmoGs5BtI7U&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 12153699,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:49:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "furniture-06-solid-oak-6seat-dining-table.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 33,316 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table.glb",
+            "size": 3952488,
+            "sha256": "809bb6950ebba23cbe8c9ceb786df09791af2e4479d794cd3dfaf8d56452d5c1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/813b0a4b-ba96-4f73-8b61-bac611a0c235?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A36%3A05Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A35%3A35Z&ske=2026-12-19T02%3A36%3A05Z&sks=b&skv=2018-11-09&sig=ZyhVeAcJvqSl2f%2BLpBnNOgf3dzQ9Bao13Z0FHBrUOGQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTI2NCwibmJmIjoxNzk3NjQ0OTY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gHfZlrteqTlGtfD_ClWF5yDeOuCQKeu28vdsNBPVhQA&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 3952488,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:49:24Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "furniture-06-solid-oak-6seat-dining-table_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table_gltf.zip",
+            "size": 3735454,
+            "sha256": "0fc0fa2c26e19af7f717906cbbc78494ab3e1976a6e4928fe567c7e9ef4667ed",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dc1a92c9-b836-4a0f-aebd-ea3f8531fb68?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A34%3A33Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A33%3A51Z&ske=2026-12-19T02%3A34%3A33Z&sks=b&skv=2018-11-09&sig=kE5qsnjN8%2BJKagl918N7CBPisCbqub5qSetgzfabBu4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTI2NSwibmJmIjoxNzk3NjQ0OTY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.76EwBjo0qD4yZVgfkV25oGYLbV8-nhLmATeiTqI0hM8&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3735454,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:49:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "furniture-06-solid-oak-6seat-dining-table.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 33,316 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table.blend",
+            "size": 3702400,
+            "sha256": "316a183442f5c7222cd1ef6ed587d65bf60fb144dca264278885d35c199dfe8d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9754c034-c52e-47cb-8f74-b6cd513ec6ba?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A50Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A33Z&ske=2026-12-19T02%3A47%3A50Z&sks=b&skv=2018-11-09&sig=lrgmSPnc1brg7srNaothy9Fnu1BtEyjUWd95O4zvlFQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTI2NSwibmJmIjoxNzk3NjQ0OTY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.76EwBjo0qD4yZVgfkV25oGYLbV8-nhLmATeiTqI0hM8&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 3702400,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:49:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "furniture-06-solid-oak-6seat-dining-table.fbx",
+            "format": "FBX",
+            "description": "FBX · 33,316 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table.fbx",
+            "size": 699932,
+            "sha256": "a8ae47934b7e7bd783c93305f934c7a7ec030472cce79252b572f755824117ce",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3c6ffab4-a299-4d60-86b4-b96c414ac921?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A53Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A18Z&ske=2026-12-19T02%3A47%3A53Z&sks=b&skv=2018-11-09&sig=qQVnHbYs749UYQujuxatt5ROqxsX0%2BE81rVMXTYNVT0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTI2NiwibmJmIjoxNzk3NjQ0OTY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZJf9TYKkt2p-4AuBB07muh8M9B8m7XgeNQY8vT6atlo&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 699932,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:49:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "furniture-06-solid-oak-6seat-dining-table.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 33,316 삼각형 · UV/노멀 · mtllib furniture-06-solid-oak-6seat-dining-table.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table.obj",
+            "size": 2688521,
+            "sha256": "11bc896a1848b03cfaf40b84d526c6bd94c3e6856d51d462c1ae5760d258f41c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/13d0f15a-2091-4cc7-b0a5-9fdee596cb91?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A49Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A28Z&ske=2026-12-19T02%3A47%3A49Z&sks=b&skv=2018-11-09&sig=q4uw16GdHCR02oOJcJMp%2FoqxlPEFd%2BLYRPllUniS38U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTI2NiwibmJmIjoxNzk3NjQ0OTY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZJf9TYKkt2p-4AuBB07muh8M9B8m7XgeNQY8vT6atlo&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2688521,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:49:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "furniture-06-solid-oak-6seat-dining-table.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table.mtl",
+            "size": 972,
+            "sha256": "68970fe9a074b717cf16275067fb871b7cb436d108a7628b324fa91d321576ca",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9b5a622d-d883-4215-a1ec-b1a22aed0397?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A49%3A54Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A49%3A09Z&ske=2026-12-19T02%3A49%3A54Z&sks=b&skv=2018-11-09&sig=NsIr1cQiC1yPST3odKj0LCn9cqW5QyTK4wBac0vh8qA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTI2NiwibmJmIjoxNzk3NjQ0OTY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZJf9TYKkt2p-4AuBB07muh8M9B8m7XgeNQY8vT6atlo&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 972,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:49:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "furniture-06-solid-oak-6seat-dining-table.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 33,316 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table.stl",
+            "size": 1665884,
+            "sha256": "659ac6c87469dcaa77a6c5191a22ecc95a47325a6e5fb2b391209b32bd3993a9",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4e82bf42-e5ab-468f-9f44-c248d5eec833?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A17Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A13Z&ske=2026-12-19T02%3A47%3A17Z&sks=b&skv=2018-11-09&sig=KKVkOHr94D6lC7DV9lTM8pW90IyiSKwQjISDHz4c8Yg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTI2NywibmJmIjoxNzk3NjQ0OTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.eRDCLvOhzAWGlPaHI9MF9RhJ0r6qUMbFVCxBpz9yyeg&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1665884,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:49:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "furniture-06-solid-oak-6seat-dining-table_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table_textures_2k.zip",
+            "size": 3408839,
+            "sha256": "d8e035a5341d9e7ebda5e10c597ff41b124e3dfe32e311f42413b91ad51b2b07",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/be05aa66-c257-470e-8475-d753115ccc4d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A12Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A07Z&ske=2026-12-19T02%3A47%3A12Z&sks=b&skv=2018-11-09&sig=4ih3G1yUUmIIW3%2BO182ki8PeliP7IhkoFyqYVForraQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTI2NywibmJmIjoxNzk3NjQ0OTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.eRDCLvOhzAWGlPaHI9MF9RhJ0r6qUMbFVCxBpz9yyeg&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3408839,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:49:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "furniture-06-solid-oak-6seat-dining-table_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-06-solid-oak-6seat-dining-table/furniture-06-solid-oak-6seat-dining-table_complete.zip",
+            "size": 12153699,
+            "sha256": "0dc8f52ba99264ed30f7419a1be47d97fdba834e889f360191a78a39502d0e38",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0fbd3d7f-3e31-4b66-b511-1cbd7c1189be?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A23%3A39Z&rscd=attachment%3B+filename%3Dfurniture-06-solid-oak-6seat-dining-table_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A09Z&ske=2026-12-19T02%3A23%3A39Z&sks=b&skv=2018-11-09&sig=nPUqahhlsmWgJQFMN%2BI47ur9Ue3F3ZHxLccWXK5RCOE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Njc2NywibmJmIjoxNzk3NjQ0OTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.J_UR-6JL47lOX6O4TxOvbtjSDIgz40untmoGs5BtI7U&response-content-disposition=attachment%3B%20filename%3Dfurniture-06-solid-oak-6seat-dining-table_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 12153699,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:49:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T01:49:27Z"
     }
   ]
 }
