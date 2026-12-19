@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T12:48:39Z",
+  "updated_at": "2026-12-19T12:49:15Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -8954,6 +8954,443 @@
         ]
       },
       "updated_at": "2026-12-19T12:48:39Z"
+    },
+    {
+      "id": "kitchen-induction-range-hood",
+      "index": 11,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "주방 인덕션 레인지 & 스테인리스 후드",
+        "en": "Kitchen Induction Range & Stainless Hood"
+      },
+      "description": "주방 인덕션 레인지 & 스테인리스 후드(Kitchen Induction Range & Stainless Hood) — Free 3D Model · Free 3D Asset. 600 x 650 x 1994 mm 프리스탠딩 인덕션 레인지와 스테인리스 월마운트 캐노피 후드 세트입니다. 레인지는 4존 블랙 글라스 인덕션 쿡탑(자체 발광 터치 UI), 스테인리스 오븐 도어와 크롬 손잡이·창 트림, 너얼링 컨트롤 노브 4개와 온도·시간 표시창(180°C · 01:20), 조절발로 구성됩니다. 후드는 배플 필터 2매, LED 조명, 덕트 밴드, 스테인리스 백스플래시 라이저와 행거 레일에 국자·스패출러를 걸었고, 쿡탑 위에는 스테인리스 냄비가 놓여 있습니다. 크기 0.760 x 0.775 x 1.994 m · 삼각형 24,436개 · 오브젝트 144개 · 재질 11개 · PBR 텍스처 8세트(steel_brushed·powder_black·anodized·chrome·mesh·rubber·ui_cooktop·ui_oven). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-11-kitchen-induction-range-hood · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 주방·아파트·캠핑키친 아키비즈, 인테리어 렌더, 가전 시각화 용도로 사용할 수 있습니다.",
+      "tags": [
+        "주방",
+        "인덕션",
+        "인덕션레인지",
+        "레인지",
+        "오븐",
+        "주방후드",
+        "레인지후드",
+        "스테인리스",
+        "주방가전",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Induction Range",
+        "Kitchen Hood",
+        "Range Hood",
+        "Oven",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/kitchen-induction-range-hood",
+      "previews": [],
+      "specs": {
+        "triangles": 24436,
+        "objects": 144,
+        "materials": 11,
+        "dimensions_mm": [
+          760,
+          775,
+          1994
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "steel_brushed",
+          "powder_black",
+          "anodized",
+          "chrome",
+          "mesh",
+          "rubber",
+          "ui_cooktop",
+          "ui_oven"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-11-kitchen-induction-range-hood",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-11-kitchen-induction-range-hood",
+        "release_id": 489082732,
+        "title": "주방 인덕션 레인지 & 스테인리스 후드 (Kitchen Induction Range & Stainless Hood) — 원본 24,436 tris · 2K PBR",
+        "published_at": "2026-12-19T12:48:54Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-11-kitchen-induction-range-hood.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 24,436 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood.glb",
+          "size": 3986064,
+          "sha256": "aac69d5a33ae017819c8f3456fae04b9f028381988f2ea2026fb64fc34367e8c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ef99b360-800f-4f91-a5c7-5396bd1984e4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A47%3A50Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A47%3A32Z&ske=2026-12-19T13%3A47%3A50Z&sks=b&skv=2018-11-09&sig=eyFMyluF3xTrsdB8dWQulM3HZi0sV%2BM43msRYEsh6og%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDg1MiwibmJmIjoxNzk3Njg0NTUyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Bpx1vlptvVJHQAId4f0aDx-4X6LPtpc4v1TvPx9t--0&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 3986064,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:49:12Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-11-kitchen-induction-range-hood_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood_gltf.zip",
+          "size": 3409097,
+          "sha256": "8b02fcae7f9a4ba827fd102cb34419998c48734835d2624dd1307041e6553c7f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b3bc5a7f-2d4c-424c-b544-af7183a395cc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A48%3A39Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A47%3A46Z&ske=2026-12-19T13%3A48%3A39Z&sks=b&skv=2018-11-09&sig=T292cJaCbM6x9EEl5JKMVeLTJ2clX7GV46H7VmLlKB8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDg1MiwibmJmIjoxNzk3Njg0NTUyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Bpx1vlptvVJHQAId4f0aDx-4X6LPtpc4v1TvPx9t--0&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3409097,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:49:12Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-11-kitchen-induction-range-hood.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 24,436 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood.blend",
+          "size": 3395518,
+          "sha256": "657bba5c886cd39cb792904c13313c13e202306f2c2d58efc4d4a6abfffa1c1e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2a9d6aeb-49af-4415-b53a-3ac422b1e94b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A39%3A04Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A38%3A40Z&ske=2026-12-19T13%3A39%3A04Z&sks=b&skv=2018-11-09&sig=BquiFpRuZnetWUK8jmCzatvfLJJ1%2Feun0PTGMM7HXyk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDg1MiwibmJmIjoxNzk3Njg0NTUyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Bpx1vlptvVJHQAId4f0aDx-4X6LPtpc4v1TvPx9t--0&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 3395518,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:49:12Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-11-kitchen-induction-range-hood.fbx",
+          "format": "FBX",
+          "description": "FBX · 24,436 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood.fbx",
+          "size": 935404,
+          "sha256": "5bff121e4f7cca6bc80dbc8cee76ca76591ffe5fb782098d59199c66b31ab003",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/20b4505e-3021-4202-9c3c-b86827b981d4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A24%3A13Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A23%3A48Z&ske=2026-12-19T13%3A24%3A13Z&sks=b&skv=2018-11-09&sig=Q235eWfw9Jw%2FkQ%2BZls3v44u5%2FTBsT8o7cbZC7l6Jqgs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDg1MywibmJmIjoxNzk3Njg0NTUzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._p0MQ05nnJ94pNDHbFV3MDRIFPEM9LE8CVQ8l7wjLUQ&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 935404,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:49:13Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-11-kitchen-induction-range-hood.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 24,436 삼각형 · UV/노멀 · mtllib props-11-kitchen-induction-range-hood.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood.obj",
+          "size": 2138259,
+          "sha256": "6e414b8b8ea0362032b6defb0a85271bfb31fb7741542e50e5b2e31fdd9092b7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9e4097dd-1fe6-4ac6-a39b-e277c74dcede?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A30%3A25Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A29%3A50Z&ske=2026-12-19T13%3A30%3A25Z&sks=b&skv=2018-11-09&sig=4ijnyZ0Wvr%2BpwXt%2F%2Bb%2BIdGWWwoPCghWaZIgazWTvVj0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDg1MywibmJmIjoxNzk3Njg0NTUzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._p0MQ05nnJ94pNDHbFV3MDRIFPEM9LE8CVQ8l7wjLUQ&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2138259,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:49:13Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-11-kitchen-induction-range-hood.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood.mtl",
+          "size": 2409,
+          "sha256": "8e84bb6a277033dd671032eba2cd6c6130345c1b17a284fe2e40bd59cfe536cb",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b9b04dab-c4fb-4785-8517-ac77c5a04664?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A22%3A54Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A22%3A51Z&ske=2026-12-19T13%3A22%3A54Z&sks=b&skv=2018-11-09&sig=HtWo0Rgy0JEw2Iz0fpngu05y7WFws2%2B3tGfwWihIfy0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDg1NCwibmJmIjoxNzk3Njg0NTU0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BlwFleby62muuh0XkJwj4LtN1wSSvaWRZBOlmPf-fL8&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 2409,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:49:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-11-kitchen-induction-range-hood.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 24,436 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood.stl",
+          "size": 1221884,
+          "sha256": "825207c2bd3972523aa50f6324c37fff0c958d5d8b3d33542eee3ca3dd360ffd",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/92c4400a-18cc-4e10-b1e6-dbb5fcb52266?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A34%3A34Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A34%3A01Z&ske=2026-12-19T13%3A34%3A34Z&sks=b&skv=2018-11-09&sig=dvd0AL0KuWOTY0CtcNqYFQvhBXxmNhPUx8ybkwzzrL4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDg1NCwibmJmIjoxNzk3Njg0NTU0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BlwFleby62muuh0XkJwj4LtN1wSSvaWRZBOlmPf-fL8&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1221884,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:49:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-11-kitchen-induction-range-hood_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood_textures_2k.zip",
+          "size": 3193185,
+          "sha256": "2df240877b0a6801b9e1118f2be3603b72af405502f83abc129edd77c2b1e500",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/405c18e9-481d-4b17-95d9-0ae6cf810fa8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A29%3A28Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A28%3A32Z&ske=2026-12-19T13%3A29%3A28Z&sks=b&skv=2018-11-09&sig=3aM1aN30zOPQZI9Nb%2FFqQ6ImEUMwlq9nuSQqpwUWdy4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDg1NCwibmJmIjoxNzk3Njg0NTU0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BlwFleby62muuh0XkJwj4LtN1wSSvaWRZBOlmPf-fL8&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3193185,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:49:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-11-kitchen-induction-range-hood_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood_complete.zip",
+          "size": 10691589,
+          "sha256": "f1e7ed6a823b74bc2f646c75a0a28a72cf0ce22a8b0211f8348839a52db6746d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6f86b687-ffa1-440f-8359-62165e8a5c4a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A28%3A46Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A28%3A27Z&ske=2026-12-19T13%3A28%3A46Z&sks=b&skv=2018-11-09&sig=km85bzTSl5%2BM2F3wF4GEKyiBLrtAAr1uYSTPelQJu5M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NjM1NSwibmJmIjoxNzk3Njg0NTU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.eNQ8sdp8-mkMKVL1yww-VRTNacPCONGU9Wh3WuEgNkw&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 10691589,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:49:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-11-kitchen-induction-range-hood.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 24,436 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood.glb",
+            "size": 3986064,
+            "sha256": "aac69d5a33ae017819c8f3456fae04b9f028381988f2ea2026fb64fc34367e8c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ef99b360-800f-4f91-a5c7-5396bd1984e4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A47%3A50Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A47%3A32Z&ske=2026-12-19T13%3A47%3A50Z&sks=b&skv=2018-11-09&sig=eyFMyluF3xTrsdB8dWQulM3HZi0sV%2BM43msRYEsh6og%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDg1MiwibmJmIjoxNzk3Njg0NTUyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Bpx1vlptvVJHQAId4f0aDx-4X6LPtpc4v1TvPx9t--0&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 3986064,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:49:12Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-11-kitchen-induction-range-hood_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood_gltf.zip",
+            "size": 3409097,
+            "sha256": "8b02fcae7f9a4ba827fd102cb34419998c48734835d2624dd1307041e6553c7f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b3bc5a7f-2d4c-424c-b544-af7183a395cc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A48%3A39Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A47%3A46Z&ske=2026-12-19T13%3A48%3A39Z&sks=b&skv=2018-11-09&sig=T292cJaCbM6x9EEl5JKMVeLTJ2clX7GV46H7VmLlKB8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDg1MiwibmJmIjoxNzk3Njg0NTUyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Bpx1vlptvVJHQAId4f0aDx-4X6LPtpc4v1TvPx9t--0&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3409097,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:49:12Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-11-kitchen-induction-range-hood.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 24,436 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood.blend",
+            "size": 3395518,
+            "sha256": "657bba5c886cd39cb792904c13313c13e202306f2c2d58efc4d4a6abfffa1c1e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2a9d6aeb-49af-4415-b53a-3ac422b1e94b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A39%3A04Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A38%3A40Z&ske=2026-12-19T13%3A39%3A04Z&sks=b&skv=2018-11-09&sig=BquiFpRuZnetWUK8jmCzatvfLJJ1%2Feun0PTGMM7HXyk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDg1MiwibmJmIjoxNzk3Njg0NTUyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Bpx1vlptvVJHQAId4f0aDx-4X6LPtpc4v1TvPx9t--0&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 3395518,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:49:12Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-11-kitchen-induction-range-hood.fbx",
+            "format": "FBX",
+            "description": "FBX · 24,436 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood.fbx",
+            "size": 935404,
+            "sha256": "5bff121e4f7cca6bc80dbc8cee76ca76591ffe5fb782098d59199c66b31ab003",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/20b4505e-3021-4202-9c3c-b86827b981d4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A24%3A13Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A23%3A48Z&ske=2026-12-19T13%3A24%3A13Z&sks=b&skv=2018-11-09&sig=Q235eWfw9Jw%2FkQ%2BZls3v44u5%2FTBsT8o7cbZC7l6Jqgs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDg1MywibmJmIjoxNzk3Njg0NTUzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._p0MQ05nnJ94pNDHbFV3MDRIFPEM9LE8CVQ8l7wjLUQ&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 935404,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:49:13Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-11-kitchen-induction-range-hood.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 24,436 삼각형 · UV/노멀 · mtllib props-11-kitchen-induction-range-hood.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood.obj",
+            "size": 2138259,
+            "sha256": "6e414b8b8ea0362032b6defb0a85271bfb31fb7741542e50e5b2e31fdd9092b7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9e4097dd-1fe6-4ac6-a39b-e277c74dcede?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A30%3A25Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A29%3A50Z&ske=2026-12-19T13%3A30%3A25Z&sks=b&skv=2018-11-09&sig=4ijnyZ0Wvr%2BpwXt%2F%2Bb%2BIdGWWwoPCghWaZIgazWTvVj0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDg1MywibmJmIjoxNzk3Njg0NTUzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._p0MQ05nnJ94pNDHbFV3MDRIFPEM9LE8CVQ8l7wjLUQ&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2138259,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:49:13Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-11-kitchen-induction-range-hood.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood.mtl",
+            "size": 2409,
+            "sha256": "8e84bb6a277033dd671032eba2cd6c6130345c1b17a284fe2e40bd59cfe536cb",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b9b04dab-c4fb-4785-8517-ac77c5a04664?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A22%3A54Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A22%3A51Z&ske=2026-12-19T13%3A22%3A54Z&sks=b&skv=2018-11-09&sig=HtWo0Rgy0JEw2Iz0fpngu05y7WFws2%2B3tGfwWihIfy0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDg1NCwibmJmIjoxNzk3Njg0NTU0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BlwFleby62muuh0XkJwj4LtN1wSSvaWRZBOlmPf-fL8&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 2409,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:49:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-11-kitchen-induction-range-hood.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 24,436 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood.stl",
+            "size": 1221884,
+            "sha256": "825207c2bd3972523aa50f6324c37fff0c958d5d8b3d33542eee3ca3dd360ffd",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/92c4400a-18cc-4e10-b1e6-dbb5fcb52266?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A34%3A34Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A34%3A01Z&ske=2026-12-19T13%3A34%3A34Z&sks=b&skv=2018-11-09&sig=dvd0AL0KuWOTY0CtcNqYFQvhBXxmNhPUx8ybkwzzrL4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDg1NCwibmJmIjoxNzk3Njg0NTU0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BlwFleby62muuh0XkJwj4LtN1wSSvaWRZBOlmPf-fL8&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1221884,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:49:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-11-kitchen-induction-range-hood_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood_textures_2k.zip",
+            "size": 3193185,
+            "sha256": "2df240877b0a6801b9e1118f2be3603b72af405502f83abc129edd77c2b1e500",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/405c18e9-481d-4b17-95d9-0ae6cf810fa8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A29%3A28Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A28%3A32Z&ske=2026-12-19T13%3A29%3A28Z&sks=b&skv=2018-11-09&sig=3aM1aN30zOPQZI9Nb%2FFqQ6ImEUMwlq9nuSQqpwUWdy4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDg1NCwibmJmIjoxNzk3Njg0NTU0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BlwFleby62muuh0XkJwj4LtN1wSSvaWRZBOlmPf-fL8&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3193185,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:49:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-11-kitchen-induction-range-hood_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-11-kitchen-induction-range-hood/props-11-kitchen-induction-range-hood_complete.zip",
+            "size": 10691589,
+            "sha256": "f1e7ed6a823b74bc2f646c75a0a28a72cf0ce22a8b0211f8348839a52db6746d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6f86b687-ffa1-440f-8359-62165e8a5c4a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A28%3A46Z&rscd=attachment%3B+filename%3Dprops-11-kitchen-induction-range-hood_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A28%3A27Z&ske=2026-12-19T13%3A28%3A46Z&sks=b&skv=2018-11-09&sig=km85bzTSl5%2BM2F3wF4GEKyiBLrtAAr1uYSTPelQJu5M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NjM1NSwibmJmIjoxNzk3Njg0NTU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.eNQ8sdp8-mkMKVL1yww-VRTNacPCONGU9Wh3WuEgNkw&response-content-disposition=attachment%3B%20filename%3Dprops-11-kitchen-induction-range-hood_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 10691589,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:49:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T12:49:15Z"
     }
   ]
 }
