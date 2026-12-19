@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T14:19:28Z",
+  "updated_at": "2026-12-19T15:53:52Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -17289,6 +17289,446 @@
         ]
       },
       "updated_at": "2026-12-19T14:18:49Z"
+    },
+    {
+      "id": "cnc-router-laser-engraver",
+      "index": 26,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "데스크톱 CNC 라우터 & 레이저 각인기 세트",
+        "en": "Desktop CNC Router & Laser Engraver Set"
+      },
+      "description": "데스크톱 CNC 라우터 & 레이저 각인기 세트(Desktop CNC Router & Laser Engraver Set) — Free 3D Model · Free 3D Asset. 1353 x 850 x 554 mm 데스크톱 CNC 라우터 세트입니다. 알루미늄 압출 프레임과 T슬롯 테이블(720 x 560 mm) 위에 크롬 리니어 레일·리드스크류·스텝모터 3축, 80 mm 스핀들(콜릿·엔드밀), 브러시 스커트 집진 후드와 진공 호스, 드래그 체인이 조립되어 있고 월넛 판재에는 엠블럼이 각인되어 있습니다. 별도 컨트롤 박스(자체 발광 CNC 화면·비상정지 버튼·노브·버튼)와 파우더 블루 다이오드 레이저 각인 모듈(방열핀·렌즈 후드·드라이버 박스)이 함께 포함됩니다. 크기 1.353 x 0.850 x 0.554 m · 삼각형 38,978개 · 오브젝트 413개 · 재질 24개 · PBR 텍스처 13세트(alu_brushed·anodized·carbon·chrome·grille·powder_black·powderw·rubber·slotted·steel_brushed·ui_cnc·walnut_veneer·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-26-cnc-router-laser-engraver · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 산업·제작 스튜디오·목공방 아키비즈, 장비 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "CNC",
+        "CNC라우터",
+        "레이저각인기",
+        "스핀들",
+        "목공",
+        "산업장비",
+        "제작장비",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "CNC Router",
+        "Laser Engraver",
+        "Desktop CNC",
+        "Woodworking",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/cnc-router-laser-engraver",
+      "previews": [],
+      "specs": {
+        "triangles": 38978,
+        "objects": 413,
+        "materials": 24,
+        "dimensions_mm": [
+          1353,
+          850,
+          554
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "carbon",
+          "chrome",
+          "grille",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "slotted",
+          "steel_brushed",
+          "ui_cnc",
+          "walnut_veneer",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-26-cnc-router-laser-engraver",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-26-cnc-router-laser-engraver",
+        "release_id": 489220811,
+        "title": "데스크톱 CNC 라우터 & 레이저 각인기 세트 (Desktop CNC Router & Laser Engraver Set) — 원본 38,978 tris · 2K PBR",
+        "published_at": "2026-12-19T15:53:31Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-26-cnc-router-laser-engraver.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 38,978 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver.glb",
+          "size": 7637016,
+          "sha256": "a43275aad8ea42fef2618f61661c95660dc53e01a6fba12b6c4df0cd73abf6c5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/eb3ecf5f-6ac7-4830-b768-9adcd2ef3ce5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A37%3A57Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A37%3A43Z&ske=2026-12-19T16%3A37%3A57Z&sks=b&skv=2018-11-09&sig=GvMJoUty2hSLRceIdlvfldqQkxmUS71f86JyhUqQa%2BA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NTkzMCwibmJmIjoxNzk3Njk1NjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uOVSy1r_jbCVXQGyMRiRIKcHL9DfAVUhQmgylBHfA0U&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7637016,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:53:50Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-26-cnc-router-laser-engraver_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver_gltf.zip",
+          "size": 7023566,
+          "sha256": "3b6e9d4ee82a8f2ed3307d39a5c76a07aebd6bbaf9d75b0a9b56fcd580d41257",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fee39463-5144-4a9e-8f83-53d1823645e7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A36%3A48Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A36%3A39Z&ske=2026-12-19T16%3A36%3A48Z&sks=b&skv=2018-11-09&sig=9m7Fr7s7CFaI3rR1d8zSbElzAgNDiVGsMZ4A%2BhsBp80%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NTkzMCwibmJmIjoxNzk3Njk1NjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uOVSy1r_jbCVXQGyMRiRIKcHL9DfAVUhQmgylBHfA0U&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7023566,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:53:50Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-26-cnc-router-laser-engraver.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 38,978 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver.blend",
+          "size": 6417761,
+          "sha256": "6a621bf28f88149efd09b373dfee1bf39ad678ea09b2231ea2cd24b70cc2ff47",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2e2fa35f-fabb-40c9-8035-bdb2d2bf2b31?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A48%3A44Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A48%3A32Z&ske=2026-12-19T16%3A48%3A44Z&sks=b&skv=2018-11-09&sig=HWp4NbwxkV1YdWWnLR9bocqW8bE58VkmkFLbiw8wMiU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NTkzMCwibmJmIjoxNzk3Njk1NjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uOVSy1r_jbCVXQGyMRiRIKcHL9DfAVUhQmgylBHfA0U&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6417761,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:53:50Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-26-cnc-router-laser-engraver.fbx",
+          "format": "FBX",
+          "description": "FBX · 38,978 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver.fbx",
+          "size": 1957580,
+          "sha256": "e0464eeca6da64e28a17774fd6af8a69e15671bd281eb8c3fba6ef2ddddc86f9",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2a531734-0187-440d-a6e1-b277136796d4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A38%3A25Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A37%3A53Z&ske=2026-12-19T16%3A38%3A25Z&sks=b&skv=2018-11-09&sig=xUeTQF67ErUd%2BcJ46ziIbnIvMB0iGFoPPGDY%2BcODdX4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NTkzMSwibmJmIjoxNzk3Njk1NjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.L84tpgSw79Y8_v87gcNmbrVv0hhRoZjDRvDZXZfrHqM&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1957580,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:53:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-26-cnc-router-laser-engraver.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 38,978 삼각형 · UV/노멀 · mtllib props-26-cnc-router-laser-engraver.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver.obj",
+          "size": 3572182,
+          "sha256": "e4ea8ca4be400fd11be1a1dbd0c5d29d865b7d26bc8164a14f3d84ebde4a7a10",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/07fb2d63-c21c-4955-bb4c-4f2993488324?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A33%3A07Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A32%3A58Z&ske=2026-12-19T16%3A33%3A07Z&sks=b&skv=2018-11-09&sig=%2FTw7RYSYGA8ccVuzCkUMhDRY5V4tyYbPlGaUyLreJ7E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NTkzMSwibmJmIjoxNzk3Njk1NjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.L84tpgSw79Y8_v87gcNmbrVv0hhRoZjDRvDZXZfrHqM&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3572182,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:53:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-26-cnc-router-laser-engraver.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver.mtl",
+          "size": 4724,
+          "sha256": "10b2a148b523b924b2b22866cad9dac027eea4a26635e80d4a66f894d30e6b1a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/99ccb8f2-23dd-40e7-b935-1485c41ad4da?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A31%3A00Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A30%3A38Z&ske=2026-12-19T16%3A31%3A00Z&sks=b&skv=2018-11-09&sig=4AL2SZYm2flbmuR1W6q6PlyV8Zvnv6IxdQvpPbQkzfQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NTkzMSwibmJmIjoxNzk3Njk1NjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.L84tpgSw79Y8_v87gcNmbrVv0hhRoZjDRvDZXZfrHqM&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4724,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:53:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-26-cnc-router-laser-engraver.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 38,978 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver.stl",
+          "size": 1948984,
+          "sha256": "01d03922a8db24a5de9b00b211922050f78a550bd396346ef611f60044a051de",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f606b615-0b18-4110-b4fa-8c744d7d8b68?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A49%3A13Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A48%3A28Z&ske=2026-12-19T16%3A49%3A13Z&sks=b&skv=2018-11-09&sig=Nvq1OTI8I94GNtjbwNgPqRCeOq%2Bj%2B7nrSPhZyWYaVYk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NTkzMiwibmJmIjoxNzk3Njk1NjMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.X2Q9NmEJoI2cCFy3DXn1pPlaF6gICsf73pFym-lu40w&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1948984,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:53:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-26-cnc-router-laser-engraver_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver_textures_2k.zip",
+          "size": 6762398,
+          "sha256": "985e814de70d3133ea34d47eb7859c97f30bbb3898cc2b0cc30b832578be4291",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6c11a61d-c7d1-4918-b936-5f5954634d25?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A50%3A10Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A49%3A25Z&ske=2026-12-19T16%3A50%3A10Z&sks=b&skv=2018-11-09&sig=4XTq06105uNdUkDg40EAna4Vp13lnE8%2FM4ZBijiM19U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NTkzMiwibmJmIjoxNzk3Njk1NjMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.X2Q9NmEJoI2cCFy3DXn1pPlaF6gICsf73pFym-lu40w&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6762398,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:53:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-26-cnc-router-laser-engraver_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver_complete.zip",
+          "size": 20508112,
+          "sha256": "2dec4958e5ac44cf40eb90f373ea952ea934b5cb053d1fa59be0c7a3e9a5e5f5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1a2625d9-68b9-4792-931f-85c9038f677d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A45%3A07Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A44%3A22Z&ske=2026-12-19T16%3A45%3A07Z&sks=b&skv=2018-11-09&sig=HySSM%2FXLy5%2FqMmSIMJ5ORADAXxCLsZAhknPve1eC7Q8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NzQzMiwibmJmIjoxNzk3Njk1NjMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uYiuRrPaP8_9tiIrKxGZteO_0nEVxxi0i-c6ZLY9LHo&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 20508112,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:53:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-26-cnc-router-laser-engraver.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 38,978 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver.glb",
+            "size": 7637016,
+            "sha256": "a43275aad8ea42fef2618f61661c95660dc53e01a6fba12b6c4df0cd73abf6c5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/eb3ecf5f-6ac7-4830-b768-9adcd2ef3ce5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A37%3A57Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A37%3A43Z&ske=2026-12-19T16%3A37%3A57Z&sks=b&skv=2018-11-09&sig=GvMJoUty2hSLRceIdlvfldqQkxmUS71f86JyhUqQa%2BA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NTkzMCwibmJmIjoxNzk3Njk1NjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uOVSy1r_jbCVXQGyMRiRIKcHL9DfAVUhQmgylBHfA0U&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7637016,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:53:50Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-26-cnc-router-laser-engraver_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver_gltf.zip",
+            "size": 7023566,
+            "sha256": "3b6e9d4ee82a8f2ed3307d39a5c76a07aebd6bbaf9d75b0a9b56fcd580d41257",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fee39463-5144-4a9e-8f83-53d1823645e7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A36%3A48Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A36%3A39Z&ske=2026-12-19T16%3A36%3A48Z&sks=b&skv=2018-11-09&sig=9m7Fr7s7CFaI3rR1d8zSbElzAgNDiVGsMZ4A%2BhsBp80%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NTkzMCwibmJmIjoxNzk3Njk1NjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uOVSy1r_jbCVXQGyMRiRIKcHL9DfAVUhQmgylBHfA0U&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7023566,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:53:50Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-26-cnc-router-laser-engraver.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 38,978 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver.blend",
+            "size": 6417761,
+            "sha256": "6a621bf28f88149efd09b373dfee1bf39ad678ea09b2231ea2cd24b70cc2ff47",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2e2fa35f-fabb-40c9-8035-bdb2d2bf2b31?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A48%3A44Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A48%3A32Z&ske=2026-12-19T16%3A48%3A44Z&sks=b&skv=2018-11-09&sig=HWp4NbwxkV1YdWWnLR9bocqW8bE58VkmkFLbiw8wMiU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NTkzMCwibmJmIjoxNzk3Njk1NjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uOVSy1r_jbCVXQGyMRiRIKcHL9DfAVUhQmgylBHfA0U&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6417761,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:53:50Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-26-cnc-router-laser-engraver.fbx",
+            "format": "FBX",
+            "description": "FBX · 38,978 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver.fbx",
+            "size": 1957580,
+            "sha256": "e0464eeca6da64e28a17774fd6af8a69e15671bd281eb8c3fba6ef2ddddc86f9",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2a531734-0187-440d-a6e1-b277136796d4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A38%3A25Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A37%3A53Z&ske=2026-12-19T16%3A38%3A25Z&sks=b&skv=2018-11-09&sig=xUeTQF67ErUd%2BcJ46ziIbnIvMB0iGFoPPGDY%2BcODdX4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NTkzMSwibmJmIjoxNzk3Njk1NjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.L84tpgSw79Y8_v87gcNmbrVv0hhRoZjDRvDZXZfrHqM&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1957580,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:53:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-26-cnc-router-laser-engraver.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 38,978 삼각형 · UV/노멀 · mtllib props-26-cnc-router-laser-engraver.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver.obj",
+            "size": 3572182,
+            "sha256": "e4ea8ca4be400fd11be1a1dbd0c5d29d865b7d26bc8164a14f3d84ebde4a7a10",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/07fb2d63-c21c-4955-bb4c-4f2993488324?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A33%3A07Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A32%3A58Z&ske=2026-12-19T16%3A33%3A07Z&sks=b&skv=2018-11-09&sig=%2FTw7RYSYGA8ccVuzCkUMhDRY5V4tyYbPlGaUyLreJ7E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NTkzMSwibmJmIjoxNzk3Njk1NjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.L84tpgSw79Y8_v87gcNmbrVv0hhRoZjDRvDZXZfrHqM&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3572182,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:53:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-26-cnc-router-laser-engraver.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver.mtl",
+            "size": 4724,
+            "sha256": "10b2a148b523b924b2b22866cad9dac027eea4a26635e80d4a66f894d30e6b1a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/99ccb8f2-23dd-40e7-b935-1485c41ad4da?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A31%3A00Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A30%3A38Z&ske=2026-12-19T16%3A31%3A00Z&sks=b&skv=2018-11-09&sig=4AL2SZYm2flbmuR1W6q6PlyV8Zvnv6IxdQvpPbQkzfQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NTkzMSwibmJmIjoxNzk3Njk1NjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.L84tpgSw79Y8_v87gcNmbrVv0hhRoZjDRvDZXZfrHqM&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4724,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:53:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-26-cnc-router-laser-engraver.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 38,978 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver.stl",
+            "size": 1948984,
+            "sha256": "01d03922a8db24a5de9b00b211922050f78a550bd396346ef611f60044a051de",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f606b615-0b18-4110-b4fa-8c744d7d8b68?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A49%3A13Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A48%3A28Z&ske=2026-12-19T16%3A49%3A13Z&sks=b&skv=2018-11-09&sig=Nvq1OTI8I94GNtjbwNgPqRCeOq%2Bj%2B7nrSPhZyWYaVYk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NTkzMiwibmJmIjoxNzk3Njk1NjMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.X2Q9NmEJoI2cCFy3DXn1pPlaF6gICsf73pFym-lu40w&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1948984,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:53:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-26-cnc-router-laser-engraver_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver_textures_2k.zip",
+            "size": 6762398,
+            "sha256": "985e814de70d3133ea34d47eb7859c97f30bbb3898cc2b0cc30b832578be4291",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6c11a61d-c7d1-4918-b936-5f5954634d25?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A50%3A10Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A49%3A25Z&ske=2026-12-19T16%3A50%3A10Z&sks=b&skv=2018-11-09&sig=4XTq06105uNdUkDg40EAna4Vp13lnE8%2FM4ZBijiM19U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NTkzMiwibmJmIjoxNzk3Njk1NjMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.X2Q9NmEJoI2cCFy3DXn1pPlaF6gICsf73pFym-lu40w&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6762398,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:53:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-26-cnc-router-laser-engraver_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-26-cnc-router-laser-engraver/props-26-cnc-router-laser-engraver_complete.zip",
+            "size": 20508112,
+            "sha256": "2dec4958e5ac44cf40eb90f373ea952ea934b5cb053d1fa59be0c7a3e9a5e5f5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1a2625d9-68b9-4792-931f-85c9038f677d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A45%3A07Z&rscd=attachment%3B+filename%3Dprops-26-cnc-router-laser-engraver_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A44%3A22Z&ske=2026-12-19T16%3A45%3A07Z&sks=b&skv=2018-11-09&sig=HySSM%2FXLy5%2FqMmSIMJ5ORADAXxCLsZAhknPve1eC7Q8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NzQzMiwibmJmIjoxNzk3Njk1NjMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uYiuRrPaP8_9tiIrKxGZteO_0nEVxxi0i-c6ZLY9LHo&response-content-disposition=attachment%3B%20filename%3Dprops-26-cnc-router-laser-engraver_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 20508112,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:53:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T15:53:52Z"
     }
   ]
 }
