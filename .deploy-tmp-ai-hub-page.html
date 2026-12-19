@@ -1459,7 +1459,7 @@ if (!window.__dfAiHubInit) {
       obj.traverse(function (o) { if (o.isMesh || o.isPoints || o.isLine) drawable++; });
       if (!drawable) throw new Error('표시할 지오메트리가 없습니다.');
       setModel(S, obj, { fileName: main.name, format: ext.toUpperCase(), bytes: main.size, approx: false, isSample: false, source: null });
-      setSlotStatus(S, '불러오기 완료 \u00b7 ' + main.name + ' (' + formatBytes(main.size) + ') \u2014 「즉시 자동 복구 & GLB 다운로드」를 눌러보세요.', 'ok');
+      setSlotStatus(S, '불러오기 완료 \u00b7 ' + main.name + ' (' + formatBytes(main.size) + ') \u2014 \u300c즉시 자동 복구 & GLB 다운로드\u300d를 눌러보세요.', 'ok');
     } catch (err) {
       console.error(err);
       restoreOverlay(S);
@@ -1514,7 +1514,7 @@ if (!window.__dfAiHubInit) {
       setModel(S_A(), a.obj, { fileName: a.fileName, format: a.format, bytes: a.bytes, approx: true, isSample: true, source: a.source });
       var b = buildSampleB();
       setModel(S_B(), b.obj, { fileName: b.fileName, format: b.format, bytes: b.bytes, approx: true, isSample: true, source: b.source });
-      setSlotStatus(S_A(), '내장 데모 샘플 A \u2014 원시 고폴리곤 토러스 노트 (중복 버텍스 \u00b7 노멀 이상 \u00b7 원점 이탈). 「즉시 자동 복구 & GLB 다운로드」를 눌러 복구 전후 점수를 비교해 보세요.', 'ok');
+      setSlotStatus(S_A(), '내장 데모 샘플 A \u2014 원시 고폴리곤 토러스 노트 (중복 버텍스 \u00b7 노멀 이상 \u00b7 원점 이탈). \u300c즉시 자동 복구 & GLB 다운로드\u300d를 눌러 복구 전후 점수를 비교해 보세요.', 'ok');
       setSlotStatus(S_B(), '내장 데모 샘플 B \u2014 경량 클린 리메시 토러스 노트 (병합된 정점 \u00b7 정상 노멀 \u00b7 UV + 512px 텍스처 \u00b7 원점 정렬).', 'ok');
       setGlobalStatus('AI 모델 2종 비교 샘플을 불러왔습니다 \u2014 A: 원시 고폴리곤(중복 \u00b7 노멀 이상 \u00b7 원점 이탈), B: 경량 클린 리메시. 뷰어를 돌려보고 비교 표와 추천 승자 배지를 확인하세요.', 'ok');
     } catch (err) {
@@ -1654,9 +1654,9 @@ if (!window.__dfAiHubInit) {
       if (!S) return;
       while (S.winnersEl.firstChild) S.winnersEl.removeChild(S.winnersEl.firstChild);
       if (act.length < 2 || !w[k]) return;
-      if (w[k].quality) S.winnersEl.appendChild(el('span', { class: 'hb-win hb-win-q' }, '★ 품질 1위'));
-      if (w[k].value) S.winnersEl.appendChild(el('span', { class: 'hb-win hb-win-v' }, '★ 가성비 1위'));
-      if (w[k].print) S.winnersEl.appendChild(el('span', { class: 'hb-win hb-win-p' }, '★ 프린팅 1위'));
+      if (w[k].quality) S.winnersEl.appendChild(el('span', { class: 'hb-win hb-win-q' }, '\u2605 품질 1위'));
+      if (w[k].value) S.winnersEl.appendChild(el('span', { class: 'hb-win hb-win-v' }, '\u2605 가성비 1위'));
+      if (w[k].print) S.winnersEl.appendChild(el('span', { class: 'hb-win hb-win-p' }, '\u2605 프린팅 1위'));
     });
 
     var box = $('hb-winner');
@@ -1697,7 +1697,7 @@ if (!window.__dfAiHubInit) {
       label: '파일 크기 (KB)',
       cell: function (S, td) {
         var kb = S.bytes / 1024;
-        td.appendChild(el('span', { class: 'hb-num' }, (S.approx ? '≈ ' : '') + kb.toLocaleString('ko-KR', { maximumFractionDigits: 1 }) + ' KB'));
+        td.appendChild(el('span', { class: 'hb-num' }, (S.approx ? '\u2248 ' : '') + kb.toLocaleString('ko-KR', { maximumFractionDigits: 1 }) + ' KB'));
         td.appendChild(el('span', { class: 'hb-break' }, formatBytes(S.bytes)));
       }
     },
@@ -1786,9 +1786,9 @@ if (!window.__dfAiHubInit) {
       label: '추천 승자',
       cell: function (S, td, w) {
         var box = el('span', { class: 'hb-winners', style: 'justify-content:flex-start' });
-        if (w.quality) box.appendChild(el('span', { class: 'hb-win hb-win-q' }, '★ 품질 1위'));
-        if (w.value) box.appendChild(el('span', { class: 'hb-win hb-win-v' }, '★ 가성비 1위'));
-        if (w.print) box.appendChild(el('span', { class: 'hb-win hb-win-p' }, '★ 프린팅 1위'));
+        if (w.quality) box.appendChild(el('span', { class: 'hb-win hb-win-q' }, '\u2605 품질 1위'));
+        if (w.value) box.appendChild(el('span', { class: 'hb-win hb-win-v' }, '\u2605 가성비 1위'));
+        if (w.print) box.appendChild(el('span', { class: 'hb-win hb-win-p' }, '\u2605 프린팅 1위'));
         if (!box.firstChild) box.appendChild(el('span', { class: 'hb-muted' }, '\u2014'));
         td.appendChild(box);
       }
@@ -1846,7 +1846,7 @@ if (!window.__dfAiHubInit) {
     else if (provider === 'tripo2') s = 'curl -s "https://api.tripo3d.ai/v2/openapi/task/' + t + '" -H "Authorization: Bearer $TRIPO_API_KEY"';
     else if (provider === 'tripo3') s = 'curl -s "https://openapi.tripo3d.ai/v3/tasks/' + t + '" -H "Authorization: Bearer $TRIPO_API_KEY"';
     else if (provider === 'rodin') s = 'curl -s -X POST "https://api.hyper3d.com/api/v2/download" \\\n  -H "Authorization: Bearer $RODIN_API_KEY" \\\n  -H "Content-Type: application/json" \\\n  -d \'{"task_uuid":"' + t + '"}\'';
-    else s = '# 공개 모델 URL은 「공개 모델 URL」 칸에 붙여넣고 「결과 조회」를 누르세요.';
+    else s = '# 공개 모델 URL은 \u300c공개 모델 URL\u300d 칸에 붙여넣고 \u300c결과 조회\u300d를 누르세요.';
     $('hb-api-curl-code').textContent = s;
   }
   function apiRequestSpec(provider, key, taskId) {
@@ -1913,7 +1913,7 @@ if (!window.__dfAiHubInit) {
       if (!/^https?:\/\//i.test(directUrl)) { setApiStatus('공개 모델 URL(https://...)을 입력하거나, 공급자와 Task ID를 입력하세요.', true); return; }
       apiResultUrl = directUrl;
       $('hb-api-out').textContent = JSON.stringify({ mode: 'direct_url', url: directUrl }, null, 2);
-      setApiStatus('공개 모델 URL을 확인했습니다. 아래 「슬롯으로 가져오기」를 누르면 해당 슬롯의 3D 뷰어로 불러옵니다. (서버가 CORS를 막으면 파일 업로드로 대체하세요)', false);
+      setApiStatus('공개 모델 URL을 확인했습니다. 아래 \u300c슬롯으로 가져오기\u300d를 누르면 해당 슬롯의 3D 뷰어로 불러옵니다. (서버가 CORS를 막으면 파일 업로드로 대체하세요)', false);
       showApiActions(true);
       return;
     }
@@ -1936,14 +1936,14 @@ if (!window.__dfAiHubInit) {
       }
       apiResultUrl = findModelUrl(provider, json);
       if (apiResultUrl) {
-        setApiStatus('모델 파일 URL을 찾았습니다. 아래 「슬롯으로 가져오기」를 누르면 이 페이지의 3D 뷰어로 불러옵니다.', false);
+        setApiStatus('모델 파일 URL을 찾았습니다. 아래 \u300c슬롯으로 가져오기\u300d를 누르면 이 페이지의 3D 뷰어로 불러옵니다.', false);
         showApiActions(true);
       } else {
         setApiStatus('응답은 받았지만 모델 GLB URL을 찾지 못했습니다. 작업이 아직 진행 중(PENDING/RUNNING)이면 잠시 후 다시 조회하세요.', true);
       }
     } catch (err) {
       var msg = err && err.message ? err.message : String(err);
-      $('hb-api-out').textContent = '// 브라우저 직접 요청 실패: ' + msg + '\n// 공급자가 CORS를 허용하지 않으면 브라우저에서 직접 호출할 수 없습니다.\n// 아래 curl 명령을 로컬 터미널에서 실행해 결과 URL을 확인한 뒤, 「공개 모델 URL」 칸에 붙여넣고 「결과 조회」를 누르세요.';
+      $('hb-api-out').textContent = '// 브라우저 직접 요청 실패: ' + msg + '\n// 공급자가 CORS를 허용하지 않으면 브라우저에서 직접 호출할 수 없습니다.\n// 아래 curl 명령을 로컬 터미널에서 실행해 결과 URL을 확인한 뒤, \u300c공개 모델 URL\u300d 칸에 붙여넣고 \u300c결과 조회\u300d를 누르세요.';
       setApiStatus('브라우저에서 공급자 API로 직접 요청하지 못했습니다 (' + msg + '). 공급자 서버의 CORS 정책 때문일 가능성이 큽니다 \u2014 아래 curl 명령을 로컬에서 실행하거나, 공식 사이트에서 GLB를 내려받아 슬롯에 드래그&드롭하세요.', true);
     }
   }
