@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T15:58:30Z",
+  "updated_at": "2026-12-19T15:59:03Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -6038,6 +6038,450 @@
         ]
       },
       "updated_at": "2026-12-19T11:01:29Z"
+    },
+    {
+      "id": "smart-solar-bench-charging",
+      "index": 5,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "태양광 스마트 벤치 & 무선충전 데크",
+        "en": "Solar Smart Bench with Wireless Charging Deck"
+      },
+      "description": "태양광 스마트 벤치 & 무선충전 데크(Solar Smart Bench with Wireless Charging Deck) — Free 3D Model · Free 3D Asset. 2266 x 1001 x 2122 mm 모던 태양광 스마트 벤치입니다. 콘크리트 발판과 블랙 스틸 U프레임 위에 오크 슬랫 좌판·경사 등받이를 깔고, 중앙 콘솔에 무선충전 글래스 패드(LED 링)·자체 발광 표시창(ui_smartbench)·USB-A 2구/USB-C 포트·패브릭 팔걸이를 넣었습니다. 곡선 스틸 포스트가 받치는 2000 x 1000 mm 기울어진 태양광 캐노피(셀 분할바·하부 LED 스트립·정션박스)가 그늘과 전원을 제공하며, 양쪽 콘크리트 플랜터에는 관상초가 심겨 있습니다. 크기 2.266 x 1.001 x 2.122 m · 삼각형 23,294개 · 오브젝트 216개 · 재질 24개 · PBR 텍스처 14세트(alu_brushed·castcrete·chrome·leaf·leaf_dark·powder_black·powderw·rockwool·rubber·solar_cell·steel_brushed·twill·ui_smartbench·whiteoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-05-smart-solar-bench-charging · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 공원·광장·대학 캠퍼스·스마트시티 아키비즈, 야외 가구 시각화, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "태양광벤치",
+        "스마트벤치",
+        "야외벤치",
+        "무선충전",
+        "솔라벤치",
+        "공원",
+        "태양광",
+        "스마트시티",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Solar Bench",
+        "Smart Bench",
+        "Wireless Charging",
+        "Solar Canopy",
+        "Outdoor Bench",
+        "Park Bench",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/smart-solar-bench-charging",
+      "previews": [],
+      "specs": {
+        "triangles": 23294,
+        "objects": 216,
+        "materials": 24,
+        "dimensions_mm": [
+          2266,
+          1001,
+          2122
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "castcrete",
+          "chrome",
+          "leaf",
+          "leaf_dark",
+          "powder_black",
+          "powderw",
+          "rockwool",
+          "rubber",
+          "solar_cell",
+          "steel_brushed",
+          "twill",
+          "ui_smartbench",
+          "whiteoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-05-smart-solar-bench-charging",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-05-smart-solar-bench-charging",
+        "release_id": 489224843,
+        "title": "태양광 스마트 벤치 & 무선충전 데크 (Solar Smart Bench with Wireless Charging Deck) — 원본 23,294 tris · 2K PBR",
+        "published_at": "2026-12-19T15:58:43Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-05-smart-solar-bench-charging.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 23,294 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging.glb",
+          "size": 8705368,
+          "sha256": "4bcd3c1d63fd898e4e73beb49cac3e005c51ffe56c8885a9eb606b9cd8407eb0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e821d2a3-4ac5-4656-88b0-c90a92baee93?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A55%3A43Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A54%3A44Z&ske=2026-12-19T16%3A55%3A43Z&sks=b&skv=2018-11-09&sig=p%2BHZ6tC%2FvzhmRLsZvmn%2F9vE9z9Ro65%2Bw1qFK6XDpkeA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjI0MSwibmJmIjoxNzk3Njk1OTQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hvehVEc8-AtHr6-TtuPsqM1wfCHgJeJQP7lHgQD417g&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 8705368,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:59:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-05-smart-solar-bench-charging_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging_gltf.zip",
+          "size": 8357240,
+          "sha256": "b3233888999af3734a1687255b52a85b1799d2e38c72c814784d0486f278f813",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fb984b8e-399a-4256-b96e-95179ca85e58?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A59%3A40Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A58%3A42Z&ske=2026-12-19T16%3A59%3A40Z&sks=b&skv=2018-11-09&sig=h8cFlL%2FW4SO3lI08dp1QGtHRXe1l%2FvP7Pg8C6Rd1vgY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjI0MSwibmJmIjoxNzk3Njk1OTQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hvehVEc8-AtHr6-TtuPsqM1wfCHgJeJQP7lHgQD417g&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 8357240,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:59:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-05-smart-solar-bench-charging.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 23,294 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging.blend",
+          "size": 7501010,
+          "sha256": "8cf47e49ef63ffdcb5cf7c7a632d927872b45165457ccdbf24a61d105697ef7a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f695e776-0e77-432a-afda-fcfb65ca10f7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A33%3A44Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A33%3A44Z&ske=2026-12-19T16%3A33%3A44Z&sks=b&skv=2018-11-09&sig=7IG6uuU6cS6ApdcZKUGWVDVX%2BSVHCuV9TbdPyr5cZPg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjI0MSwibmJmIjoxNzk3Njk1OTQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hvehVEc8-AtHr6-TtuPsqM1wfCHgJeJQP7lHgQD417g&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 7501010,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:59:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-05-smart-solar-bench-charging.fbx",
+          "format": "FBX",
+          "description": "FBX · 23,294 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging.fbx",
+          "size": 1098524,
+          "sha256": "24ba004b48a0a4f6b86436db147b10f50b40b1d4692cf12899cfa0d9ddaea97f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/70bca583-24a7-4ba4-acd0-ae5a2b6f3da0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A52%3A25Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A51%3A40Z&ske=2026-12-19T16%3A52%3A25Z&sks=b&skv=2018-11-09&sig=6qYb4KXgJCsPmvBfdKgw8JFwZlNYOa38FT1m9l%2F0slI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjI0MiwibmJmIjoxNzk3Njk1OTQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.08WOvalMGYmOg7gL2mjxH1Qs0PcJ9CU4349BJY_FAwU&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1098524,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:59:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-05-smart-solar-bench-charging.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 23,294 삼각형 · UV/노멀 · mtllib arch-05-smart-solar-bench-charging.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging.obj",
+          "size": 2083534,
+          "sha256": "bb930d70ff6d728275a4c5142edf1a779d523296ff20ed0f3f2800a8ba33d116",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b45bb082-f04b-46f5-ae20-a9cf3e9e5fcd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A51%3A48Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A51%3A01Z&ske=2026-12-19T16%3A51%3A48Z&sks=b&skv=2018-11-09&sig=t%2FK9VCp9h7p4FZBH4BLG9R%2FSiiIIlZOVNQpSikdNMKA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjI0MiwibmJmIjoxNzk3Njk1OTQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.08WOvalMGYmOg7gL2mjxH1Qs0PcJ9CU4349BJY_FAwU&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2083534,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:59:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-05-smart-solar-bench-charging.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging.mtl",
+          "size": 4324,
+          "sha256": "9e3969c00b68eeeec54c24d3352fe3af11795a3d944cf71001eb5977bf9b8887",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a00aef5c-2c30-4335-803a-e99ea0653d9d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A40%3A01Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A39%3A54Z&ske=2026-12-19T16%3A40%3A01Z&sks=b&skv=2018-11-09&sig=08u8uh5t8j7p3B4sU9ppHXT77rZHdhQ4xrmyMHEsJts%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjI0MiwibmJmIjoxNzk3Njk1OTQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.08WOvalMGYmOg7gL2mjxH1Qs0PcJ9CU4349BJY_FAwU&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4324,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:59:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-05-smart-solar-bench-charging.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 23,294 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging.stl",
+          "size": 1164784,
+          "sha256": "1d3fcd59d0d6996e39b22ad4b94faae776de22b90bf6bac32cc079e30c55e790",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f8c56a97-9a01-4d59-a93b-60103f687644?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A44%3A11Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A43%3A42Z&ske=2026-12-19T16%3A44%3A11Z&sks=b&skv=2018-11-09&sig=xn9YrDdwL0CfKVMtWeeNCKdIfhiCtSyc1GEqrvplngk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjI0MywibmJmIjoxNzk3Njk1OTQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SoV8QaFo5Mma68lS7wludKakCCUSuBco_-o5B1iBHuc&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1164784,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:59:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-05-smart-solar-bench-charging_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging_textures_2k.zip",
+          "size": 8223748,
+          "sha256": "e24281ed26170db4fe769563f0291f7abd2642b9f70afbdeade46db0ac5590cb",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fc493fa7-4bbf-452b-ab5a-901e928dc4e7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A48%3A14Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A48%3A00Z&ske=2026-12-19T16%3A48%3A14Z&sks=b&skv=2018-11-09&sig=B0bJ4H3Dey4G9zsXuvPWqp7485wxlN3gJ3SrGJpozsk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjI0MywibmJmIjoxNzk3Njk1OTQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SoV8QaFo5Mma68lS7wludKakCCUSuBco_-o5B1iBHuc&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 8223748,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:59:03Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-05-smart-solar-bench-charging_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging_complete.zip",
+          "size": 23262280,
+          "sha256": "748e0441b2b98dca6f57346b23b116a40daaa3707717f178acccc8741245b25b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fdc7af9c-8620-423c-82bc-055bac04a890?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A50%3A59Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A50%3A35Z&ske=2026-12-19T16%3A50%3A59Z&sks=b&skv=2018-11-09&sig=mtBh4VYrhAEm2XmUjSW65NsZoZZAy8C7ZZzST%2BJQ2Y0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5Nzc0MywibmJmIjoxNzk3Njk1OTQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2ozc0cMDU1ILNDP-4FY3iEHrztptfnps8YmfV7AC0pA&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 23262280,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:59:03Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-05-smart-solar-bench-charging.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 23,294 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging.glb",
+            "size": 8705368,
+            "sha256": "4bcd3c1d63fd898e4e73beb49cac3e005c51ffe56c8885a9eb606b9cd8407eb0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e821d2a3-4ac5-4656-88b0-c90a92baee93?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A55%3A43Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A54%3A44Z&ske=2026-12-19T16%3A55%3A43Z&sks=b&skv=2018-11-09&sig=p%2BHZ6tC%2FvzhmRLsZvmn%2F9vE9z9Ro65%2Bw1qFK6XDpkeA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjI0MSwibmJmIjoxNzk3Njk1OTQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hvehVEc8-AtHr6-TtuPsqM1wfCHgJeJQP7lHgQD417g&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 8705368,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:59:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-05-smart-solar-bench-charging_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging_gltf.zip",
+            "size": 8357240,
+            "sha256": "b3233888999af3734a1687255b52a85b1799d2e38c72c814784d0486f278f813",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fb984b8e-399a-4256-b96e-95179ca85e58?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A59%3A40Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A58%3A42Z&ske=2026-12-19T16%3A59%3A40Z&sks=b&skv=2018-11-09&sig=h8cFlL%2FW4SO3lI08dp1QGtHRXe1l%2FvP7Pg8C6Rd1vgY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjI0MSwibmJmIjoxNzk3Njk1OTQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hvehVEc8-AtHr6-TtuPsqM1wfCHgJeJQP7lHgQD417g&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 8357240,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:59:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-05-smart-solar-bench-charging.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 23,294 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging.blend",
+            "size": 7501010,
+            "sha256": "8cf47e49ef63ffdcb5cf7c7a632d927872b45165457ccdbf24a61d105697ef7a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f695e776-0e77-432a-afda-fcfb65ca10f7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A33%3A44Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A33%3A44Z&ske=2026-12-19T16%3A33%3A44Z&sks=b&skv=2018-11-09&sig=7IG6uuU6cS6ApdcZKUGWVDVX%2BSVHCuV9TbdPyr5cZPg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjI0MSwibmJmIjoxNzk3Njk1OTQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hvehVEc8-AtHr6-TtuPsqM1wfCHgJeJQP7lHgQD417g&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 7501010,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:59:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-05-smart-solar-bench-charging.fbx",
+            "format": "FBX",
+            "description": "FBX · 23,294 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging.fbx",
+            "size": 1098524,
+            "sha256": "24ba004b48a0a4f6b86436db147b10f50b40b1d4692cf12899cfa0d9ddaea97f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/70bca583-24a7-4ba4-acd0-ae5a2b6f3da0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A52%3A25Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A51%3A40Z&ske=2026-12-19T16%3A52%3A25Z&sks=b&skv=2018-11-09&sig=6qYb4KXgJCsPmvBfdKgw8JFwZlNYOa38FT1m9l%2F0slI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjI0MiwibmJmIjoxNzk3Njk1OTQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.08WOvalMGYmOg7gL2mjxH1Qs0PcJ9CU4349BJY_FAwU&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1098524,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:59:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-05-smart-solar-bench-charging.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 23,294 삼각형 · UV/노멀 · mtllib arch-05-smart-solar-bench-charging.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging.obj",
+            "size": 2083534,
+            "sha256": "bb930d70ff6d728275a4c5142edf1a779d523296ff20ed0f3f2800a8ba33d116",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b45bb082-f04b-46f5-ae20-a9cf3e9e5fcd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A51%3A48Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A51%3A01Z&ske=2026-12-19T16%3A51%3A48Z&sks=b&skv=2018-11-09&sig=t%2FK9VCp9h7p4FZBH4BLG9R%2FSiiIIlZOVNQpSikdNMKA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjI0MiwibmJmIjoxNzk3Njk1OTQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.08WOvalMGYmOg7gL2mjxH1Qs0PcJ9CU4349BJY_FAwU&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2083534,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:59:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-05-smart-solar-bench-charging.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging.mtl",
+            "size": 4324,
+            "sha256": "9e3969c00b68eeeec54c24d3352fe3af11795a3d944cf71001eb5977bf9b8887",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a00aef5c-2c30-4335-803a-e99ea0653d9d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A40%3A01Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A39%3A54Z&ske=2026-12-19T16%3A40%3A01Z&sks=b&skv=2018-11-09&sig=08u8uh5t8j7p3B4sU9ppHXT77rZHdhQ4xrmyMHEsJts%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjI0MiwibmJmIjoxNzk3Njk1OTQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.08WOvalMGYmOg7gL2mjxH1Qs0PcJ9CU4349BJY_FAwU&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4324,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:59:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-05-smart-solar-bench-charging.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 23,294 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging.stl",
+            "size": 1164784,
+            "sha256": "1d3fcd59d0d6996e39b22ad4b94faae776de22b90bf6bac32cc079e30c55e790",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f8c56a97-9a01-4d59-a93b-60103f687644?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A44%3A11Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A43%3A42Z&ske=2026-12-19T16%3A44%3A11Z&sks=b&skv=2018-11-09&sig=xn9YrDdwL0CfKVMtWeeNCKdIfhiCtSyc1GEqrvplngk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjI0MywibmJmIjoxNzk3Njk1OTQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SoV8QaFo5Mma68lS7wludKakCCUSuBco_-o5B1iBHuc&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1164784,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:59:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-05-smart-solar-bench-charging_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging_textures_2k.zip",
+            "size": 8223748,
+            "sha256": "e24281ed26170db4fe769563f0291f7abd2642b9f70afbdeade46db0ac5590cb",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fc493fa7-4bbf-452b-ab5a-901e928dc4e7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A48%3A14Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A48%3A00Z&ske=2026-12-19T16%3A48%3A14Z&sks=b&skv=2018-11-09&sig=B0bJ4H3Dey4G9zsXuvPWqp7485wxlN3gJ3SrGJpozsk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjI0MywibmJmIjoxNzk3Njk1OTQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SoV8QaFo5Mma68lS7wludKakCCUSuBco_-o5B1iBHuc&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 8223748,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:59:03Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-05-smart-solar-bench-charging_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-05-smart-solar-bench-charging/arch-05-smart-solar-bench-charging_complete.zip",
+            "size": 23262280,
+            "sha256": "748e0441b2b98dca6f57346b23b116a40daaa3707717f178acccc8741245b25b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fdc7af9c-8620-423c-82bc-055bac04a890?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A50%3A59Z&rscd=attachment%3B+filename%3Darch-05-smart-solar-bench-charging_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A50%3A35Z&ske=2026-12-19T16%3A50%3A59Z&sks=b&skv=2018-11-09&sig=mtBh4VYrhAEm2XmUjSW65NsZoZZAy8C7ZZzST%2BJQ2Y0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5Nzc0MywibmJmIjoxNzk3Njk1OTQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2ozc0cMDU1ILNDP-4FY3iEHrztptfnps8YmfV7AC0pA&response-content-disposition=attachment%3B%20filename%3Darch-05-smart-solar-bench-charging_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 23262280,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:59:03Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T15:59:03Z"
     },
     {
       "id": "solid-oak-6seat-dining-table",
