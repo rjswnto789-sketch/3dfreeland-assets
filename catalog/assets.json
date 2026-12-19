@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T15:54:32Z",
+  "updated_at": "2026-12-19T15:55:03Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -18170,6 +18170,448 @@
         ]
       },
       "updated_at": "2026-12-19T15:54:32Z"
+    },
+    {
+      "id": "broadcast-teleprompter-studio-light",
+      "index": 28,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "방송용 프롬프터 & LED 스튜디오 조명 스탠드",
+        "en": "Broadcast Teleprompter & LED Studio Light Stand"
+      },
+      "description": "방송용 프롬프터 & LED 스튜디오 조명 스탠드(Broadcast Teleprompter & LED Studio Light Stand) — Free 3D Model · Free 3D Asset. 1563 x 1055 x 2029 mm 방송 스튜디오 세트입니다. 유압 헤드 3각 트라이포드에 시네마 카메라(매트박스·포커스 기어·모니터·레코더)와 후드형 프롬프터(45도 빔스플리터 유리·자체 발광 화면 ui_prompter·택시 라이트)가 올라가 있고, 두 번째 트라이포드에는 340 x 420 mm LED 패널(발광 디퓨저·에그크레이트·4면 반사판·요크·방열핀·전원 브릭)이 장착되어 있습니다. 바닥에는 클래퍼보드와 코일 케이블, 샌드백이 놓여 있습니다. 크기 1.563 x 1.055 x 2.029 m · 삼각형 18,628개 · 오브젝트 177개 · 재질 19개 · PBR 텍스처 12세트(alu_brushed·anodized·canvas_white·carbon·chrome·grille·powder_black·rubber·steel_brushed·twill·ui_prompter·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-28-broadcast-teleprompter-studio-light · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 방송 스튜디오·촬영 세트·공연장 아키비즈, 장비 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "프롬프터",
+        "텔레프롬프터",
+        "LED조명",
+        "스튜디오조명",
+        "트라이포드",
+        "시네마카메라",
+        "방송",
+        "스튜디오",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Teleprompter",
+        "LED Panel Light",
+        "Studio Light",
+        "Broadcast",
+        "Tripod",
+        "Cinema Camera",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/broadcast-teleprompter-studio-light",
+      "previews": [],
+      "specs": {
+        "triangles": 18628,
+        "objects": 177,
+        "materials": 19,
+        "dimensions_mm": [
+          1563,
+          1055,
+          2029
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "canvas_white",
+          "carbon",
+          "chrome",
+          "grille",
+          "powder_black",
+          "rubber",
+          "steel_brushed",
+          "twill",
+          "ui_prompter",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-28-broadcast-teleprompter-studio-light",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-28-broadcast-teleprompter-studio-light",
+        "release_id": 489221672,
+        "title": "방송용 프롬프터 & LED 스튜디오 조명 스탠드 (Broadcast Teleprompter & LED Studio Light Stand) — 원본 18,628 tris · 2K PBR",
+        "published_at": "2026-12-19T15:54:43Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-28-broadcast-teleprompter-studio-light.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 18,628 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light.glb",
+          "size": 5097468,
+          "sha256": "46f5562394d3102e44a63341a2357ed63f5cf603caa91346e6f08783116f80bc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6b6b0373-1855-473f-9153-9f59d068ecca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A36%3A47Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A36%3A23Z&ske=2026-12-19T16%3A36%3A47Z&sks=b&skv=2018-11-09&sig=8%2Fdt9Bjk337Sh7Y%2BQJ0Phjj80Y0k3GxjmIKHaxWl054%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAwMCwibmJmIjoxNzk3Njk1NzAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mGifJvu59IDubS31A0_RLZf6yqz8b0cyuQ69NyW3WDk&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 5097468,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-28-broadcast-teleprompter-studio-light_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light_gltf.zip",
+          "size": 5826816,
+          "sha256": "f7dec5b0dda11604c34af421806607c2f7d3d3b0d5f6305dd6a4178ae23d2b8d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e572a706-dc65-43fa-861d-9ec4f0ee063c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A33%3A38Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A33%3A14Z&ske=2026-12-19T16%3A33%3A38Z&sks=b&skv=2018-11-09&sig=1Sj9NFHVdwjoKpj1g9cOEyypHzhC8y2LkvfJEhz7PhM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAwMCwibmJmIjoxNzk3Njk1NzAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mGifJvu59IDubS31A0_RLZf6yqz8b0cyuQ69NyW3WDk&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5826816,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-28-broadcast-teleprompter-studio-light.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 18,628 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light.blend",
+          "size": 4387470,
+          "sha256": "46cfa9cb1e3818808cfd0d3baa8fc3f4b693c3a8257e341cf6e36985bd40dbee",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9affc13a-cd7d-4f0e-9a3f-cbf254f3d2d4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A53%3A50Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A53%3A29Z&ske=2026-12-19T16%3A53%3A50Z&sks=b&skv=2018-11-09&sig=pEaIz908AJnX99nxqNvQqMIBr9heeTa9PABqvkkwv%2B4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAwMCwibmJmIjoxNzk3Njk1NzAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mGifJvu59IDubS31A0_RLZf6yqz8b0cyuQ69NyW3WDk&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4387470,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-28-broadcast-teleprompter-studio-light.fbx",
+          "format": "FBX",
+          "description": "FBX · 18,628 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light.fbx",
+          "size": 905500,
+          "sha256": "13afc74c69e01e334c11c69bf76838db81a2ff1a15cd7bb82de3f2a35d355177",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cdfec1cf-a2df-4d13-9993-86b5883f30e1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A44%3A36Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A44%3A04Z&ske=2026-12-19T16%3A44%3A36Z&sks=b&skv=2018-11-09&sig=gh%2FemzGbL6cKtklRXHxpaSKeM773eD3oWZLXx%2BBAiE0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAwMSwibmJmIjoxNzk3Njk1NzAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.tSfIBKSree99ZHzQsvXDACjg6CpJelePcX0h-j2rtxY&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 905500,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-28-broadcast-teleprompter-studio-light.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 18,628 삼각형 · UV/노멀 · mtllib props-28-broadcast-teleprompter-studio-light.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light.obj",
+          "size": 1645829,
+          "sha256": "2774bc65e66fe53d3ff41259f856b5ad3b77c233f19a00d47cd2d1509661cda7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7e14e757-a66d-4f05-891a-00571af6f2c6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A32%3A38Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A32%3A14Z&ske=2026-12-19T16%3A32%3A38Z&sks=b&skv=2018-11-09&sig=adtsg9WE3sL%2Bb4RcJYPHMGYs18mMTZdHmfEUOuEVBWM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAwMSwibmJmIjoxNzk3Njk1NzAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.tSfIBKSree99ZHzQsvXDACjg6CpJelePcX0h-j2rtxY&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 1645829,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-28-broadcast-teleprompter-studio-light.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light.mtl",
+          "size": 3631,
+          "sha256": "d249a00061eac8d10400c895d8d5c75b56b6197ce8fd08f148af13c3666d915b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5ea47b6c-f9d9-4d86-acd5-8db3458c7b4c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A33%3A05Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A32%3A43Z&ske=2026-12-19T16%3A33%3A05Z&sks=b&skv=2018-11-09&sig=bHgyug5tAayzfH9M77OLDLRfewblbpyx5IvLbTvtC3U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAwMSwibmJmIjoxNzk3Njk1NzAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.tSfIBKSree99ZHzQsvXDACjg6CpJelePcX0h-j2rtxY&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3631,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-28-broadcast-teleprompter-studio-light.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 18,628 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light.stl",
+          "size": 931484,
+          "sha256": "d5f446adb4320e5549d452ff55220f8025828e9672fc6c99fb0d6c89d24c6445",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8ee050d8-f15d-4bae-a7df-68cf1c044b51?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A28%3A58Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A28%3A58Z&ske=2026-12-19T16%3A28%3A58Z&sks=b&skv=2018-11-09&sig=Xnp0DxCKGBvG9GREnKq96CW7CymGo4h%2FOMTqytB%2B2%2Bg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAwMiwibmJmIjoxNzk3Njk1NzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mRTP_q2FCVsXE3kX4v0Fh9003w-EoQ-plCfl3Aezow8&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 931484,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-28-broadcast-teleprompter-studio-light_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light_textures_2k.zip",
+          "size": 5658263,
+          "sha256": "942df19caf874b077ec762f35a9e870efce895eda9ad6e8bb1896ff100451248",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8be7ca5a-8599-486d-af9d-b350e8d1802e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A44%3A15Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A43%3A38Z&ske=2026-12-19T16%3A44%3A15Z&sks=b&skv=2018-11-09&sig=eiEKoSYsK7Vj7Nr%2FY9mJlvwfO%2FYjq%2FSPo42vTDZlaZg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAwMiwibmJmIjoxNzk3Njk1NzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mRTP_q2FCVsXE3kX4v0Fh9003w-EoQ-plCfl3Aezow8&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5658263,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-28-broadcast-teleprompter-studio-light_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light_complete.zip",
+          "size": 14818907,
+          "sha256": "165ea27cca491f7f531786a9d3da0ebb44d6ab5696daef01d3f66408bfeebc33",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a66d3b8d-c970-4724-9d47-da2c98a61451?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A29%3A50Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A29%3A38Z&ske=2026-12-19T16%3A29%3A50Z&sks=b&skv=2018-11-09&sig=hPYtvXmKcHUE6BTEQqE3ASncPoyp0W%2BhY6ahiF11YQQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NzUwMiwibmJmIjoxNzk3Njk1NzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QwL2W_0okndLAHZsnrv-QIfd2NUhR57nF7itFLUxR9c&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 14818907,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-28-broadcast-teleprompter-studio-light.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 18,628 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light.glb",
+            "size": 5097468,
+            "sha256": "46f5562394d3102e44a63341a2357ed63f5cf603caa91346e6f08783116f80bc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6b6b0373-1855-473f-9153-9f59d068ecca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A36%3A47Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A36%3A23Z&ske=2026-12-19T16%3A36%3A47Z&sks=b&skv=2018-11-09&sig=8%2Fdt9Bjk337Sh7Y%2BQJ0Phjj80Y0k3GxjmIKHaxWl054%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAwMCwibmJmIjoxNzk3Njk1NzAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mGifJvu59IDubS31A0_RLZf6yqz8b0cyuQ69NyW3WDk&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 5097468,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-28-broadcast-teleprompter-studio-light_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light_gltf.zip",
+            "size": 5826816,
+            "sha256": "f7dec5b0dda11604c34af421806607c2f7d3d3b0d5f6305dd6a4178ae23d2b8d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e572a706-dc65-43fa-861d-9ec4f0ee063c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A33%3A38Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A33%3A14Z&ske=2026-12-19T16%3A33%3A38Z&sks=b&skv=2018-11-09&sig=1Sj9NFHVdwjoKpj1g9cOEyypHzhC8y2LkvfJEhz7PhM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAwMCwibmJmIjoxNzk3Njk1NzAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mGifJvu59IDubS31A0_RLZf6yqz8b0cyuQ69NyW3WDk&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5826816,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-28-broadcast-teleprompter-studio-light.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 18,628 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light.blend",
+            "size": 4387470,
+            "sha256": "46cfa9cb1e3818808cfd0d3baa8fc3f4b693c3a8257e341cf6e36985bd40dbee",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9affc13a-cd7d-4f0e-9a3f-cbf254f3d2d4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A53%3A50Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A53%3A29Z&ske=2026-12-19T16%3A53%3A50Z&sks=b&skv=2018-11-09&sig=pEaIz908AJnX99nxqNvQqMIBr9heeTa9PABqvkkwv%2B4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAwMCwibmJmIjoxNzk3Njk1NzAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mGifJvu59IDubS31A0_RLZf6yqz8b0cyuQ69NyW3WDk&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4387470,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-28-broadcast-teleprompter-studio-light.fbx",
+            "format": "FBX",
+            "description": "FBX · 18,628 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light.fbx",
+            "size": 905500,
+            "sha256": "13afc74c69e01e334c11c69bf76838db81a2ff1a15cd7bb82de3f2a35d355177",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cdfec1cf-a2df-4d13-9993-86b5883f30e1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A44%3A36Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A44%3A04Z&ske=2026-12-19T16%3A44%3A36Z&sks=b&skv=2018-11-09&sig=gh%2FemzGbL6cKtklRXHxpaSKeM773eD3oWZLXx%2BBAiE0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAwMSwibmJmIjoxNzk3Njk1NzAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.tSfIBKSree99ZHzQsvXDACjg6CpJelePcX0h-j2rtxY&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 905500,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-28-broadcast-teleprompter-studio-light.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 18,628 삼각형 · UV/노멀 · mtllib props-28-broadcast-teleprompter-studio-light.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light.obj",
+            "size": 1645829,
+            "sha256": "2774bc65e66fe53d3ff41259f856b5ad3b77c233f19a00d47cd2d1509661cda7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7e14e757-a66d-4f05-891a-00571af6f2c6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A32%3A38Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A32%3A14Z&ske=2026-12-19T16%3A32%3A38Z&sks=b&skv=2018-11-09&sig=adtsg9WE3sL%2Bb4RcJYPHMGYs18mMTZdHmfEUOuEVBWM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAwMSwibmJmIjoxNzk3Njk1NzAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.tSfIBKSree99ZHzQsvXDACjg6CpJelePcX0h-j2rtxY&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 1645829,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-28-broadcast-teleprompter-studio-light.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light.mtl",
+            "size": 3631,
+            "sha256": "d249a00061eac8d10400c895d8d5c75b56b6197ce8fd08f148af13c3666d915b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5ea47b6c-f9d9-4d86-acd5-8db3458c7b4c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A33%3A05Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A32%3A43Z&ske=2026-12-19T16%3A33%3A05Z&sks=b&skv=2018-11-09&sig=bHgyug5tAayzfH9M77OLDLRfewblbpyx5IvLbTvtC3U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAwMSwibmJmIjoxNzk3Njk1NzAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.tSfIBKSree99ZHzQsvXDACjg6CpJelePcX0h-j2rtxY&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3631,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-28-broadcast-teleprompter-studio-light.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 18,628 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light.stl",
+            "size": 931484,
+            "sha256": "d5f446adb4320e5549d452ff55220f8025828e9672fc6c99fb0d6c89d24c6445",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8ee050d8-f15d-4bae-a7df-68cf1c044b51?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A28%3A58Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A28%3A58Z&ske=2026-12-19T16%3A28%3A58Z&sks=b&skv=2018-11-09&sig=Xnp0DxCKGBvG9GREnKq96CW7CymGo4h%2FOMTqytB%2B2%2Bg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAwMiwibmJmIjoxNzk3Njk1NzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mRTP_q2FCVsXE3kX4v0Fh9003w-EoQ-plCfl3Aezow8&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 931484,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-28-broadcast-teleprompter-studio-light_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light_textures_2k.zip",
+            "size": 5658263,
+            "sha256": "942df19caf874b077ec762f35a9e870efce895eda9ad6e8bb1896ff100451248",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8be7ca5a-8599-486d-af9d-b350e8d1802e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A44%3A15Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A43%3A38Z&ske=2026-12-19T16%3A44%3A15Z&sks=b&skv=2018-11-09&sig=eiEKoSYsK7Vj7Nr%2FY9mJlvwfO%2FYjq%2FSPo42vTDZlaZg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAwMiwibmJmIjoxNzk3Njk1NzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mRTP_q2FCVsXE3kX4v0Fh9003w-EoQ-plCfl3Aezow8&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5658263,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-28-broadcast-teleprompter-studio-light_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-28-broadcast-teleprompter-studio-light/props-28-broadcast-teleprompter-studio-light_complete.zip",
+            "size": 14818907,
+            "sha256": "165ea27cca491f7f531786a9d3da0ebb44d6ab5696daef01d3f66408bfeebc33",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a66d3b8d-c970-4724-9d47-da2c98a61451?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A29%3A50Z&rscd=attachment%3B+filename%3Dprops-28-broadcast-teleprompter-studio-light_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A29%3A38Z&ske=2026-12-19T16%3A29%3A50Z&sks=b&skv=2018-11-09&sig=hPYtvXmKcHUE6BTEQqE3ASncPoyp0W%2BhY6ahiF11YQQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NzUwMiwibmJmIjoxNzk3Njk1NzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QwL2W_0okndLAHZsnrv-QIfd2NUhR57nF7itFLUxR9c&response-content-disposition=attachment%3B%20filename%3Dprops-28-broadcast-teleprompter-studio-light_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 14818907,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T15:55:03Z"
     }
   ]
 }
