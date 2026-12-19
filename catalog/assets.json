@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T01:49:27Z",
+  "updated_at": "2026-12-19T02:09:01Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -2522,6 +2522,416 @@
         ]
       },
       "updated_at": "2026-12-19T01:49:27Z"
+    },
+    {
+      "id": "round-stone-cafe-table",
+      "index": 7,
+      "category": "furniture",
+      "category_ko": "가구",
+      "name": {
+        "ko": "원형 스톤 카페 테이블",
+        "en": "Round Stone-Top Cafe Table"
+      },
+      "description": "원형 스톤 카페 테이블 · 21,996 삼각형 · 2K PBR · 7포맷",
+      "tags": [
+        "가구",
+        "원형 스톤 카페 테이블"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/round-stone-cafe-table",
+      "previews": [],
+      "specs": {
+        "triangles": 21996,
+        "objects": 12,
+        "materials": 6,
+        "dimensions_mm": [
+          840,
+          840,
+          786
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "travertine",
+          "whiteoak",
+          "brass",
+          "woolfelt"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "furniture-07-round-stone-cafe-table",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-07-round-stone-cafe-table",
+        "release_id": 488694952,
+        "title": "furniture-07 · 원형 스톤 카페 테이블",
+        "published_at": "2026-12-19T02:08:40Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "furniture-07-round-stone-cafe-table.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 21,996 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table.glb",
+          "size": 3469124,
+          "sha256": "11ff505991ad870c278953c7b6494ebe50dc99f921baba430f10f04ec576cae1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6cd1b85c-f0e8-4421-a24a-9e148dbaae2b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A28Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A53Z&ske=2026-12-19T02%3A48%3A28Z&sks=b&skv=2018-11-09&sig=NtEaAlg4EZ9n%2Ft44FtCQAOwTwmK3kR6Th1XiEafRVb0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjQzNywibmJmIjoxNzk3NjQ2MTM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lGDuej2pFSN6DTD553KspMfteSkhNabzxLgVX-59mb4&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 3469124,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:08:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-07-round-stone-cafe-table_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table_gltf.zip",
+          "size": 3434936,
+          "sha256": "18dcdbdcb86054e2d34b1bd6a8d1465e60b55b389c4a5ed2debcd25a4a1ab792",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ad32014e-45ee-4d73-9902-0769451b0fce?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A00Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A36Z&ske=2026-12-19T02%3A48%3A00Z&sks=b&skv=2018-11-09&sig=LkvcAcGB%2F5LM5Fp4PSL3QCnLoGVeSkS%2BeQe8wrJGy4g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjQzOCwibmJmIjoxNzk3NjQ2MTM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wQicbXPmYE8zwbz2IyYdSPvHuFaIRr1HruaPUumGEx4&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3434936,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:08:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-07-round-stone-cafe-table.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 21,996 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table.blend",
+          "size": 3331581,
+          "sha256": "e646308abab2596c60e6f326f127d572e01675f5b1d0f6fa17c509e6ff725bf3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a78ae045-133f-4055-9cc3-e49e005ca4b6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A45Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A46%3A54Z&ske=2026-12-19T02%3A47%3A45Z&sks=b&skv=2018-11-09&sig=qSUDw270uNvJA%2B2ad3q0ynmHJnvTjBxwQjhisdBfF2A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjQzOCwibmJmIjoxNzk3NjQ2MTM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wQicbXPmYE8zwbz2IyYdSPvHuFaIRr1HruaPUumGEx4&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 3331581,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:08:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-07-round-stone-cafe-table.fbx",
+          "format": "FBX",
+          "description": "FBX · 21,996 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table.fbx",
+          "size": 473612,
+          "sha256": "f51596a34c8a3cc4a36bfed5f89bc8a91c0630b6f58f12ba1c443248635f40b6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/279dcf0f-22c3-407a-8110-9f44621aad74?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T03%3A02%3A30Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T02%3A01%3A36Z&ske=2026-12-19T03%3A02%3A30Z&sks=b&skv=2018-11-09&sig=FMdtClLEycMPqOIM1RxaBrQzflgGaQU6hTnIPaZ%2F06M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjQzOCwibmJmIjoxNzk3NjQ2MTM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wQicbXPmYE8zwbz2IyYdSPvHuFaIRr1HruaPUumGEx4&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 473612,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:08:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-07-round-stone-cafe-table.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 21,996 삼각형 · UV/노멀 · mtllib furniture-07-round-stone-cafe-table.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table.obj",
+          "size": 1580686,
+          "sha256": "6f16f091125a32092b47400219c5dd603f1719bfcf1a3590c1548bd177c81dc7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fb51e870-a47b-4f68-8f1f-26877d738fcf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A32Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A48Z&ske=2026-12-19T02%3A48%3A32Z&sks=b&skv=2018-11-09&sig=QW9Qojr19VI9Y1KygJvz0VO7s4zwG3YnAGdkY6xHjMs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjQzOSwibmJmIjoxNzk3NjQ2MTM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.n5EYOj-Ubth0Nt4iW6sSzI704Qi3n4YTqOBmWzR1sdg&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 1580686,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:08:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-07-round-stone-cafe-table.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table.mtl",
+          "size": 1189,
+          "sha256": "489d7403870acaec8a91748e07f0272f6f678a557359bd8447b7aae13a1c2892",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c63eb14c-059e-439c-a0c1-52f0fe37394e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T03%3A08%3A48Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T02%3A08%3A43Z&ske=2026-12-19T03%3A08%3A48Z&sks=b&skv=2018-11-09&sig=wqqsJt1X%2FGoRA%2BGGgjDOIOrBjyczMysXwgD6JGoVmKw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjQzOSwibmJmIjoxNzk3NjQ2MTM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.n5EYOj-Ubth0Nt4iW6sSzI704Qi3n4YTqOBmWzR1sdg&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 1189,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:08:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-07-round-stone-cafe-table.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 21,996 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table.stl",
+          "size": 1099884,
+          "sha256": "7306c223fadd458800733e88aae67241733d3040c9c4669a71ec62020b369832",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a80984b4-e9b4-49bb-8f34-1c59227873d8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A40Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A46%3A46Z&ske=2026-12-19T02%3A47%3A40Z&sks=b&skv=2018-11-09&sig=CTT6ZUG7Mtz7NVArquKAGqYt2QroOjTQWMkR%2FKfu%2FFk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjQzOSwibmJmIjoxNzk3NjQ2MTM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.n5EYOj-Ubth0Nt4iW6sSzI704Qi3n4YTqOBmWzR1sdg&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1099884,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:08:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-07-round-stone-cafe-table_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table_textures_2k.zip",
+          "size": 3212978,
+          "sha256": "4a3dd74176d6ca65a5fc44c5945f24f83183548125e1a7091c68f12f31bcf9cc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fb0416a9-4629-4865-b7e0-8b93b8c74028?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A31Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A38Z&ske=2026-12-19T02%3A48%3A31Z&sks=b&skv=2018-11-09&sig=8JB5MSm94jYK7nCC4EehHN0WuVzn4E4ZXEPTR0naQlo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjQ0MCwibmJmIjoxNzk3NjQ2MTQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YhkM2-YJXbcA36FmfKmZkBIAMmGOa0hFNX4LNKQdeJQ&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3212978,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:09:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-07-round-stone-cafe-table_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table_complete.zip",
+          "size": 10713113,
+          "sha256": "8a3e30ccf8e9e151ac2e3ce52ad43adf6ad641298ec0c42016216727d0f82dbd",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/047b10c4-9400-401a-a97e-7961cfe5e863?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A55Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A17Z&ske=2026-12-19T02%3A47%3A55Z&sks=b&skv=2018-11-09&sig=ObCKcaldSShzVuF9nsQCUDjDPzIIoV%2FLPY4XHuVoRHk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Nzk0MSwibmJmIjoxNzk3NjQ2MTQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qTjav8Za1o5QZeT5QMp21U3RzZJLM2yzIlHNuiYdFcA&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 10713113,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:09:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "furniture-07-round-stone-cafe-table.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 21,996 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table.glb",
+            "size": 3469124,
+            "sha256": "11ff505991ad870c278953c7b6494ebe50dc99f921baba430f10f04ec576cae1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6cd1b85c-f0e8-4421-a24a-9e148dbaae2b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A28Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A53Z&ske=2026-12-19T02%3A48%3A28Z&sks=b&skv=2018-11-09&sig=NtEaAlg4EZ9n%2Ft44FtCQAOwTwmK3kR6Th1XiEafRVb0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjQzNywibmJmIjoxNzk3NjQ2MTM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lGDuej2pFSN6DTD553KspMfteSkhNabzxLgVX-59mb4&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 3469124,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:08:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "furniture-07-round-stone-cafe-table_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table_gltf.zip",
+            "size": 3434936,
+            "sha256": "18dcdbdcb86054e2d34b1bd6a8d1465e60b55b389c4a5ed2debcd25a4a1ab792",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ad32014e-45ee-4d73-9902-0769451b0fce?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A00Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A36Z&ske=2026-12-19T02%3A48%3A00Z&sks=b&skv=2018-11-09&sig=LkvcAcGB%2F5LM5Fp4PSL3QCnLoGVeSkS%2BeQe8wrJGy4g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjQzOCwibmJmIjoxNzk3NjQ2MTM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wQicbXPmYE8zwbz2IyYdSPvHuFaIRr1HruaPUumGEx4&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3434936,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:08:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "furniture-07-round-stone-cafe-table.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 21,996 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table.blend",
+            "size": 3331581,
+            "sha256": "e646308abab2596c60e6f326f127d572e01675f5b1d0f6fa17c509e6ff725bf3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a78ae045-133f-4055-9cc3-e49e005ca4b6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A45Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A46%3A54Z&ske=2026-12-19T02%3A47%3A45Z&sks=b&skv=2018-11-09&sig=qSUDw270uNvJA%2B2ad3q0ynmHJnvTjBxwQjhisdBfF2A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjQzOCwibmJmIjoxNzk3NjQ2MTM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wQicbXPmYE8zwbz2IyYdSPvHuFaIRr1HruaPUumGEx4&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 3331581,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:08:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "furniture-07-round-stone-cafe-table.fbx",
+            "format": "FBX",
+            "description": "FBX · 21,996 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table.fbx",
+            "size": 473612,
+            "sha256": "f51596a34c8a3cc4a36bfed5f89bc8a91c0630b6f58f12ba1c443248635f40b6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/279dcf0f-22c3-407a-8110-9f44621aad74?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T03%3A02%3A30Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T02%3A01%3A36Z&ske=2026-12-19T03%3A02%3A30Z&sks=b&skv=2018-11-09&sig=FMdtClLEycMPqOIM1RxaBrQzflgGaQU6hTnIPaZ%2F06M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjQzOCwibmJmIjoxNzk3NjQ2MTM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wQicbXPmYE8zwbz2IyYdSPvHuFaIRr1HruaPUumGEx4&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 473612,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:08:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "furniture-07-round-stone-cafe-table.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 21,996 삼각형 · UV/노멀 · mtllib furniture-07-round-stone-cafe-table.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table.obj",
+            "size": 1580686,
+            "sha256": "6f16f091125a32092b47400219c5dd603f1719bfcf1a3590c1548bd177c81dc7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fb51e870-a47b-4f68-8f1f-26877d738fcf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A32Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A48Z&ske=2026-12-19T02%3A48%3A32Z&sks=b&skv=2018-11-09&sig=QW9Qojr19VI9Y1KygJvz0VO7s4zwG3YnAGdkY6xHjMs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjQzOSwibmJmIjoxNzk3NjQ2MTM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.n5EYOj-Ubth0Nt4iW6sSzI704Qi3n4YTqOBmWzR1sdg&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 1580686,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:08:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "furniture-07-round-stone-cafe-table.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table.mtl",
+            "size": 1189,
+            "sha256": "489d7403870acaec8a91748e07f0272f6f678a557359bd8447b7aae13a1c2892",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c63eb14c-059e-439c-a0c1-52f0fe37394e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T03%3A08%3A48Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T02%3A08%3A43Z&ske=2026-12-19T03%3A08%3A48Z&sks=b&skv=2018-11-09&sig=wqqsJt1X%2FGoRA%2BGGgjDOIOrBjyczMysXwgD6JGoVmKw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjQzOSwibmJmIjoxNzk3NjQ2MTM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.n5EYOj-Ubth0Nt4iW6sSzI704Qi3n4YTqOBmWzR1sdg&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 1189,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:08:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "furniture-07-round-stone-cafe-table.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 21,996 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table.stl",
+            "size": 1099884,
+            "sha256": "7306c223fadd458800733e88aae67241733d3040c9c4669a71ec62020b369832",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a80984b4-e9b4-49bb-8f34-1c59227873d8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A40Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A46%3A46Z&ske=2026-12-19T02%3A47%3A40Z&sks=b&skv=2018-11-09&sig=CTT6ZUG7Mtz7NVArquKAGqYt2QroOjTQWMkR%2FKfu%2FFk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjQzOSwibmJmIjoxNzk3NjQ2MTM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.n5EYOj-Ubth0Nt4iW6sSzI704Qi3n4YTqOBmWzR1sdg&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1099884,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:08:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "furniture-07-round-stone-cafe-table_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table_textures_2k.zip",
+            "size": 3212978,
+            "sha256": "4a3dd74176d6ca65a5fc44c5945f24f83183548125e1a7091c68f12f31bcf9cc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fb0416a9-4629-4865-b7e0-8b93b8c74028?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A31Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A38Z&ske=2026-12-19T02%3A48%3A31Z&sks=b&skv=2018-11-09&sig=8JB5MSm94jYK7nCC4EehHN0WuVzn4E4ZXEPTR0naQlo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjQ0MCwibmJmIjoxNzk3NjQ2MTQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YhkM2-YJXbcA36FmfKmZkBIAMmGOa0hFNX4LNKQdeJQ&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3212978,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:09:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "furniture-07-round-stone-cafe-table_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-07-round-stone-cafe-table/furniture-07-round-stone-cafe-table_complete.zip",
+            "size": 10713113,
+            "sha256": "8a3e30ccf8e9e151ac2e3ce52ad43adf6ad641298ec0c42016216727d0f82dbd",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/047b10c4-9400-401a-a97e-7961cfe5e863?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A55Z&rscd=attachment%3B+filename%3Dfurniture-07-round-stone-cafe-table_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A17Z&ske=2026-12-19T02%3A47%3A55Z&sks=b&skv=2018-11-09&sig=ObCKcaldSShzVuF9nsQCUDjDPzIIoV%2FLPY4XHuVoRHk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0Nzk0MSwibmJmIjoxNzk3NjQ2MTQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qTjav8Za1o5QZeT5QMp21U3RzZJLM2yzIlHNuiYdFcA&response-content-disposition=attachment%3B%20filename%3Dfurniture-07-round-stone-cafe-table_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 10713113,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:09:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T02:09:01Z"
     }
   ]
 }
