@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T15:59:03Z",
+  "updated_at": "2026-12-19T22:46:51Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -21721,6 +21721,451 @@
         ]
       },
       "updated_at": "2026-12-19T15:57:58Z"
+    },
+    {
+      "id": "collaborative-robot-arm-gripper",
+      "index": 34,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "산업용 협동로봇 암 & 그리퍼·티치 펜던트",
+        "en": "Industrial Collaborative Robot Arm & Gripper with Teach Pendant"
+      },
+      "description": "산업용 협동로봇 암 & 그리퍼·티치 펜던트(Industrial Collaborative Robot Arm & Gripper with Teach Pendant) — Free 3D Model · Free 3D Asset. 858 x 1158 x 1288 mm 6축 협동로봇 셀입니다. 블랙 제어 캐비닛 위에 화이트·블루 6축 협동로봇 암을 올리고, 평행 2핑거 그리퍼로 오크 작업대의 알루미늄 가공 소재를 집고 있습니다. 작업대에는 고정 지그 플레이트·부품 트레이·캘리브레이션 블록이 놓여 있고, 스탠드형 티치 펜던트의 자체 발광 화면(ui_cobot)과 비상정지 버튼, 캐비닛 앞면의 아날로그 게이지·루버 벤트·위험 스트라이프가 포함됩니다. 크기 0.858 x 1.158 x 1.288 m · 삼각형 24,882개 · 오브젝트 182개 · 재질 23개 · PBR 텍스처 15세트(alu_brushed·anodized·chrome·dial·enamel_white·grille·hdpe·powder_black·powderw·rubber·steel_brushed·sticker·ui_cobot·warn·whiteoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-34-collaborative-robot-arm-gripper · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 산업·제조 스마트팩토리 아키비즈, 로봇·장비 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "협동로봇",
+        "코봇",
+        "로봇암",
+        "그리퍼",
+        "티치펜던트",
+        "산업용로봇",
+        "스마트팩토리",
+        "자동화",
+        "아키비즈",
+        "Collaborative Robot",
+        "Cobot",
+        "Robot Arm",
+        "Gripper",
+        "Teach Pendant",
+        "Industrial Robot",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/collaborative-robot-arm-gripper",
+      "previews": [],
+      "specs": {
+        "triangles": 24882,
+        "objects": 182,
+        "materials": 23,
+        "dimensions_mm": [
+          858,
+          1158,
+          1288
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "chrome",
+          "dial",
+          "enamel_white",
+          "grille",
+          "hdpe",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "ui_cobot",
+          "warn",
+          "whiteoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-34-collaborative-robot-arm-gripper",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-34-collaborative-robot-arm-gripper",
+        "release_id": 489516152,
+        "title": "산업용 협동로봇 암 & 그리퍼·티치 펜던트 (Industrial Collaborative Robot Arm & Gripper with Teach Pendant) — 원본 24,882 tris · 2K PBR",
+        "published_at": "2026-12-19T22:46:29Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-34-collaborative-robot-arm-gripper.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 24,882 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper.glb",
+          "size": 7301072,
+          "sha256": "cd9f45210e0f8a54e751e41995f29efa0cf3d786a072c0e3591b420bf20d1e64",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/76a9027e-5f95-40d2-877c-658099bfcc6a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A28%3A49Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A28%3A35Z&ske=2026-12-19T23%3A28%3A49Z&sks=b&skv=2018-11-09&sig=1PqVuKvjuL8nQuWgNzj7cwHClO5XQMkKecgx%2BUA33Tg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDcwOCwibmJmIjoxNzk3NzIwNDA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Upc-QRSgx1Knc55rEyoQQTJI6Y5CRAW1IDvRF38D47s&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7301072,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:46:48Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-34-collaborative-robot-arm-gripper_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper_gltf.zip",
+          "size": 7402901,
+          "sha256": "91f92b5f42a80c1b9d5aefe55346714ab0f8c9a0d3567fee0f3bdc4e8462467d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cde4e509-caf3-48ef-b5bf-a6dde5ae64b9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A28%3A24Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A28%3A02Z&ske=2026-12-19T23%3A28%3A24Z&sks=b&skv=2018-11-09&sig=HfM7d0OyhYxQ6PrD3OiVifUHTs%2BiDWjXTNqiIBN0Xms%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDcwOSwibmJmIjoxNzk3NzIwNDA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.xYIElUPiLZQKT-gxQMtsyavf6G4yW2zOwDxoQuH1VIs&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7402901,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:46:48Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-34-collaborative-robot-arm-gripper.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 24,882 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper.blend",
+          "size": 6809572,
+          "sha256": "5d8b7f3529326ce75a0b5a38d90c94543ad16a81c3503ff68d44ca557a1b4b56",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7f08accb-1d75-42fb-ac0b-82a91891461a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A27%3A46Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A27%3A43Z&ske=2026-12-19T23%3A27%3A46Z&sks=b&skv=2018-11-09&sig=P4N6LjrogBKPz6vEDx8pwV21GJiyH8sQARfsQqv5xpA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDcwOSwibmJmIjoxNzk3NzIwNDA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.xYIElUPiLZQKT-gxQMtsyavf6G4yW2zOwDxoQuH1VIs&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6809572,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:46:49Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-34-collaborative-robot-arm-gripper.fbx",
+          "format": "FBX",
+          "description": "FBX · 24,882 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper.fbx",
+          "size": 1049980,
+          "sha256": "3931f05ff8e7fe17673d6fb22aa7e8410f72775be201e76aa15f65481ab9d762",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/de57c9db-fd8c-4e21-acf3-54eb5df06003?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A45%3A08Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A45%3A04Z&ske=2026-12-19T23%3A45%3A08Z&sks=b&skv=2018-11-09&sig=GF7PBv0JadPfJkZw6Juni7PWra4NmqlNIZ2aLjrtKDA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDcxMCwibmJmIjoxNzk3NzIwNDEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GdvnpMFo-ncpMwpCySKTzqFqqxmd8kTe01pUl3WtDRc&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1049980,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:46:49Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-34-collaborative-robot-arm-gripper.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 24,882 삼각형 · UV/노멀 · mtllib props-34-collaborative-robot-arm-gripper.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper.obj",
+          "size": 2173928,
+          "sha256": "e389ab573095d34df2a2855c79d2fd95d9c91e0341d65b5901bd16381ec2a630",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/be0a8558-9ad8-408a-a01a-65db4a2dd7a7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A29%3A28Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A29%3A16Z&ske=2026-12-19T23%3A29%3A28Z&sks=b&skv=2018-11-09&sig=uDA6ISXXPR8NQAG7eeKLy%2FmF0wMy%2F9EPo0tum2B5IUk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDcxMCwibmJmIjoxNzk3NzIwNDEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GdvnpMFo-ncpMwpCySKTzqFqqxmd8kTe01pUl3WtDRc&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2173928,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:46:50Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-34-collaborative-robot-arm-gripper.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper.mtl",
+          "size": 4565,
+          "sha256": "47e7e298fa8da9fc50d024d4803e8c6980425f4bddf559d03843c41ca94f2e71",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/128da04c-cfa2-4a71-b0f0-cf2f3e7b916a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A26%3A37Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A26%3A05Z&ske=2026-12-19T23%3A26%3A37Z&sks=b&skv=2018-11-09&sig=7TM6JCk3KQEknMKY0klDo0N0bzkGf%2B89eTulfag5SBI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDcxMCwibmJmIjoxNzk3NzIwNDEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GdvnpMFo-ncpMwpCySKTzqFqqxmd8kTe01pUl3WtDRc&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4565,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:46:50Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-34-collaborative-robot-arm-gripper.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 24,882 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper.stl",
+          "size": 1244184,
+          "sha256": "725e2ab0e084c81778e193b33eac088b46c02935d704ac5c28261871c039c12b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0707e108-4c41-46f5-99ca-72a089f7f660?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A26%3A08Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A26%3A06Z&ske=2026-12-19T23%3A26%3A08Z&sks=b&skv=2018-11-09&sig=9rg5LvtZyhcqbxFrDRCopMwlDz8DWjC7yCUnStPPVoI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDcxMCwibmJmIjoxNzk3NzIwNDEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GdvnpMFo-ncpMwpCySKTzqFqqxmd8kTe01pUl3WtDRc&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1244184,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:46:50Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-34-collaborative-robot-arm-gripper_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper_textures_2k.zip",
+          "size": 7169527,
+          "sha256": "87dfa48c86087d91307e22bae7f986df4a391641d507112d02d3b9fd75187448",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ce914647-41d7-4814-9bbd-95b02fcf7a92?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A32%3A56Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A32%3A44Z&ske=2026-12-19T23%3A32%3A56Z&sks=b&skv=2018-11-09&sig=0aubxPHYY%2FTt%2FgVPgQSGtepvpiFR3DIhZANatsDv9b8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDcxMSwibmJmIjoxNzk3NzIwNDExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GbO1QHm3uiMipmXg78tpPi0gMcPWyNO47qd1SQxkEwU&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7169527,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:46:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-34-collaborative-robot-arm-gripper_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper_complete.zip",
+          "size": 21089651,
+          "sha256": "7396ebfdb7538a6a669dddf794a68eb5122adc980a623335d06978149efbf466",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/39555edc-fa44-43db-ada9-b24775c3d8ab?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A45%3A56Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A45%3A14Z&ske=2026-12-19T23%3A45%3A56Z&sks=b&skv=2018-11-09&sig=58qsCdqJ79w6U5Nuw7UE%2B1mhAQHbNh1x81BOR6aUJvs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMjIxMSwibmJmIjoxNzk3NzIwNDExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.oOEBIXbnBpGM20rT_rRZ4WKSAGqXAUDdNp6Fu-IlfiI&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 21089651,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:46:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-34-collaborative-robot-arm-gripper.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 24,882 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper.glb",
+            "size": 7301072,
+            "sha256": "cd9f45210e0f8a54e751e41995f29efa0cf3d786a072c0e3591b420bf20d1e64",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/76a9027e-5f95-40d2-877c-658099bfcc6a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A28%3A49Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A28%3A35Z&ske=2026-12-19T23%3A28%3A49Z&sks=b&skv=2018-11-09&sig=1PqVuKvjuL8nQuWgNzj7cwHClO5XQMkKecgx%2BUA33Tg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDcwOCwibmJmIjoxNzk3NzIwNDA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Upc-QRSgx1Knc55rEyoQQTJI6Y5CRAW1IDvRF38D47s&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7301072,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:46:48Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-34-collaborative-robot-arm-gripper_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper_gltf.zip",
+            "size": 7402901,
+            "sha256": "91f92b5f42a80c1b9d5aefe55346714ab0f8c9a0d3567fee0f3bdc4e8462467d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cde4e509-caf3-48ef-b5bf-a6dde5ae64b9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A28%3A24Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A28%3A02Z&ske=2026-12-19T23%3A28%3A24Z&sks=b&skv=2018-11-09&sig=HfM7d0OyhYxQ6PrD3OiVifUHTs%2BiDWjXTNqiIBN0Xms%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDcwOSwibmJmIjoxNzk3NzIwNDA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.xYIElUPiLZQKT-gxQMtsyavf6G4yW2zOwDxoQuH1VIs&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7402901,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:46:48Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-34-collaborative-robot-arm-gripper.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 24,882 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper.blend",
+            "size": 6809572,
+            "sha256": "5d8b7f3529326ce75a0b5a38d90c94543ad16a81c3503ff68d44ca557a1b4b56",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7f08accb-1d75-42fb-ac0b-82a91891461a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A27%3A46Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A27%3A43Z&ske=2026-12-19T23%3A27%3A46Z&sks=b&skv=2018-11-09&sig=P4N6LjrogBKPz6vEDx8pwV21GJiyH8sQARfsQqv5xpA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDcwOSwibmJmIjoxNzk3NzIwNDA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.xYIElUPiLZQKT-gxQMtsyavf6G4yW2zOwDxoQuH1VIs&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6809572,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:46:49Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-34-collaborative-robot-arm-gripper.fbx",
+            "format": "FBX",
+            "description": "FBX · 24,882 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper.fbx",
+            "size": 1049980,
+            "sha256": "3931f05ff8e7fe17673d6fb22aa7e8410f72775be201e76aa15f65481ab9d762",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/de57c9db-fd8c-4e21-acf3-54eb5df06003?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A45%3A08Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A45%3A04Z&ske=2026-12-19T23%3A45%3A08Z&sks=b&skv=2018-11-09&sig=GF7PBv0JadPfJkZw6Juni7PWra4NmqlNIZ2aLjrtKDA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDcxMCwibmJmIjoxNzk3NzIwNDEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GdvnpMFo-ncpMwpCySKTzqFqqxmd8kTe01pUl3WtDRc&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1049980,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:46:49Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-34-collaborative-robot-arm-gripper.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 24,882 삼각형 · UV/노멀 · mtllib props-34-collaborative-robot-arm-gripper.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper.obj",
+            "size": 2173928,
+            "sha256": "e389ab573095d34df2a2855c79d2fd95d9c91e0341d65b5901bd16381ec2a630",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/be0a8558-9ad8-408a-a01a-65db4a2dd7a7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A29%3A28Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A29%3A16Z&ske=2026-12-19T23%3A29%3A28Z&sks=b&skv=2018-11-09&sig=uDA6ISXXPR8NQAG7eeKLy%2FmF0wMy%2F9EPo0tum2B5IUk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDcxMCwibmJmIjoxNzk3NzIwNDEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GdvnpMFo-ncpMwpCySKTzqFqqxmd8kTe01pUl3WtDRc&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2173928,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:46:50Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-34-collaborative-robot-arm-gripper.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper.mtl",
+            "size": 4565,
+            "sha256": "47e7e298fa8da9fc50d024d4803e8c6980425f4bddf559d03843c41ca94f2e71",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/128da04c-cfa2-4a71-b0f0-cf2f3e7b916a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A26%3A37Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A26%3A05Z&ske=2026-12-19T23%3A26%3A37Z&sks=b&skv=2018-11-09&sig=7TM6JCk3KQEknMKY0klDo0N0bzkGf%2B89eTulfag5SBI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDcxMCwibmJmIjoxNzk3NzIwNDEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GdvnpMFo-ncpMwpCySKTzqFqqxmd8kTe01pUl3WtDRc&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4565,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:46:50Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-34-collaborative-robot-arm-gripper.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 24,882 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper.stl",
+            "size": 1244184,
+            "sha256": "725e2ab0e084c81778e193b33eac088b46c02935d704ac5c28261871c039c12b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0707e108-4c41-46f5-99ca-72a089f7f660?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A26%3A08Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A26%3A06Z&ske=2026-12-19T23%3A26%3A08Z&sks=b&skv=2018-11-09&sig=9rg5LvtZyhcqbxFrDRCopMwlDz8DWjC7yCUnStPPVoI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDcxMCwibmJmIjoxNzk3NzIwNDEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GdvnpMFo-ncpMwpCySKTzqFqqxmd8kTe01pUl3WtDRc&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1244184,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:46:50Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-34-collaborative-robot-arm-gripper_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper_textures_2k.zip",
+            "size": 7169527,
+            "sha256": "87dfa48c86087d91307e22bae7f986df4a391641d507112d02d3b9fd75187448",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ce914647-41d7-4814-9bbd-95b02fcf7a92?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A32%3A56Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A32%3A44Z&ske=2026-12-19T23%3A32%3A56Z&sks=b&skv=2018-11-09&sig=0aubxPHYY%2FTt%2FgVPgQSGtepvpiFR3DIhZANatsDv9b8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDcxMSwibmJmIjoxNzk3NzIwNDExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GbO1QHm3uiMipmXg78tpPi0gMcPWyNO47qd1SQxkEwU&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7169527,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:46:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-34-collaborative-robot-arm-gripper_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-34-collaborative-robot-arm-gripper/props-34-collaborative-robot-arm-gripper_complete.zip",
+            "size": 21089651,
+            "sha256": "7396ebfdb7538a6a669dddf794a68eb5122adc980a623335d06978149efbf466",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/39555edc-fa44-43db-ada9-b24775c3d8ab?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A45%3A56Z&rscd=attachment%3B+filename%3Dprops-34-collaborative-robot-arm-gripper_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A45%3A14Z&ske=2026-12-19T23%3A45%3A56Z&sks=b&skv=2018-11-09&sig=58qsCdqJ79w6U5Nuw7UE%2B1mhAQHbNh1x81BOR6aUJvs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMjIxMSwibmJmIjoxNzk3NzIwNDExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.oOEBIXbnBpGM20rT_rRZ4WKSAGqXAUDdNp6Fu-IlfiI&response-content-disposition=attachment%3B%20filename%3Dprops-34-collaborative-robot-arm-gripper_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 21089651,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:46:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T22:46:51Z"
     }
   ]
 }
