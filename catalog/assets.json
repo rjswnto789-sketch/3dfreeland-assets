@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T11:07:21Z",
+  "updated_at": "2026-12-19T11:12:03Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -5545,6 +5545,443 @@
         ]
       },
       "updated_at": "2026-12-19T02:09:01Z"
+    },
+    {
+      "id": "stage-truss-tower-moving-head-lights",
+      "index": 7,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "알루미늄 트러스 타워 & 무빙헤드 스테이지 조명",
+        "en": "Aluminium Stage Truss Tower & Moving-Head Lights"
+      },
+      "description": "알루미늄 트러스 타워 & 무빙헤드 스테이지 조명(Aluminium Stage Truss Tower & Moving-Head Lights) — Free 3D Model · Free 3D Asset. 2.5 m 사각 알루미늄 박스 트러스 토템(300 x 300 mm, 코드·런그·지그재그 대각·원뿔 커넥터)과 0.96 m 가로 크로스암, 볼트 체결 스틸 베이스 플레이트(660 x 660 mm)로 이루어진 무대 트러스 타워입니다. 가로암 아래에는 U자 요크와 틸트 배럴·LED 렌즈·상태 LED가 있는 무빙헤드 스팟 1기와 앰버 LED 파 캔 1기를 달았고, 베이스에는 슬라이더·버튼이 있는 DMX 컨트롤러 박스와 케이블이 배선되어 있습니다. 크기 1.028 x 0.660 x 2.769 · 삼각형 36,100개 · 오브젝트 234개 · 재질 11개 · PBR 텍스처 7세트(alu_brushed·alu·steel_brushed·powder_black·rubber·chrome·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-07-stage-truss-tower-moving-head-lights · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 행사·무대·전시·콘서트 아키비즈, 공연장 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "행사",
+        "무대",
+        "트러스",
+        "무대조명",
+        "무빙헤드",
+        "LED조명",
+        "파캔",
+        "콘서트",
+        "공연장",
+        "전시",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Stage Truss",
+        "Moving Head Light",
+        "Stage Lighting",
+        "Event",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/stage-truss-tower-moving-head-lights",
+      "previews": [],
+      "specs": {
+        "triangles": 36100,
+        "objects": 234,
+        "materials": 11,
+        "dimensions_mm": [
+          1028,
+          660,
+          2769
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "alu",
+          "steel_brushed",
+          "powder_black",
+          "rubber",
+          "chrome",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-07-stage-truss-tower-moving-head-lights",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-07-stage-truss-tower-moving-head-lights",
+        "release_id": 489016737,
+        "title": "알루미늄 트러스 타워 & 무빙헤드 스테이지 조명 (Aluminium Stage Truss Tower & Moving-Head Lights) — 원본 36,100 tris · 2K PBR",
+        "published_at": "2026-12-19T11:11:43Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-07-stage-truss-tower-moving-head-lights.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 36,100 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights.glb",
+          "size": 3598696,
+          "sha256": "17fea25754a900f4ded5f427c48f2194bcae7d60d493f3b9e78703ddc8969275",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fd998f57-b484-49f9-bbd3-d555cfefb7b8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A46%3A33Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A45%3A50Z&ske=2026-12-19T11%3A46%3A33Z&sks=b&skv=2018-11-09&sig=pjdKXqQ5TUL1neamJjcWPhvEwLqt8quMFzwEOQFUFck%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMCwibmJmIjoxNzk3Njc4NzIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.o7iYVJjSfniBi0zPWkYeF9iklAvBYKIzW4Kvte3YXHc&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 3598696,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:12:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-07-stage-truss-tower-moving-head-lights_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights_gltf.zip",
+          "size": 3494234,
+          "sha256": "48bca9ec13c3270a6929342d2bd9dea476e74b14f9b2ad84f54783e9c15ceec2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/829e5773-ed03-40bd-99cb-917eb9af524d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A08%3A12Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A07%3A36Z&ske=2026-12-19T12%3A08%3A12Z&sks=b&skv=2018-11-09&sig=e5L5XfU6qm7pTPsLzTCAaOBRsvVCZUW%2BD5nhdnhJTcQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMSwibmJmIjoxNzk3Njc4NzIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C99xWMmPuUNOar4OPnEuZ5IDX-9_UdZk-5KxRFzpB5M&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3494234,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:12:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-07-stage-truss-tower-moving-head-lights.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 36,100 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights.blend",
+          "size": 2633295,
+          "sha256": "ecce653116a1de48810d799b1fd71e43db7a43f6d6457a1895699b4e31d37284",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2306d186-dc42-4b79-9c88-ad261697c455?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A10%3A06Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A09%3A57Z&ske=2026-12-19T12%3A10%3A06Z&sks=b&skv=2018-11-09&sig=wgYsVTULeYR9pw7EamEaTW%2Fo6JRABERhOQ4419ixNlY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMSwibmJmIjoxNzk3Njc4NzIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C99xWMmPuUNOar4OPnEuZ5IDX-9_UdZk-5KxRFzpB5M&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 2633295,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:12:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-07-stage-truss-tower-moving-head-lights.fbx",
+          "format": "FBX",
+          "description": "FBX · 36,100 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights.fbx",
+          "size": 1348204,
+          "sha256": "20a444b5ecd236e2e0017f13c244195ae0cb0ab9347040dd64ec93503170cb39",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c058e04f-430a-4b0e-b9fb-23aa9e39e6dc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A55%3A10Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A54%3A28Z&ske=2026-12-19T11%3A55%3A10Z&sks=b&skv=2018-11-09&sig=%2Bu8lN4kXRGCG5l7DhMGLu%2BCoWzDBXcCE%2BPN0nOZiknA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMSwibmJmIjoxNzk3Njc4NzIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C99xWMmPuUNOar4OPnEuZ5IDX-9_UdZk-5KxRFzpB5M&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1348204,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:12:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-07-stage-truss-tower-moving-head-lights.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 36,100 삼각형 · UV/노멀 · mtllib props-07-stage-truss-tower-moving-head-lights.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights.obj",
+          "size": 3016854,
+          "sha256": "ecb74086a5470b67e9bdfd2aa5fa24f3d878206cab3bc1e936c70852a8a7befb",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/28133874-ff3c-4045-a900-9759e7b8a832?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A05%3A54Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A05%3A08Z&ske=2026-12-19T12%3A05%3A54Z&sks=b&skv=2018-11-09&sig=uEoC3ZlE%2BDuZW3RDtS7CZw4rwqFzlPaqk4hFnzdT%2B2U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMiwibmJmIjoxNzk3Njc4NzIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.tk_DZXY6m27Gcsq0P16dp6e3bjHk3588LnP1341danM&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3016854,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:12:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-07-stage-truss-tower-moving-head-lights.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights.mtl",
+          "size": 2015,
+          "sha256": "994934da854c865e8600cd297628b672aa0cb5116ebacaab74d029cb8fad55cc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/02fecde9-4a69-452d-86a5-8056967344dc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A08%3A13Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A07%3A16Z&ske=2026-12-19T12%3A08%3A13Z&sks=b&skv=2018-11-09&sig=pjteyupdghCq7oDRCpfFtVwSYx%2BfGJaYFFGKgDkG93Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMiwibmJmIjoxNzk3Njc4NzIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.tk_DZXY6m27Gcsq0P16dp6e3bjHk3588LnP1341danM&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 2015,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:12:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-07-stage-truss-tower-moving-head-lights.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 36,100 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights.stl",
+          "size": 1805084,
+          "sha256": "30a569bb32060c92d0b5e32aa9771ebdfbfcd1fa95105c1789ea716d4c4efa62",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9c541deb-857d-4a3f-a5a3-1a0ec257b3a1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A57%3A41Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A56%3A47Z&ske=2026-12-19T11%3A57%3A41Z&sks=b&skv=2018-11-09&sig=inGOdF%2FZDApOHN85IHDRpgmsmNLmhEzN%2FU4QLtooOjM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMiwibmJmIjoxNzk3Njc4NzIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.tk_DZXY6m27Gcsq0P16dp6e3bjHk3588LnP1341danM&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1805084,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:12:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-07-stage-truss-tower-moving-head-lights_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights_textures_2k.zip",
+          "size": 3158052,
+          "sha256": "ebafe5c53ecaa0fc97714d3eb57003c3218b64e48247b1a67593cc851239993b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1160bbdb-b353-43bd-8a70-23d47de16a77?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A09%3A07Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A08%3A14Z&ske=2026-12-19T12%3A09%3A07Z&sks=b&skv=2018-11-09&sig=RITyjtN4j7eCKRCNx1CrBLMyawTC013L%2FzA3dc0vLEw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMywibmJmIjoxNzk3Njc4NzIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jR1qmsULI4LLmWVWt_ocFz0znR_0EzkpgZvMoG2sBFo&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3158052,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:12:03Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-07-stage-truss-tower-moving-head-lights_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights_complete.zip",
+          "size": 9851792,
+          "sha256": "b155bfe3991eae77c1a1cf443b2e788174e2876c2b03b42ce115559632366cc0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/63ec44d5-3107-4fbe-9dd4-9e0d68908a70?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A50%3A49Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A49%3A51Z&ske=2026-12-19T11%3A50%3A49Z&sks=b&skv=2018-11-09&sig=8OzOER1uQ88m99i4tW2N%2BNx7g1sKJUoVX4%2BP3UcMMMo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMywibmJmIjoxNzk3Njc4NzIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jR1qmsULI4LLmWVWt_ocFz0znR_0EzkpgZvMoG2sBFo&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9851792,
+            "size_matches": true,
+            "checked_at": "2026-12-19T11:12:03Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-07-stage-truss-tower-moving-head-lights.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 36,100 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights.glb",
+            "size": 3598696,
+            "sha256": "17fea25754a900f4ded5f427c48f2194bcae7d60d493f3b9e78703ddc8969275",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fd998f57-b484-49f9-bbd3-d555cfefb7b8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A46%3A33Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A45%3A50Z&ske=2026-12-19T11%3A46%3A33Z&sks=b&skv=2018-11-09&sig=pjdKXqQ5TUL1neamJjcWPhvEwLqt8quMFzwEOQFUFck%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMCwibmJmIjoxNzk3Njc4NzIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.o7iYVJjSfniBi0zPWkYeF9iklAvBYKIzW4Kvte3YXHc&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 3598696,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:12:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-07-stage-truss-tower-moving-head-lights_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights_gltf.zip",
+            "size": 3494234,
+            "sha256": "48bca9ec13c3270a6929342d2bd9dea476e74b14f9b2ad84f54783e9c15ceec2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/829e5773-ed03-40bd-99cb-917eb9af524d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A08%3A12Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A07%3A36Z&ske=2026-12-19T12%3A08%3A12Z&sks=b&skv=2018-11-09&sig=e5L5XfU6qm7pTPsLzTCAaOBRsvVCZUW%2BD5nhdnhJTcQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMSwibmJmIjoxNzk3Njc4NzIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C99xWMmPuUNOar4OPnEuZ5IDX-9_UdZk-5KxRFzpB5M&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3494234,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:12:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-07-stage-truss-tower-moving-head-lights.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 36,100 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights.blend",
+            "size": 2633295,
+            "sha256": "ecce653116a1de48810d799b1fd71e43db7a43f6d6457a1895699b4e31d37284",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2306d186-dc42-4b79-9c88-ad261697c455?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A10%3A06Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A09%3A57Z&ske=2026-12-19T12%3A10%3A06Z&sks=b&skv=2018-11-09&sig=wgYsVTULeYR9pw7EamEaTW%2Fo6JRABERhOQ4419ixNlY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMSwibmJmIjoxNzk3Njc4NzIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C99xWMmPuUNOar4OPnEuZ5IDX-9_UdZk-5KxRFzpB5M&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 2633295,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:12:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-07-stage-truss-tower-moving-head-lights.fbx",
+            "format": "FBX",
+            "description": "FBX · 36,100 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights.fbx",
+            "size": 1348204,
+            "sha256": "20a444b5ecd236e2e0017f13c244195ae0cb0ab9347040dd64ec93503170cb39",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c058e04f-430a-4b0e-b9fb-23aa9e39e6dc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A55%3A10Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A54%3A28Z&ske=2026-12-19T11%3A55%3A10Z&sks=b&skv=2018-11-09&sig=%2Bu8lN4kXRGCG5l7DhMGLu%2BCoWzDBXcCE%2BPN0nOZiknA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMSwibmJmIjoxNzk3Njc4NzIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C99xWMmPuUNOar4OPnEuZ5IDX-9_UdZk-5KxRFzpB5M&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1348204,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:12:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-07-stage-truss-tower-moving-head-lights.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 36,100 삼각형 · UV/노멀 · mtllib props-07-stage-truss-tower-moving-head-lights.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights.obj",
+            "size": 3016854,
+            "sha256": "ecb74086a5470b67e9bdfd2aa5fa24f3d878206cab3bc1e936c70852a8a7befb",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/28133874-ff3c-4045-a900-9759e7b8a832?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A05%3A54Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A05%3A08Z&ske=2026-12-19T12%3A05%3A54Z&sks=b&skv=2018-11-09&sig=uEoC3ZlE%2BDuZW3RDtS7CZw4rwqFzlPaqk4hFnzdT%2B2U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMiwibmJmIjoxNzk3Njc4NzIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.tk_DZXY6m27Gcsq0P16dp6e3bjHk3588LnP1341danM&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3016854,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:12:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-07-stage-truss-tower-moving-head-lights.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights.mtl",
+            "size": 2015,
+            "sha256": "994934da854c865e8600cd297628b672aa0cb5116ebacaab74d029cb8fad55cc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/02fecde9-4a69-452d-86a5-8056967344dc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A08%3A13Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A07%3A16Z&ske=2026-12-19T12%3A08%3A13Z&sks=b&skv=2018-11-09&sig=pjteyupdghCq7oDRCpfFtVwSYx%2BfGJaYFFGKgDkG93Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMiwibmJmIjoxNzk3Njc4NzIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.tk_DZXY6m27Gcsq0P16dp6e3bjHk3588LnP1341danM&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 2015,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:12:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-07-stage-truss-tower-moving-head-lights.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 36,100 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights.stl",
+            "size": 1805084,
+            "sha256": "30a569bb32060c92d0b5e32aa9771ebdfbfcd1fa95105c1789ea716d4c4efa62",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9c541deb-857d-4a3f-a5a3-1a0ec257b3a1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A57%3A41Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A56%3A47Z&ske=2026-12-19T11%3A57%3A41Z&sks=b&skv=2018-11-09&sig=inGOdF%2FZDApOHN85IHDRpgmsmNLmhEzN%2FU4QLtooOjM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMiwibmJmIjoxNzk3Njc4NzIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.tk_DZXY6m27Gcsq0P16dp6e3bjHk3588LnP1341danM&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1805084,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:12:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-07-stage-truss-tower-moving-head-lights_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights_textures_2k.zip",
+            "size": 3158052,
+            "sha256": "ebafe5c53ecaa0fc97714d3eb57003c3218b64e48247b1a67593cc851239993b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1160bbdb-b353-43bd-8a70-23d47de16a77?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T12%3A09%3A07Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T11%3A08%3A14Z&ske=2026-12-19T12%3A09%3A07Z&sks=b&skv=2018-11-09&sig=RITyjtN4j7eCKRCNx1CrBLMyawTC013L%2FzA3dc0vLEw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMywibmJmIjoxNzk3Njc4NzIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jR1qmsULI4LLmWVWt_ocFz0znR_0EzkpgZvMoG2sBFo&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3158052,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:12:03Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-07-stage-truss-tower-moving-head-lights_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-07-stage-truss-tower-moving-head-lights/props-07-stage-truss-tower-moving-head-lights_complete.zip",
+            "size": 9851792,
+            "sha256": "b155bfe3991eae77c1a1cf443b2e788174e2876c2b03b42ce115559632366cc0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/63ec44d5-3107-4fbe-9dd4-9e0d68908a70?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A50%3A49Z&rscd=attachment%3B+filename%3Dprops-07-stage-truss-tower-moving-head-lights_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A49%3A51Z&ske=2026-12-19T11%3A50%3A49Z&sks=b&skv=2018-11-09&sig=8OzOER1uQ88m99i4tW2N%2BNx7g1sKJUoVX4%2BP3UcMMMo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3OTAyMywibmJmIjoxNzk3Njc4NzIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jR1qmsULI4LLmWVWt_ocFz0znR_0EzkpgZvMoG2sBFo&response-content-disposition=attachment%3B%20filename%3Dprops-07-stage-truss-tower-moving-head-lights_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9851792,
+              "size_matches": true,
+              "checked_at": "2026-12-19T11:12:03Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T11:12:03Z"
     },
     {
       "id": "king-wood-upholstered-bed",
