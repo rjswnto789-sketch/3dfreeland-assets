@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T11:28:31Z",
+  "updated_at": "2026-12-19T12:48:39Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -8519,6 +8519,441 @@
         ]
       },
       "updated_at": "2026-12-19T02:10:36Z"
+    },
+    {
+      "id": "commercial-glass-display-fridge",
+      "index": 10,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "상업용 유리 쇼케이스 냉장고",
+        "en": "Commercial Glass-Door Display Refrigerator"
+      },
+      "description": "상업용 유리 쇼케이스 냉장고(Commercial Glass-Door Display Refrigerator) — Free 3D Model · Free 3D Asset. 720 x 680 x 2040 mm 흑색 분체도장 강판 바디와 화이트 에나멜 내벽을 갖춘 단문형 상업용 유리 쇼케이스 냉장고입니다. 전면 가득한 유리 도어를 알루미늄 프레임과 고무 가스켓으로 두르고 크롬 원통 바 손잡이와 힌지 3개를 달았으며, 내부에는 크롬 와이어 선반 5단과 60여 개의 캔·병 음료가 진열되어 있습니다. 도어 위 자체 발광 헤더 라이트박스(COLD DRINKS 4°C · ECO MODE), 하단 루버 흡기 그릴과 조절발·캐스터, 후면 응축기 코일·서비스 패널·전원 코드까지 모델링했습니다. 크기 0.785 x 0.936 x 2.044 m · 삼각형 60,632개 · 오브젝트 493개 · 재질 22개 · PBR 텍스처 7세트(powder_black·enamel_white·steel_brushed·chrome·alu_brushed·rubber·ui_cooler). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-10-commercial-glass-display-fridge · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 편의점·카페·마트·바 상업 공간 아키비즈, 인테리어 렌더, 게임·VR 실내 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "가전",
+        "쇼케이스냉장고",
+        "음료냉장고",
+        "유리도어냉장고",
+        "상업용냉장고",
+        "편의점",
+        "카페",
+        "마트",
+        "주방가전",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Commercial Refrigerator",
+        "Display Cooler",
+        "Glass Door Fridge",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/commercial-glass-display-fridge",
+      "previews": [],
+      "specs": {
+        "triangles": 60632,
+        "objects": 493,
+        "materials": 22,
+        "dimensions_mm": [
+          785,
+          936,
+          2044
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "powder_black",
+          "enamel_white",
+          "steel_brushed",
+          "chrome",
+          "alu_brushed",
+          "rubber",
+          "ui_cooler"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-10-commercial-glass-display-fridge",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-10-commercial-glass-display-fridge",
+        "release_id": 489082257,
+        "title": "상업용 유리 쇼케이스 냉장고 (Commercial Glass-Door Display Refrigerator) — 원본 60,632 tris · 2K PBR",
+        "published_at": "2026-12-19T12:48:17Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-10-commercial-glass-display-fridge.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 60,632 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge.glb",
+          "size": 5696848,
+          "sha256": "a0b8eba70098076534eb2694ee0234a5eef2b8890473cb4132d2069f23114c2e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/173aa6c9-0657-4afe-afad-0eceaf1b31c5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A29%3A53Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A29%3A33Z&ske=2026-12-19T13%3A29%3A53Z&sks=b&skv=2018-11-09&sig=TGzoT48U9h9F9B8xNNVu%2BRQ7njzG%2Fore7e%2F2llhlXfQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDgxNiwibmJmIjoxNzk3Njg0NTE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C9WCrsYJQoW5svz86lgVA0_WZVsRpaht8LzV74BjxCQ&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 5696848,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:48:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-10-commercial-glass-display-fridge_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge_gltf.zip",
+          "size": 3122609,
+          "sha256": "5985f52b3febbd6b23ddbe05cc1b4ec62a64b9c07ab6f5a157fdf0697fca690f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/19f9257e-593d-476b-8393-0e9a1ce1f605?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A30%3A55Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A30%3A29Z&ske=2026-12-19T13%3A30%3A55Z&sks=b&skv=2018-11-09&sig=%2BKqEHaqrxceP2QGNcuO8SuSz91Hj00SjF0qWVrqoaRQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDgxNiwibmJmIjoxNzk3Njg0NTE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C9WCrsYJQoW5svz86lgVA0_WZVsRpaht8LzV74BjxCQ&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3122609,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:48:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-10-commercial-glass-display-fridge.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 60,632 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge.blend",
+          "size": 3988495,
+          "sha256": "6b05613b3aef7d158e44f09581c22d7be51f9ba06bf26f583dd79c92698197e9",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e6130d5f-cb54-4d00-aef4-e8dcc8fa9c73?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A43%3A54Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A43%3A00Z&ske=2026-12-19T13%3A43%3A54Z&sks=b&skv=2018-11-09&sig=lFWxHl1hg%2Fq%2BY6Q97OSlHUBCIUdam%2BTBL3SGRGw8zh0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDgxNiwibmJmIjoxNzk3Njg0NTE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C9WCrsYJQoW5svz86lgVA0_WZVsRpaht8LzV74BjxCQ&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 3988495,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:48:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-10-commercial-glass-display-fridge.fbx",
+          "format": "FBX",
+          "description": "FBX · 60,632 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge.fbx",
+          "size": 2543420,
+          "sha256": "66d3435ea868ae03ef2be5941cc839497701ed66edca5c349a1a55d607da4554",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/57c39f07-bdf5-4cb5-8689-b6904e026984?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A41%3A40Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A41%3A38Z&ske=2026-12-19T13%3A41%3A40Z&sks=b&skv=2018-11-09&sig=gWDh7zwuO%2BzivfopQP3ZlPG8Xi%2FhoLK7%2F%2FoLI0lH4Js%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDgxNywibmJmIjoxNzk3Njg0NTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JGdXKR0O8ZPTUZ_2ICD7QZLSm0jr0S42O1JltFcTtyU&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2543420,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:48:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-10-commercial-glass-display-fridge.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 60,632 삼각형 · UV/노멀 · mtllib props-10-commercial-glass-display-fridge.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge.obj",
+          "size": 4995468,
+          "sha256": "72c2d2308a3fe9fba0af94a3ccf6779ce7f99b218d0ace2415016240a88c856a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c549b148-7e24-4dcd-aa0d-c83420d43a74?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A42%3A47Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A42%3A41Z&ske=2026-12-19T13%3A42%3A47Z&sks=b&skv=2018-11-09&sig=bya%2FcXbymu939RzG02fZl1OPXftMb7ttv253huy93FY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDgxNywibmJmIjoxNzk3Njg0NTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JGdXKR0O8ZPTUZ_2ICD7QZLSm0jr0S42O1JltFcTtyU&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4995468,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:48:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-10-commercial-glass-display-fridge.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge.mtl",
+          "size": 4307,
+          "sha256": "6de1b990e7fa5b48d0c1a19e364a9ef3bfe823f9f89feb9646e5e15ac67b0a9e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2410fb1a-1266-4e19-a015-e1fe9e5a5382?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A45%3A14Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A44%3A52Z&ske=2026-12-19T13%3A45%3A14Z&sks=b&skv=2018-11-09&sig=3GpZQmqRC40Vetxuuf2MdZFZpSlP%2B6XlPBW4AnYODGA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDgxNywibmJmIjoxNzk3Njg0NTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JGdXKR0O8ZPTUZ_2ICD7QZLSm0jr0S42O1JltFcTtyU&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4307,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:48:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-10-commercial-glass-display-fridge.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 60,632 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge.stl",
+          "size": 3031684,
+          "sha256": "2e3f3bb71de5c4f443f3ac4d79032e7b14e20af32922e937766c8e4ebd3e1111",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/00856cc4-be5e-4743-95d7-e9458487e800?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A47%3A31Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A46%3A32Z&ske=2026-12-19T13%3A47%3A31Z&sks=b&skv=2018-11-09&sig=YcBaMy1fw2%2B0%2BZheJZL4uQWOFkqf4U%2FkfFeqy5XazEs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDgxOCwibmJmIjoxNzk3Njg0NTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.00vCa3c-dfoXERqGMHj23mAFxQ8uRKasg8rFi-2zg2U&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3031684,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:48:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-10-commercial-glass-display-fridge_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge_textures_2k.zip",
+          "size": 2662743,
+          "sha256": "fa13fadbb2f8ed3525179308d1275e87887f133c64e71621cd8f0ecc2bd5327a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/41dcbc8e-9922-4f3d-b10a-de42b91ebccf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A29%3A50Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A29%3A42Z&ske=2026-12-19T13%3A29%3A50Z&sks=b&skv=2018-11-09&sig=Xnu2F7vE%2FYct4cIWEbiPCIWbrzYGw5iLC%2B%2FhkT6WQZo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDgxOCwibmJmIjoxNzk3Njg0NTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.00vCa3c-dfoXERqGMHj23mAFxQ8uRKasg8rFi-2zg2U&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 2662743,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:48:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-10-commercial-glass-display-fridge_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge_complete.zip",
+          "size": 13006278,
+          "sha256": "1d3cb83c9e1933cfd7bfb3b3513f75ab5a4f5ff7713ec713318cc5c58cc52305",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0f34b38d-045d-42ca-a1cf-78b8c2156c92?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A37%3A58Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A37%3A20Z&ske=2026-12-19T13%3A37%3A58Z&sks=b&skv=2018-11-09&sig=X%2FjP9dSaT%2FoluCG6NsRx02wcSHyCnquTVXRSvW5klgs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NjMxOCwibmJmIjoxNzk3Njg0NTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yY0HSEauNriuStf8FX2a2wssv-d9IAoW5fz4bAvH-e0&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 13006278,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:48:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-10-commercial-glass-display-fridge.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 60,632 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge.glb",
+            "size": 5696848,
+            "sha256": "a0b8eba70098076534eb2694ee0234a5eef2b8890473cb4132d2069f23114c2e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/173aa6c9-0657-4afe-afad-0eceaf1b31c5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A29%3A53Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A29%3A33Z&ske=2026-12-19T13%3A29%3A53Z&sks=b&skv=2018-11-09&sig=TGzoT48U9h9F9B8xNNVu%2BRQ7njzG%2Fore7e%2F2llhlXfQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDgxNiwibmJmIjoxNzk3Njg0NTE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C9WCrsYJQoW5svz86lgVA0_WZVsRpaht8LzV74BjxCQ&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 5696848,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:48:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-10-commercial-glass-display-fridge_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge_gltf.zip",
+            "size": 3122609,
+            "sha256": "5985f52b3febbd6b23ddbe05cc1b4ec62a64b9c07ab6f5a157fdf0697fca690f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/19f9257e-593d-476b-8393-0e9a1ce1f605?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A30%3A55Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A30%3A29Z&ske=2026-12-19T13%3A30%3A55Z&sks=b&skv=2018-11-09&sig=%2BKqEHaqrxceP2QGNcuO8SuSz91Hj00SjF0qWVrqoaRQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDgxNiwibmJmIjoxNzk3Njg0NTE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C9WCrsYJQoW5svz86lgVA0_WZVsRpaht8LzV74BjxCQ&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3122609,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:48:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-10-commercial-glass-display-fridge.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 60,632 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge.blend",
+            "size": 3988495,
+            "sha256": "6b05613b3aef7d158e44f09581c22d7be51f9ba06bf26f583dd79c92698197e9",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e6130d5f-cb54-4d00-aef4-e8dcc8fa9c73?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A43%3A54Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A43%3A00Z&ske=2026-12-19T13%3A43%3A54Z&sks=b&skv=2018-11-09&sig=lFWxHl1hg%2Fq%2BY6Q97OSlHUBCIUdam%2BTBL3SGRGw8zh0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDgxNiwibmJmIjoxNzk3Njg0NTE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C9WCrsYJQoW5svz86lgVA0_WZVsRpaht8LzV74BjxCQ&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 3988495,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:48:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-10-commercial-glass-display-fridge.fbx",
+            "format": "FBX",
+            "description": "FBX · 60,632 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge.fbx",
+            "size": 2543420,
+            "sha256": "66d3435ea868ae03ef2be5941cc839497701ed66edca5c349a1a55d607da4554",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/57c39f07-bdf5-4cb5-8689-b6904e026984?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A41%3A40Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A41%3A38Z&ske=2026-12-19T13%3A41%3A40Z&sks=b&skv=2018-11-09&sig=gWDh7zwuO%2BzivfopQP3ZlPG8Xi%2FhoLK7%2F%2FoLI0lH4Js%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDgxNywibmJmIjoxNzk3Njg0NTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JGdXKR0O8ZPTUZ_2ICD7QZLSm0jr0S42O1JltFcTtyU&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2543420,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:48:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-10-commercial-glass-display-fridge.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 60,632 삼각형 · UV/노멀 · mtllib props-10-commercial-glass-display-fridge.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge.obj",
+            "size": 4995468,
+            "sha256": "72c2d2308a3fe9fba0af94a3ccf6779ce7f99b218d0ace2415016240a88c856a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c549b148-7e24-4dcd-aa0d-c83420d43a74?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A42%3A47Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A42%3A41Z&ske=2026-12-19T13%3A42%3A47Z&sks=b&skv=2018-11-09&sig=bya%2FcXbymu939RzG02fZl1OPXftMb7ttv253huy93FY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDgxNywibmJmIjoxNzk3Njg0NTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JGdXKR0O8ZPTUZ_2ICD7QZLSm0jr0S42O1JltFcTtyU&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4995468,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:48:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-10-commercial-glass-display-fridge.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge.mtl",
+            "size": 4307,
+            "sha256": "6de1b990e7fa5b48d0c1a19e364a9ef3bfe823f9f89feb9646e5e15ac67b0a9e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2410fb1a-1266-4e19-a015-e1fe9e5a5382?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A45%3A14Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A44%3A52Z&ske=2026-12-19T13%3A45%3A14Z&sks=b&skv=2018-11-09&sig=3GpZQmqRC40Vetxuuf2MdZFZpSlP%2B6XlPBW4AnYODGA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDgxNywibmJmIjoxNzk3Njg0NTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JGdXKR0O8ZPTUZ_2ICD7QZLSm0jr0S42O1JltFcTtyU&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4307,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:48:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-10-commercial-glass-display-fridge.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 60,632 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge.stl",
+            "size": 3031684,
+            "sha256": "2e3f3bb71de5c4f443f3ac4d79032e7b14e20af32922e937766c8e4ebd3e1111",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/00856cc4-be5e-4743-95d7-e9458487e800?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A47%3A31Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A46%3A32Z&ske=2026-12-19T13%3A47%3A31Z&sks=b&skv=2018-11-09&sig=YcBaMy1fw2%2B0%2BZheJZL4uQWOFkqf4U%2FkfFeqy5XazEs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDgxOCwibmJmIjoxNzk3Njg0NTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.00vCa3c-dfoXERqGMHj23mAFxQ8uRKasg8rFi-2zg2U&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3031684,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:48:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-10-commercial-glass-display-fridge_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge_textures_2k.zip",
+            "size": 2662743,
+            "sha256": "fa13fadbb2f8ed3525179308d1275e87887f133c64e71621cd8f0ecc2bd5327a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/41dcbc8e-9922-4f3d-b10a-de42b91ebccf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A29%3A50Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A29%3A42Z&ske=2026-12-19T13%3A29%3A50Z&sks=b&skv=2018-11-09&sig=Xnu2F7vE%2FYct4cIWEbiPCIWbrzYGw5iLC%2B%2FhkT6WQZo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NDgxOCwibmJmIjoxNzk3Njg0NTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.00vCa3c-dfoXERqGMHj23mAFxQ8uRKasg8rFi-2zg2U&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 2662743,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:48:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-10-commercial-glass-display-fridge_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-10-commercial-glass-display-fridge/props-10-commercial-glass-display-fridge_complete.zip",
+            "size": 13006278,
+            "sha256": "1d3cb83c9e1933cfd7bfb3b3513f75ab5a4f5ff7713ec713318cc5c58cc52305",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0f34b38d-045d-42ca-a1cf-78b8c2156c92?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A37%3A58Z&rscd=attachment%3B+filename%3Dprops-10-commercial-glass-display-fridge_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A37%3A20Z&ske=2026-12-19T13%3A37%3A58Z&sks=b&skv=2018-11-09&sig=X%2FjP9dSaT%2FoluCG6NsRx02wcSHyCnquTVXRSvW5klgs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NjMxOCwibmJmIjoxNzk3Njg0NTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yY0HSEauNriuStf8FX2a2wssv-d9IAoW5fz4bAvH-e0&response-content-disposition=attachment%3B%20filename%3Dprops-10-commercial-glass-display-fridge_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 13006278,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:48:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T12:48:39Z"
     }
   ]
 }
