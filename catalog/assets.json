@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:47:31Z",
+  "updated_at": "2026-12-19T22:48:07Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -22607,6 +22607,446 @@
         ]
       },
       "updated_at": "2026-12-19T22:47:31Z"
+    },
+    {
+      "id": "commercial-ice-maker-machine",
+      "index": 36,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "상업용 제빙기 & 얼음 저장빈",
+        "en": "Commercial Ice Maker Machine & Ice Storage Bin"
+      },
+      "description": "상업용 제빙기 & 얼음 저장빈(Commercial Ice Maker Machine & Ice Storage Bin) — Free 3D Model · Free 3D Asset. 874 x 847 x 1478 mm 카운터형 상업용 제빙기입니다. 브러시드 스테인리스 본체에 서비스 도어·루버 벤트·자체 발광 제어 화면(ui_icemaker)·멤브레인 버튼·에너지 라벨이 있고, 상단 얼음 저장빈에는 얼음 큐브가 수북이 쌓여 있으며 경첩식 투명 유리 뚜껑이 열려 있습니다. 측면 아이스 스쿱 홀더와 스쿱, 후면 응축기 핀·정수 필터·급수 호스·배수 밸브·전원 코드가 포함됩니다. 크기 0.874 x 0.847 x 1.478 m · 삼각형 31,746개 · 오브젝트 231개 · 재질 21개 · PBR 텍스처 12세트(alu_brushed·anodized·chrome·enamel_white·grille·ice·powder_black·rubber·steel_brushed·sticker·ui_icemaker·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-36-commercial-ice-maker-machine · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 카페·편의점·식당 푸드서비스 아키비즈, 상업 주방 장비 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "제빙기",
+        "얼음",
+        "아이스메이커",
+        "상업용주방",
+        "카페",
+        "편의점",
+        "푸드서비스",
+        "아키비즈",
+        "Ice Maker",
+        "Ice Machine",
+        "Commercial Kitchen",
+        "Ice Cubes",
+        "Ice Scoop",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/commercial-ice-maker-machine",
+      "previews": [],
+      "specs": {
+        "triangles": 31746,
+        "objects": 231,
+        "materials": 21,
+        "dimensions_mm": [
+          874,
+          847,
+          1478
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "chrome",
+          "enamel_white",
+          "grille",
+          "ice",
+          "powder_black",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "ui_icemaker",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-36-commercial-ice-maker-machine",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-36-commercial-ice-maker-machine",
+        "release_id": 489516978,
+        "title": "상업용 제빙기 & 얼음 저장빈 (Commercial Ice Maker Machine & Ice Storage Bin) — 원본 31,746 tris · 2K PBR",
+        "published_at": "2026-12-19T22:47:45Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-36-commercial-ice-maker-machine.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 31,746 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine.glb",
+          "size": 6428560,
+          "sha256": "eddbd162696ed421078e33b330989b6c0456676b34b2b39fe4a1f9d6fb0cecee",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/64249c14-1757-4d84-b268-aa322c0db022?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A24%3A13Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A24%3A05Z&ske=2026-12-19T23%3A24%3A13Z&sks=b&skv=2018-11-09&sig=U8nI5cf2IguQqwqUMudGYWc2KlDz7TyQJ8d8DKMH6F4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc4NCwibmJmIjoxNzk3NzIwNDg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BuE_uW8-vPBDAYNym-cb6Xr9Bya2aOSJKPva8xfH-MQ&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6428560,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:03Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-36-commercial-ice-maker-machine_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine_gltf.zip",
+          "size": 5556949,
+          "sha256": "b5ced5cf191ea7c4cba01e38d50f3a3a48ba748194c98b633cb432eadd854c83",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4018156e-1482-4316-8e22-5074b55a5a4d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A45%3A41Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A45%3A20Z&ske=2026-12-19T23%3A45%3A41Z&sks=b&skv=2018-11-09&sig=%2BO%2BjX3H3%2Fwtt2jP4b4sFaQ3b6qoLY9JEJuTVbUv%2FmSk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc4NCwibmJmIjoxNzk3NzIwNDg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BuE_uW8-vPBDAYNym-cb6Xr9Bya2aOSJKPva8xfH-MQ&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5556949,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:04Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-36-commercial-ice-maker-machine.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 31,746 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine.blend",
+          "size": 5365386,
+          "sha256": "44a6829c689a17523c472c8ad567f0fbbd48cb1c2828e4d048b9e0847f80917a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/695a1329-aa2d-4d60-b667-ae63edc45d11?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A45%3A09Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A44%3A16Z&ske=2026-12-19T23%3A45%3A09Z&sks=b&skv=2018-11-09&sig=vIUlEf9wukw8GRwhpq40UUUjzmTSAnsUgSHFHBF5epU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc4NCwibmJmIjoxNzk3NzIwNDg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BuE_uW8-vPBDAYNym-cb6Xr9Bya2aOSJKPva8xfH-MQ&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5365386,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:04Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-36-commercial-ice-maker-machine.fbx",
+          "format": "FBX",
+          "description": "FBX · 31,746 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine.fbx",
+          "size": 1271148,
+          "sha256": "d4ae81fdd3eba757e01f459dd501556968d57aa7dc05c2943d2a48ce179e692c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/06a562ff-18ee-41c8-99a2-6486ab6b24a8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A45%3A04Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A44%3A31Z&ske=2026-12-19T23%3A45%3A04Z&sks=b&skv=2018-11-09&sig=g6mDWIVpK7OwUiGum8EvT%2FhljqdJnL29dx9GOvKxKeA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc4NSwibmJmIjoxNzk3NzIwNDg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.N1_xZw2glKeDnIY8ub4R8xMA-84DVAzdQxmPw8Ta6bo&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1271148,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-36-commercial-ice-maker-machine.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 31,746 삼각형 · UV/노멀 · mtllib props-36-commercial-ice-maker-machine.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine.obj",
+          "size": 2779704,
+          "sha256": "d41752dbcf6a4e0d6fa184475935257d98cb34393082612b9d1e626dab4e0b54",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/62d977d6-6e44-4da5-94c4-c4d40753caac?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A26%3A43Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A25%3A58Z&ske=2026-12-19T23%3A26%3A43Z&sks=b&skv=2018-11-09&sig=JsVwf5pmLGSZzVZ2HhVbIeX9LGUW%2BWJSZzyNvF%2BJgFg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc4NSwibmJmIjoxNzk3NzIwNDg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.N1_xZw2glKeDnIY8ub4R8xMA-84DVAzdQxmPw8Ta6bo&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2779704,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-36-commercial-ice-maker-machine.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine.mtl",
+          "size": 4498,
+          "sha256": "37a39da93dae9eef4d254df9f7c0c2ec85cf709764a7a55bd1ac5d7bf31c20de",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/587c2baa-4bcd-4612-b36e-06a6d7a3c623?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A28%3A42Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A27%3A43Z&ske=2026-12-19T23%3A28%3A42Z&sks=b&skv=2018-11-09&sig=Uo7O7%2BJUhLtXZhUDl8YcjtL0xM5ePcnp6yRpsFUQ1UM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc4NiwibmJmIjoxNzk3NzIwNDg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uVorJa18ZVnUPHsO0XvWc61YEud1TW9-d4upuq65QmE&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4498,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-36-commercial-ice-maker-machine.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 31,746 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine.stl",
+          "size": 1587384,
+          "sha256": "8d804ef2cbca944cb2ce902cb0868d1f9448f2f5d89ce825290a22c6dd2a0b2c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/23575515-5198-4915-a9df-7600420ccecd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A41%3A36Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A41%3A28Z&ske=2026-12-19T23%3A41%3A36Z&sks=b&skv=2018-11-09&sig=9SI5gie%2F8VFl%2FKoxP4mipmpEFi9QujMtzmDZivp6OtQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc4NiwibmJmIjoxNzk3NzIwNDg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uVorJa18ZVnUPHsO0XvWc61YEud1TW9-d4upuq65QmE&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1587384,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-36-commercial-ice-maker-machine_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine_textures_2k.zip",
+          "size": 5258645,
+          "sha256": "5a09977628659b7b6d1a7eb791822e38c0fd7babca8939338e64c62e3da99de5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1ffc32b6-ddc1-4e98-9fb1-f5289795197d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A45%3A07Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A44%3A18Z&ske=2026-12-19T23%3A45%3A07Z&sks=b&skv=2018-11-09&sig=gPDBYtIHTTHL5SF71JbabAQv7iNLIyL7cgbBkN8U%2FNg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc4NiwibmJmIjoxNzk3NzIwNDg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uVorJa18ZVnUPHsO0XvWc61YEud1TW9-d4upuq65QmE&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5258645,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-36-commercial-ice-maker-machine_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine_complete.zip",
+          "size": 17058279,
+          "sha256": "56cadd0693fe3d059331a51be6a47c5981721b9ae35f7c0a64a0a3db3eab39a0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4e06c60b-188e-4276-a006-556d6e4ebf79?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A32%3A27Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A31%3A45Z&ske=2026-12-19T23%3A32%3A27Z&sks=b&skv=2018-11-09&sig=vpbH4khd2g9IOwmn7zMUjuyy4seCWutwbrcYpm8ATxg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMjI4NywibmJmIjoxNzk3NzIwNDg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KVOxHCnJmxCEg39TQIemRIUyV7Rm_cC9kfbnI0x7PX0&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 17058279,
+            "size_matches": true,
+            "checked_at": "2026-12-19T22:48:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-36-commercial-ice-maker-machine.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 31,746 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine.glb",
+            "size": 6428560,
+            "sha256": "eddbd162696ed421078e33b330989b6c0456676b34b2b39fe4a1f9d6fb0cecee",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/64249c14-1757-4d84-b268-aa322c0db022?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A24%3A13Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A24%3A05Z&ske=2026-12-19T23%3A24%3A13Z&sks=b&skv=2018-11-09&sig=U8nI5cf2IguQqwqUMudGYWc2KlDz7TyQJ8d8DKMH6F4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc4NCwibmJmIjoxNzk3NzIwNDg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BuE_uW8-vPBDAYNym-cb6Xr9Bya2aOSJKPva8xfH-MQ&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6428560,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:03Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-36-commercial-ice-maker-machine_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine_gltf.zip",
+            "size": 5556949,
+            "sha256": "b5ced5cf191ea7c4cba01e38d50f3a3a48ba748194c98b633cb432eadd854c83",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4018156e-1482-4316-8e22-5074b55a5a4d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A45%3A41Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A45%3A20Z&ske=2026-12-19T23%3A45%3A41Z&sks=b&skv=2018-11-09&sig=%2BO%2BjX3H3%2Fwtt2jP4b4sFaQ3b6qoLY9JEJuTVbUv%2FmSk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc4NCwibmJmIjoxNzk3NzIwNDg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BuE_uW8-vPBDAYNym-cb6Xr9Bya2aOSJKPva8xfH-MQ&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5556949,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:04Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-36-commercial-ice-maker-machine.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 31,746 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine.blend",
+            "size": 5365386,
+            "sha256": "44a6829c689a17523c472c8ad567f0fbbd48cb1c2828e4d048b9e0847f80917a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/695a1329-aa2d-4d60-b667-ae63edc45d11?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A45%3A09Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A44%3A16Z&ske=2026-12-19T23%3A45%3A09Z&sks=b&skv=2018-11-09&sig=vIUlEf9wukw8GRwhpq40UUUjzmTSAnsUgSHFHBF5epU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc4NCwibmJmIjoxNzk3NzIwNDg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BuE_uW8-vPBDAYNym-cb6Xr9Bya2aOSJKPva8xfH-MQ&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5365386,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:04Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-36-commercial-ice-maker-machine.fbx",
+            "format": "FBX",
+            "description": "FBX · 31,746 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine.fbx",
+            "size": 1271148,
+            "sha256": "d4ae81fdd3eba757e01f459dd501556968d57aa7dc05c2943d2a48ce179e692c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/06a562ff-18ee-41c8-99a2-6486ab6b24a8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A45%3A04Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A44%3A31Z&ske=2026-12-19T23%3A45%3A04Z&sks=b&skv=2018-11-09&sig=g6mDWIVpK7OwUiGum8EvT%2FhljqdJnL29dx9GOvKxKeA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc4NSwibmJmIjoxNzk3NzIwNDg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.N1_xZw2glKeDnIY8ub4R8xMA-84DVAzdQxmPw8Ta6bo&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1271148,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-36-commercial-ice-maker-machine.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 31,746 삼각형 · UV/노멀 · mtllib props-36-commercial-ice-maker-machine.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine.obj",
+            "size": 2779704,
+            "sha256": "d41752dbcf6a4e0d6fa184475935257d98cb34393082612b9d1e626dab4e0b54",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/62d977d6-6e44-4da5-94c4-c4d40753caac?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A26%3A43Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A25%3A58Z&ske=2026-12-19T23%3A26%3A43Z&sks=b&skv=2018-11-09&sig=JsVwf5pmLGSZzVZ2HhVbIeX9LGUW%2BWJSZzyNvF%2BJgFg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc4NSwibmJmIjoxNzk3NzIwNDg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.N1_xZw2glKeDnIY8ub4R8xMA-84DVAzdQxmPw8Ta6bo&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2779704,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-36-commercial-ice-maker-machine.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine.mtl",
+            "size": 4498,
+            "sha256": "37a39da93dae9eef4d254df9f7c0c2ec85cf709764a7a55bd1ac5d7bf31c20de",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/587c2baa-4bcd-4612-b36e-06a6d7a3c623?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A28%3A42Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A27%3A43Z&ske=2026-12-19T23%3A28%3A42Z&sks=b&skv=2018-11-09&sig=Uo7O7%2BJUhLtXZhUDl8YcjtL0xM5ePcnp6yRpsFUQ1UM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc4NiwibmJmIjoxNzk3NzIwNDg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uVorJa18ZVnUPHsO0XvWc61YEud1TW9-d4upuq65QmE&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4498,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-36-commercial-ice-maker-machine.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 31,746 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine.stl",
+            "size": 1587384,
+            "sha256": "8d804ef2cbca944cb2ce902cb0868d1f9448f2f5d89ce825290a22c6dd2a0b2c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/23575515-5198-4915-a9df-7600420ccecd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A41%3A36Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A41%3A28Z&ske=2026-12-19T23%3A41%3A36Z&sks=b&skv=2018-11-09&sig=9SI5gie%2F8VFl%2FKoxP4mipmpEFi9QujMtzmDZivp6OtQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc4NiwibmJmIjoxNzk3NzIwNDg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uVorJa18ZVnUPHsO0XvWc61YEud1TW9-d4upuq65QmE&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1587384,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-36-commercial-ice-maker-machine_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine_textures_2k.zip",
+            "size": 5258645,
+            "sha256": "5a09977628659b7b6d1a7eb791822e38c0fd7babca8939338e64c62e3da99de5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1ffc32b6-ddc1-4e98-9fb1-f5289795197d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A45%3A07Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A44%3A18Z&ske=2026-12-19T23%3A45%3A07Z&sks=b&skv=2018-11-09&sig=gPDBYtIHTTHL5SF71JbabAQv7iNLIyL7cgbBkN8U%2FNg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMDc4NiwibmJmIjoxNzk3NzIwNDg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uVorJa18ZVnUPHsO0XvWc61YEud1TW9-d4upuq65QmE&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5258645,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-36-commercial-ice-maker-machine_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-36-commercial-ice-maker-machine/props-36-commercial-ice-maker-machine_complete.zip",
+            "size": 17058279,
+            "sha256": "56cadd0693fe3d059331a51be6a47c5981721b9ae35f7c0a64a0a3db3eab39a0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4e06c60b-188e-4276-a006-556d6e4ebf79?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T23%3A32%3A27Z&rscd=attachment%3B+filename%3Dprops-36-commercial-ice-maker-machine_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T22%3A31%3A45Z&ske=2026-12-19T23%3A32%3A27Z&sks=b&skv=2018-11-09&sig=vpbH4khd2g9IOwmn7zMUjuyy4seCWutwbrcYpm8ATxg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyMjI4NywibmJmIjoxNzk3NzIwNDg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KVOxHCnJmxCEg39TQIemRIUyV7Rm_cC9kfbnI0x7PX0&response-content-disposition=attachment%3B%20filename%3Dprops-36-commercial-ice-maker-machine_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 17058279,
+              "size_matches": true,
+              "checked_at": "2026-12-19T22:48:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T22:48:07Z"
     }
   ]
 }
