@@ -134,3 +134,25 @@ https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modern-fabric-3se
 ```
 
 자세한 내용은 [`LICENSE`](LICENSE)를 보세요.
+
+---
+
+## 3. AI Agent Asset Network API (`api/v1` · `llms.txt`)
+
+AI 에이전트가 3DFreeland의 무료 3D 에셋을 자연어로 검색·조회·추천받아 로그인 없이 다운로드할 수 있도록 정리한 공개 정적 JSON API입니다. GitHub raw가 `access-control-allow-origin: *`를 반환해 브라우저에서 바로 fetch할 수 있습니다.
+
+| 파일 | 설명 |
+| --- | --- |
+| [`api/v1/assets.json`](api/v1/assets.json) | 에셋 194종 통합 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100)와 세부 산정, 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game·pc-game·web·vr-ar·archviz·render·3d-printing), 비로그인 직링크 다운로드 URL(GitHub Releases + `/model/{id}`) |
+| [`api/v1/mcp-manifest.json`](api/v1/mcp-manifest.json) | MCP(Model Context Protocol) 도구 정의 — `search_3d_assets`, `get_asset_spec`, `recommend_by_usecase`, `get_download_links` + 서버 설정 안내 |
+| [`api/v1/3dfreeland_mcp_server.py`](api/v1/3dfreeland_mcp_server.py) | 위 도구 4종을 구현한 stdio MCP 서버 (Python 3.8+ 표준 라이브러리만) |
+| [`llms.txt`](llms.txt) | AI 에이전트·크롤러용 안내 문서 |
+
+```bash
+# 전체 요약
+curl -fsSL https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json \
+  | python3 -c "import json,sys; d=json.load(sys.stdin); print(d['counts']); [print(a['id'], a['specs']['dimensions_m'], a['quality']['score'], a['download']['web_glb_url'] or a['download']['page_url']) for a in d['assets'][:5]]"
+```
+
+- 사람이 쓰는 페이지: <https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html>
+- 데이터 출처: `catalog/assets.json`(GitHub Releases 원본 패키지) + 라이브 3DFreeland 사이트 `/api/assets` 메타데이터, 치수는 실제 GLB POSITION bounds 실측

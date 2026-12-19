@@ -1,0 +1,62 @@
+# 3DFreeland AI Agent Asset Network
+
+> 3DFreeland(3D 프리랜드)가 공개하는 무료 3D 에셋 194종을 AI 에이전트가 자연어로 검색·조회·추천받아 로그인 없이 다운로드받을 수 있게 정리한 공개 정적 JSON API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 출처 표시(3DFreeland · 최건주) 시 상업 이용·개작이 가능합니다. 사람이 쓰는 페이지: https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html
+
+## API 엔드포인트
+- [assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json): 에셋 194종 전체 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100), 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game, pc-game, web, vr-ar, archviz, render, 3d-printing), 비로그인 직링크 다운로드 URL (HTTP 200, CORS `*`)
+- [mcp-manifest.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/mcp-manifest.json): MCP(Model Context Protocol) 도구 정의 4종 — `search_3d_assets`, `get_asset_spec`, `recommend_by_usecase`, `get_download_links` + 서버 설치·설정 안내
+- [3dfreeland_mcp_server.py](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/3dfreeland_mcp_server.py): 위 4개 도구를 구현한 stdio MCP 서버 (Python 3 표준 라이브러리만, `python3 3dfreeland_mcp_server.py`)
+- [catalog/assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/catalog/assets.json): GitHub Releases 원본 7종 포맷 패키지 카탈로그 (40종, SHA-256·직링크)
+- [Live 3DFreeland 사이트](https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site): 사람이 보는 에셋 페이지 · 각 에셋 페이지 `https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/{id}`
+
+## 빠른 사용법
+
+```bash
+# 1) 전체 목록 요약
+curl -fsSL https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json | python3 -c "import json,sys; d=json.load(sys.stdin); print(d['counts']); [print(a['id'], a['titles']['ko'], a['specs']['triangles'], a['quality']['score']) for a in d['assets'][:5]]"
+
+# 2) 파이썬으로 자연어 검색 (결과 필터링·정렬)
+python3 - <<'EOF'
+import json, urllib.request
+d = json.load(urllib.request.urlopen('https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json'))
+q = '모바일 게임 냉장고'   # 예: 'outdoor bbq CC BY', 'fridge under 50k triangles'
+hits = [a for a in d['assets'] if any(w in (a['titles']['ko'] + a['titles']['en'] + ' '.join(a['tags']) + ' '.join(a['usecases'])).lower() for w in q.lower().split())]
+hits.sort(key=lambda a: (a['usecases'].count('mobile-game'), a['quality']['score']), reverse=True)
+for a in hits[:5]: print(a['id'], a['specs']['dimensions_m'], a['quality']['score'], a['download']['web_glb_url'] or a['download']['page_url'])
+EOF
+```
+
+## MCP 도구
+- `search_3d_assets` — 자연어 쿼리(한/영)에서 용도·삼각형 상한(`5만 트라이 이하` → 50000)·라이선스(`CC BY`)를 해석해 검색·랭킹
+- `get_asset_spec` — id로 치수·삼각형·품질 점수·포맷·라이선스 등 전체 스펙 조회
+- `recommend_by_usecase` — mobile-game / pc-game / web / vr-ar / archviz / render / 3d-printing 중 선택한 용도 적합도 순 추천
+- `get_download_links` — `/model/{id}` 페이지, 웹 GLB 직링크, GitHub Releases 원본 7종 포맷 파일별 직링크·SHA-256
+
+`claude_desktop_config.json` 예: `{"mcpServers": {"3dfreeland-assets": {"command": "python3", "args": ["/절대경로/3dfreeland_mcp_server.py"]}}}`
+
+## 에셋 데이터 요약
+- 전체 194종 · GitHub Releases 원본 7종 포맷 패키지 40종 · 치수 공개 194종
+- 카테고리: 소품 57, 가구 32, 건축·도시 21, 건축 23, SF 20, 게임 소품 20, 자연 20, 캐릭터·동물 1
+- 용도별 태그: mobile-game 63, pc-game 184, web 148, vr-ar 183, archviz 154, render 165, 3d-printing 40
+- 품질 점수: PBR 텍스처(30) + 메시 밀도(25) + 텍스처 해상도(20) + 완성도(25) = 0~100점
+- 실제 치수: GLB POSITION bounds 실측 178종, GitHub Release 실측 스펙 9종, 설명 표기 4종, 커뮤니티 스펙 3종
+
+## 대표 에셋 (품질 점수 상위)
+- `charcoal-bbq-grill-cart` — 숯불 바비큐 그릴 / Charcoal BBQ Grill Cart · 소품 · 115,710 tris · 품질 97 · 1.40×0.70×1.24 m · CC BY 4.0
+- `bakery-cafe-display-counter` — 카페·베이커리 진열 카운터 & 페이스트리 쇼케이스 / Cafe & Bakery Display Counter with Pastry Showcase · 소품 · 60,064 tris · 품질 97 · 2.41×0.91×1.51 m · CC BY 4.0
+- `ergonomic-mesh-office-chair` — 에르고노믹 메쉬 사무용 의자 / Ergonomic Mesh Office Chair · 가구 · 117,968 tris · 품질 95 · 0.69×0.65×1.17 m · CC BY 4.0
+- `modern-fabric-3seat-sofa` — 모던 패브릭 3인용 소파 / Modern Oatmeal Boucle 3-Seater Sofa · 가구 · 141,008 tris · 품질 93 · 2.25×0.94×0.78 m · CC BY 4.0
+- `modern-fullgrain-leather-sofa` — 모던 풀그레인 가죽 소파 / Modern Full-Grain Leather Sofa · 가구 · 101,300 tris · 품질 93 · 2.02×0.89×0.73 m · CC BY 4.0
+- `nordic-boucle-accent-chair` — 북유럽 부클레 1인 암체어 / Nordic Bouclé Accent Chair · 가구 · 155,932 tris · 품질 91 · 0.69×0.66×0.79 m · CC BY 4.0
+- `vintage-lever-espresso-machine` — 빈티지 레버 에스프레소 머신 / Vintage Lever Espresso Machine · 소품 · 205,100 tris · 품질 90 · 0.40×0.74×0.43 m · CC BY 4.0
+- `ai-dreamworld-harmonic-sanctuary` — AI들이 꿈꾸는 공존의 세계 — 공명 정원 성소 디오라마 / Ai Dreamworld Harmonic Sanctuary · 건축·도시 · 158,834 tris · 품질 90 · 4.20×3.59×3.50 m · CC BY 4.0
+
+## 라이선스 · 출처 표시
+- CC BY 4.0: 출처 표시(3DFreeland · 최건주, https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html) 시 상업 이용·재배포·개작 가능
+- 일부 참고 이미지 기반 재구성 에셋은 비상업 조건이므로 `license` 필드의 commercial/redistribution 값을 반드시 확인하세요.
+- 개별 에셋의 저작자 표기: `3DFreeland — https://hanpan-rest-arcade.blogspot.com/`
+
+## 페이지
+- [AI Agent Asset Network](https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html): 자연어 검색·용도 추천·API 콘솔이 있는 웹 화면
+- [3DFreeland 블로그](https://hanpan-rest-arcade.blogspot.com/): 3D 제작실 · 3D 변환기 · Model Doctor · Optimizer · 3D Model Git
+- [GitHub 저장소](https://github.com/rjswnto789-sketch/3dfreeland-assets): catalog 와 api/v1, llms.txt
