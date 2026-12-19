@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T01:05:00Z",
+  "updated_at": "2026-12-19T01:06:30Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -9,5 +9,437 @@
   "release_tag_convention": "{category}-{NN:02d}-{id}",
   "download_url_template": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/{tag}/{filename}",
   "quality_policy": "원본 고밀도 지오메트리 + 2K PBR 텍스처를 감면·저해상도화 없이 배포",
-  "assets": []
+  "assets": [
+    {
+      "id": "modern-fabric-3seat-sofa",
+      "index": 1,
+      "category": "furniture",
+      "category_ko": "가구",
+      "name": {
+        "ko": "모던 패브릭 3인용 소파",
+        "en": "Modern Oatmeal Boucle 3-Seater Sofa"
+      },
+      "description": "오트밀 부클레 패브릭 3인용 소파(2,248 × 938 × 776 mm). 파이핑 코드, 보더 그루브, 지퍼, 포인트 쿠션 2개까지 실물 구조로 모델링한 141,008 삼각형 원본 빌드입니다. 2K PBR 텍스처 5세트(boucle·linen·whiteoak·brass·woolfelt)와 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·STL·2K 텍스처 ZIP), 통합 키트를 담았습니다.",
+      "tags": [
+        "3D model",
+        "free 3D asset",
+        "sofa",
+        "3-seater sofa",
+        "fabric sofa",
+        "boucle",
+        "furniture",
+        "PBR",
+        "2K textures",
+        "Blender",
+        "GLB",
+        "glTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "CC BY 4.0",
+        "3DFreeland"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modern-fabric-3seat-sofa",
+      "previews": [
+        "catalog/previews/modern-fabric-3seat-sofa_hero.webp",
+        "catalog/previews/modern-fabric-3seat-sofa_detail.webp",
+        "catalog/previews/modern-fabric-3seat-sofa_side.webp",
+        "catalog/previews/modern-fabric-3seat-sofa_top.webp"
+      ],
+      "specs": {
+        "triangles": 141008,
+        "objects": 119,
+        "materials": 11,
+        "dimensions_mm": [
+          2248,
+          938,
+          776
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "boucle",
+          "linen",
+          "whiteoak",
+          "brass",
+          "woolfelt"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "furniture-01-modern-fabric-3seat-sofa",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-01-modern-fabric-3seat-sofa",
+        "release_id": 488659418,
+        "title": "모던 패브릭 3인용 소파 (Modern Fabric 3-Seater Sofa) — 원본 141,008 tris · 2K PBR",
+        "published_at": "2026-12-19T01:06:05Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "furniture-01-modern-fabric-3seat-sofa.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 141,008 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa.glb",
+          "size": 7799084,
+          "sha256": "116596412c483ea18e00769605c787f0b9aaf98e6cbde46c735f915e6131540e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5c144870-72ab-434b-9927-ad2f8a5cb842?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A00%3A15Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A39Z&ske=2026-12-19T02%3A00%3A15Z&sks=b&skv=2018-11-09&sig=EcMP8%2Bs7xrM5pvERyCJ7MYoDOGLuJPPXoLLObSOsMtE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MjY4NywibmJmIjoxNzk3NjQyMzg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.k5nQ2qskIC-_WWLdCN0JT8f098U7OL__TGHafWg_lrw&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7799084,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:06:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-01-modern-fabric-3seat-sofa_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 25장 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa_gltf.zip",
+          "size": 6036344,
+          "sha256": "cdf5ef38b4135e5609e7c5335fd71d96cf39a9dd552c09daee320cc997e38535",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ae31c2e9-b81f-4410-861c-c12d9f4cdcef?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A03%3A07Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A02%3A45Z&ske=2026-12-19T02%3A03%3A07Z&sks=b&skv=2018-11-09&sig=VoTs4uFrasvYVmqfAzsEvrpMjCbRqtik4fBx0ecgves%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MjY4NywibmJmIjoxNzk3NjQyMzg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.k5nQ2qskIC-_WWLdCN0JT8f098U7OL__TGHafWg_lrw&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6036344,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:06:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-01-modern-fabric-3seat-sofa.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 141,008 삼각형 · 2K 텍스처 15장 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa.blend",
+          "size": 5750212,
+          "sha256": "6ab1d1cac4e13403f36d1a3e4401ef8efa78588cfcdb38648949be28720efdc5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/17b3b808-2a2a-4b60-a476-16f37b5fcd62?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A03%3A47Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A03%3A23Z&ske=2026-12-19T02%3A03%3A47Z&sks=b&skv=2018-11-09&sig=i9PV%2FC3QbsqKgSkYVC1tjJGdEfdOulgtcV9DliRodh4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MjY4OCwibmJmIjoxNzk3NjQyMzg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4wKOp_WNVdzTQGicBIsRu8AKjrnQP8lpTTKVHlZaUo8&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5750212,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:06:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-01-modern-fabric-3seat-sofa.fbx",
+          "format": "FBX",
+          "description": "FBX · 141,008 삼각형 · 텍스처는 파일 이름 참조(textures_2k.zip)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa.fbx",
+          "size": 2864988,
+          "sha256": "07ea6b0b4c78bc73b8de5cb7547cfbcb2c1adacb7453a2643de88fef45cbe0f4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d7f9118f-6513-49aa-9031-33f41b858d60?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T01%3A59%3A17Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A58%3A57Z&ske=2026-12-19T01%3A59%3A17Z&sks=b&skv=2018-11-09&sig=bZy%2FRtjT4z1DI9498B6vth0%2B2sZgkL5VIKEz7KVPy9c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MjY4OCwibmJmIjoxNzk3NjQyMzg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4wKOp_WNVdzTQGicBIsRu8AKjrnQP8lpTTKVHlZaUo8&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2864988,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:06:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-01-modern-fabric-3seat-sofa.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 141,008 삼각형 · UV/노멀 · mtllib furniture-01-modern-fabric-3seat-sofa.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa.obj",
+          "size": 12528054,
+          "sha256": "356a27876651f8be85b2d9ae51adb47569e8edd80d075b7fa7ca3ab51351172c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b28bd37d-83a5-4318-867b-ad5e910337ae?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A00%3A00Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A39Z&ske=2026-12-19T02%3A00%3A00Z&sks=b&skv=2018-11-09&sig=DE%2FGP3wpzcugGP5cQ6iswrL%2FMzz3cEy1szOslyqb%2B2I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDE4OSwibmJmIjoxNzk3NjQyMzg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7CNAMpuhlowU-NAQOeg5q0aIPaiyWKuTb20fzlRH_kY&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 12528054,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:06:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-01-modern-fabric-3seat-sofa.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리 (텍스처 파일 이름 참조)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa.mtl",
+          "size": 2574,
+          "sha256": "9399a8319c5b6731e7db0f9a4e838a44a013a944cb725ccf6ef4dafa72569389",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/974f2f34-8610-4685-b4b8-e04cab0c4a54?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A03%3A43Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A02%3A44Z&ske=2026-12-19T02%3A03%3A43Z&sks=b&skv=2018-11-09&sig=Gf3%2Fs7u9F5ZL6DINen6VIYukeszzOYzU6lfjIksYGrw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MjY4OSwibmJmIjoxNzk3NjQyMzg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.c1oKavautILeC6ndLf0KxPt0Mp0wcm-sssYChwOI5D0&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 2574,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:06:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-01-modern-fabric-3seat-sofa.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 141,008 삼각형 · 기하 전용(UV/재질 없음)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa.stl",
+          "size": 7050484,
+          "sha256": "fbe6b2bdcfdf77a96e77a9a88be2b2b4e1f5474ac52fb527f1caefacd5a509e4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3ae122dc-d282-4cfc-bf98-a791d2c9de2e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T01%3A59%3A43Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A14Z&ske=2026-12-19T01%3A59%3A43Z&sks=b&skv=2018-11-09&sig=52W1LK5U1%2FuXnk4qIvgtoNj5LCPWrRlGzSjswafOFpc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MjY4OSwibmJmIjoxNzk3NjQyMzg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.c1oKavautILeC6ndLf0KxPt0Mp0wcm-sssYChwOI5D0&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 7050484,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:06:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-01-modern-fabric-3seat-sofa_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 25장 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa_textures_2k.zip",
+          "size": 4577815,
+          "sha256": "35f500227008de80459042b9d1a24a1031aad2abb2616ed4adf15a6edd35d542",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1ad574fb-3fa8-4ed7-b1b3-18a738c9867c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A03%3A27Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A03%3A19Z&ske=2026-12-19T02%3A03%3A27Z&sks=b&skv=2018-11-09&sig=%2BMwhvrIafkyMkvkIgyptVjNECAPj%2FqEAAZ4oeay%2Bwto%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MjY5MCwibmJmIjoxNzk3NjQyMzkwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.96_r833LOS8Da0uR-XLqRo7Phalj1luCSunNmrd861c&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4577815,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:06:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-01-modern-fabric-3seat-sofa_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트(평평한 한 폴더)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa_complete.zip",
+          "size": 24298295,
+          "sha256": "668d99e0b8ee226fee85d727a7ed902ee74e36a2cae4b8016332b1490f20d91f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c28af63d-7980-4b2e-858f-d0e91443de27?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A00%3A49Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A50Z&ske=2026-12-19T02%3A00%3A49Z&sks=b&skv=2018-11-09&sig=aexkiL3b8gSVEENha385g%2BfmDY%2B0WQMFP3Iv8baijjs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDE5MCwibmJmIjoxNzk3NjQyMzkwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.e-ey2H0hxkmNuq9XeE9ETGwjkBWikgytY8t6_3odGH0&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 24298295,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:06:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "furniture-01-modern-fabric-3seat-sofa.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 141,008 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa.glb",
+            "size": 7799084,
+            "sha256": "116596412c483ea18e00769605c787f0b9aaf98e6cbde46c735f915e6131540e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5c144870-72ab-434b-9927-ad2f8a5cb842?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A00%3A15Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A39Z&ske=2026-12-19T02%3A00%3A15Z&sks=b&skv=2018-11-09&sig=EcMP8%2Bs7xrM5pvERyCJ7MYoDOGLuJPPXoLLObSOsMtE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MjY4NywibmJmIjoxNzk3NjQyMzg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.k5nQ2qskIC-_WWLdCN0JT8f098U7OL__TGHafWg_lrw&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7799084,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:06:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "furniture-01-modern-fabric-3seat-sofa_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 25장 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa_gltf.zip",
+            "size": 6036344,
+            "sha256": "cdf5ef38b4135e5609e7c5335fd71d96cf39a9dd552c09daee320cc997e38535",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ae31c2e9-b81f-4410-861c-c12d9f4cdcef?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A03%3A07Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A02%3A45Z&ske=2026-12-19T02%3A03%3A07Z&sks=b&skv=2018-11-09&sig=VoTs4uFrasvYVmqfAzsEvrpMjCbRqtik4fBx0ecgves%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MjY4NywibmJmIjoxNzk3NjQyMzg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.k5nQ2qskIC-_WWLdCN0JT8f098U7OL__TGHafWg_lrw&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6036344,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:06:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "furniture-01-modern-fabric-3seat-sofa.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 141,008 삼각형 · 2K 텍스처 15장 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa.blend",
+            "size": 5750212,
+            "sha256": "6ab1d1cac4e13403f36d1a3e4401ef8efa78588cfcdb38648949be28720efdc5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/17b3b808-2a2a-4b60-a476-16f37b5fcd62?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A03%3A47Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A03%3A23Z&ske=2026-12-19T02%3A03%3A47Z&sks=b&skv=2018-11-09&sig=i9PV%2FC3QbsqKgSkYVC1tjJGdEfdOulgtcV9DliRodh4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MjY4OCwibmJmIjoxNzk3NjQyMzg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4wKOp_WNVdzTQGicBIsRu8AKjrnQP8lpTTKVHlZaUo8&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5750212,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:06:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "furniture-01-modern-fabric-3seat-sofa.fbx",
+            "format": "FBX",
+            "description": "FBX · 141,008 삼각형 · 텍스처는 파일 이름 참조(textures_2k.zip)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa.fbx",
+            "size": 2864988,
+            "sha256": "07ea6b0b4c78bc73b8de5cb7547cfbcb2c1adacb7453a2643de88fef45cbe0f4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d7f9118f-6513-49aa-9031-33f41b858d60?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T01%3A59%3A17Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A58%3A57Z&ske=2026-12-19T01%3A59%3A17Z&sks=b&skv=2018-11-09&sig=bZy%2FRtjT4z1DI9498B6vth0%2B2sZgkL5VIKEz7KVPy9c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MjY4OCwibmJmIjoxNzk3NjQyMzg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4wKOp_WNVdzTQGicBIsRu8AKjrnQP8lpTTKVHlZaUo8&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2864988,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:06:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "furniture-01-modern-fabric-3seat-sofa.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 141,008 삼각형 · UV/노멀 · mtllib furniture-01-modern-fabric-3seat-sofa.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa.obj",
+            "size": 12528054,
+            "sha256": "356a27876651f8be85b2d9ae51adb47569e8edd80d075b7fa7ca3ab51351172c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b28bd37d-83a5-4318-867b-ad5e910337ae?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A00%3A00Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A39Z&ske=2026-12-19T02%3A00%3A00Z&sks=b&skv=2018-11-09&sig=DE%2FGP3wpzcugGP5cQ6iswrL%2FMzz3cEy1szOslyqb%2B2I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDE4OSwibmJmIjoxNzk3NjQyMzg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7CNAMpuhlowU-NAQOeg5q0aIPaiyWKuTb20fzlRH_kY&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 12528054,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:06:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "furniture-01-modern-fabric-3seat-sofa.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리 (텍스처 파일 이름 참조)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa.mtl",
+            "size": 2574,
+            "sha256": "9399a8319c5b6731e7db0f9a4e838a44a013a944cb725ccf6ef4dafa72569389",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/974f2f34-8610-4685-b4b8-e04cab0c4a54?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A03%3A43Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A02%3A44Z&ske=2026-12-19T02%3A03%3A43Z&sks=b&skv=2018-11-09&sig=Gf3%2Fs7u9F5ZL6DINen6VIYukeszzOYzU6lfjIksYGrw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MjY4OSwibmJmIjoxNzk3NjQyMzg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.c1oKavautILeC6ndLf0KxPt0Mp0wcm-sssYChwOI5D0&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 2574,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:06:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "furniture-01-modern-fabric-3seat-sofa.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 141,008 삼각형 · 기하 전용(UV/재질 없음)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa.stl",
+            "size": 7050484,
+            "sha256": "fbe6b2bdcfdf77a96e77a9a88be2b2b4e1f5474ac52fb527f1caefacd5a509e4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3ae122dc-d282-4cfc-bf98-a791d2c9de2e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T01%3A59%3A43Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A14Z&ske=2026-12-19T01%3A59%3A43Z&sks=b&skv=2018-11-09&sig=52W1LK5U1%2FuXnk4qIvgtoNj5LCPWrRlGzSjswafOFpc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MjY4OSwibmJmIjoxNzk3NjQyMzg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.c1oKavautILeC6ndLf0KxPt0Mp0wcm-sssYChwOI5D0&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 7050484,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:06:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "furniture-01-modern-fabric-3seat-sofa_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 25장 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa_textures_2k.zip",
+            "size": 4577815,
+            "sha256": "35f500227008de80459042b9d1a24a1031aad2abb2616ed4adf15a6edd35d542",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1ad574fb-3fa8-4ed7-b1b3-18a738c9867c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A03%3A27Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A03%3A19Z&ske=2026-12-19T02%3A03%3A27Z&sks=b&skv=2018-11-09&sig=%2BMwhvrIafkyMkvkIgyptVjNECAPj%2FqEAAZ4oeay%2Bwto%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0MjY5MCwibmJmIjoxNzk3NjQyMzkwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.96_r833LOS8Da0uR-XLqRo7Phalj1luCSunNmrd861c&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4577815,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:06:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "furniture-01-modern-fabric-3seat-sofa_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트(평평한 한 폴더)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-01-modern-fabric-3seat-sofa/furniture-01-modern-fabric-3seat-sofa_complete.zip",
+            "size": 24298295,
+            "sha256": "668d99e0b8ee226fee85d727a7ed902ee74e36a2cae4b8016332b1490f20d91f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c28af63d-7980-4b2e-858f-d0e91443de27?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A00%3A49Z&rscd=attachment%3B+filename%3Dfurniture-01-modern-fabric-3seat-sofa_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T00%3A59%3A50Z&ske=2026-12-19T02%3A00%3A49Z&sks=b&skv=2018-11-09&sig=aexkiL3b8gSVEENha385g%2BfmDY%2B0WQMFP3Iv8baijjs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDE5MCwibmJmIjoxNzk3NjQyMzkwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.e-ey2H0hxkmNuq9XeE9ETGwjkBWikgytY8t6_3odGH0&response-content-disposition=attachment%3B%20filename%3Dfurniture-01-modern-fabric-3seat-sofa_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 24298295,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:06:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T01:06:30Z"
+    }
+  ]
 }
