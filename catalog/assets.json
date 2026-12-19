@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T02:09:34Z",
+  "updated_at": "2026-12-19T02:10:08Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -3342,6 +3342,417 @@
         ]
       },
       "updated_at": "2026-12-19T02:09:34Z"
+    },
+    {
+      "id": "five-tier-oak-library-shelf",
+      "index": 9,
+      "category": "furniture",
+      "category_ko": "가구",
+      "name": {
+        "ko": "5단 원목 라이브러리 책장",
+        "en": "Five-Tier Oak Library Bookcase"
+      },
+      "description": "5단 원목 라이브러리 책장 · 53,792 삼각형 · 2K PBR · 7포맷",
+      "tags": [
+        "가구",
+        "5단 원목 라이브러리 책장"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/five-tier-oak-library-shelf",
+      "previews": [],
+      "specs": {
+        "triangles": 53792,
+        "objects": 250,
+        "materials": 7,
+        "dimensions_mm": [
+          1240,
+          360,
+          2134
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "whiteoak",
+          "endgrain",
+          "bookcloth",
+          "pages",
+          "sanctleaf"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "furniture-09-five-tier-oak-library-shelf",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-09-five-tier-oak-library-shelf",
+        "release_id": 488695585,
+        "title": "furniture-09 · 5단 원목 라이브러리 책장",
+        "published_at": "2026-12-19T02:09:45Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "furniture-09-five-tier-oak-library-shelf.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 53,792 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf.glb",
+          "size": 5878760,
+          "sha256": "ad38166af1588afa72274aa2bbd83fb7fefe28429614c94db0803927e72d4cb8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/67e64908-a4e6-4abf-a558-69ffbdd0a5b5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A00Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A13Z&ske=2026-12-19T02%3A48%3A00Z&sks=b&skv=2018-11-09&sig=xJkyMx2gLnxsVyrMFE9VKD6wwt7t%2B8G1AwcNlMLDOGc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUwNCwibmJmIjoxNzk3NjQ2MjA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ItodTyY7mmtisyJ5Fj497_oqPXrP7CVcs0ssr_fA-s4&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 5878760,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:04Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-09-five-tier-oak-library-shelf_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf_gltf.zip",
+          "size": 4772617,
+          "sha256": "0b89ffa045c37c7634c7127171e8601ce9410085a038977812b77532cd74a2d2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f7916b76-6757-440e-9ad9-c1d806ba08ae?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A45Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A46%3A50Z&ske=2026-12-19T02%3A47%3A45Z&sks=b&skv=2018-11-09&sig=f62UXsFr9PZv6SBRJBe1e5PGyXRxa85AmWSx2UlfHtk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUwNSwibmJmIjoxNzk3NjQ2MjA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZPJadzVf5bE-SLivWahiHtdb3iaqvELDS6UyJJULxH4&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4772617,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-09-five-tier-oak-library-shelf.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 53,792 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf.blend",
+          "size": 4687296,
+          "sha256": "c975e3288b8c6b2210bb50f1c60b64bbf4042f18f9830168fb54578baec3dda4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/039ad257-dca1-45a2-bc13-98dc17a68ce2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A35Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A48%3A13Z&ske=2026-12-19T02%3A48%3A35Z&sks=b&skv=2018-11-09&sig=1GMFweHlkMh%2BlqxdZBbSWxarGkDTleHGXiCnMevxsRs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUwNSwibmJmIjoxNzk3NjQ2MjA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZPJadzVf5bE-SLivWahiHtdb3iaqvELDS6UyJJULxH4&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4687296,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-09-five-tier-oak-library-shelf.fbx",
+          "format": "FBX",
+          "description": "FBX · 53,792 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf.fbx",
+          "size": 1698668,
+          "sha256": "83af70b3360bc25fe9c14f417837739d294ac3b7190cbe40d36037d8dbb1a9ea",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dd1ad4c5-2680-47a2-b666-4d80e07faa59?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A28Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A46%3A58Z&ske=2026-12-19T02%3A47%3A28Z&sks=b&skv=2018-11-09&sig=FFY6MQdhsSuG7JEEDVxzUnEblqtsBhjSTN3XHgi7hAg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUwNiwibmJmIjoxNzk3NjQ2MjA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hJYOzmPhg_ul_nNNAbxGAac_gEDs3p5c8WFAggD1OyE&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1698668,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-09-five-tier-oak-library-shelf.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 53,792 삼각형 · UV/노멀 · mtllib furniture-09-five-tier-oak-library-shelf.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf.obj",
+          "size": 4886523,
+          "sha256": "2c97efdeab88ded43b581bc16ae7c1e804a89b77f577922582ec0d4823160099",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bfd17836-1d99-402c-b1c7-770104767c77?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A50%3A17Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A50%3A11Z&ske=2026-12-19T02%3A50%3A17Z&sks=b&skv=2018-11-09&sig=EU7CRqkx0WUdAKT9tYRkkpK9s9wYfJdmgW5P6SEpAd4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUwNiwibmJmIjoxNzk3NjQ2MjA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hJYOzmPhg_ul_nNNAbxGAac_gEDs3p5c8WFAggD1OyE&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4886523,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-09-five-tier-oak-library-shelf.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf.mtl",
+          "size": 1409,
+          "sha256": "730eb7352a5f3b8fd98c5982638c93bbc237e316686e62ae8f1e9fe16a48e68d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/11e528a5-f61d-4e16-889d-0b6a61112b1d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A50%3A52Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A50%3A46Z&ske=2026-12-19T02%3A50%3A52Z&sks=b&skv=2018-11-09&sig=GDolLE48WRVP4Ns4W2LztQhoFyyUGYlbcYmAJKsk49g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUwNiwibmJmIjoxNzk3NjQ2MjA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hJYOzmPhg_ul_nNNAbxGAac_gEDs3p5c8WFAggD1OyE&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 1409,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-09-five-tier-oak-library-shelf.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 53,792 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf.stl",
+          "size": 2689684,
+          "sha256": "2255b1ad7b426678ee79feaf851319658ebe4ed7aaffaba3622507a8403d8d96",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7e759bc6-db7b-4417-b1d7-7e7b36dc2bd9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A54Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A48%3A03Z&ske=2026-12-19T02%3A48%3A54Z&sks=b&skv=2018-11-09&sig=3W8vf7rMnZnvftMwH%2FP0oqwld8%2BV%2BgLOk1PhX2kHYg8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUwNywibmJmIjoxNzk3NjQ2MjA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dkdVxf1Oo-6G-tz9iJFqbuuTfYbNZjec13DYsemocaY&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2689684,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-09-five-tier-oak-library-shelf_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf_textures_2k.zip",
+          "size": 4385268,
+          "sha256": "48526d29128095361bf568698fb7bd60f3681830e33988a548c68af9428ce63f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/73bfa569-1f80-431b-853c-ee29858431f5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A50%3A36Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A50%3A18Z&ske=2026-12-19T02%3A50%3A36Z&sks=b&skv=2018-11-09&sig=drbuSU2xrS9DLkIE1U6uDYyx6zwBlqx2ka8VS0Ge%2BwI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUwNywibmJmIjoxNzk3NjQ2MjA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dkdVxf1Oo-6G-tz9iJFqbuuTfYbNZjec13DYsemocaY&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4385268,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-09-five-tier-oak-library-shelf_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf_complete.zip",
+          "size": 15853172,
+          "sha256": "2570513a267060b297ea32110b1b1373aa3524b07b4c2a00524297f17075c942",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ccbb041a-6609-410e-9d68-3619f83095a5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A12Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A22Z&ske=2026-12-19T02%3A48%3A12Z&sks=b&skv=2018-11-09&sig=0icJUMoMXIfMvmqTguiLqxIQtQdqg7WClY3YofjBRhA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0ODAwOCwibmJmIjoxNzk3NjQ2MjA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vlJ4EVbKZplw-YssyADZd9DfmqDqR4NuC2-AjCs5lZs&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 15853172,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "furniture-09-five-tier-oak-library-shelf.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 53,792 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf.glb",
+            "size": 5878760,
+            "sha256": "ad38166af1588afa72274aa2bbd83fb7fefe28429614c94db0803927e72d4cb8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/67e64908-a4e6-4abf-a558-69ffbdd0a5b5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A00Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A13Z&ske=2026-12-19T02%3A48%3A00Z&sks=b&skv=2018-11-09&sig=xJkyMx2gLnxsVyrMFE9VKD6wwt7t%2B8G1AwcNlMLDOGc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUwNCwibmJmIjoxNzk3NjQ2MjA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ItodTyY7mmtisyJ5Fj497_oqPXrP7CVcs0ssr_fA-s4&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 5878760,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:04Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "furniture-09-five-tier-oak-library-shelf_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf_gltf.zip",
+            "size": 4772617,
+            "sha256": "0b89ffa045c37c7634c7127171e8601ce9410085a038977812b77532cd74a2d2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f7916b76-6757-440e-9ad9-c1d806ba08ae?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A45Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A46%3A50Z&ske=2026-12-19T02%3A47%3A45Z&sks=b&skv=2018-11-09&sig=f62UXsFr9PZv6SBRJBe1e5PGyXRxa85AmWSx2UlfHtk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUwNSwibmJmIjoxNzk3NjQ2MjA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZPJadzVf5bE-SLivWahiHtdb3iaqvELDS6UyJJULxH4&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4772617,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "furniture-09-five-tier-oak-library-shelf.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 53,792 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf.blend",
+            "size": 4687296,
+            "sha256": "c975e3288b8c6b2210bb50f1c60b64bbf4042f18f9830168fb54578baec3dda4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/039ad257-dca1-45a2-bc13-98dc17a68ce2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A35Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A48%3A13Z&ske=2026-12-19T02%3A48%3A35Z&sks=b&skv=2018-11-09&sig=1GMFweHlkMh%2BlqxdZBbSWxarGkDTleHGXiCnMevxsRs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUwNSwibmJmIjoxNzk3NjQ2MjA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZPJadzVf5bE-SLivWahiHtdb3iaqvELDS6UyJJULxH4&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4687296,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "furniture-09-five-tier-oak-library-shelf.fbx",
+            "format": "FBX",
+            "description": "FBX · 53,792 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf.fbx",
+            "size": 1698668,
+            "sha256": "83af70b3360bc25fe9c14f417837739d294ac3b7190cbe40d36037d8dbb1a9ea",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dd1ad4c5-2680-47a2-b666-4d80e07faa59?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A28Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A46%3A58Z&ske=2026-12-19T02%3A47%3A28Z&sks=b&skv=2018-11-09&sig=FFY6MQdhsSuG7JEEDVxzUnEblqtsBhjSTN3XHgi7hAg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUwNiwibmJmIjoxNzk3NjQ2MjA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hJYOzmPhg_ul_nNNAbxGAac_gEDs3p5c8WFAggD1OyE&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1698668,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "furniture-09-five-tier-oak-library-shelf.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 53,792 삼각형 · UV/노멀 · mtllib furniture-09-five-tier-oak-library-shelf.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf.obj",
+            "size": 4886523,
+            "sha256": "2c97efdeab88ded43b581bc16ae7c1e804a89b77f577922582ec0d4823160099",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bfd17836-1d99-402c-b1c7-770104767c77?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A50%3A17Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A50%3A11Z&ske=2026-12-19T02%3A50%3A17Z&sks=b&skv=2018-11-09&sig=EU7CRqkx0WUdAKT9tYRkkpK9s9wYfJdmgW5P6SEpAd4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUwNiwibmJmIjoxNzk3NjQ2MjA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hJYOzmPhg_ul_nNNAbxGAac_gEDs3p5c8WFAggD1OyE&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4886523,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "furniture-09-five-tier-oak-library-shelf.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf.mtl",
+            "size": 1409,
+            "sha256": "730eb7352a5f3b8fd98c5982638c93bbc237e316686e62ae8f1e9fe16a48e68d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/11e528a5-f61d-4e16-889d-0b6a61112b1d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A50%3A52Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A50%3A46Z&ske=2026-12-19T02%3A50%3A52Z&sks=b&skv=2018-11-09&sig=GDolLE48WRVP4Ns4W2LztQhoFyyUGYlbcYmAJKsk49g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUwNiwibmJmIjoxNzk3NjQ2MjA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hJYOzmPhg_ul_nNNAbxGAac_gEDs3p5c8WFAggD1OyE&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 1409,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "furniture-09-five-tier-oak-library-shelf.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 53,792 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf.stl",
+            "size": 2689684,
+            "sha256": "2255b1ad7b426678ee79feaf851319658ebe4ed7aaffaba3622507a8403d8d96",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7e759bc6-db7b-4417-b1d7-7e7b36dc2bd9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A54Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A48%3A03Z&ske=2026-12-19T02%3A48%3A54Z&sks=b&skv=2018-11-09&sig=3W8vf7rMnZnvftMwH%2FP0oqwld8%2BV%2BgLOk1PhX2kHYg8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUwNywibmJmIjoxNzk3NjQ2MjA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dkdVxf1Oo-6G-tz9iJFqbuuTfYbNZjec13DYsemocaY&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2689684,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "furniture-09-five-tier-oak-library-shelf_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf_textures_2k.zip",
+            "size": 4385268,
+            "sha256": "48526d29128095361bf568698fb7bd60f3681830e33988a548c68af9428ce63f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/73bfa569-1f80-431b-853c-ee29858431f5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A50%3A36Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A50%3A18Z&ske=2026-12-19T02%3A50%3A36Z&sks=b&skv=2018-11-09&sig=drbuSU2xrS9DLkIE1U6uDYyx6zwBlqx2ka8VS0Ge%2BwI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUwNywibmJmIjoxNzk3NjQ2MjA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dkdVxf1Oo-6G-tz9iJFqbuuTfYbNZjec13DYsemocaY&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4385268,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "furniture-09-five-tier-oak-library-shelf_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-09-five-tier-oak-library-shelf/furniture-09-five-tier-oak-library-shelf_complete.zip",
+            "size": 15853172,
+            "sha256": "2570513a267060b297ea32110b1b1373aa3524b07b4c2a00524297f17075c942",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ccbb041a-6609-410e-9d68-3619f83095a5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A12Z&rscd=attachment%3B+filename%3Dfurniture-09-five-tier-oak-library-shelf_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A22Z&ske=2026-12-19T02%3A48%3A12Z&sks=b&skv=2018-11-09&sig=0icJUMoMXIfMvmqTguiLqxIQtQdqg7WClY3YofjBRhA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0ODAwOCwibmJmIjoxNzk3NjQ2MjA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vlJ4EVbKZplw-YssyADZd9DfmqDqR4NuC2-AjCs5lZs&response-content-disposition=attachment%3B%20filename%3Dfurniture-09-five-tier-oak-library-shelf_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 15853172,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T02:10:08Z"
     }
   ]
 }
