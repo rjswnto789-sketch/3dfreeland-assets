@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T15:55:03Z",
+  "updated_at": "2026-12-19T15:55:37Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -18612,6 +18612,448 @@
         ]
       },
       "updated_at": "2026-12-19T15:55:03Z"
+    },
+    {
+      "id": "ev-ac-charging-station-pedestal",
+      "index": 29,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "전기차 완속 충전기 & 케이블 거치대",
+        "en": "EV AC Slow Charging Station Pedestal & Cable Holster"
+      },
+      "description": "전기차 완속 충전기 & 케이블 거치대(EV AC Slow Charging Station Pedestal & Cable Holster) — Free 3D Model · Free 3D Asset. 1043 x 672 x 1658 mm 야외 전기차 완속 충전기 세트입니다. 노출 콘크리트 기단의 앵커볼트 위에 블랙 칼럼과 라운드 스테인리스 헤드를 세우고, 자체 발광 충전 화면(ui_evcharger)·LED 라이트 바·RFID 카드 패드(LED 링)·상태 LED·경고 스티커를 달았습니다. 측면 그로밋에서 나온 두꺼운 충전 케이블이 U자로 늘어져 거치대의 Type 2 커넥터(핀 홀·핸들·더스트 캡)로 이어지며, 콘크리트 휠스톱과 주황색 반사띠 볼라드가 함께 배치됩니다. 크기 1.043 x 0.672 x 1.658 m · 삼각형 13,002개 · 오브젝트 112개 · 재질 22개 · PBR 텍스처 14세트(alu_brushed·anodized·carbon·castcrete·chrome·enamel_white·grille·powder_black·powderw·rubber·steel_brushed·sticker·ui_evcharger·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-29-ev-ac-charging-station-pedestal · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 전기차 충전소·주차장·스마트시티 아키비즈, 에너지 설비 시각화, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "전기차충전기",
+        "EV충전기",
+        "완속충전기",
+        "충전소",
+        "전기차",
+        "스마트시티",
+        "에너지",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "EV Charger",
+        "EV Charging Station",
+        "AC Charger",
+        "Electric Vehicle",
+        "Type 2",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/ev-ac-charging-station-pedestal",
+      "previews": [],
+      "specs": {
+        "triangles": 13002,
+        "objects": 112,
+        "materials": 22,
+        "dimensions_mm": [
+          1043,
+          672,
+          1658
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "carbon",
+          "castcrete",
+          "chrome",
+          "enamel_white",
+          "grille",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "ui_evcharger",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-29-ev-ac-charging-station-pedestal",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-29-ev-ac-charging-station-pedestal",
+        "release_id": 489222103,
+        "title": "전기차 완속 충전기 & 케이블 거치대 (EV AC Slow Charging Station Pedestal & Cable Holster) — 원본 13,002 tris · 2K PBR",
+        "published_at": "2026-12-19T15:55:14Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-29-ev-ac-charging-station-pedestal.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 13,002 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal.glb",
+          "size": 5584556,
+          "sha256": "038f685449fa2dc54ac259a4f4b135248a64b184aaa0df8169c23a143f085503",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/661345f7-3acf-4cb5-b1d2-856b8dab1a1f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A48%3A45Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A48%3A33Z&ske=2026-12-19T16%3A48%3A45Z&sks=b&skv=2018-11-09&sig=9kDNpyByJF6GOcPlxlDgPJNHxzUA0I5sOnOY5V4o22s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAzNCwibmJmIjoxNzk3Njk1NzM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O7LsOA3z4WgPMTDB1jZGOYT5ayF8npROqluOwkuDpf4&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 5584556,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:34Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-29-ev-ac-charging-station-pedestal_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal_gltf.zip",
+          "size": 6982992,
+          "sha256": "b65cd38f5f5155ebca7191a81404cbf3cdb7d13756c4fd6e229e25777adcbe97",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c649df93-74ee-4c97-856f-62f3f0de062d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A38%3A15Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A37%3A44Z&ske=2026-12-19T16%3A38%3A15Z&sks=b&skv=2018-11-09&sig=WN2Z7zlzriUNdPp2UI6k8pn4%2F3fnCCBHK0U2p8sPN2s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAzNSwibmJmIjoxNzk3Njk1NzM1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IAI9KOwynzxjyDU7SnLOngh6XpkOiC4oaxTasQ86Dhw&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6982992,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:34Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-29-ev-ac-charging-station-pedestal.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 13,002 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal.blend",
+          "size": 5345881,
+          "sha256": "0524da371d94a55f3e07580e8a437e2b4988c420610a066bc56d8c2ab786402b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/466ad9e8-a6a6-471e-bbf3-e6522da6d320?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A37%3A15Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A36%3A57Z&ske=2026-12-19T16%3A37%3A15Z&sks=b&skv=2018-11-09&sig=7cGWp02QEQV6bDhcpv0huNIS9ALFTHgAx2oXMbTNbIc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAzNSwibmJmIjoxNzk3Njk1NzM1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IAI9KOwynzxjyDU7SnLOngh6XpkOiC4oaxTasQ86Dhw&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5345881,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:35Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-29-ev-ac-charging-station-pedestal.fbx",
+          "format": "FBX",
+          "description": "FBX · 13,002 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal.fbx",
+          "size": 604492,
+          "sha256": "8eeee2fcb637cb04c940e7840c69f9380c0c80a6535413b4aa65ff47adf55125",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/13b43433-883d-4791-99c1-96252c1e7660?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A37%3A20Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A36%3A45Z&ske=2026-12-19T16%3A37%3A20Z&sks=b&skv=2018-11-09&sig=QWqH7SVp4Rd7BojyJJ7yrofi4PeVpp6LsnUXfb42EgA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAzNSwibmJmIjoxNzk3Njk1NzM1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IAI9KOwynzxjyDU7SnLOngh6XpkOiC4oaxTasQ86Dhw&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 604492,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:35Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-29-ev-ac-charging-station-pedestal.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 13,002 삼각형 · UV/노멀 · mtllib props-29-ev-ac-charging-station-pedestal.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal.obj",
+          "size": 1055857,
+          "sha256": "f1fd9b3e0b09f56ae58264ac04252422958a82c952f18e2ea406be5f088b5e28",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ae31977e-3f33-4360-93d5-159f133bc617?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A48%3A46Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A47%3A58Z&ske=2026-12-19T16%3A48%3A46Z&sks=b&skv=2018-11-09&sig=ashrieFTkMCNf4Dau18xVXmTtPNu8PU3L95B9h7d%2FjU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAzNiwibmJmIjoxNzk3Njk1NzM2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.u8jjKPpFTaCFuq-aGZDiYLcWheoiuRUQEXWYc3xGluI&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 1055857,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-29-ev-ac-charging-station-pedestal.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal.mtl",
+          "size": 4110,
+          "sha256": "e350598e076aedd2121bc72c3d2fdf81497551fbc790a74f99df20c22e6b4bd4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f7692074-cfc0-4fdf-a09f-be6b266628be?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A46%3A37Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A45%3A55Z&ske=2026-12-19T16%3A46%3A37Z&sks=b&skv=2018-11-09&sig=huQxb6hRPloxmSGEbJnXMdxHjHOttyzhYoorSyFo69o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAzNiwibmJmIjoxNzk3Njk1NzM2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.u8jjKPpFTaCFuq-aGZDiYLcWheoiuRUQEXWYc3xGluI&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4110,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-29-ev-ac-charging-station-pedestal.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 13,002 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal.stl",
+          "size": 650184,
+          "sha256": "40b04632f2b8c54799c977195b6dfa5a7f0094aa6098ef54802d61780a335ab9",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9a61c70a-5feb-4b30-a45b-2cd788d8ba99?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A48%3A23Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A47%3A43Z&ske=2026-12-19T16%3A48%3A23Z&sks=b&skv=2018-11-09&sig=yk1xXx%2FE2ckjSv7N8h%2B4z0i%2FkeLmZy0heN%2Br%2FYLfdtw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAzNiwibmJmIjoxNzk3Njk1NzM2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.u8jjKPpFTaCFuq-aGZDiYLcWheoiuRUQEXWYc3xGluI&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 650184,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-29-ev-ac-charging-station-pedestal_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal_textures_2k.zip",
+          "size": 6858487,
+          "sha256": "a643c46e3a8fe359d5de278374c01558ad609d816d7734f1ea657d27e83fd2d2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/956d7acc-8e15-4d9f-a570-3757ebc91c18?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A50%3A27Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A49%3A55Z&ske=2026-12-19T16%3A50%3A27Z&sks=b&skv=2018-11-09&sig=cWItg%2F0j1Q3xINHwje92kUyC3pZysAi3s0tN7IXgplU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAzNywibmJmIjoxNzk3Njk1NzM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lrm7PKLRBeonx-Oy_gL2iF_iVEHW-eRDG-1KAEnJr3w&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6858487,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-29-ev-ac-charging-station-pedestal_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal_complete.zip",
+          "size": 17457969,
+          "sha256": "40411f05e3da8bcf0d5b6a0301bdb1433a13c01a3974dfdd2fad03dd2418f66a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5b6fd01a-e8b4-4032-ba29-b8cfc190e24b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A51%3A08Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A50%3A36Z&ske=2026-12-19T16%3A51%3A08Z&sks=b&skv=2018-11-09&sig=Zc8FSXhq%2BzlTKAOdt%2FBVcTDIzEfZrsCfy0b0KUqjnBU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NzUzNywibmJmIjoxNzk3Njk1NzM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bTGMGDFdtf6RsdpO6LGHBxUcXZrvHsiUYXCxIf4SueE&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 17457969,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:55:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-29-ev-ac-charging-station-pedestal.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 13,002 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal.glb",
+            "size": 5584556,
+            "sha256": "038f685449fa2dc54ac259a4f4b135248a64b184aaa0df8169c23a143f085503",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/661345f7-3acf-4cb5-b1d2-856b8dab1a1f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A48%3A45Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A48%3A33Z&ske=2026-12-19T16%3A48%3A45Z&sks=b&skv=2018-11-09&sig=9kDNpyByJF6GOcPlxlDgPJNHxzUA0I5sOnOY5V4o22s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAzNCwibmJmIjoxNzk3Njk1NzM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O7LsOA3z4WgPMTDB1jZGOYT5ayF8npROqluOwkuDpf4&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 5584556,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:34Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-29-ev-ac-charging-station-pedestal_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal_gltf.zip",
+            "size": 6982992,
+            "sha256": "b65cd38f5f5155ebca7191a81404cbf3cdb7d13756c4fd6e229e25777adcbe97",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c649df93-74ee-4c97-856f-62f3f0de062d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A38%3A15Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A37%3A44Z&ske=2026-12-19T16%3A38%3A15Z&sks=b&skv=2018-11-09&sig=WN2Z7zlzriUNdPp2UI6k8pn4%2F3fnCCBHK0U2p8sPN2s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAzNSwibmJmIjoxNzk3Njk1NzM1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IAI9KOwynzxjyDU7SnLOngh6XpkOiC4oaxTasQ86Dhw&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6982992,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:34Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-29-ev-ac-charging-station-pedestal.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 13,002 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal.blend",
+            "size": 5345881,
+            "sha256": "0524da371d94a55f3e07580e8a437e2b4988c420610a066bc56d8c2ab786402b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/466ad9e8-a6a6-471e-bbf3-e6522da6d320?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A37%3A15Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A36%3A57Z&ske=2026-12-19T16%3A37%3A15Z&sks=b&skv=2018-11-09&sig=7cGWp02QEQV6bDhcpv0huNIS9ALFTHgAx2oXMbTNbIc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAzNSwibmJmIjoxNzk3Njk1NzM1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IAI9KOwynzxjyDU7SnLOngh6XpkOiC4oaxTasQ86Dhw&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5345881,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:35Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-29-ev-ac-charging-station-pedestal.fbx",
+            "format": "FBX",
+            "description": "FBX · 13,002 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal.fbx",
+            "size": 604492,
+            "sha256": "8eeee2fcb637cb04c940e7840c69f9380c0c80a6535413b4aa65ff47adf55125",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/13b43433-883d-4791-99c1-96252c1e7660?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A37%3A20Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A36%3A45Z&ske=2026-12-19T16%3A37%3A20Z&sks=b&skv=2018-11-09&sig=QWqH7SVp4Rd7BojyJJ7yrofi4PeVpp6LsnUXfb42EgA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAzNSwibmJmIjoxNzk3Njk1NzM1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IAI9KOwynzxjyDU7SnLOngh6XpkOiC4oaxTasQ86Dhw&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 604492,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:35Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-29-ev-ac-charging-station-pedestal.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 13,002 삼각형 · UV/노멀 · mtllib props-29-ev-ac-charging-station-pedestal.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal.obj",
+            "size": 1055857,
+            "sha256": "f1fd9b3e0b09f56ae58264ac04252422958a82c952f18e2ea406be5f088b5e28",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ae31977e-3f33-4360-93d5-159f133bc617?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A48%3A46Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A47%3A58Z&ske=2026-12-19T16%3A48%3A46Z&sks=b&skv=2018-11-09&sig=ashrieFTkMCNf4Dau18xVXmTtPNu8PU3L95B9h7d%2FjU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAzNiwibmJmIjoxNzk3Njk1NzM2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.u8jjKPpFTaCFuq-aGZDiYLcWheoiuRUQEXWYc3xGluI&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 1055857,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-29-ev-ac-charging-station-pedestal.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal.mtl",
+            "size": 4110,
+            "sha256": "e350598e076aedd2121bc72c3d2fdf81497551fbc790a74f99df20c22e6b4bd4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f7692074-cfc0-4fdf-a09f-be6b266628be?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A46%3A37Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A45%3A55Z&ske=2026-12-19T16%3A46%3A37Z&sks=b&skv=2018-11-09&sig=huQxb6hRPloxmSGEbJnXMdxHjHOttyzhYoorSyFo69o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAzNiwibmJmIjoxNzk3Njk1NzM2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.u8jjKPpFTaCFuq-aGZDiYLcWheoiuRUQEXWYc3xGluI&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4110,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-29-ev-ac-charging-station-pedestal.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 13,002 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal.stl",
+            "size": 650184,
+            "sha256": "40b04632f2b8c54799c977195b6dfa5a7f0094aa6098ef54802d61780a335ab9",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9a61c70a-5feb-4b30-a45b-2cd788d8ba99?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A48%3A23Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A47%3A43Z&ske=2026-12-19T16%3A48%3A23Z&sks=b&skv=2018-11-09&sig=yk1xXx%2FE2ckjSv7N8h%2B4z0i%2FkeLmZy0heN%2Br%2FYLfdtw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAzNiwibmJmIjoxNzk3Njk1NzM2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.u8jjKPpFTaCFuq-aGZDiYLcWheoiuRUQEXWYc3xGluI&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 650184,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-29-ev-ac-charging-station-pedestal_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal_textures_2k.zip",
+            "size": 6858487,
+            "sha256": "a643c46e3a8fe359d5de278374c01558ad609d816d7734f1ea657d27e83fd2d2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/956d7acc-8e15-4d9f-a570-3757ebc91c18?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A50%3A27Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A49%3A55Z&ske=2026-12-19T16%3A50%3A27Z&sks=b&skv=2018-11-09&sig=cWItg%2F0j1Q3xINHwje92kUyC3pZysAi3s0tN7IXgplU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjAzNywibmJmIjoxNzk3Njk1NzM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lrm7PKLRBeonx-Oy_gL2iF_iVEHW-eRDG-1KAEnJr3w&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6858487,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-29-ev-ac-charging-station-pedestal_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-29-ev-ac-charging-station-pedestal/props-29-ev-ac-charging-station-pedestal_complete.zip",
+            "size": 17457969,
+            "sha256": "40411f05e3da8bcf0d5b6a0301bdb1433a13c01a3974dfdd2fad03dd2418f66a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5b6fd01a-e8b4-4032-ba29-b8cfc190e24b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A51%3A08Z&rscd=attachment%3B+filename%3Dprops-29-ev-ac-charging-station-pedestal_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A50%3A36Z&ske=2026-12-19T16%3A51%3A08Z&sks=b&skv=2018-11-09&sig=Zc8FSXhq%2BzlTKAOdt%2FBVcTDIzEfZrsCfy0b0KUqjnBU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NzUzNywibmJmIjoxNzk3Njk1NzM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bTGMGDFdtf6RsdpO6LGHBxUcXZrvHsiUYXCxIf4SueE&response-content-disposition=attachment%3B%20filename%3Dprops-29-ev-ac-charging-station-pedestal_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 17457969,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:55:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T15:55:37Z"
     }
   ]
 }
