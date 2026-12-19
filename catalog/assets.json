@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T12:51:25Z",
+  "updated_at": "2026-12-19T12:51:59Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -11134,6 +11134,444 @@
         ]
       },
       "updated_at": "2026-12-19T12:51:25Z"
+    },
+    {
+      "id": "rooftop-solar-panel-inverter",
+      "index": 16,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "옥상 태양광 패널 어레이 & 하이브리드 인버터",
+        "en": "Rooftop Solar Panel Array & Hybrid Inverter"
+      },
+      "description": "옥상 태양광 패널 어레이 & 하이브리드 인버터(Rooftop Solar Panel Array & Hybrid Inverter) — Free 3D Model · Free 3D Asset. 2900 x 2100 x 1050 mm 2장 어레이 옥상 태양광 발전 세트입니다. 1000 x 1680 mm 다결정 셀 패널 2장을 30도 경사 알루미늄 레일 랙(미드·엔드 클램프와 볼트, 전면·후면 레그, 대각 브레이스, 콘크리트 중량블록 4개)에 설치했고, 옆에는 바닥 거치 하이브리드 인버터(자체 발광 표시창 3.2 kW · BATTERY 86%, 상태 LED 4개, 터치 키, 너얼링 DC 아이솔레이터, 방열 핀, 케이블 글랜드)와 DC 케이블·AC 전선관이 배선되어 있습니다. 크기 2.592 x 1.478 x 1.044 m · 삼각형 27,068개 · 오브젝트 125개 · 재질 15개 · PBR 텍스처 9세트(solar_cell·alu_brushed·anodized·steel_brushed·powder_black·chrome·rubber·castcrete·ui_solar). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-16-rooftop-solar-panel-inverter · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 옥상·주택·공장 태양광 설비 아키비즈, 신재생에너지 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "태양광",
+        "태양광패널",
+        "솔라패널",
+        "인버터",
+        "하이브리드인버터",
+        "신재생에너지",
+        "옥상",
+        "에너지",
+        "산업설비",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Solar Panel",
+        "Solar Array",
+        "Hybrid Inverter",
+        "Solar Energy",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/rooftop-solar-panel-inverter",
+      "previews": [],
+      "specs": {
+        "triangles": 27068,
+        "objects": 125,
+        "materials": 15,
+        "dimensions_mm": [
+          2592,
+          1478,
+          1044
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "solar_cell",
+          "alu_brushed",
+          "anodized",
+          "steel_brushed",
+          "powder_black",
+          "chrome",
+          "rubber",
+          "castcrete",
+          "ui_solar"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-16-rooftop-solar-panel-inverter",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-16-rooftop-solar-panel-inverter",
+        "release_id": 489084706,
+        "title": "옥상 태양광 패널 어레이 & 하이브리드 인버터 (Rooftop Solar Panel Array & Hybrid Inverter) — 원본 27,068 tris · 2K PBR",
+        "published_at": "2026-12-19T12:51:37Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-16-rooftop-solar-panel-inverter.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 27,068 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter.glb",
+          "size": 6583604,
+          "sha256": "141d3ef84ed5d723831b1177fd804123d36d07a8f666322632d335372777cba0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cd42b8a7-0266-43ac-93a6-7e5fc413a3bd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A44%3A11Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A43%3A15Z&ske=2026-12-19T13%3A44%3A11Z&sks=b&skv=2018-11-09&sig=Jq4tBJjkpi8xyZ1QRmENKn0KPYrw%2Fx2452cyWlG%2FWZ8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NTAxNiwibmJmIjoxNzk3Njg0NzE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GUDa9cs-W_dkThphdIlYinRc8_iBpRIiZb_e_mZG21g&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6583604,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:51:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-16-rooftop-solar-panel-inverter_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter_gltf.zip",
+          "size": 5365516,
+          "sha256": "1482f2dc591deb5df7de7b3bbdde9e44417939d4c8ab2dbf1b5e52981424e025",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c66b78fb-9257-4f2b-9a54-5d71e7cbdf75?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A25%3A34Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A25%3A19Z&ske=2026-12-19T13%3A25%3A34Z&sks=b&skv=2018-11-09&sig=nyGnHwfhIlR9zlnct7xwwp%2BUQLEGjhtR8vArQdQWwXY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NTAxNywibmJmIjoxNzk3Njg0NzE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fuyjn0QnfmV7ZwpeYrAdGsMme2LddR_RDGom8xKZ6iE&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5365516,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:51:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-16-rooftop-solar-panel-inverter.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 27,068 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter.blend",
+          "size": 5478801,
+          "sha256": "60e70f2a2b45d9a70c01ea0dd66ed8431d0a9bcdf7349edbb5d8ccf08161ca49",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b75ec7dc-af5d-41fc-932f-04526bce574f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A51%3A31Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A51%3A31Z&ske=2026-12-19T13%3A51%3A31Z&sks=b&skv=2018-11-09&sig=tHbxpLxMyFMvNcaAfla3sFpQseqokZ7Idd9OTbvQTO4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NTAxNywibmJmIjoxNzk3Njg0NzE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fuyjn0QnfmV7ZwpeYrAdGsMme2LddR_RDGom8xKZ6iE&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5478801,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:51:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-16-rooftop-solar-panel-inverter.fbx",
+          "format": "FBX",
+          "description": "FBX · 27,068 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter.fbx",
+          "size": 893084,
+          "sha256": "1dd82ecd0b7ed884c6ad2dd05765e194cc65b9b30626d82c33db8ebc25fee5d7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6de690e1-4091-40a6-9756-534094965d44?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A36%3A18Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A35%3A35Z&ske=2026-12-19T13%3A36%3A18Z&sks=b&skv=2018-11-09&sig=onLrMDF974RDh1j4ar0F5R8ZcfY4s5mtfMd1ABpX4%2FI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NTAxNywibmJmIjoxNzk3Njg0NzE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fuyjn0QnfmV7ZwpeYrAdGsMme2LddR_RDGom8xKZ6iE&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 893084,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:51:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-16-rooftop-solar-panel-inverter.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 27,068 삼각형 · UV/노멀 · mtllib props-16-rooftop-solar-panel-inverter.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter.obj",
+          "size": 2268456,
+          "sha256": "9726c143c6657c0eeffbfdd8106990860c1ef2345bd22dd50d6c331f616c8d23",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/be0d8491-64a2-4a41-97a7-aed4ba5226af?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A31%3A00Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A30%3A20Z&ske=2026-12-19T13%3A31%3A00Z&sks=b&skv=2018-11-09&sig=mEs%2FgIbJFqXNTHx6aEW7FdGCes%2F67c35RoRp0i%2BgPes%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NTAxOCwibmJmIjoxNzk3Njg0NzE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-0yRK0CYI3FY0b6nH-Fc9ReI9lEErsiFm2l4VWCvqMQ&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2268456,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:51:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-16-rooftop-solar-panel-inverter.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter.mtl",
+          "size": 3056,
+          "sha256": "cde0fe2afda2dbb9855973b4b25f602bb45339a933fa3e090c350936163ea59a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1a47fa11-6d14-422b-bf64-1b6b6fa29662?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A42%3A03Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A41%3A29Z&ske=2026-12-19T13%3A42%3A03Z&sks=b&skv=2018-11-09&sig=jfTtq90XNM9gCvqinAg0QRHaG%2BvpH1Z5Lu2WWWMP3Ws%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NTAxOCwibmJmIjoxNzk3Njg0NzE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-0yRK0CYI3FY0b6nH-Fc9ReI9lEErsiFm2l4VWCvqMQ&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3056,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:51:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-16-rooftop-solar-panel-inverter.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 27,068 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter.stl",
+          "size": 1353484,
+          "sha256": "a13998b8955cd1b994fb3fe1e139fa2c86d4dab624d6cb6849ffd02396ed8166",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/857e6d25-7106-4957-a839-78f60ffc8d20?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A48%3A01Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A47%3A03Z&ske=2026-12-19T13%3A48%3A01Z&sks=b&skv=2018-11-09&sig=J9rvpqIgfCMJB7r565xbMrg83YAtrd4491OK5FtfUXo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NTAxOCwibmJmIjoxNzk3Njg0NzE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-0yRK0CYI3FY0b6nH-Fc9ReI9lEErsiFm2l4VWCvqMQ&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1353484,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:51:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-16-rooftop-solar-panel-inverter_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter_textures_2k.zip",
+          "size": 5139085,
+          "sha256": "c4a693115d877ffd1b8e0428c92e40de246aadb8a97421d77f88ba397a922417",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3ac293cf-353a-44e9-942f-4375088d5c0b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A50%3A37Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A50%3A04Z&ske=2026-12-19T13%3A50%3A37Z&sks=b&skv=2018-11-09&sig=o4yBmcR7MICIncRYJnyfW6n4GOek2TmQ7qPdGLyq0lw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NTAxOCwibmJmIjoxNzk3Njg0NzE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-0yRK0CYI3FY0b6nH-Fc9ReI9lEErsiFm2l4VWCvqMQ&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5139085,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:51:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-16-rooftop-solar-panel-inverter_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter_complete.zip",
+          "size": 16721068,
+          "sha256": "680a3053d854f3af9c08ad4aff5977dd04f5aa9b333579cc9f38214e2f678d3b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a3f763b1-9720-48ef-92a1-795d026f947a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A43%3A39Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A43%3A05Z&ske=2026-12-19T13%3A43%3A39Z&sks=b&skv=2018-11-09&sig=j5tn2%2BLA%2BNcmTYzrF2AewNd2xgjODpPzyGVX%2BtNAMZY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NjUxOSwibmJmIjoxNzk3Njg0NzE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.l8pUqOvptQyRDD0BzGIZS2vb8gjgJZ7t9lVmeU2GVBA&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 16721068,
+            "size_matches": true,
+            "checked_at": "2026-12-19T12:51:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-16-rooftop-solar-panel-inverter.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 27,068 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter.glb",
+            "size": 6583604,
+            "sha256": "141d3ef84ed5d723831b1177fd804123d36d07a8f666322632d335372777cba0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cd42b8a7-0266-43ac-93a6-7e5fc413a3bd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A44%3A11Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A43%3A15Z&ske=2026-12-19T13%3A44%3A11Z&sks=b&skv=2018-11-09&sig=Jq4tBJjkpi8xyZ1QRmENKn0KPYrw%2Fx2452cyWlG%2FWZ8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NTAxNiwibmJmIjoxNzk3Njg0NzE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GUDa9cs-W_dkThphdIlYinRc8_iBpRIiZb_e_mZG21g&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6583604,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:51:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-16-rooftop-solar-panel-inverter_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter_gltf.zip",
+            "size": 5365516,
+            "sha256": "1482f2dc591deb5df7de7b3bbdde9e44417939d4c8ab2dbf1b5e52981424e025",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c66b78fb-9257-4f2b-9a54-5d71e7cbdf75?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A25%3A34Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A25%3A19Z&ske=2026-12-19T13%3A25%3A34Z&sks=b&skv=2018-11-09&sig=nyGnHwfhIlR9zlnct7xwwp%2BUQLEGjhtR8vArQdQWwXY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NTAxNywibmJmIjoxNzk3Njg0NzE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fuyjn0QnfmV7ZwpeYrAdGsMme2LddR_RDGom8xKZ6iE&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5365516,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:51:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-16-rooftop-solar-panel-inverter.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 27,068 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter.blend",
+            "size": 5478801,
+            "sha256": "60e70f2a2b45d9a70c01ea0dd66ed8431d0a9bcdf7349edbb5d8ccf08161ca49",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b75ec7dc-af5d-41fc-932f-04526bce574f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A51%3A31Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A51%3A31Z&ske=2026-12-19T13%3A51%3A31Z&sks=b&skv=2018-11-09&sig=tHbxpLxMyFMvNcaAfla3sFpQseqokZ7Idd9OTbvQTO4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NTAxNywibmJmIjoxNzk3Njg0NzE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fuyjn0QnfmV7ZwpeYrAdGsMme2LddR_RDGom8xKZ6iE&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5478801,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:51:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-16-rooftop-solar-panel-inverter.fbx",
+            "format": "FBX",
+            "description": "FBX · 27,068 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter.fbx",
+            "size": 893084,
+            "sha256": "1dd82ecd0b7ed884c6ad2dd05765e194cc65b9b30626d82c33db8ebc25fee5d7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6de690e1-4091-40a6-9756-534094965d44?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A36%3A18Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A35%3A35Z&ske=2026-12-19T13%3A36%3A18Z&sks=b&skv=2018-11-09&sig=onLrMDF974RDh1j4ar0F5R8ZcfY4s5mtfMd1ABpX4%2FI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NTAxNywibmJmIjoxNzk3Njg0NzE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fuyjn0QnfmV7ZwpeYrAdGsMme2LddR_RDGom8xKZ6iE&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 893084,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:51:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-16-rooftop-solar-panel-inverter.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 27,068 삼각형 · UV/노멀 · mtllib props-16-rooftop-solar-panel-inverter.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter.obj",
+            "size": 2268456,
+            "sha256": "9726c143c6657c0eeffbfdd8106990860c1ef2345bd22dd50d6c331f616c8d23",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/be0d8491-64a2-4a41-97a7-aed4ba5226af?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A31%3A00Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A30%3A20Z&ske=2026-12-19T13%3A31%3A00Z&sks=b&skv=2018-11-09&sig=mEs%2FgIbJFqXNTHx6aEW7FdGCes%2F67c35RoRp0i%2BgPes%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NTAxOCwibmJmIjoxNzk3Njg0NzE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-0yRK0CYI3FY0b6nH-Fc9ReI9lEErsiFm2l4VWCvqMQ&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2268456,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:51:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-16-rooftop-solar-panel-inverter.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter.mtl",
+            "size": 3056,
+            "sha256": "cde0fe2afda2dbb9855973b4b25f602bb45339a933fa3e090c350936163ea59a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1a47fa11-6d14-422b-bf64-1b6b6fa29662?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A42%3A03Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A41%3A29Z&ske=2026-12-19T13%3A42%3A03Z&sks=b&skv=2018-11-09&sig=jfTtq90XNM9gCvqinAg0QRHaG%2BvpH1Z5Lu2WWWMP3Ws%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NTAxOCwibmJmIjoxNzk3Njg0NzE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-0yRK0CYI3FY0b6nH-Fc9ReI9lEErsiFm2l4VWCvqMQ&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3056,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:51:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-16-rooftop-solar-panel-inverter.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 27,068 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter.stl",
+            "size": 1353484,
+            "sha256": "a13998b8955cd1b994fb3fe1e139fa2c86d4dab624d6cb6849ffd02396ed8166",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/857e6d25-7106-4957-a839-78f60ffc8d20?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A48%3A01Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A47%3A03Z&ske=2026-12-19T13%3A48%3A01Z&sks=b&skv=2018-11-09&sig=J9rvpqIgfCMJB7r565xbMrg83YAtrd4491OK5FtfUXo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NTAxOCwibmJmIjoxNzk3Njg0NzE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-0yRK0CYI3FY0b6nH-Fc9ReI9lEErsiFm2l4VWCvqMQ&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1353484,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:51:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-16-rooftop-solar-panel-inverter_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter_textures_2k.zip",
+            "size": 5139085,
+            "sha256": "c4a693115d877ffd1b8e0428c92e40de246aadb8a97421d77f88ba397a922417",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3ac293cf-353a-44e9-942f-4375088d5c0b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A50%3A37Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A50%3A04Z&ske=2026-12-19T13%3A50%3A37Z&sks=b&skv=2018-11-09&sig=o4yBmcR7MICIncRYJnyfW6n4GOek2TmQ7qPdGLyq0lw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NTAxOCwibmJmIjoxNzk3Njg0NzE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-0yRK0CYI3FY0b6nH-Fc9ReI9lEErsiFm2l4VWCvqMQ&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5139085,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:51:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-16-rooftop-solar-panel-inverter_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-16-rooftop-solar-panel-inverter/props-16-rooftop-solar-panel-inverter_complete.zip",
+            "size": 16721068,
+            "sha256": "680a3053d854f3af9c08ad4aff5977dd04f5aa9b333579cc9f38214e2f678d3b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a3f763b1-9720-48ef-92a1-795d026f947a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T13%3A43%3A39Z&rscd=attachment%3B+filename%3Dprops-16-rooftop-solar-panel-inverter_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T12%3A43%3A05Z&ske=2026-12-19T13%3A43%3A39Z&sks=b&skv=2018-11-09&sig=j5tn2%2BLA%2BNcmTYzrF2AewNd2xgjODpPzyGVX%2BtNAMZY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY4NjUxOSwibmJmIjoxNzk3Njg0NzE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.l8pUqOvptQyRDD0BzGIZS2vb8gjgJZ7t9lVmeU2GVBA&response-content-disposition=attachment%3B%20filename%3Dprops-16-rooftop-solar-panel-inverter_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 16721068,
+              "size_matches": true,
+              "checked_at": "2026-12-19T12:51:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T12:51:59Z"
     }
   ]
 }
