@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T15:57:58Z",
+  "updated_at": "2026-12-19T15:58:30Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -4746,6 +4746,446 @@
         ]
       },
       "updated_at": "2026-12-19T10:56:10Z"
+    },
+    {
+      "id": "outdoor-solar-street-light",
+      "index": 4,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "야외 태양광 가로등 & 모션 센서 폴",
+        "en": "Outdoor Solar Street Light with Motion Sensor Pole"
+      },
+      "description": "야외 태양광 가로등 & 모션 센서 폴(Outdoor Solar Street Light with Motion Sensor Pole) — Free 3D Model · Free 3D Asset. 780 x 1901 x 3893 mm 야외 태양광 가로등입니다. 앵커볼트와 거셋 리브가 있는 콘크리트 기초·베이스 플랜지 위에 테이퍼드 스틸 폴(점검구·잠금·명판)을 세우고, 곡선 마스트 암과 브레이스를 통해 320 x 760 mm LED 램프 헤드(방열핀·발광 LED 모듈·클리어 렌즈·PIR 모션 센서 돔)를 달았습니다. 램프 위에는 760 x 520 mm 셀 배열 태양광 패널이 알루미늄 프레임과 브래킷으로 기울어져 장착되고, 정션박스와 케이블이 암을 따라 배선됩니다. 크기 0.780 x 1.901 x 3.893 m · 삼각형 18,196개 · 오브젝트 174개 · 재질 19개 · PBR 텍스처 10세트(alu_brushed·anodized·castcrete·chrome·powder_black·powderw·rubber·solar_cell·steel_brushed·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-04-outdoor-solar-street-light · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 도로·공원·주차장·스마트시티 아키비즈, 태양광 가로등 시각화, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "태양광가로등",
+        "가로등",
+        "솔라가로등",
+        "태양광",
+        "조명",
+        "모션센서",
+        "도로",
+        "스마트시티",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Solar Street Light",
+        "Solar Street Lamp",
+        "Street Light",
+        "Solar Panel",
+        "PIR Sensor",
+        "Outdoor Lighting",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/outdoor-solar-street-light",
+      "previews": [],
+      "specs": {
+        "triangles": 18196,
+        "objects": 174,
+        "materials": 19,
+        "dimensions_mm": [
+          780,
+          1901,
+          3893
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "castcrete",
+          "chrome",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "solar_cell",
+          "steel_brushed",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-04-outdoor-solar-street-light",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-04-outdoor-solar-street-light",
+        "release_id": 489224389,
+        "title": "야외 태양광 가로등 & 모션 센서 폴 (Outdoor Solar Street Light with Motion Sensor Pole) — 원본 18,196 tris · 2K PBR",
+        "published_at": "2026-12-19T15:58:09Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-04-outdoor-solar-street-light.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 18,196 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light.glb",
+          "size": 6976844,
+          "sha256": "4809d642f8f4788ac5c2a4940c418853761a44e9ec4594f9783a9c69fa005ebd",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2debb7f1-5b8d-4457-876f-a241a8e118df?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A35%3A41Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A35%3A26Z&ske=2026-12-19T16%3A35%3A41Z&sks=b&skv=2018-11-09&sig=%2F%2Fwoj%2BYxhBBya0vIKes%2Fkpg7cfaG8PdDFt1PX7pGYFI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjIwNywibmJmIjoxNzk3Njk1OTA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1KeWW5o8f72ZkYygvsP4jEffktnOfocUtU16szgbQR8&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6976844,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:58:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-04-outdoor-solar-street-light_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light_gltf.zip",
+          "size": 6346536,
+          "sha256": "10f66a2b9fa65a187b40ad6ba76844af616139b0ba39591be19f113b7479f7dd",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/45bc4c5c-123f-4275-a13f-3ef49e0c557f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A36%3A30Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A35%3A35Z&ske=2026-12-19T16%3A36%3A30Z&sks=b&skv=2018-11-09&sig=nIlO73lHKjt%2F0dKWVvAqiGYyBTgh2SoXhBaR12c%2FMzE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjIwNywibmJmIjoxNzk3Njk1OTA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1KeWW5o8f72ZkYygvsP4jEffktnOfocUtU16szgbQR8&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6346536,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:58:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-04-outdoor-solar-street-light.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 18,196 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light.blend",
+          "size": 6135247,
+          "sha256": "b70dd392c29ff84253e248b69ad7f6e814c324f124e25bb43b90a04cc08f63f8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3cc7dcde-6332-4f70-b597-ecda7e72ed8c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A39%3A57Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A39%3A52Z&ske=2026-12-19T16%3A39%3A57Z&sks=b&skv=2018-11-09&sig=21Nn3%2F127Tjv6A5PPrF3Ywp8mE5NjY2O9TJi5xGgBGk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjIwNywibmJmIjoxNzk3Njk1OTA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1KeWW5o8f72ZkYygvsP4jEffktnOfocUtU16szgbQR8&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6135247,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:58:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-04-outdoor-solar-street-light.fbx",
+          "format": "FBX",
+          "description": "FBX · 18,196 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light.fbx",
+          "size": 838124,
+          "sha256": "d4d36abe0370aa3dcbf0650742156b0be0fac29232533f4e1eb62d54c2f18428",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/254bb478-7d64-4f28-b577-32c298bb08fd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A49%3A12Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A48%3A46Z&ske=2026-12-19T16%3A49%3A12Z&sks=b&skv=2018-11-09&sig=conJX5t3ge1e2irtdR0nXaBKm8FSk3DZ5rNQbBVIG1M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjIwOCwibmJmIjoxNzk3Njk1OTA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nlXuPrjh4OEk_QlT9ucyUfoQaR6ScIcz1d9aWXtZUiQ&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 838124,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:58:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-04-outdoor-solar-street-light.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 18,196 삼각형 · UV/노멀 · mtllib arch-04-outdoor-solar-street-light.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light.obj",
+          "size": 1502330,
+          "sha256": "0cb8232e7d7574f53d3ec895d4ec4b115b8ec3fd349f2fc3df04a90afb9ccaa7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1a2bb2d8-7955-4724-be51-b78f9e9aa936?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A31%3A49Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A30%3A52Z&ske=2026-12-19T16%3A31%3A49Z&sks=b&skv=2018-11-09&sig=3mkYFB%2FTYQWTJnn0LU32G%2BzIiEeqV5lAE6sPgW8Ylec%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjIwOCwibmJmIjoxNzk3Njk1OTA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nlXuPrjh4OEk_QlT9ucyUfoQaR6ScIcz1d9aWXtZUiQ&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 1502330,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:58:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-04-outdoor-solar-street-light.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light.mtl",
+          "size": 4068,
+          "sha256": "43b8ffd151a453999912dd8588a49bd3aa15c1f91009b1687f28a7807e7d4960",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/013b8ef3-7d14-48a9-b8e7-d5a2f1ecc4a3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A49%3A57Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A49%3A03Z&ske=2026-12-19T16%3A49%3A57Z&sks=b&skv=2018-11-09&sig=AlSHQ7VR2bSNHJ0zw%2FnRUOpS3RHRRw9GkFOyysgxyns%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjIwOCwibmJmIjoxNzk3Njk1OTA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nlXuPrjh4OEk_QlT9ucyUfoQaR6ScIcz1d9aWXtZUiQ&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4068,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:58:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-04-outdoor-solar-street-light.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 18,196 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light.stl",
+          "size": 909884,
+          "sha256": "a5010f068ebef9ea5d8b1309eab8d7339cd8ce6bb6297a69153b710ec5c94453",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/940426e2-ff84-4d2a-b43e-aba1cb5e55ca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A48%3A37Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A47%3A48Z&ske=2026-12-19T16%3A48%3A37Z&sks=b&skv=2018-11-09&sig=aAtbh7CzFFk8K7XzSElCXPQvNnZeZQNLx6IVy5t08QE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjIwOSwibmJmIjoxNzk3Njk1OTA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KQhG6LJXVFbTtznKLKM_7g8cRt4mM6Zu5_SMLQK16nU&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 909884,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:58:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-04-outdoor-solar-street-light_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light_textures_2k.zip",
+          "size": 6222511,
+          "sha256": "189933e0d824115af0277ee6f92a410d3788c762ae40ee452768722703fb1050",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/29612937-d2b7-4b54-8046-17a893234574?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A34%3A41Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A34%3A30Z&ske=2026-12-19T16%3A34%3A41Z&sks=b&skv=2018-11-09&sig=oo1TSmbYRrDRYkKclunNn1tMfMJ1M10gPie5x8md2h0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjIwOSwibmJmIjoxNzk3Njk1OTA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KQhG6LJXVFbTtznKLKM_7g8cRt4mM6Zu5_SMLQK16nU&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6222511,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:58:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-04-outdoor-solar-street-light_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light_complete.zip",
+          "size": 18391162,
+          "sha256": "a66e32e3a98c7aaff040594faeb4e7cdfe6168d5c2abd9ffd9c6aa616c6d3a67",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e972c9f9-b492-4b34-99af-cef5d2d20527?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A32%3A41Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A32%3A26Z&ske=2026-12-19T16%3A32%3A41Z&sks=b&skv=2018-11-09&sig=TPW%2Fd4myUGatEcXnI%2BX6GmD6x0uOsr3diotq17KFjGc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NzcxMCwibmJmIjoxNzk3Njk1OTEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.c88dwx6XsiBQt6JH8kMOQT6Ptu-oz0E1y4tq0VFHD6A&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 18391162,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:58:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-04-outdoor-solar-street-light.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 18,196 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light.glb",
+            "size": 6976844,
+            "sha256": "4809d642f8f4788ac5c2a4940c418853761a44e9ec4594f9783a9c69fa005ebd",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2debb7f1-5b8d-4457-876f-a241a8e118df?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A35%3A41Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A35%3A26Z&ske=2026-12-19T16%3A35%3A41Z&sks=b&skv=2018-11-09&sig=%2F%2Fwoj%2BYxhBBya0vIKes%2Fkpg7cfaG8PdDFt1PX7pGYFI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjIwNywibmJmIjoxNzk3Njk1OTA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1KeWW5o8f72ZkYygvsP4jEffktnOfocUtU16szgbQR8&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6976844,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:58:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-04-outdoor-solar-street-light_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light_gltf.zip",
+            "size": 6346536,
+            "sha256": "10f66a2b9fa65a187b40ad6ba76844af616139b0ba39591be19f113b7479f7dd",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/45bc4c5c-123f-4275-a13f-3ef49e0c557f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A36%3A30Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A35%3A35Z&ske=2026-12-19T16%3A36%3A30Z&sks=b&skv=2018-11-09&sig=nIlO73lHKjt%2F0dKWVvAqiGYyBTgh2SoXhBaR12c%2FMzE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjIwNywibmJmIjoxNzk3Njk1OTA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1KeWW5o8f72ZkYygvsP4jEffktnOfocUtU16szgbQR8&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6346536,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:58:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-04-outdoor-solar-street-light.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 18,196 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light.blend",
+            "size": 6135247,
+            "sha256": "b70dd392c29ff84253e248b69ad7f6e814c324f124e25bb43b90a04cc08f63f8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3cc7dcde-6332-4f70-b597-ecda7e72ed8c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A39%3A57Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A39%3A52Z&ske=2026-12-19T16%3A39%3A57Z&sks=b&skv=2018-11-09&sig=21Nn3%2F127Tjv6A5PPrF3Ywp8mE5NjY2O9TJi5xGgBGk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjIwNywibmJmIjoxNzk3Njk1OTA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1KeWW5o8f72ZkYygvsP4jEffktnOfocUtU16szgbQR8&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6135247,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:58:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-04-outdoor-solar-street-light.fbx",
+            "format": "FBX",
+            "description": "FBX · 18,196 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light.fbx",
+            "size": 838124,
+            "sha256": "d4d36abe0370aa3dcbf0650742156b0be0fac29232533f4e1eb62d54c2f18428",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/254bb478-7d64-4f28-b577-32c298bb08fd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A49%3A12Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A48%3A46Z&ske=2026-12-19T16%3A49%3A12Z&sks=b&skv=2018-11-09&sig=conJX5t3ge1e2irtdR0nXaBKm8FSk3DZ5rNQbBVIG1M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjIwOCwibmJmIjoxNzk3Njk1OTA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nlXuPrjh4OEk_QlT9ucyUfoQaR6ScIcz1d9aWXtZUiQ&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 838124,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:58:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-04-outdoor-solar-street-light.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 18,196 삼각형 · UV/노멀 · mtllib arch-04-outdoor-solar-street-light.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light.obj",
+            "size": 1502330,
+            "sha256": "0cb8232e7d7574f53d3ec895d4ec4b115b8ec3fd349f2fc3df04a90afb9ccaa7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1a2bb2d8-7955-4724-be51-b78f9e9aa936?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A31%3A49Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A30%3A52Z&ske=2026-12-19T16%3A31%3A49Z&sks=b&skv=2018-11-09&sig=3mkYFB%2FTYQWTJnn0LU32G%2BzIiEeqV5lAE6sPgW8Ylec%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjIwOCwibmJmIjoxNzk3Njk1OTA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nlXuPrjh4OEk_QlT9ucyUfoQaR6ScIcz1d9aWXtZUiQ&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 1502330,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:58:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-04-outdoor-solar-street-light.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light.mtl",
+            "size": 4068,
+            "sha256": "43b8ffd151a453999912dd8588a49bd3aa15c1f91009b1687f28a7807e7d4960",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/013b8ef3-7d14-48a9-b8e7-d5a2f1ecc4a3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A49%3A57Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A49%3A03Z&ske=2026-12-19T16%3A49%3A57Z&sks=b&skv=2018-11-09&sig=AlSHQ7VR2bSNHJ0zw%2FnRUOpS3RHRRw9GkFOyysgxyns%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjIwOCwibmJmIjoxNzk3Njk1OTA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nlXuPrjh4OEk_QlT9ucyUfoQaR6ScIcz1d9aWXtZUiQ&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4068,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:58:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-04-outdoor-solar-street-light.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 18,196 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light.stl",
+            "size": 909884,
+            "sha256": "a5010f068ebef9ea5d8b1309eab8d7339cd8ce6bb6297a69153b710ec5c94453",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/940426e2-ff84-4d2a-b43e-aba1cb5e55ca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A48%3A37Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A47%3A48Z&ske=2026-12-19T16%3A48%3A37Z&sks=b&skv=2018-11-09&sig=aAtbh7CzFFk8K7XzSElCXPQvNnZeZQNLx6IVy5t08QE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjIwOSwibmJmIjoxNzk3Njk1OTA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KQhG6LJXVFbTtznKLKM_7g8cRt4mM6Zu5_SMLQK16nU&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 909884,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:58:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-04-outdoor-solar-street-light_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light_textures_2k.zip",
+            "size": 6222511,
+            "sha256": "189933e0d824115af0277ee6f92a410d3788c762ae40ee452768722703fb1050",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/29612937-d2b7-4b54-8046-17a893234574?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A34%3A41Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A34%3A30Z&ske=2026-12-19T16%3A34%3A41Z&sks=b&skv=2018-11-09&sig=oo1TSmbYRrDRYkKclunNn1tMfMJ1M10gPie5x8md2h0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjIwOSwibmJmIjoxNzk3Njk1OTA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KQhG6LJXVFbTtznKLKM_7g8cRt4mM6Zu5_SMLQK16nU&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6222511,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:58:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-04-outdoor-solar-street-light_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-04-outdoor-solar-street-light/arch-04-outdoor-solar-street-light_complete.zip",
+            "size": 18391162,
+            "sha256": "a66e32e3a98c7aaff040594faeb4e7cdfe6168d5c2abd9ffd9c6aa616c6d3a67",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e972c9f9-b492-4b34-99af-cef5d2d20527?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A32%3A41Z&rscd=attachment%3B+filename%3Darch-04-outdoor-solar-street-light_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A32%3A26Z&ske=2026-12-19T16%3A32%3A41Z&sks=b&skv=2018-11-09&sig=TPW%2Fd4myUGatEcXnI%2BX6GmD6x0uOsr3diotq17KFjGc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NzcxMCwibmJmIjoxNzk3Njk1OTEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.c88dwx6XsiBQt6JH8kMOQT6Ptu-oz0E1y4tq0VFHD6A&response-content-disposition=attachment%3B%20filename%3Darch-04-outdoor-solar-street-light_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 18391162,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:58:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T15:58:30Z"
     },
     {
       "id": "solid-oak-dining-chair",
