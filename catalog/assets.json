@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T15:57:23Z",
+  "updated_at": "2026-12-19T15:57:58Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -20391,6 +20391,452 @@
         ]
       },
       "updated_at": "2026-12-19T15:57:23Z"
+    },
+    {
+      "id": "hydroponic-smart-farm-tower",
+      "index": 33,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "수직 수경재배 스마트팜 타워 & 영양액 탱크",
+        "en": "Vertical Hydroponic Smart Farm Tower & Nutrient Tank"
+      },
+      "description": "수직 수경재배 스마트팜 타워 & 영양액 탱크(Vertical Hydroponic Smart Farm Tower & Nutrient Tank) — Free 3D Model · Free 3D Asset. 1240 x 633 x 2182 mm 수직 수경재배 스마트팜 타워 세트입니다. 저수조 탱크(수위계·배수밸브·순환펌프) 위에 6단 PVC 타워를 세우고 각 단에 5개씩 경사 재배 포트·네트팟·암면 플러그·상추 로제트(총 30주)를 배치했습니다. 상단에는 LED 식물등 링과 소형 태양광 패널이 있고, 옆의 반투명 영양액 탱크에는 자체 발광 컨트롤 화면(ui_farm)·pH/EC 프로브·3종 도징 병·교반 펌프·급수 호스와 수확 상자가 포함됩니다. 크기 1.240 x 0.633 x 2.182 m · 삼각형 36,794개 · 오브젝트 241개 · 재질 29개 · PBR 텍스처 15세트(alu_brushed·anodized·chrome·clinic·hdpe·leaf·leaf_dark·powder_black·powderw·rockwool·rubber·solar_cell·steel_brushed·ui_farm·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-33-hydroponic-smart-farm-tower · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 스마트팜·농업 시설·교육용 식물재배 아키비즈, 수경재배 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "수경재배",
+        "스마트팜",
+        "식물공장",
+        "수직농장",
+        "재배타워",
+        "상추",
+        "수직재배",
+        "농업",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Hydroponic Tower",
+        "Smart Farm",
+        "Vertical Farm",
+        "Hydroponics",
+        "Grow Tower",
+        "Lettuce",
+        "Indoor Farming",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/hydroponic-smart-farm-tower",
+      "previews": [],
+      "specs": {
+        "triangles": 36794,
+        "objects": 241,
+        "materials": 29,
+        "dimensions_mm": [
+          1240,
+          633,
+          2182
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "chrome",
+          "clinic",
+          "hdpe",
+          "leaf",
+          "leaf_dark",
+          "powder_black",
+          "powderw",
+          "rockwool",
+          "rubber",
+          "solar_cell",
+          "steel_brushed",
+          "ui_farm",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-33-hydroponic-smart-farm-tower",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-33-hydroponic-smart-farm-tower",
+        "release_id": 489223922,
+        "title": "수직 수경재배 스마트팜 타워 & 영양액 탱크 (Vertical Hydroponic Smart Farm Tower & Nutrient Tank) — 원본 36,794 tris · 2K PBR",
+        "published_at": "2026-12-19T15:57:37Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-33-hydroponic-smart-farm-tower.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 36,794 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower.glb",
+          "size": 9135628,
+          "sha256": "0a6ae87939a9cdfdf12610e367ff71c37917d4ca7ca7c2306443b65712d0ef9c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9bec4034-9961-4eb4-9768-451f6b0c80de?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A45%3A48Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A45%3A42Z&ske=2026-12-19T16%3A45%3A48Z&sks=b&skv=2018-11-09&sig=7L4SgHU2gaJup2L%2FIkxWtah%2FXQUjpYmvWSF1Aa%2FFSqM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE3NSwibmJmIjoxNzk3Njk1ODc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.WYfyVZC_32AvN13HFObMO7sio5MsuKeEYBgEkm82crY&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 9135628,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-33-hydroponic-smart-farm-tower_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower_gltf.zip",
+          "size": 7981632,
+          "sha256": "028519cd6706530e666b25fbb7663a70beb48b2da78091141fe7dae86dfacddc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/df4373a5-c43f-41fe-bf9c-a97f90479db6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A36%3A57Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A36%3A28Z&ske=2026-12-19T16%3A36%3A57Z&sks=b&skv=2018-11-09&sig=DlBEgt%2B5fm%2FB0hXRroGirvTnB1PXgpP9eSLlPb3mPQo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE3NSwibmJmIjoxNzk3Njk1ODc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.WYfyVZC_32AvN13HFObMO7sio5MsuKeEYBgEkm82crY&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7981632,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-33-hydroponic-smart-farm-tower.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 36,794 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower.blend",
+          "size": 7799876,
+          "sha256": "8073eedacb641dedd22269604fee96c5d59ff9708e6a84b054275161146b3cc4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/aae28dc9-ab5a-411b-b458-a61828da4627?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A36%3A40Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A36%3A03Z&ske=2026-12-19T16%3A36%3A40Z&sks=b&skv=2018-11-09&sig=hTa%2ByrI%2BcAUR3sZNBt9jIPQ3uTgCU9k%2B5vWwfxHctFc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE3NSwibmJmIjoxNzk3Njk1ODc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.WYfyVZC_32AvN13HFObMO7sio5MsuKeEYBgEkm82crY&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 7799876,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-33-hydroponic-smart-farm-tower.fbx",
+          "format": "FBX",
+          "description": "FBX · 36,794 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower.fbx",
+          "size": 1488108,
+          "sha256": "aa3226be4a2dcdb3b788af017f0d525d3d3b910f8a4834a816250b5a0f07e5c0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f48d80f9-e105-42bf-a2fd-4f292fa770e7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A45%3A20Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A45%3A01Z&ske=2026-12-19T16%3A45%3A20Z&sks=b&skv=2018-11-09&sig=%2FDcqrTipNrm4IELq%2FQDyDeKU4vtbkfLAEQBaWl1JeGo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE3NiwibmJmIjoxNzk3Njk1ODc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LzAa0aUrk2MRU6x-80jcCSh7VijSfZLwXAWvKUX_e44&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1488108,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-33-hydroponic-smart-farm-tower.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 36,794 삼각형 · UV/노멀 · mtllib props-33-hydroponic-smart-farm-tower.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower.obj",
+          "size": 3317968,
+          "sha256": "8ad4d312a81721937039962abc02e3685b74c614943e7859808c782de4f2345f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e585c5cd-36c2-407c-8d5d-0a8f36d51102?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A51%3A02Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A50%3A32Z&ske=2026-12-19T16%3A51%3A02Z&sks=b&skv=2018-11-09&sig=YJSyX89g5lA9Dnw6ZT4SMRgsCPCvhmRcr4miookRZuU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE3NiwibmJmIjoxNzk3Njk1ODc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LzAa0aUrk2MRU6x-80jcCSh7VijSfZLwXAWvKUX_e44&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3317968,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-33-hydroponic-smart-farm-tower.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower.mtl",
+          "size": 6046,
+          "sha256": "c6729c52acc211402b973b16231ada14a76ff132ed43c4d14d444d8c81e96282",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a67a3f00-519a-4f91-be84-353b8e928a49?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A31%3A04Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A30%3A36Z&ske=2026-12-19T16%3A31%3A04Z&sks=b&skv=2018-11-09&sig=T8bSoVgO7lQ5qdC2Z1egGReQDXR%2FEVJtf22pRsMp4zY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE3NiwibmJmIjoxNzk3Njk1ODc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LzAa0aUrk2MRU6x-80jcCSh7VijSfZLwXAWvKUX_e44&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6046,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-33-hydroponic-smart-farm-tower.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 36,794 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower.stl",
+          "size": 1839784,
+          "sha256": "f8095633e39ceb429cd75d92a9054c028843907d04c4cb571a9ba286f5a0abf8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/eec57d73-8878-489c-b568-a9d7734870ca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A34%3A51Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A34%3A38Z&ske=2026-12-19T16%3A34%3A51Z&sks=b&skv=2018-11-09&sig=shK7MB1Y83PgrP1TlVxttnvJ5zK%2Bv2dll2t8J0hExjI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE3NywibmJmIjoxNzk3Njk1ODc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.r47THbIDn6329l-d0dUr0iXX32aC2xJJPtSfZ-BbIY0&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1839784,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-33-hydroponic-smart-farm-tower_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower_textures_2k.zip",
+          "size": 7718818,
+          "sha256": "b2535e90774f16d8b23d7e3fc95474fe5102a049a914b8db25d7cf9190f83e0e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/05b7a71d-0037-46a2-9ea5-2a3b4bc7f7dd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A44%3A50Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A44%3A01Z&ske=2026-12-19T16%3A44%3A50Z&sks=b&skv=2018-11-09&sig=9o0wbiItY%2BdCua1K%2F14emL1XD8xjtezJFkM8gWItOMA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE3NywibmJmIjoxNzk3Njk1ODc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.r47THbIDn6329l-d0dUr0iXX32aC2xJJPtSfZ-BbIY0&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7718818,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-33-hydroponic-smart-farm-tower_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower_complete.zip",
+          "size": 24076089,
+          "sha256": "2d8755169f671c852350690668afdd7d947333d67f28ac7cf95d403a334a8842",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/84baead0-1b60-4918-a666-74037362bb5c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A42%3A50Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A41%3A52Z&ske=2026-12-19T16%3A42%3A50Z&sks=b&skv=2018-11-09&sig=xrLNAdpnhY0hsW9DtdSkGXwEZaqQrJ7whdZj67MmN4Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NzY3NywibmJmIjoxNzk3Njk1ODc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.l_Mro5JXM439j-tavBk-etMR9yWNY6imWn9AxOy1aDQ&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 24076089,
+            "size_matches": true,
+            "checked_at": "2026-12-19T15:57:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-33-hydroponic-smart-farm-tower.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 36,794 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower.glb",
+            "size": 9135628,
+            "sha256": "0a6ae87939a9cdfdf12610e367ff71c37917d4ca7ca7c2306443b65712d0ef9c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9bec4034-9961-4eb4-9768-451f6b0c80de?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A45%3A48Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A45%3A42Z&ske=2026-12-19T16%3A45%3A48Z&sks=b&skv=2018-11-09&sig=7L4SgHU2gaJup2L%2FIkxWtah%2FXQUjpYmvWSF1Aa%2FFSqM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE3NSwibmJmIjoxNzk3Njk1ODc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.WYfyVZC_32AvN13HFObMO7sio5MsuKeEYBgEkm82crY&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 9135628,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-33-hydroponic-smart-farm-tower_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower_gltf.zip",
+            "size": 7981632,
+            "sha256": "028519cd6706530e666b25fbb7663a70beb48b2da78091141fe7dae86dfacddc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/df4373a5-c43f-41fe-bf9c-a97f90479db6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A36%3A57Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A36%3A28Z&ske=2026-12-19T16%3A36%3A57Z&sks=b&skv=2018-11-09&sig=DlBEgt%2B5fm%2FB0hXRroGirvTnB1PXgpP9eSLlPb3mPQo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE3NSwibmJmIjoxNzk3Njk1ODc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.WYfyVZC_32AvN13HFObMO7sio5MsuKeEYBgEkm82crY&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7981632,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-33-hydroponic-smart-farm-tower.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 36,794 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower.blend",
+            "size": 7799876,
+            "sha256": "8073eedacb641dedd22269604fee96c5d59ff9708e6a84b054275161146b3cc4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/aae28dc9-ab5a-411b-b458-a61828da4627?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A36%3A40Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A36%3A03Z&ske=2026-12-19T16%3A36%3A40Z&sks=b&skv=2018-11-09&sig=hTa%2ByrI%2BcAUR3sZNBt9jIPQ3uTgCU9k%2B5vWwfxHctFc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE3NSwibmJmIjoxNzk3Njk1ODc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.WYfyVZC_32AvN13HFObMO7sio5MsuKeEYBgEkm82crY&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 7799876,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-33-hydroponic-smart-farm-tower.fbx",
+            "format": "FBX",
+            "description": "FBX · 36,794 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower.fbx",
+            "size": 1488108,
+            "sha256": "aa3226be4a2dcdb3b788af017f0d525d3d3b910f8a4834a816250b5a0f07e5c0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f48d80f9-e105-42bf-a2fd-4f292fa770e7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A45%3A20Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A45%3A01Z&ske=2026-12-19T16%3A45%3A20Z&sks=b&skv=2018-11-09&sig=%2FDcqrTipNrm4IELq%2FQDyDeKU4vtbkfLAEQBaWl1JeGo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE3NiwibmJmIjoxNzk3Njk1ODc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LzAa0aUrk2MRU6x-80jcCSh7VijSfZLwXAWvKUX_e44&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1488108,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-33-hydroponic-smart-farm-tower.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 36,794 삼각형 · UV/노멀 · mtllib props-33-hydroponic-smart-farm-tower.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower.obj",
+            "size": 3317968,
+            "sha256": "8ad4d312a81721937039962abc02e3685b74c614943e7859808c782de4f2345f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e585c5cd-36c2-407c-8d5d-0a8f36d51102?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A51%3A02Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A50%3A32Z&ske=2026-12-19T16%3A51%3A02Z&sks=b&skv=2018-11-09&sig=YJSyX89g5lA9Dnw6ZT4SMRgsCPCvhmRcr4miookRZuU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE3NiwibmJmIjoxNzk3Njk1ODc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LzAa0aUrk2MRU6x-80jcCSh7VijSfZLwXAWvKUX_e44&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3317968,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-33-hydroponic-smart-farm-tower.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower.mtl",
+            "size": 6046,
+            "sha256": "c6729c52acc211402b973b16231ada14a76ff132ed43c4d14d444d8c81e96282",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a67a3f00-519a-4f91-be84-353b8e928a49?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A31%3A04Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A30%3A36Z&ske=2026-12-19T16%3A31%3A04Z&sks=b&skv=2018-11-09&sig=T8bSoVgO7lQ5qdC2Z1egGReQDXR%2FEVJtf22pRsMp4zY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE3NiwibmJmIjoxNzk3Njk1ODc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LzAa0aUrk2MRU6x-80jcCSh7VijSfZLwXAWvKUX_e44&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6046,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-33-hydroponic-smart-farm-tower.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 36,794 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower.stl",
+            "size": 1839784,
+            "sha256": "f8095633e39ceb429cd75d92a9054c028843907d04c4cb571a9ba286f5a0abf8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/eec57d73-8878-489c-b568-a9d7734870ca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A34%3A51Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A34%3A38Z&ske=2026-12-19T16%3A34%3A51Z&sks=b&skv=2018-11-09&sig=shK7MB1Y83PgrP1TlVxttnvJ5zK%2Bv2dll2t8J0hExjI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE3NywibmJmIjoxNzk3Njk1ODc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.r47THbIDn6329l-d0dUr0iXX32aC2xJJPtSfZ-BbIY0&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1839784,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-33-hydroponic-smart-farm-tower_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower_textures_2k.zip",
+            "size": 7718818,
+            "sha256": "b2535e90774f16d8b23d7e3fc95474fe5102a049a914b8db25d7cf9190f83e0e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/05b7a71d-0037-46a2-9ea5-2a3b4bc7f7dd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A44%3A50Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A44%3A01Z&ske=2026-12-19T16%3A44%3A50Z&sks=b&skv=2018-11-09&sig=9o0wbiItY%2BdCua1K%2F14emL1XD8xjtezJFkM8gWItOMA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NjE3NywibmJmIjoxNzk3Njk1ODc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.r47THbIDn6329l-d0dUr0iXX32aC2xJJPtSfZ-BbIY0&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7718818,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-33-hydroponic-smart-farm-tower_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-33-hydroponic-smart-farm-tower/props-33-hydroponic-smart-farm-tower_complete.zip",
+            "size": 24076089,
+            "sha256": "2d8755169f671c852350690668afdd7d947333d67f28ac7cf95d403a334a8842",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/84baead0-1b60-4918-a666-74037362bb5c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T16%3A42%3A50Z&rscd=attachment%3B+filename%3Dprops-33-hydroponic-smart-farm-tower_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T15%3A41%3A52Z&ske=2026-12-19T16%3A42%3A50Z&sks=b&skv=2018-11-09&sig=xrLNAdpnhY0hsW9DtdSkGXwEZaqQrJ7whdZj67MmN4Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY5NzY3NywibmJmIjoxNzk3Njk1ODc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.l_Mro5JXM439j-tavBk-etMR9yWNY6imWn9AxOy1aDQ&response-content-disposition=attachment%3B%20filename%3Dprops-33-hydroponic-smart-farm-tower_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 24076089,
+              "size_matches": true,
+              "checked_at": "2026-12-19T15:57:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T15:57:58Z"
     }
   ]
 }
