@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T02:10:08Z",
+  "updated_at": "2026-12-19T02:10:36Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -3753,6 +3753,415 @@
         ]
       },
       "updated_at": "2026-12-19T02:10:08Z"
+    },
+    {
+      "id": "three-door-oak-wardrobe",
+      "index": 10,
+      "category": "furniture",
+      "category_ko": "가구",
+      "name": {
+        "ko": "모던 3도어 원목 옷장",
+        "en": "Modern Three-Door Oak Wardrobe"
+      },
+      "description": "모던 3도어 원목 옷장 · 6,320 삼각형 · 2K PBR · 7포맷",
+      "tags": [
+        "가구",
+        "모던 3도어 원목 옷장"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/three-door-oak-wardrobe",
+      "previews": [],
+      "specs": {
+        "triangles": 6320,
+        "objects": 37,
+        "materials": 5,
+        "dimensions_mm": [
+          1830,
+          671,
+          2200
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "whiteoak",
+          "endgrain",
+          "brass"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "furniture-10-three-door-oak-wardrobe",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-10-three-door-oak-wardrobe",
+        "release_id": 488695895,
+        "title": "furniture-10 · 모던 3도어 원목 옷장",
+        "published_at": "2026-12-19T02:10:16Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "furniture-10-three-door-oak-wardrobe.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 6,320 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe.glb",
+          "size": 1380940,
+          "sha256": "b32eeb7aa9ff8ac9a473daa9b9bc2172c7f38dede5f59e6ba031e2836862ddac",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d33673b7-0383-4e47-9cbc-960e9ea0a45b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A49%3A12Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A48%3A42Z&ske=2026-12-19T02%3A49%3A12Z&sks=b&skv=2018-11-09&sig=p1ww%2BtprRbTVbNSFiWAI0fEL6QOnUBPSNUsZGwR%2FVwk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzMywibmJmIjoxNzk3NjQ2MjMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LCiQe0N1Y2WKv1g9V9Ikz_DTxiv464-pkXfxu9IHG9s&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 1380940,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:33Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-10-three-door-oak-wardrobe_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe_gltf.zip",
+          "size": 2702020,
+          "sha256": "72869784feaa6a9770f6b9b67227d2201c4cd11cf7d7b07121f17e64fd59a8e4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ff9b50f3-0988-4f70-9c7b-4af63aa33e8b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A51%3A25Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A50%3A46Z&ske=2026-12-19T02%3A51%3A25Z&sks=b&skv=2018-11-09&sig=xHsjhA6BrjEtuAVhN%2Bku9by%2BhWOyG7cAoqBIoroX37k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzNCwibmJmIjoxNzk3NjQ2MjM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jC06bPmGb4vZSu6jxzGcZyk9IzbenEudMygTp82_dWk&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 2702020,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:34Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-10-three-door-oak-wardrobe.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 6,320 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe.blend",
+          "size": 1392398,
+          "sha256": "1c8afe1b1ad0f26bb6bee6cb5b382e5ed0322ee3eeda3087279c2776cfbe7228",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9eb8e51e-655e-402b-8d22-ec649aef3082?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A50%3A36Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A50%3A04Z&ske=2026-12-19T02%3A50%3A36Z&sks=b&skv=2018-11-09&sig=VznnPWcpHW4f7wmtLcooN4uTzi9KhZ4RkK%2BRspmQrzc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzNCwibmJmIjoxNzk3NjQ2MjM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jC06bPmGb4vZSu6jxzGcZyk9IzbenEudMygTp82_dWk&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 1392398,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:34Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-10-three-door-oak-wardrobe.fbx",
+          "format": "FBX",
+          "description": "FBX · 6,320 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe.fbx",
+          "size": 235164,
+          "sha256": "274ae7d871894803e5d05f026514880504e68025e461349598da6a116085c4ae",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/097c4b01-5513-4f94-9364-4cbf0df1f3f1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A48Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A23Z&ske=2026-12-19T02%3A47%3A48Z&sks=b&skv=2018-11-09&sig=k%2BZSPzbYqXvNPvP6F9OeOnfeRBD1Xu24TEiHSF6WD3A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzNCwibmJmIjoxNzk3NjQ2MjM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jC06bPmGb4vZSu6jxzGcZyk9IzbenEudMygTp82_dWk&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 235164,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:34Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-10-three-door-oak-wardrobe.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 6,320 삼각형 · UV/노멀 · mtllib furniture-10-three-door-oak-wardrobe.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe.obj",
+          "size": 510783,
+          "sha256": "88a77186cbdbf0afff6f67d98fdc146b5af14a02057900682a4dac54a789ce15",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/daf36bdc-4e79-44e8-81fb-aa8ef16be4c7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A06Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A45Z&ske=2026-12-19T02%3A48%3A06Z&sks=b&skv=2018-11-09&sig=NxdCnz8toUsM%2BR4WT00ritAcOGi9C3M5GkWjD8zE7LA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzNSwibmJmIjoxNzk3NjQ2MjM1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OxwTKVXmCPWPHWDDCLIucjuR_sy5ffxOL-alLRZrpsw&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 510783,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:35Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-10-three-door-oak-wardrobe.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe.mtl",
+          "size": 730,
+          "sha256": "46a76e95b31b631a54036657918f781213c5469f59d15feefdb5d9da9f16bb74",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8c04cda8-ebda-433b-8eb1-e477caf8cad3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A46%3A51Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A46%3A38Z&ske=2026-12-19T02%3A46%3A51Z&sks=b&skv=2018-11-09&sig=DNM5XQPMUAn1lXyziaY1aS9ruYNEHv8vMeMHT2%2FTXxg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzNSwibmJmIjoxNzk3NjQ2MjM1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OxwTKVXmCPWPHWDDCLIucjuR_sy5ffxOL-alLRZrpsw&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 730,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:35Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-10-three-door-oak-wardrobe.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 6,320 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe.stl",
+          "size": 316084,
+          "sha256": "f574e302097fce7c18627eb00f3fa792e8dd325ac2682dd0fb5fb8c665d1c509",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/66767594-1d65-4073-a56a-8c84df80cb5a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A51%3A10Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A50%3A32Z&ske=2026-12-19T02%3A51%3A10Z&sks=b&skv=2018-11-09&sig=sFIA2QVtZwvm%2FTUXGv3drn9OXn7f%2FIPF3c2B8FYbtT4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzNSwibmJmIjoxNzk3NjQ2MjM1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OxwTKVXmCPWPHWDDCLIucjuR_sy5ffxOL-alLRZrpsw&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 316084,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:35Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-10-three-door-oak-wardrobe_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe_textures_2k.zip",
+          "size": 2650939,
+          "sha256": "1cd3e6516b77b171a2213b2211eb880150e04d56bc57b22a450aff28128775b7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5b888e08-8a3c-4e20-9847-353a75c03263?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A51%3A57Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A51%3A11Z&ske=2026-12-19T02%3A51%3A57Z&sks=b&skv=2018-11-09&sig=oRhTXuY5%2FpmahR%2BrpDMrXhczo6HjDJVR5R9Q36msmL8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzNiwibmJmIjoxNzk3NjQ2MjM2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.zWAy6WQvw7Dk1SpOVd7jsRt2uXmygLTz-nRr7oByMCI&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 2650939,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-10-three-door-oak-wardrobe_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe_complete.zip",
+          "size": 5475225,
+          "sha256": "274f775b4299b3b864c4fd721f128b4eb18974214a1b47ec5b57870fd8b2f233",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c088ad36-be40-4cce-b86a-66f142db7999?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A51%3A04Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A51%3A00Z&ske=2026-12-19T02%3A51%3A04Z&sks=b&skv=2018-11-09&sig=%2BsFV5q2cxPuq%2F8F7fiS1SvvtekOSkOU20DORBhp%2FVQc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzNiwibmJmIjoxNzk3NjQ2MjM2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.zWAy6WQvw7Dk1SpOVd7jsRt2uXmygLTz-nRr7oByMCI&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5475225,
+            "size_matches": true,
+            "checked_at": "2026-12-19T02:10:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "furniture-10-three-door-oak-wardrobe.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 6,320 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe.glb",
+            "size": 1380940,
+            "sha256": "b32eeb7aa9ff8ac9a473daa9b9bc2172c7f38dede5f59e6ba031e2836862ddac",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d33673b7-0383-4e47-9cbc-960e9ea0a45b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A49%3A12Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A48%3A42Z&ske=2026-12-19T02%3A49%3A12Z&sks=b&skv=2018-11-09&sig=p1ww%2BtprRbTVbNSFiWAI0fEL6QOnUBPSNUsZGwR%2FVwk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzMywibmJmIjoxNzk3NjQ2MjMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LCiQe0N1Y2WKv1g9V9Ikz_DTxiv464-pkXfxu9IHG9s&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 1380940,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:33Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "furniture-10-three-door-oak-wardrobe_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe_gltf.zip",
+            "size": 2702020,
+            "sha256": "72869784feaa6a9770f6b9b67227d2201c4cd11cf7d7b07121f17e64fd59a8e4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ff9b50f3-0988-4f70-9c7b-4af63aa33e8b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A51%3A25Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A50%3A46Z&ske=2026-12-19T02%3A51%3A25Z&sks=b&skv=2018-11-09&sig=xHsjhA6BrjEtuAVhN%2Bku9by%2BhWOyG7cAoqBIoroX37k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzNCwibmJmIjoxNzk3NjQ2MjM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jC06bPmGb4vZSu6jxzGcZyk9IzbenEudMygTp82_dWk&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 2702020,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:34Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "furniture-10-three-door-oak-wardrobe.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 6,320 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe.blend",
+            "size": 1392398,
+            "sha256": "1c8afe1b1ad0f26bb6bee6cb5b382e5ed0322ee3eeda3087279c2776cfbe7228",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9eb8e51e-655e-402b-8d22-ec649aef3082?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A50%3A36Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A50%3A04Z&ske=2026-12-19T02%3A50%3A36Z&sks=b&skv=2018-11-09&sig=VznnPWcpHW4f7wmtLcooN4uTzi9KhZ4RkK%2BRspmQrzc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzNCwibmJmIjoxNzk3NjQ2MjM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jC06bPmGb4vZSu6jxzGcZyk9IzbenEudMygTp82_dWk&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 1392398,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:34Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "furniture-10-three-door-oak-wardrobe.fbx",
+            "format": "FBX",
+            "description": "FBX · 6,320 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe.fbx",
+            "size": 235164,
+            "sha256": "274ae7d871894803e5d05f026514880504e68025e461349598da6a116085c4ae",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/097c4b01-5513-4f94-9364-4cbf0df1f3f1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A47%3A48Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A23Z&ske=2026-12-19T02%3A47%3A48Z&sks=b&skv=2018-11-09&sig=k%2BZSPzbYqXvNPvP6F9OeOnfeRBD1Xu24TEiHSF6WD3A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzNCwibmJmIjoxNzk3NjQ2MjM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jC06bPmGb4vZSu6jxzGcZyk9IzbenEudMygTp82_dWk&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 235164,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:34Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "furniture-10-three-door-oak-wardrobe.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 6,320 삼각형 · UV/노멀 · mtllib furniture-10-three-door-oak-wardrobe.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe.obj",
+            "size": 510783,
+            "sha256": "88a77186cbdbf0afff6f67d98fdc146b5af14a02057900682a4dac54a789ce15",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/daf36bdc-4e79-44e8-81fb-aa8ef16be4c7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A48%3A06Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A47%3A45Z&ske=2026-12-19T02%3A48%3A06Z&sks=b&skv=2018-11-09&sig=NxdCnz8toUsM%2BR4WT00ritAcOGi9C3M5GkWjD8zE7LA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzNSwibmJmIjoxNzk3NjQ2MjM1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OxwTKVXmCPWPHWDDCLIucjuR_sy5ffxOL-alLRZrpsw&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 510783,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:35Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "furniture-10-three-door-oak-wardrobe.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe.mtl",
+            "size": 730,
+            "sha256": "46a76e95b31b631a54036657918f781213c5469f59d15feefdb5d9da9f16bb74",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8c04cda8-ebda-433b-8eb1-e477caf8cad3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A46%3A51Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A46%3A38Z&ske=2026-12-19T02%3A46%3A51Z&sks=b&skv=2018-11-09&sig=DNM5XQPMUAn1lXyziaY1aS9ruYNEHv8vMeMHT2%2FTXxg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzNSwibmJmIjoxNzk3NjQ2MjM1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OxwTKVXmCPWPHWDDCLIucjuR_sy5ffxOL-alLRZrpsw&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 730,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:35Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "furniture-10-three-door-oak-wardrobe.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 6,320 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe.stl",
+            "size": 316084,
+            "sha256": "f574e302097fce7c18627eb00f3fa792e8dd325ac2682dd0fb5fb8c665d1c509",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/66767594-1d65-4073-a56a-8c84df80cb5a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A51%3A10Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A50%3A32Z&ske=2026-12-19T02%3A51%3A10Z&sks=b&skv=2018-11-09&sig=sFIA2QVtZwvm%2FTUXGv3drn9OXn7f%2FIPF3c2B8FYbtT4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzNSwibmJmIjoxNzk3NjQ2MjM1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OxwTKVXmCPWPHWDDCLIucjuR_sy5ffxOL-alLRZrpsw&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 316084,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:35Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "furniture-10-three-door-oak-wardrobe_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe_textures_2k.zip",
+            "size": 2650939,
+            "sha256": "1cd3e6516b77b171a2213b2211eb880150e04d56bc57b22a450aff28128775b7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5b888e08-8a3c-4e20-9847-353a75c03263?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A51%3A57Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A51%3A11Z&ske=2026-12-19T02%3A51%3A57Z&sks=b&skv=2018-11-09&sig=oRhTXuY5%2FpmahR%2BrpDMrXhczo6HjDJVR5R9Q36msmL8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzNiwibmJmIjoxNzk3NjQ2MjM2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.zWAy6WQvw7Dk1SpOVd7jsRt2uXmygLTz-nRr7oByMCI&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 2650939,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "furniture-10-three-door-oak-wardrobe_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-10-three-door-oak-wardrobe/furniture-10-three-door-oak-wardrobe_complete.zip",
+            "size": 5475225,
+            "sha256": "274f775b4299b3b864c4fd721f128b4eb18974214a1b47ec5b57870fd8b2f233",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c088ad36-be40-4cce-b86a-66f142db7999?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A51%3A04Z&rscd=attachment%3B+filename%3Dfurniture-10-three-door-oak-wardrobe_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A51%3A00Z&ske=2026-12-19T02%3A51%3A04Z&sks=b&skv=2018-11-09&sig=%2BsFV5q2cxPuq%2F8F7fiS1SvvtekOSkOU20DORBhp%2FVQc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NjUzNiwibmJmIjoxNzk3NjQ2MjM2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.zWAy6WQvw7Dk1SpOVd7jsRt2uXmygLTz-nRr7oByMCI&response-content-disposition=attachment%3B%20filename%3Dfurniture-10-three-door-oak-wardrobe_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5475225,
+              "size_matches": true,
+              "checked_at": "2026-12-19T02:10:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T02:10:36Z"
     }
   ]
 }
