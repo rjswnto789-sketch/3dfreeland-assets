@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T01:22:21Z",
+  "updated_at": "2026-12-19T01:32:58Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -1275,6 +1275,425 @@
         ]
       },
       "updated_at": "2026-12-19T01:22:21Z"
+    },
+    {
+      "id": "ergonomic-mesh-office-chair",
+      "index": 4,
+      "category": "furniture",
+      "category_ko": "가구",
+      "name": {
+        "ko": "에르고노믹 메쉬 사무용 의자",
+        "en": "Ergonomic Mesh Office Chair"
+      },
+      "description": "5발 다이캐스트 알루미늄 베이스와 트윈 캐스터, 크롬 가스리프트·벨로우즈 커버, 틸트 메커니즘과 텐션 노브, 패브릭 시트와 언더셸, 나일론 프레임 메쉬 백·럼바 패드·헤드레스트, 3D 암레스트.",
+      "tags": [
+        "가구",
+        "의자",
+        "사무용의자",
+        "메쉬의자",
+        "에르고노믹",
+        "오피스가구",
+        "인테리어"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/ergonomic-mesh-office-chair",
+      "previews": [],
+      "specs": {
+        "triangles": 117968,
+        "objects": 58,
+        "materials": 9,
+        "dimensions_mm": [
+          686,
+          654,
+          1171
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "chrome",
+          "powder_black",
+          "rubber",
+          "twill",
+          "mesh",
+          "felt",
+          "woolfelt"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "furniture-04-ergonomic-mesh-office-chair",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-04-ergonomic-mesh-office-chair",
+        "release_id": 488675143,
+        "title": "furniture-04 · 에르고노믹 메쉬 사무용 의자 (Ergonomic Mesh Office Chair)",
+        "published_at": "2026-12-19T01:32:35Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "furniture-04-ergonomic-mesh-office-chair.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 117,968 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair.glb",
+          "size": 6907580,
+          "sha256": "d24949198f100f4e981258534e95ce226557ef6ad9dd97290301a84ed5c2d723",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c24bd73c-47e5-4355-8dcd-20051e522ba1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A23%3A50Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A00Z&ske=2026-12-19T02%3A23%3A50Z&sks=b&skv=2018-11-09&sig=RNaIWA0fII5E34ryRoq4d9h4EmOlJC6XvlSKQzWdcw0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDI3NSwibmJmIjoxNzk3NjQzOTc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Tugnmw-8D0NppC3z5Svb1FJuztcm5eWpDjLJwolcMyA&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6907580,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:32:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-04-ergonomic-mesh-office-chair_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair_gltf.zip",
+          "size": 6545511,
+          "sha256": "4f2b6196128f3f4ee3161371fca02939742ec393e58fd106c0f4e3648a33599c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d02f063b-ddcb-422d-b85e-97c648228dcd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A20%3A00Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A19%3A05Z&ske=2026-12-19T02%3A20%3A00Z&sks=b&skv=2018-11-09&sig=AO7bTw9RM9Af3ZtLU7AB1Yc3WW4itS4wwkGGwcT%2BePM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDI3NSwibmJmIjoxNzk3NjQzOTc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Tugnmw-8D0NppC3z5Svb1FJuztcm5eWpDjLJwolcMyA&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6545511,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:32:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-04-ergonomic-mesh-office-chair.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 117,968 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair.blend",
+          "size": 5325736,
+          "sha256": "a40a0d8f653a7156aa4d607b2ee05e531b78604caffae65191d4fa87fef227ce",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5399dedc-6244-40ff-a51d-9003169e9441?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A23%3A43Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A08Z&ske=2026-12-19T02%3A23%3A43Z&sks=b&skv=2018-11-09&sig=OW53%2BtBl7%2B8OOS3d3jbAuciakMDTpcRhnz6dHFK4jME%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDI3NiwibmJmIjoxNzk3NjQzOTc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4cO6NAnW3cuCJFHaaHKGpHHhZeU6rXsWCJv_JvfZHxA&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5325736,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:32:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-04-ergonomic-mesh-office-chair.fbx",
+          "format": "FBX",
+          "description": "FBX · 117,968 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair.fbx",
+          "size": 2527468,
+          "sha256": "89164ad4967db0be00cf9f4b8bba91d0b3cc44e72ab8eed684cab11b703631eb",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/06ee7442-29fe-45b8-8014-d88aeebec7f9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A22%3A58Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A22%3A56Z&ske=2026-12-19T02%3A22%3A58Z&sks=b&skv=2018-11-09&sig=ow7EoPI5K5GHt8wwCpc4YaTw8VGQt%2B%2BnWMpRNcukD5s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDI3NiwibmJmIjoxNzk3NjQzOTc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4cO6NAnW3cuCJFHaaHKGpHHhZeU6rXsWCJv_JvfZHxA&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2527468,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:32:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-04-ergonomic-mesh-office-chair.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 117,968 삼각형 · UV/노멀 · mtllib furniture-04-ergonomic-mesh-office-chair.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair.obj",
+          "size": 10215977,
+          "sha256": "d04749f03a0344d4345658b56100816d32a0c4dd7c8443ac0b00c1b4d17c0b64",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6a6250aa-348d-4e2a-a85e-697a5493cc35?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A24%3A07Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A24Z&ske=2026-12-19T02%3A24%3A07Z&sks=b&skv=2018-11-09&sig=VonMrf%2Fa6%2FydA%2BYbsNlX0w4NHuGwUfUZdnWGn7O5xIs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDI3NywibmJmIjoxNzk3NjQzOTc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.A1aX8E6QkqFwMZ4sjGK9vWLbp0DzvDkyZimZJk2jkXs&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 10215977,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:32:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-04-ergonomic-mesh-office-chair.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair.mtl",
+          "size": 1666,
+          "sha256": "eec884b7b7a91858fc44453b046feee65c449879b60371d64b5f5fac9094e54c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/793ce22e-6b6c-47f7-a802-91ea2809867c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A18%3A50Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A18%3A48Z&ske=2026-12-19T02%3A18%3A50Z&sks=b&skv=2018-11-09&sig=ULHrUI2iykgOUEth4lwuFwbAa0e7Ke2jUfJJx1Rp2ac%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDI3NywibmJmIjoxNzk3NjQzOTc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.A1aX8E6QkqFwMZ4sjGK9vWLbp0DzvDkyZimZJk2jkXs&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 1666,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:32:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-04-ergonomic-mesh-office-chair.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 117,968 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair.stl",
+          "size": 5898484,
+          "sha256": "548450988faf8c0b9c5707c11f75861f7073c92e7c2628d745a9ed7d26f86693",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/95dbfeca-3d15-4434-a35c-36ac228e8ace?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A20%3A02Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A19%3A44Z&ske=2026-12-19T02%3A20%3A02Z&sks=b&skv=2018-11-09&sig=SNTGAItyjOUgf8aOfzRAo%2B31yZ13rp0G6OKhF5205LI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDI3NywibmJmIjoxNzk3NjQzOTc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.A1aX8E6QkqFwMZ4sjGK9vWLbp0DzvDkyZimZJk2jkXs&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 5898484,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:32:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-04-ergonomic-mesh-office-chair_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair_textures_2k.zip",
+          "size": 5130313,
+          "sha256": "7927fb6e4edc1fd3bce801ab865099eb443a9f6817d11f6b19749ab333c4259a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c45d609f-6fab-4d00-a075-9cf7bacbf0f0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A23%3A27Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A22%3A55Z&ske=2026-12-19T02%3A23%3A27Z&sks=b&skv=2018-11-09&sig=uSlO3CMrjbJSjMFVxRtgMxMJIjo8MerogON230Eb0NY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDI3OCwibmJmIjoxNzk3NjQzOTc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YO_P-nN1E9ZFimGzOOBGSLNLRS6v1hGgvxAltofDHdo&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5130313,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:32:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-04-ergonomic-mesh-office-chair_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair_complete.zip",
+          "size": 22591456,
+          "sha256": "7a7be2d070b83e2f4fa029a647605b5c72f65d00d74df68aa7778ef3d2adf576",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f9193afa-ad22-405a-95cf-e28c7ccd4851?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A23%3A54Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A02Z&ske=2026-12-19T02%3A23%3A54Z&sks=b&skv=2018-11-09&sig=06fhQ07WINNA%2Fg8UWWqqagS6GyBmLV9UoQY0oF0BVZI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTc3OCwibmJmIjoxNzk3NjQzOTc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Bbof914Z1m7THq5F26zPChaLmyGPHPDWQrnctiIbSZI&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 22591456,
+            "size_matches": true,
+            "checked_at": "2026-12-19T01:32:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "furniture-04-ergonomic-mesh-office-chair.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 117,968 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair.glb",
+            "size": 6907580,
+            "sha256": "d24949198f100f4e981258534e95ce226557ef6ad9dd97290301a84ed5c2d723",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c24bd73c-47e5-4355-8dcd-20051e522ba1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A23%3A50Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A00Z&ske=2026-12-19T02%3A23%3A50Z&sks=b&skv=2018-11-09&sig=RNaIWA0fII5E34ryRoq4d9h4EmOlJC6XvlSKQzWdcw0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDI3NSwibmJmIjoxNzk3NjQzOTc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Tugnmw-8D0NppC3z5Svb1FJuztcm5eWpDjLJwolcMyA&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6907580,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:32:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "furniture-04-ergonomic-mesh-office-chair_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair_gltf.zip",
+            "size": 6545511,
+            "sha256": "4f2b6196128f3f4ee3161371fca02939742ec393e58fd106c0f4e3648a33599c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d02f063b-ddcb-422d-b85e-97c648228dcd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A20%3A00Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A19%3A05Z&ske=2026-12-19T02%3A20%3A00Z&sks=b&skv=2018-11-09&sig=AO7bTw9RM9Af3ZtLU7AB1Yc3WW4itS4wwkGGwcT%2BePM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDI3NSwibmJmIjoxNzk3NjQzOTc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Tugnmw-8D0NppC3z5Svb1FJuztcm5eWpDjLJwolcMyA&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6545511,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:32:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "furniture-04-ergonomic-mesh-office-chair.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 117,968 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair.blend",
+            "size": 5325736,
+            "sha256": "a40a0d8f653a7156aa4d607b2ee05e531b78604caffae65191d4fa87fef227ce",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5399dedc-6244-40ff-a51d-9003169e9441?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A23%3A43Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A08Z&ske=2026-12-19T02%3A23%3A43Z&sks=b&skv=2018-11-09&sig=OW53%2BtBl7%2B8OOS3d3jbAuciakMDTpcRhnz6dHFK4jME%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDI3NiwibmJmIjoxNzk3NjQzOTc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4cO6NAnW3cuCJFHaaHKGpHHhZeU6rXsWCJv_JvfZHxA&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5325736,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:32:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "furniture-04-ergonomic-mesh-office-chair.fbx",
+            "format": "FBX",
+            "description": "FBX · 117,968 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair.fbx",
+            "size": 2527468,
+            "sha256": "89164ad4967db0be00cf9f4b8bba91d0b3cc44e72ab8eed684cab11b703631eb",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/06ee7442-29fe-45b8-8014-d88aeebec7f9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A22%3A58Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A22%3A56Z&ske=2026-12-19T02%3A22%3A58Z&sks=b&skv=2018-11-09&sig=ow7EoPI5K5GHt8wwCpc4YaTw8VGQt%2B%2BnWMpRNcukD5s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDI3NiwibmJmIjoxNzk3NjQzOTc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4cO6NAnW3cuCJFHaaHKGpHHhZeU6rXsWCJv_JvfZHxA&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2527468,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:32:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "furniture-04-ergonomic-mesh-office-chair.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 117,968 삼각형 · UV/노멀 · mtllib furniture-04-ergonomic-mesh-office-chair.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair.obj",
+            "size": 10215977,
+            "sha256": "d04749f03a0344d4345658b56100816d32a0c4dd7c8443ac0b00c1b4d17c0b64",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6a6250aa-348d-4e2a-a85e-697a5493cc35?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A24%3A07Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A24Z&ske=2026-12-19T02%3A24%3A07Z&sks=b&skv=2018-11-09&sig=VonMrf%2Fa6%2FydA%2BYbsNlX0w4NHuGwUfUZdnWGn7O5xIs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDI3NywibmJmIjoxNzk3NjQzOTc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.A1aX8E6QkqFwMZ4sjGK9vWLbp0DzvDkyZimZJk2jkXs&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 10215977,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:32:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "furniture-04-ergonomic-mesh-office-chair.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair.mtl",
+            "size": 1666,
+            "sha256": "eec884b7b7a91858fc44453b046feee65c449879b60371d64b5f5fac9094e54c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/793ce22e-6b6c-47f7-a802-91ea2809867c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A18%3A50Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A18%3A48Z&ske=2026-12-19T02%3A18%3A50Z&sks=b&skv=2018-11-09&sig=ULHrUI2iykgOUEth4lwuFwbAa0e7Ke2jUfJJx1Rp2ac%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDI3NywibmJmIjoxNzk3NjQzOTc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.A1aX8E6QkqFwMZ4sjGK9vWLbp0DzvDkyZimZJk2jkXs&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 1666,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:32:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "furniture-04-ergonomic-mesh-office-chair.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 117,968 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair.stl",
+            "size": 5898484,
+            "sha256": "548450988faf8c0b9c5707c11f75861f7073c92e7c2628d745a9ed7d26f86693",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/95dbfeca-3d15-4434-a35c-36ac228e8ace?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A20%3A02Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A19%3A44Z&ske=2026-12-19T02%3A20%3A02Z&sks=b&skv=2018-11-09&sig=SNTGAItyjOUgf8aOfzRAo%2B31yZ13rp0G6OKhF5205LI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDI3NywibmJmIjoxNzk3NjQzOTc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.A1aX8E6QkqFwMZ4sjGK9vWLbp0DzvDkyZimZJk2jkXs&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 5898484,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:32:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "furniture-04-ergonomic-mesh-office-chair_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair_textures_2k.zip",
+            "size": 5130313,
+            "sha256": "7927fb6e4edc1fd3bce801ab865099eb443a9f6817d11f6b19749ab333c4259a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c45d609f-6fab-4d00-a075-9cf7bacbf0f0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A23%3A27Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A22%3A55Z&ske=2026-12-19T02%3A23%3A27Z&sks=b&skv=2018-11-09&sig=uSlO3CMrjbJSjMFVxRtgMxMJIjo8MerogON230Eb0NY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NDI3OCwibmJmIjoxNzk3NjQzOTc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YO_P-nN1E9ZFimGzOOBGSLNLRS6v1hGgvxAltofDHdo&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5130313,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:32:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "furniture-04-ergonomic-mesh-office-chair_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-04-ergonomic-mesh-office-chair/furniture-04-ergonomic-mesh-office-chair_complete.zip",
+            "size": 22591456,
+            "sha256": "7a7be2d070b83e2f4fa029a647605b5c72f65d00d74df68aa7778ef3d2adf576",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f9193afa-ad22-405a-95cf-e28c7ccd4851?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T02%3A23%3A54Z&rscd=attachment%3B+filename%3Dfurniture-04-ergonomic-mesh-office-chair_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T01%3A23%3A02Z&ske=2026-12-19T02%3A23%3A54Z&sks=b&skv=2018-11-09&sig=06fhQ07WINNA%2Fg8UWWqqagS6GyBmLV9UoQY0oF0BVZI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY0NTc3OCwibmJmIjoxNzk3NjQzOTc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Bbof914Z1m7THq5F26zPChaLmyGPHPDWQrnctiIbSZI&response-content-disposition=attachment%3B%20filename%3Dfurniture-04-ergonomic-mesh-office-chair_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 22591456,
+              "size_matches": true,
+              "checked_at": "2026-12-19T01:32:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T01:32:58Z"
     }
   ]
 }
