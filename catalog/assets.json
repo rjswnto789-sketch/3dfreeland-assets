@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T09:44:57Z",
+  "updated_at": "2026-12-19T10:39:24Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -440,6 +440,438 @@
         ]
       },
       "updated_at": "2026-12-19T01:06:30Z"
+    },
+    {
+      "id": "french-door-stainless-refrigerator",
+      "index": 1,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "프렌치도어 스테인리스 냉장고",
+        "en": "French-Door Stainless Steel Refrigerator"
+      },
+      "description": "프렌치도어 스테인리스 냉장고(French-Door Stainless Steel Refrigerator) — Free 3D Model · Free 3D Asset. 브러시드 스테인리스 프렌치도어(양문) 냉장고와 하단 냉동 서랍으로 이루어진 912 x 750 x 1775 mm 빌트인형 냉장고입니다. 도어 3짝에 롤드 엣지 비드와 고무 가스켓을 두르고 크롬 원형 바 손잡이·로제트를 달았으며, 좌측 도어에는 얼음·정수 출수구(압력 레버·노즐·드립 트레이·LED)와 자체 발광 온도 디스플레이(04°C / -18°C)가 들어 있습니다. 하단에는 루버 킥 그릴과 앞 조절발·뒤 롤러, 후면에는 콤프레서 서비스 패널·벤트·정수 필터·전원 코드가 모델링되어 있습니다. 크기 0.924 x 0.844 x 1.775 · 삼각형 73,458개 · 오브젝트 123개 · 재질 8개 · PBR 텍스처 5세트(steel_brushed·anodized·rubber·chrome·ui_fridge). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-01-french-door-stainless-refrigerator · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 주방·가전 아키비즈, 인테리어 렌더, 게임·VR 실내 소품, 제품 시각화 용도로 사용할 수 있습니다.",
+      "tags": [
+        "가전",
+        "냉장고",
+        "프렌치도어냉장고",
+        "양문형냉장고",
+        "스테인리스냉장고",
+        "주방가전",
+        "스마트홈",
+        "인테리어",
+        "아키비즈",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Refrigerator",
+        "French Door Fridge",
+        "Kitchen Appliance",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/french-door-stainless-refrigerator",
+      "previews": [],
+      "specs": {
+        "triangles": 73458,
+        "objects": 123,
+        "materials": 8,
+        "dimensions_mm": [
+          924,
+          844,
+          1775
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "steel_brushed",
+          "anodized",
+          "rubber",
+          "chrome",
+          "ui_fridge"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-01-french-door-stainless-refrigerator",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-01-french-door-stainless-refrigerator",
+        "release_id": 488995457,
+        "title": "프렌치도어 스테인리스 냉장고 (French-Door Stainless Steel Refrigerator) — 원본 73,458 tris · 2K PBR",
+        "published_at": "2026-12-19T10:39:03Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-01-french-door-stainless-refrigerator.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 73,458 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator.glb",
+          "size": 4085472,
+          "sha256": "e89b3fea9887d357790040eff7e2c8a65d69ba202a71bad91e07aa26c87b6521",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1bed91fd-07cd-45e9-83fb-7f079cb06866?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A33%3A02Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A32%3A25Z&ske=2026-12-19T11%3A33%3A02Z&sks=b&skv=2018-11-09&sig=sn9Hs4UUM59hkJtoG8ogo2Edm8qVe2i1kO6eQvtpDDI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3NzA2MSwibmJmIjoxNzk3Njc2NzYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PMTVB0FvGeRjpEFkRvoCskjpLqU7SOy_Nh8C05gowsY&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 4085472,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:39:20Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-01-french-door-stainless-refrigerator_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator_gltf.zip",
+          "size": 2575283,
+          "sha256": "d5f998d64cd439c2a9c9f95f27ec12592916f034efe40e8d9e3b08e9c531e1f2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/243f32dc-38cd-462f-b3ad-28df2936b2e8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A38%3A07Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A37%3A45Z&ske=2026-12-19T11%3A38%3A07Z&sks=b&skv=2018-11-09&sig=CGZQSlHPR%2BaQRW5fupcNFxi6beTbfBcfMtHqzwuC6pw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3NzA2MSwibmJmIjoxNzk3Njc2NzYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PMTVB0FvGeRjpEFkRvoCskjpLqU7SOy_Nh8C05gowsY&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 2575283,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:39:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-01-french-door-stainless-refrigerator.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 73,458 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator.blend",
+          "size": 2560069,
+          "sha256": "164a56fa0f08c2a9ba17d949a9c880ee5283b1fbf1de0f62b0650d247ed07ada",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ebad38d4-8c47-4715-849c-fa6ddafea3e3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A30%3A14Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A29%3A19Z&ske=2026-12-19T11%3A30%3A14Z&sks=b&skv=2018-11-09&sig=kItniCa0nU%2BPHd66MMxrl%2Fk5vEu0UNSEu8%2F2wbLqaJs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3NzA2MSwibmJmIjoxNzk3Njc2NzYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PMTVB0FvGeRjpEFkRvoCskjpLqU7SOy_Nh8C05gowsY&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 2560069,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:39:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-01-french-door-stainless-refrigerator.fbx",
+          "format": "FBX",
+          "description": "FBX · 73,458 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator.fbx",
+          "size": 1873148,
+          "sha256": "0566e961bc7740179d9401441ab23f3f9a067a7c581fdbda60cc1b7ef8c503a3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bc4a4935-45f1-49eb-910e-424bd8ca3869?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A26%3A05Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A25%3A29Z&ske=2026-12-19T11%3A26%3A05Z&sks=b&skv=2018-11-09&sig=VhRklPHy22lGbCMJTj3zFe4Mdk67zCDK81YGWhNAZqY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3NzA2MiwibmJmIjoxNzk3Njc2NzYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bVXAWl6bKHLlzB1TXfWKsKubLyDsboaDQWdFQFxGYlo&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1873148,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:39:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-01-french-door-stainless-refrigerator.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 73,458 삼각형 · UV/노멀 · mtllib props-01-french-door-stainless-refrigerator.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator.obj",
+          "size": 6643862,
+          "sha256": "bf4ac556ffc773880bc8b824d21632e12263b0f7e299e2ac107ed86a0fa303cb",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/14abcc37-ebad-4bf6-b1e7-38b7ac6a3157?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A38%3A51Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A38%3A44Z&ske=2026-12-19T11%3A38%3A51Z&sks=b&skv=2018-11-09&sig=ZnifnXbujiDCbRbgnMOWQjEZp0VoUYfIVRN4tRoPYQg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3NzA2MiwibmJmIjoxNzk3Njc2NzYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bVXAWl6bKHLlzB1TXfWKsKubLyDsboaDQWdFQFxGYlo&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 6643862,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:39:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-01-french-door-stainless-refrigerator.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator.mtl",
+          "size": 1818,
+          "sha256": "05dfee1424a26e1bddc5686b08ab3daeeb1d226dc4a5f9d74396e85252dca038",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e6c4ddfa-18e0-4ddb-ba9f-6839cefd89d8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A37%3A07Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A36%3A57Z&ske=2026-12-19T11%3A37%3A07Z&sks=b&skv=2018-11-09&sig=OVj7bA%2FyAVHNTyGu1akkDS48C0Xdi3x98E0dpYipN3E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3NzA2MywibmJmIjoxNzk3Njc2NzYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HwTYMwcT2LnvPGL0Wv302AVfJjL2dNsseT2Wpuxm1-4&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 1818,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:39:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-01-french-door-stainless-refrigerator.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 73,458 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator.stl",
+          "size": 3672984,
+          "sha256": "620780b7f2e453eec32b338bf21996f6e7106da27c4f8dcad05c4643f360d6f0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dd82d460-43f4-4705-8e7c-d03f9c60e157?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A31%3A11Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A30%3A35Z&ske=2026-12-19T11%3A31%3A11Z&sks=b&skv=2018-11-09&sig=jzlliBmbSxoG7xGCWMSIDSq0l9fzAayZexJD0%2BeqNVQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3NzA2MywibmJmIjoxNzk3Njc2NzYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HwTYMwcT2LnvPGL0Wv302AVfJjL2dNsseT2Wpuxm1-4&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3672984,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:39:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-01-french-door-stainless-refrigerator_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator_textures_2k.zip",
+          "size": 1741485,
+          "sha256": "f6a8be14cfa858c56dbe4d0074666acdd7b32a2964891db03ffa92d780a8deea",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b5647f34-63a6-4342-8e03-662137552bc1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A12%3A51Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A12%3A37Z&ske=2026-12-19T11%3A12%3A51Z&sks=b&skv=2018-11-09&sig=TSvi7qQXCVS%2BbFANBlfnuCujlHA%2FrrypUiGPi0NthWg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3NzA2MywibmJmIjoxNzk3Njc2NzYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HwTYMwcT2LnvPGL0Wv302AVfJjL2dNsseT2Wpuxm1-4&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 1741485,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:39:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-01-french-door-stainless-refrigerator_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator_complete.zip",
+          "size": 10782890,
+          "sha256": "f89cb507e459609c927a41f71753703262c5d743b4fab7d828b6b1a85decacbf",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5cc638d8-e4a0-4e9c-8ecf-2ea69ae1dfd6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A20%3A09Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A20%3A08Z&ske=2026-12-19T11%3A20%3A09Z&sks=b&skv=2018-11-09&sig=niVySxubepzykWBce0v%2B4JmI25vGfkivL3zgcpkWVPs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODU2NCwibmJmIjoxNzk3Njc2NzY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ac_DxJJfr33_PUfkfIiPD6Pe2XtbCWOxsmeDkIhfdZI&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 10782890,
+            "size_matches": true,
+            "checked_at": "2026-12-19T10:39:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-01-french-door-stainless-refrigerator.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 73,458 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator.glb",
+            "size": 4085472,
+            "sha256": "e89b3fea9887d357790040eff7e2c8a65d69ba202a71bad91e07aa26c87b6521",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1bed91fd-07cd-45e9-83fb-7f079cb06866?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A33%3A02Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A32%3A25Z&ske=2026-12-19T11%3A33%3A02Z&sks=b&skv=2018-11-09&sig=sn9Hs4UUM59hkJtoG8ogo2Edm8qVe2i1kO6eQvtpDDI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3NzA2MSwibmJmIjoxNzk3Njc2NzYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PMTVB0FvGeRjpEFkRvoCskjpLqU7SOy_Nh8C05gowsY&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 4085472,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:39:20Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-01-french-door-stainless-refrigerator_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator_gltf.zip",
+            "size": 2575283,
+            "sha256": "d5f998d64cd439c2a9c9f95f27ec12592916f034efe40e8d9e3b08e9c531e1f2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/243f32dc-38cd-462f-b3ad-28df2936b2e8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A38%3A07Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A37%3A45Z&ske=2026-12-19T11%3A38%3A07Z&sks=b&skv=2018-11-09&sig=CGZQSlHPR%2BaQRW5fupcNFxi6beTbfBcfMtHqzwuC6pw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3NzA2MSwibmJmIjoxNzk3Njc2NzYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PMTVB0FvGeRjpEFkRvoCskjpLqU7SOy_Nh8C05gowsY&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 2575283,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:39:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-01-french-door-stainless-refrigerator.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 73,458 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator.blend",
+            "size": 2560069,
+            "sha256": "164a56fa0f08c2a9ba17d949a9c880ee5283b1fbf1de0f62b0650d247ed07ada",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ebad38d4-8c47-4715-849c-fa6ddafea3e3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A30%3A14Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A29%3A19Z&ske=2026-12-19T11%3A30%3A14Z&sks=b&skv=2018-11-09&sig=kItniCa0nU%2BPHd66MMxrl%2Fk5vEu0UNSEu8%2F2wbLqaJs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3NzA2MSwibmJmIjoxNzk3Njc2NzYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PMTVB0FvGeRjpEFkRvoCskjpLqU7SOy_Nh8C05gowsY&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 2560069,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:39:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-01-french-door-stainless-refrigerator.fbx",
+            "format": "FBX",
+            "description": "FBX · 73,458 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator.fbx",
+            "size": 1873148,
+            "sha256": "0566e961bc7740179d9401441ab23f3f9a067a7c581fdbda60cc1b7ef8c503a3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bc4a4935-45f1-49eb-910e-424bd8ca3869?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A26%3A05Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A25%3A29Z&ske=2026-12-19T11%3A26%3A05Z&sks=b&skv=2018-11-09&sig=VhRklPHy22lGbCMJTj3zFe4Mdk67zCDK81YGWhNAZqY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3NzA2MiwibmJmIjoxNzk3Njc2NzYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bVXAWl6bKHLlzB1TXfWKsKubLyDsboaDQWdFQFxGYlo&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1873148,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:39:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-01-french-door-stainless-refrigerator.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 73,458 삼각형 · UV/노멀 · mtllib props-01-french-door-stainless-refrigerator.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator.obj",
+            "size": 6643862,
+            "sha256": "bf4ac556ffc773880bc8b824d21632e12263b0f7e299e2ac107ed86a0fa303cb",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/14abcc37-ebad-4bf6-b1e7-38b7ac6a3157?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A38%3A51Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A38%3A44Z&ske=2026-12-19T11%3A38%3A51Z&sks=b&skv=2018-11-09&sig=ZnifnXbujiDCbRbgnMOWQjEZp0VoUYfIVRN4tRoPYQg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3NzA2MiwibmJmIjoxNzk3Njc2NzYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bVXAWl6bKHLlzB1TXfWKsKubLyDsboaDQWdFQFxGYlo&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 6643862,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:39:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-01-french-door-stainless-refrigerator.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator.mtl",
+            "size": 1818,
+            "sha256": "05dfee1424a26e1bddc5686b08ab3daeeb1d226dc4a5f9d74396e85252dca038",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e6c4ddfa-18e0-4ddb-ba9f-6839cefd89d8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A37%3A07Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A36%3A57Z&ske=2026-12-19T11%3A37%3A07Z&sks=b&skv=2018-11-09&sig=OVj7bA%2FyAVHNTyGu1akkDS48C0Xdi3x98E0dpYipN3E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3NzA2MywibmJmIjoxNzk3Njc2NzYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HwTYMwcT2LnvPGL0Wv302AVfJjL2dNsseT2Wpuxm1-4&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 1818,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:39:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-01-french-door-stainless-refrigerator.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 73,458 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator.stl",
+            "size": 3672984,
+            "sha256": "620780b7f2e453eec32b338bf21996f6e7106da27c4f8dcad05c4643f360d6f0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dd82d460-43f4-4705-8e7c-d03f9c60e157?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A31%3A11Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A30%3A35Z&ske=2026-12-19T11%3A31%3A11Z&sks=b&skv=2018-11-09&sig=jzlliBmbSxoG7xGCWMSIDSq0l9fzAayZexJD0%2BeqNVQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3NzA2MywibmJmIjoxNzk3Njc2NzYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HwTYMwcT2LnvPGL0Wv302AVfJjL2dNsseT2Wpuxm1-4&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3672984,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:39:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-01-french-door-stainless-refrigerator_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator_textures_2k.zip",
+            "size": 1741485,
+            "sha256": "f6a8be14cfa858c56dbe4d0074666acdd7b32a2964891db03ffa92d780a8deea",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b5647f34-63a6-4342-8e03-662137552bc1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A12%3A51Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A12%3A37Z&ske=2026-12-19T11%3A12%3A51Z&sks=b&skv=2018-11-09&sig=TSvi7qQXCVS%2BbFANBlfnuCujlHA%2FrrypUiGPi0NthWg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3NzA2MywibmJmIjoxNzk3Njc2NzYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HwTYMwcT2LnvPGL0Wv302AVfJjL2dNsseT2Wpuxm1-4&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 1741485,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:39:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-01-french-door-stainless-refrigerator_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-01-french-door-stainless-refrigerator/props-01-french-door-stainless-refrigerator_complete.zip",
+            "size": 10782890,
+            "sha256": "f89cb507e459609c927a41f71753703262c5d743b4fab7d828b6b1a85decacbf",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5cc638d8-e4a0-4e9c-8ecf-2ea69ae1dfd6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-19T11%3A20%3A09Z&rscd=attachment%3B+filename%3Dprops-01-french-door-stainless-refrigerator_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-19T10%3A20%3A08Z&ske=2026-12-19T11%3A20%3A09Z&sks=b&skv=2018-11-09&sig=niVySxubepzykWBce0v%2B4JmI25vGfkivL3zgcpkWVPs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzY3ODU2NCwibmJmIjoxNzk3Njc2NzY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ac_DxJJfr33_PUfkfIiPD6Pe2XtbCWOxsmeDkIhfdZI&response-content-disposition=attachment%3B%20filename%3Dprops-01-french-door-stainless-refrigerator_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 10782890,
+              "size_matches": true,
+              "checked_at": "2026-12-19T10:39:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-19T10:39:24Z"
     },
     {
       "id": "modern-fullgrain-leather-sofa",
