@@ -249,7 +249,7 @@ const opt = await df.optimize('model.glb', { preset: 'web', output_path: 'model_
 
 ---
 
-## 7. 자동화 툴킷 & Blender 애드온
+## 9. 자동화 툴킷 & Blender 애드온
 
 반복 업무 자동화 CLI와 Blender N-패널 애드온을 함께 배포합니다. 코드 라이선스는 MIT([`LICENSE-CODE`](LICENSE-CODE)), 3D 에셋은 CC BY 4.0입니다.
 
