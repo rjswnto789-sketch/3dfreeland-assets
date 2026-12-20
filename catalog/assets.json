@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T05:49:14Z",
+  "updated_at": "2026-12-20T05:49:49Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -41545,6 +41545,446 @@
         ]
       },
       "updated_at": "2026-12-20T05:48:33Z"
+    },
+    {
+      "id": "subway-fare-gate-turnstile",
+      "index": 64,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "지하철 개찰구 & 교통카드 단말기",
+        "en": "Subway Fare Gate Turnstile & Transit Card Reader"
+      },
+      "description": "지하철 개찰구 & 교통카드 단말기(Subway Fare Gate Turnstile & Transit Card Reader) — Free 3D Model · Free 3D Asset. 3300 x 2220 x 1129 mm 지하철 3레인 개찰구와 교통카드 단말기입니다. 헤어라인 스테인리스 페데스탈 4대(블랙 상판·엔드 트림·범퍼·전면 루버 벤트·서비스 도어와 잠금장치), 상판 교통카드 리더 패드(LED 링·웨이브 심볼), 전면 ui_gate 표시창(TAP CARD·요금), 방향 LED 스트립·화살표, 티켓 슬롯, 3개 레인의 스윙 플랩(1·3레인 레드 닫힘, 2레인 그린 열림), 교통카드, 상태등, 라인 3 원형 라운델, 점자블록과 유도선, 역 바닥판이 포함됩니다. 크기 3.300 x 2.220 x 1.129 m · 삼각형 42,812개 · 오브젝트 286개 · 재질 23개 · PBR 텍스처 10세트(alu_brushed·anodized·chrome·grille·powder_black·rubber·steel_brushed·sticker·tread·ui_gate). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-64-subway-fare-gate-turnstile · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 지하철역·교통 허브·공공시설 아키비즈, 도시 시각화, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "개찰구",
+        "지하철",
+        "교통카드",
+        "턴스타일",
+        "개찰기",
+        "지하철역",
+        "교통단말기",
+        "플랩게이트",
+        "공공시설",
+        "아키비즈",
+        "Subway Turnstile",
+        "Fare Gate",
+        "Transit Card",
+        "Ticket Gate",
+        "Metro Station",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/subway-fare-gate-turnstile",
+      "previews": [],
+      "specs": {
+        "triangles": 42812,
+        "objects": 286,
+        "materials": 23,
+        "dimensions_mm": [
+          3300,
+          2220,
+          1129
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "chrome",
+          "grille",
+          "powder_black",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "tread",
+          "ui_gate"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-64-subway-fare-gate-turnstile",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-64-subway-fare-gate-turnstile",
+        "release_id": 489745839,
+        "title": "지하철 개찰구 & 교통카드 단말기 (Subway Fare Gate Turnstile & Transit Card Reader) — 원본 42,812 tris · 2K PBR",
+        "published_at": "2026-12-20T05:49:27Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-64-subway-fare-gate-turnstile.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 42,812 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile.glb",
+          "size": 5304552,
+          "sha256": "7c2201ba763a030d1d5480613f1b0b0154d4c9a5e5c883c5fab700125f9dc109",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d336480f-8959-4a4c-b7c4-164f0ff79baa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A29%3A20Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A28%3A25Z&ske=2026-12-20T06%3A29%3A20Z&sks=b&skv=2018-11-09&sig=Em1yWu%2FKc0r5ZOQT0JnTrp2Flk6VTvF7pWfaQiyzaTs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjA4NiwibmJmIjoxNzk3NzQ1Nzg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nS70wV42h_w4keA-12YdQ8_p18m2R4KH70YnFlJpls0&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 5304552,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:49:45Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-64-subway-fare-gate-turnstile_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile_gltf.zip",
+          "size": 4736783,
+          "sha256": "0d7815d0bae07212dfd2d13f8b0af5bedd32862b7b8cd9ca1c0a7ef6d4b7476c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/eef076c8-688e-4a92-ad22-c10ed56ef366?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A39%3A06Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A38%3A38Z&ske=2026-12-20T06%3A39%3A06Z&sks=b&skv=2018-11-09&sig=qsdFywONw%2FRGf8YHWZXxcAvqmEVdJf46SIir%2BemcXbY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjA4NiwibmJmIjoxNzk3NzQ1Nzg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nS70wV42h_w4keA-12YdQ8_p18m2R4KH70YnFlJpls0&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4736783,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:49:46Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-64-subway-fare-gate-turnstile.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 42,812 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile.blend",
+          "size": 4165639,
+          "sha256": "24b9e3a5093a3cafbdfbfdcc521eed259826c6aa813fdabd6bbee3e432a281e3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c99e8687-62e3-4b0a-a572-57ed1a3379e3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A34%3A02Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A33%3A08Z&ske=2026-12-20T06%3A34%3A02Z&sks=b&skv=2018-11-09&sig=xx5qbTRX8UCcVTUZ4FjdBO0fjyJ8lNIO4fR2OC9j8O4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjA4NiwibmJmIjoxNzk3NzQ1Nzg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nS70wV42h_w4keA-12YdQ8_p18m2R4KH70YnFlJpls0&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4165639,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:49:46Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-64-subway-fare-gate-turnstile.fbx",
+          "format": "FBX",
+          "description": "FBX · 42,812 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile.fbx",
+          "size": 1507740,
+          "sha256": "fb1c7e2cd764bea98d5a0731d2268fda00c53eca9e562455c5be7b75332d65b1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c85fc5ca-536b-4fba-aa63-41b1bdbc9912?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A31%3A42Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A30%3A56Z&ske=2026-12-20T06%3A31%3A42Z&sks=b&skv=2018-11-09&sig=Ai0uNb2ETN9TA7CtJjxbTDsxeEvUamLe9M5SAAc5l1U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjA4NywibmJmIjoxNzk3NzQ1Nzg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vXccp4oZwAYFNul_mW23mfvPV7PrAV1TYiK11YU_AcA&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1507740,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:49:47Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-64-subway-fare-gate-turnstile.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 42,812 삼각형 · UV/노멀 · mtllib props-64-subway-fare-gate-turnstile.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile.obj",
+          "size": 3314021,
+          "sha256": "0989400e4e8b1fff8ae808e1139a3e79b0803f5ad5790414dc68801500c5d41e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1065ee13-8cbe-4fed-ae41-d979a5aacf92?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A29%3A52Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A29%3A31Z&ske=2026-12-20T06%3A29%3A52Z&sks=b&skv=2018-11-09&sig=H50cNbiNjVzt%2FQw0chuJrEkWxuUwOsZ%2Fgz87IFAxOdI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjA4NywibmJmIjoxNzk3NzQ1Nzg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vXccp4oZwAYFNul_mW23mfvPV7PrAV1TYiK11YU_AcA&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3314021,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:49:47Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-64-subway-fare-gate-turnstile.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile.mtl",
+          "size": 4090,
+          "sha256": "3384f77ed1acdf793880039dc8fa55a179b6509e24ed57b4a25d560a8b3fd848",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/43feccb5-9cf1-470a-9cd2-5ac22f36ebe9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A38%3A01Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A37%3A39Z&ske=2026-12-20T06%3A38%3A01Z&sks=b&skv=2018-11-09&sig=hSr1GNlakcJVb%2FOZvVE%2F%2Bu0SQjR2%2FjBAT%2B70FW1fLhY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjA4NywibmJmIjoxNzk3NzQ1Nzg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vXccp4oZwAYFNul_mW23mfvPV7PrAV1TYiK11YU_AcA&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4090,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:49:47Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-64-subway-fare-gate-turnstile.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 42,812 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile.stl",
+          "size": 2140684,
+          "sha256": "b647dd7f3067af6904646c7ac129bb22fc3c552429df99d3d6d8b3e0fb9ac628",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/98acc74b-2f94-41d1-b3da-2043167d16f6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A35%3A30Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A34%3A52Z&ske=2026-12-20T06%3A35%3A30Z&sks=b&skv=2018-11-09&sig=KLt0PtfNqSpe%2FEYxU39Set0idX0i1IlAfE7xh68p0sA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjA4OCwibmJmIjoxNzk3NzQ1Nzg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lsP--dqW6i1EfNHdC6w2Lz-xsiQcavuQIcgcnSIyAO4&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2140684,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:49:48Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-64-subway-fare-gate-turnstile_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile_textures_2k.zip",
+          "size": 4407005,
+          "sha256": "ee645578758318c8837a83c802af866bed42589ea679a310a58f5b6c70aac110",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bd9893f7-8cde-4e1c-b041-c5ed08b1e8d2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A37%3A02Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A36%3A33Z&ske=2026-12-20T06%3A37%3A02Z&sks=b&skv=2018-11-09&sig=kXYqezbWE%2FY%2FBX2QOxI5s4%2BJaNVOTPtAOBc76nm%2BtME%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjA4OCwibmJmIjoxNzk3NzQ1Nzg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lsP--dqW6i1EfNHdC6w2Lz-xsiQcavuQIcgcnSIyAO4&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4407005,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:49:48Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-64-subway-fare-gate-turnstile_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile_complete.zip",
+          "size": 14146933,
+          "sha256": "03b788a5946045f59afbe383372186f502b5fd34707052933784a607c16d2b33",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/78129d6b-0d61-4ea5-bef3-e2a36299714b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A34%3A03Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A33%3A15Z&ske=2026-12-20T06%3A34%3A03Z&sks=b&skv=2018-11-09&sig=hV%2BkZn9agS%2B4p27hVPjTyGhbWQWF26I%2F1yKbzEFJyjQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NzU4OCwibmJmIjoxNzk3NzQ1Nzg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RAjevofazTqHCwql5deGYHY5rugVAm5lUrkkAoYyzqE&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 14146933,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:49:48Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-64-subway-fare-gate-turnstile.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 42,812 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile.glb",
+            "size": 5304552,
+            "sha256": "7c2201ba763a030d1d5480613f1b0b0154d4c9a5e5c883c5fab700125f9dc109",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d336480f-8959-4a4c-b7c4-164f0ff79baa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A29%3A20Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A28%3A25Z&ske=2026-12-20T06%3A29%3A20Z&sks=b&skv=2018-11-09&sig=Em1yWu%2FKc0r5ZOQT0JnTrp2Flk6VTvF7pWfaQiyzaTs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjA4NiwibmJmIjoxNzk3NzQ1Nzg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nS70wV42h_w4keA-12YdQ8_p18m2R4KH70YnFlJpls0&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 5304552,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:49:45Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-64-subway-fare-gate-turnstile_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile_gltf.zip",
+            "size": 4736783,
+            "sha256": "0d7815d0bae07212dfd2d13f8b0af5bedd32862b7b8cd9ca1c0a7ef6d4b7476c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/eef076c8-688e-4a92-ad22-c10ed56ef366?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A39%3A06Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A38%3A38Z&ske=2026-12-20T06%3A39%3A06Z&sks=b&skv=2018-11-09&sig=qsdFywONw%2FRGf8YHWZXxcAvqmEVdJf46SIir%2BemcXbY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjA4NiwibmJmIjoxNzk3NzQ1Nzg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nS70wV42h_w4keA-12YdQ8_p18m2R4KH70YnFlJpls0&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4736783,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:49:46Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-64-subway-fare-gate-turnstile.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 42,812 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile.blend",
+            "size": 4165639,
+            "sha256": "24b9e3a5093a3cafbdfbfdcc521eed259826c6aa813fdabd6bbee3e432a281e3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c99e8687-62e3-4b0a-a572-57ed1a3379e3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A34%3A02Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A33%3A08Z&ske=2026-12-20T06%3A34%3A02Z&sks=b&skv=2018-11-09&sig=xx5qbTRX8UCcVTUZ4FjdBO0fjyJ8lNIO4fR2OC9j8O4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjA4NiwibmJmIjoxNzk3NzQ1Nzg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nS70wV42h_w4keA-12YdQ8_p18m2R4KH70YnFlJpls0&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4165639,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:49:46Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-64-subway-fare-gate-turnstile.fbx",
+            "format": "FBX",
+            "description": "FBX · 42,812 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile.fbx",
+            "size": 1507740,
+            "sha256": "fb1c7e2cd764bea98d5a0731d2268fda00c53eca9e562455c5be7b75332d65b1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c85fc5ca-536b-4fba-aa63-41b1bdbc9912?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A31%3A42Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A30%3A56Z&ske=2026-12-20T06%3A31%3A42Z&sks=b&skv=2018-11-09&sig=Ai0uNb2ETN9TA7CtJjxbTDsxeEvUamLe9M5SAAc5l1U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjA4NywibmJmIjoxNzk3NzQ1Nzg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vXccp4oZwAYFNul_mW23mfvPV7PrAV1TYiK11YU_AcA&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1507740,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:49:47Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-64-subway-fare-gate-turnstile.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 42,812 삼각형 · UV/노멀 · mtllib props-64-subway-fare-gate-turnstile.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile.obj",
+            "size": 3314021,
+            "sha256": "0989400e4e8b1fff8ae808e1139a3e79b0803f5ad5790414dc68801500c5d41e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1065ee13-8cbe-4fed-ae41-d979a5aacf92?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A29%3A52Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A29%3A31Z&ske=2026-12-20T06%3A29%3A52Z&sks=b&skv=2018-11-09&sig=H50cNbiNjVzt%2FQw0chuJrEkWxuUwOsZ%2Fgz87IFAxOdI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjA4NywibmJmIjoxNzk3NzQ1Nzg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vXccp4oZwAYFNul_mW23mfvPV7PrAV1TYiK11YU_AcA&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3314021,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:49:47Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-64-subway-fare-gate-turnstile.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile.mtl",
+            "size": 4090,
+            "sha256": "3384f77ed1acdf793880039dc8fa55a179b6509e24ed57b4a25d560a8b3fd848",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/43feccb5-9cf1-470a-9cd2-5ac22f36ebe9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A38%3A01Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A37%3A39Z&ske=2026-12-20T06%3A38%3A01Z&sks=b&skv=2018-11-09&sig=hSr1GNlakcJVb%2FOZvVE%2F%2Bu0SQjR2%2FjBAT%2B70FW1fLhY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjA4NywibmJmIjoxNzk3NzQ1Nzg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vXccp4oZwAYFNul_mW23mfvPV7PrAV1TYiK11YU_AcA&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4090,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:49:47Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-64-subway-fare-gate-turnstile.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 42,812 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile.stl",
+            "size": 2140684,
+            "sha256": "b647dd7f3067af6904646c7ac129bb22fc3c552429df99d3d6d8b3e0fb9ac628",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/98acc74b-2f94-41d1-b3da-2043167d16f6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A35%3A30Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A34%3A52Z&ske=2026-12-20T06%3A35%3A30Z&sks=b&skv=2018-11-09&sig=KLt0PtfNqSpe%2FEYxU39Set0idX0i1IlAfE7xh68p0sA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjA4OCwibmJmIjoxNzk3NzQ1Nzg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lsP--dqW6i1EfNHdC6w2Lz-xsiQcavuQIcgcnSIyAO4&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2140684,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:49:48Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-64-subway-fare-gate-turnstile_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile_textures_2k.zip",
+            "size": 4407005,
+            "sha256": "ee645578758318c8837a83c802af866bed42589ea679a310a58f5b6c70aac110",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bd9893f7-8cde-4e1c-b041-c5ed08b1e8d2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A37%3A02Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A36%3A33Z&ske=2026-12-20T06%3A37%3A02Z&sks=b&skv=2018-11-09&sig=kXYqezbWE%2FY%2FBX2QOxI5s4%2BJaNVOTPtAOBc76nm%2BtME%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjA4OCwibmJmIjoxNzk3NzQ1Nzg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lsP--dqW6i1EfNHdC6w2Lz-xsiQcavuQIcgcnSIyAO4&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4407005,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:49:48Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-64-subway-fare-gate-turnstile_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-64-subway-fare-gate-turnstile/props-64-subway-fare-gate-turnstile_complete.zip",
+            "size": 14146933,
+            "sha256": "03b788a5946045f59afbe383372186f502b5fd34707052933784a607c16d2b33",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/78129d6b-0d61-4ea5-bef3-e2a36299714b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A34%3A03Z&rscd=attachment%3B+filename%3Dprops-64-subway-fare-gate-turnstile_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A33%3A15Z&ske=2026-12-20T06%3A34%3A03Z&sks=b&skv=2018-11-09&sig=hV%2BkZn9agS%2B4p27hVPjTyGhbWQWF26I%2F1yKbzEFJyjQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NzU4OCwibmJmIjoxNzk3NzQ1Nzg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RAjevofazTqHCwql5deGYHY5rugVAm5lUrkkAoYyzqE&response-content-disposition=attachment%3B%20filename%3Dprops-64-subway-fare-gate-turnstile_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 14146933,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:49:48Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T05:49:49Z"
     }
   ]
 }
