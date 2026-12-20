@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T19:29:00Z",
+  "updated_at": "2026-12-20T19:29:42Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -17897,6 +17897,450 @@
         ]
       },
       "updated_at": "2026-12-19T15:59:03Z"
+    },
+    {
+      "id": "cqb-tactical-shooting-range-module",
+      "index": 5,
+      "category": "game-props",
+      "category_ko": "게임 소품",
+      "name": {
+        "ko": "사격장·전술 훈련 CQB 실내벽 모듈",
+        "en": "CQB Tactical Shooting Range Indoor Module"
+      },
+      "description": "사격장·전술 훈련 CQB 실내벽 모듈(CQB Tactical Shooting Range Indoor Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 5110 mm(그리드 2 m, -Y 개방) 사격장·전술 훈련 CQB 실내벽 모듈입니다. 콘크리트 바닥과 사격선 고무 매트 3개·황색 라인·거리 표지(10/15/25 m), 철망 칸막이 레인 3개와 천장 표적 레일·트롤리, 지관 실루엣 표적과 점수 링·두부 표적·강판 공 표적 9기, 트레드플레이트 사격대 3기(모래주머니·점수 모니터·탄약 트레이·탄피·제어함·스툴), 경사 강판 탄환 트랩과 고무 방탄벽·안전 스트라이프, ROUND SCORE 점수판 화면, 천장 안전 배플·덕트·조명, 합판 CQB-1 훈련실 벽(문 개구부·열린 문짝·창 개구부·적색 스텐실), 탄약통·탄약 상자·원목 상자, 보호구 선반(방음 마스크·보안경), 총기 거치대, RANGE SAFETY 게시판이 포함됩니다. 크기 8.000 x 8.000 x 5.110 m · 삼각형 47,038개 · 오브젝트 413개 · 재질 28개 · PBR 텍스처 13세트(brass_brushed·castcrete·grate·hazardstripe·planks·powder_black·rubber·steel_brushed·treadplate·tunnel_conc·ui_monitor·ui_score·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-05-cqb-tactical-shooting-range-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 택티컬 FPS·CQB 게임 레벨 모듈, 군·경찰 훈련 시뮬레이션, 실내 사격장 아키비즈 용도로 사용할 수 있습니다.",
+      "tags": [
+        "사격장",
+        "CQB",
+        "전술훈련",
+        "표적",
+        "사격대",
+        "탄약",
+        "점수판",
+        "레인",
+        "합판벽",
+        "실내",
+        "모듈형",
+        "Shooting Range",
+        "Tactical",
+        "Target",
+        "Training",
+        "Gun Range",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/cqb-tactical-shooting-range-module",
+      "previews": [],
+      "specs": {
+        "triangles": 47038,
+        "objects": 413,
+        "materials": 28,
+        "dimensions_mm": [
+          8000,
+          8000,
+          5110
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "brass_brushed",
+          "castcrete",
+          "grate",
+          "hazardstripe",
+          "planks",
+          "powder_black",
+          "rubber",
+          "steel_brushed",
+          "treadplate",
+          "tunnel_conc",
+          "ui_monitor",
+          "ui_score",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "game-props-05-cqb-tactical-shooting-range-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-05-cqb-tactical-shooting-range-module",
+        "release_id": 490334795,
+        "title": "사격장·전술 훈련 CQB 실내벽 모듈 (CQB Tactical Shooting Range Indoor Module) — 원본 47,038 tris · 2K PBR",
+        "published_at": "2026-12-20T19:29:19Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "game-props-05-cqb-tactical-shooting-range-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 47,038 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module.glb",
+          "size": 7356272,
+          "sha256": "9ca4a8c8a8a7182bf182e01a795d5f21a5ca151aafa7a80a574f89fd7130cd39",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ef7486d6-a2ac-4240-a98a-1ae9cf95679d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A05%3A12Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A04%3A31Z&ske=2026-12-20T20%3A05%3A12Z&sks=b&skv=2018-11-09&sig=srEINKAjT%2BbzEtdduCxJjyF4%2Fnds1A4P%2BB7YeP339Z4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI3OSwibmJmIjoxNzk3Nzk0OTc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JTrFQhVdvnn1qVQKirDgKTtIG8hNuIAshlG_JJbpEkA&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7356272,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:29:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-05-cqb-tactical-shooting-range-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module_gltf.zip",
+          "size": 5837427,
+          "sha256": "5ac258616e9177f2c0efb8d236b64aa1a82211dd23f9637bf4550cce877981c2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fcb55600-25f6-44fb-9c5a-2d878b90a29a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A04%3A00Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A03%3A13Z&ske=2026-12-20T20%3A04%3A00Z&sks=b&skv=2018-11-09&sig=707aoa65Nol0xSafGIH2FLt7HnNATl5rJZudJKd9WGY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI3OSwibmJmIjoxNzk3Nzk0OTc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JTrFQhVdvnn1qVQKirDgKTtIG8hNuIAshlG_JJbpEkA&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5837427,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:29:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-05-cqb-tactical-shooting-range-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 47,038 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module.blend",
+          "size": 5815828,
+          "sha256": "637254cb9ba6456eaf862f459f5d490df0c0e97150ef5ed0039f8ae1f30b40c6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b29f3ff1-9929-4c56-8647-33b69a8dfcd4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A14%3A25Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A13%3A26Z&ske=2026-12-20T20%3A14%3A25Z&sks=b&skv=2018-11-09&sig=72LS%2BygqdALQ3Xcp4YF4dTRGmxc2IxIIRamm5awWDfM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI3OSwibmJmIjoxNzk3Nzk0OTc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JTrFQhVdvnn1qVQKirDgKTtIG8hNuIAshlG_JJbpEkA&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5815828,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:29:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-05-cqb-tactical-shooting-range-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 47,038 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module.fbx",
+          "size": 1984268,
+          "sha256": "d9c656ef828fac6257ff3de0878f5d8e73699d132b43bbfca03f5ee69a166835",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f3f214a0-c5e3-4da9-9afd-31ce790df3d1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A14%3A20Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A13%3A41Z&ske=2026-12-20T20%3A14%3A20Z&sks=b&skv=2018-11-09&sig=juK3ISvjnUpL4Ucb13ZAwpMKHDOJRtwCW3uZYAvUdtU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI4MCwibmJmIjoxNzk3Nzk0OTgwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OSS845c83OY85eUgAU9mdtbQ8DQALJa7sXjoHpNzSxs&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1984268,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:29:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-05-cqb-tactical-shooting-range-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 47,038 삼각형 · UV/노멀 · mtllib game-props-05-cqb-tactical-shooting-range-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module.obj",
+          "size": 3905391,
+          "sha256": "dade04e87b0fd41f34df53851799d59f39abb76b9d5031a974f803780753a524",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/792e828e-932b-427f-b3ab-044a55281447?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A14%3A04Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A13%3A21Z&ske=2026-12-20T20%3A14%3A04Z&sks=b&skv=2018-11-09&sig=sjvIZ32N0lEKRJRt8RBWjVT7wgiCeHEdHbh5cW3Fnz8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI4MCwibmJmIjoxNzk3Nzk0OTgwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OSS845c83OY85eUgAU9mdtbQ8DQALJa7sXjoHpNzSxs&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3905391,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:29:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-05-cqb-tactical-shooting-range-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module.mtl",
+          "size": 5406,
+          "sha256": "8e66a8eb42faf01385429dafa40551e50fd622f437ce1093e6cf675f504199d9",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/21b0a686-e07d-4dcf-a8b4-669f442cb626?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A15%3A04Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A14%3A48Z&ske=2026-12-20T20%3A15%3A04Z&sks=b&skv=2018-11-09&sig=X6JP%2B8SRJyJW7%2FBPrOcR%2BIeQTDM6B8V4wLeQmYGg4zI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI4MCwibmJmIjoxNzk3Nzk0OTgwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OSS845c83OY85eUgAU9mdtbQ8DQALJa7sXjoHpNzSxs&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 5406,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:29:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-05-cqb-tactical-shooting-range-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 47,038 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module.stl",
+          "size": 2351984,
+          "sha256": "78d5c667a54f543c3cefc8a78c172d281d701d4028ad1738f1349fba42f6fea3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c1197bda-c8ee-4d31-a661-3c9fd6666d98?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A14%3A59Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A14%3A03Z&ske=2026-12-20T20%3A14%3A59Z&sks=b&skv=2018-11-09&sig=a7OfRfUcUZor8ky0iY2dILJ5VVPajEfoAn5dwbKkT3k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI4MSwibmJmIjoxNzk3Nzk0OTgxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VCnqAY1e9fRNGkGAieMn0D780pYWiec7AfoSAqVRRoI&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2351984,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:29:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-05-cqb-tactical-shooting-range-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module_textures_2k.zip",
+          "size": 5596581,
+          "sha256": "8e53dd7713bece139d1a3b4585c70dab8c76336aee5a26bfeb5a36109209ac52",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dc688399-1cfc-41ca-9e99-a7579e506032?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A17%3A00Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A16%3A56Z&ske=2026-12-20T20%3A17%3A00Z&sks=b&skv=2018-11-09&sig=%2BkHY6jY9Hu8dXExGUmNTU1GNzJ%2Bq7amPI5Kr0%2BaBhg8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI4MSwibmJmIjoxNzk3Nzk0OTgxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VCnqAY1e9fRNGkGAieMn0D780pYWiec7AfoSAqVRRoI&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5596581,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:29:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-05-cqb-tactical-shooting-range-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module_complete.zip",
+          "size": 18138726,
+          "sha256": "de49298997fbd59d0456ab20ae0804e082baca9936bd0a43217a80f8cc5840b2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a6cd2f81-5656-4408-8170-9ca77a122102?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A04%3A59Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A04%3A40Z&ske=2026-12-20T20%3A04%3A59Z&sks=b&skv=2018-11-09&sig=Uqu0qfvGoCOiwBf6%2F8WaX36E0eDvn8B0EgBrcfd4aLg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5Njc4MiwibmJmIjoxNzk3Nzk0OTgyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Uh0uLGrmkuYujiU8FZS4fvJzfEMRGfvAbq9lc5VmFTM&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 18138726,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:29:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "game-props-05-cqb-tactical-shooting-range-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 47,038 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module.glb",
+            "size": 7356272,
+            "sha256": "9ca4a8c8a8a7182bf182e01a795d5f21a5ca151aafa7a80a574f89fd7130cd39",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ef7486d6-a2ac-4240-a98a-1ae9cf95679d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A05%3A12Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A04%3A31Z&ske=2026-12-20T20%3A05%3A12Z&sks=b&skv=2018-11-09&sig=srEINKAjT%2BbzEtdduCxJjyF4%2Fnds1A4P%2BB7YeP339Z4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI3OSwibmJmIjoxNzk3Nzk0OTc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JTrFQhVdvnn1qVQKirDgKTtIG8hNuIAshlG_JJbpEkA&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7356272,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:29:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "game-props-05-cqb-tactical-shooting-range-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module_gltf.zip",
+            "size": 5837427,
+            "sha256": "5ac258616e9177f2c0efb8d236b64aa1a82211dd23f9637bf4550cce877981c2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fcb55600-25f6-44fb-9c5a-2d878b90a29a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A04%3A00Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A03%3A13Z&ske=2026-12-20T20%3A04%3A00Z&sks=b&skv=2018-11-09&sig=707aoa65Nol0xSafGIH2FLt7HnNATl5rJZudJKd9WGY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI3OSwibmJmIjoxNzk3Nzk0OTc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JTrFQhVdvnn1qVQKirDgKTtIG8hNuIAshlG_JJbpEkA&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5837427,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:29:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "game-props-05-cqb-tactical-shooting-range-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 47,038 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module.blend",
+            "size": 5815828,
+            "sha256": "637254cb9ba6456eaf862f459f5d490df0c0e97150ef5ed0039f8ae1f30b40c6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b29f3ff1-9929-4c56-8647-33b69a8dfcd4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A14%3A25Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A13%3A26Z&ske=2026-12-20T20%3A14%3A25Z&sks=b&skv=2018-11-09&sig=72LS%2BygqdALQ3Xcp4YF4dTRGmxc2IxIIRamm5awWDfM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI3OSwibmJmIjoxNzk3Nzk0OTc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JTrFQhVdvnn1qVQKirDgKTtIG8hNuIAshlG_JJbpEkA&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5815828,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:29:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "game-props-05-cqb-tactical-shooting-range-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 47,038 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module.fbx",
+            "size": 1984268,
+            "sha256": "d9c656ef828fac6257ff3de0878f5d8e73699d132b43bbfca03f5ee69a166835",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f3f214a0-c5e3-4da9-9afd-31ce790df3d1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A14%3A20Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A13%3A41Z&ske=2026-12-20T20%3A14%3A20Z&sks=b&skv=2018-11-09&sig=juK3ISvjnUpL4Ucb13ZAwpMKHDOJRtwCW3uZYAvUdtU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI4MCwibmJmIjoxNzk3Nzk0OTgwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OSS845c83OY85eUgAU9mdtbQ8DQALJa7sXjoHpNzSxs&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1984268,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:29:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "game-props-05-cqb-tactical-shooting-range-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 47,038 삼각형 · UV/노멀 · mtllib game-props-05-cqb-tactical-shooting-range-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module.obj",
+            "size": 3905391,
+            "sha256": "dade04e87b0fd41f34df53851799d59f39abb76b9d5031a974f803780753a524",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/792e828e-932b-427f-b3ab-044a55281447?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A14%3A04Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A13%3A21Z&ske=2026-12-20T20%3A14%3A04Z&sks=b&skv=2018-11-09&sig=sjvIZ32N0lEKRJRt8RBWjVT7wgiCeHEdHbh5cW3Fnz8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI4MCwibmJmIjoxNzk3Nzk0OTgwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OSS845c83OY85eUgAU9mdtbQ8DQALJa7sXjoHpNzSxs&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3905391,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:29:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "game-props-05-cqb-tactical-shooting-range-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module.mtl",
+            "size": 5406,
+            "sha256": "8e66a8eb42faf01385429dafa40551e50fd622f437ce1093e6cf675f504199d9",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/21b0a686-e07d-4dcf-a8b4-669f442cb626?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A15%3A04Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A14%3A48Z&ske=2026-12-20T20%3A15%3A04Z&sks=b&skv=2018-11-09&sig=X6JP%2B8SRJyJW7%2FBPrOcR%2BIeQTDM6B8V4wLeQmYGg4zI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI4MCwibmJmIjoxNzk3Nzk0OTgwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OSS845c83OY85eUgAU9mdtbQ8DQALJa7sXjoHpNzSxs&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 5406,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:29:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "game-props-05-cqb-tactical-shooting-range-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 47,038 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module.stl",
+            "size": 2351984,
+            "sha256": "78d5c667a54f543c3cefc8a78c172d281d701d4028ad1738f1349fba42f6fea3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c1197bda-c8ee-4d31-a661-3c9fd6666d98?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A14%3A59Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A14%3A03Z&ske=2026-12-20T20%3A14%3A59Z&sks=b&skv=2018-11-09&sig=a7OfRfUcUZor8ky0iY2dILJ5VVPajEfoAn5dwbKkT3k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI4MSwibmJmIjoxNzk3Nzk0OTgxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VCnqAY1e9fRNGkGAieMn0D780pYWiec7AfoSAqVRRoI&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2351984,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:29:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "game-props-05-cqb-tactical-shooting-range-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module_textures_2k.zip",
+            "size": 5596581,
+            "sha256": "8e53dd7713bece139d1a3b4585c70dab8c76336aee5a26bfeb5a36109209ac52",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dc688399-1cfc-41ca-9e99-a7579e506032?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A17%3A00Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A16%3A56Z&ske=2026-12-20T20%3A17%3A00Z&sks=b&skv=2018-11-09&sig=%2BkHY6jY9Hu8dXExGUmNTU1GNzJ%2Bq7amPI5Kr0%2BaBhg8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI4MSwibmJmIjoxNzk3Nzk0OTgxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VCnqAY1e9fRNGkGAieMn0D780pYWiec7AfoSAqVRRoI&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5596581,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:29:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "game-props-05-cqb-tactical-shooting-range-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-05-cqb-tactical-shooting-range-module/game-props-05-cqb-tactical-shooting-range-module_complete.zip",
+            "size": 18138726,
+            "sha256": "de49298997fbd59d0456ab20ae0804e082baca9936bd0a43217a80f8cc5840b2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a6cd2f81-5656-4408-8170-9ca77a122102?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A04%3A59Z&rscd=attachment%3B+filename%3Dgame-props-05-cqb-tactical-shooting-range-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A04%3A40Z&ske=2026-12-20T20%3A04%3A59Z&sks=b&skv=2018-11-09&sig=Uqu0qfvGoCOiwBf6%2F8WaX36E0eDvn8B0EgBrcfd4aLg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5Njc4MiwibmJmIjoxNzk3Nzk0OTgyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Uh0uLGrmkuYujiU8FZS4fvJzfEMRGfvAbq9lc5VmFTM&response-content-disposition=attachment%3B%20filename%3Dgame-props-05-cqb-tactical-shooting-range-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 18138726,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:29:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T19:29:42Z"
     },
     {
       "id": "solid-oak-6seat-dining-table",
