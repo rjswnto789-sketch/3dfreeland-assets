@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T05:52:33Z",
+  "updated_at": "2026-12-20T07:23:01Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -43749,6 +43749,451 @@
         ]
       },
       "updated_at": "2026-12-20T05:52:33Z"
+    },
+    {
+      "id": "automated-parcel-sorter-palletizer",
+      "index": 67,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "대형 물류 자동 소터 & 로봇 암 팔레타이저",
+        "en": "Automated Parcel Sorter Loop & Robot Palletizer Cell"
+      },
+      "description": "대형 물류 자동 소터 & 로봇 암 팔레타이저(Automated Parcel Sorter Loop & Robot Palletizer Cell) — Free 3D Model · Free 3D Asset. 7643 x 5000 x 2239 mm 자동 물류 소터 셀입니다. 크로스벨트 캐리어 소터 루프(알루미늄 트레이·스틸 프레임·구동 모터 4개), 투입 컨베이어와 DWS 스캔 아치(스캐너 헤드 3개·LED·제어박스), 배출 슈트 3개와 와이어 롤 케이지 3대(소포 적재), 6축 팔레타이징 로봇(오렌지·화이트 암, 진공 흡착 그리퍼, 케이블), 목재 팔레트와 골판지 소포 적재, 안전 펜스(옐로 포스트·와이어·경고판), 제어반(ui_sorter 화면·비상정지·3색 상태등), 3DF SORT 사인과 예비 팔레트가 포함됩니다. 크기 7.643 x 5.000 x 2.239 m · 삼각형 67,230개 · 오브젝트 841개 · 재질 25개 · PBR 텍스처 12세트(alu_brushed·anodized·cardboard·chrome·formcrete·grille·planks·powder_black·rubber·steel_brushed·sticker·ui_sorter). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-67-automated-parcel-sorter-palletizer · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 물류센터·자동화 창고·산업 설비 아키비즈, 공정 시각화, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "물류소터",
+        "자동소터",
+        "로봇팔레타이저",
+        "크로스벨트소터",
+        "컨베이어",
+        "물류로봇",
+        "산업로봇",
+        "팔레타이징",
+        "물류센터",
+        "아키비즈",
+        "Parcel Sorter",
+        "Cross-Belt Sorter",
+        "Robot Palletizer",
+        "Conveyor",
+        "Warehouse Automation",
+        "Logistics",
+        "Industrial Robot",
+        "Fulfillment Center",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/automated-parcel-sorter-palletizer",
+      "previews": [],
+      "specs": {
+        "triangles": 67230,
+        "objects": 841,
+        "materials": 25,
+        "dimensions_mm": [
+          7643,
+          5000,
+          2239
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "cardboard",
+          "chrome",
+          "formcrete",
+          "grille",
+          "planks",
+          "powder_black",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "ui_sorter"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-67-automated-parcel-sorter-palletizer",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-67-automated-parcel-sorter-palletizer",
+        "release_id": 489795513,
+        "title": "대형 물류 자동 소터 & 로봇 암 팔레타이저 (Automated Parcel Sorter Loop & Robot Palletizer Cell) — 원본 67,230 tris · 2K PBR",
+        "published_at": "2026-12-20T07:22:38Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-67-automated-parcel-sorter-palletizer.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 67,230 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer.glb",
+          "size": 7365328,
+          "sha256": "fffc0787fbb53b377daab47bb1661da16c269d9aa6fe6abb81b3a5905b779247",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6ce9bbfc-6bd9-4ee7-a771-bbbfbd66e163?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A13%3A05Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A12%3A40Z&ske=2026-12-20T08%3A13%3A05Z&sks=b&skv=2018-11-09&sig=45WedjrztXgdmC8AniokIIq9LMkVi%2BD2Mgn3XCdyXNo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTY3OCwibmJmIjoxNzk3NzUxMzc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2Zdo7Ka9wNgOnOksGsbwhQyQ7QGZ8J26S5lrpUKJzC8&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7365328,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:22:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-67-automated-parcel-sorter-palletizer_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer_gltf.zip",
+          "size": 5870110,
+          "sha256": "e65d866f8dd1a9fe3253a0487e300c7b1a377c97a24c676df954132114878033",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/434d9df1-3011-4cdd-8d4b-e6f093146eca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A19%3A54Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A19%3A50Z&ske=2026-12-20T08%3A19%3A54Z&sks=b&skv=2018-11-09&sig=AvULDecPQ%2F%2FYeOdp9Kjiyo8rXhjNkhNVcLEHDtzKoxk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTY3OCwibmJmIjoxNzk3NzUxMzc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2Zdo7Ka9wNgOnOksGsbwhQyQ7QGZ8J26S5lrpUKJzC8&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5870110,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:22:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-67-automated-parcel-sorter-palletizer.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 67,230 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer.blend",
+          "size": 4875168,
+          "sha256": "f819e6e24b2f3fe469175ec98d5b65bfd65945221bc63a7a5fb954da2b1c9dee",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/560013c9-1490-470e-be1f-6d0ff0709ca5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A04%3A04Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A03%3A21Z&ske=2026-12-20T08%3A04%3A04Z&sks=b&skv=2018-11-09&sig=TVmrFiGc9jcoaIYn43mKDmY1Ak%2F4EVZr1wGiQ9AYN80%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTY3OSwibmJmIjoxNzk3NzUxMzc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3tcPTd-93J-Y4xvb5Oy2a6SjvGcPFox7XBYkrGxGFuU&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4875168,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:22:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-67-automated-parcel-sorter-palletizer.fbx",
+          "format": "FBX",
+          "description": "FBX · 67,230 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer.fbx",
+          "size": 3446412,
+          "sha256": "1d57ec3c23abf09eb7e7cd8b0fab5d4d56ead86f866200062daeabd981d5202c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3f253948-1f6d-44f8-8ebb-5e4146d7e2b4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A06%3A48Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A06%3A15Z&ske=2026-12-20T08%3A06%3A48Z&sks=b&skv=2018-11-09&sig=sJvZHnigPAqWYk2xl1ycEUjWRzxfcO99l6mXrrMZK2g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTY3OSwibmJmIjoxNzk3NzUxMzc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3tcPTd-93J-Y4xvb5Oy2a6SjvGcPFox7XBYkrGxGFuU&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 3446412,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:22:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-67-automated-parcel-sorter-palletizer.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 67,230 삼각형 · UV/노멀 · mtllib props-67-automated-parcel-sorter-palletizer.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer.obj",
+          "size": 5731799,
+          "sha256": "8184954273404ed9353ac519d5a972dec8c33695efefa5ea3144cc1907b0988b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2436401e-a868-4ed7-9b5a-6b7cde48aeb1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A13%3A44Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A13%3A38Z&ske=2026-12-20T08%3A13%3A44Z&sks=b&skv=2018-11-09&sig=56NI11CBzT6Oy4THI7W8PNKuvV9TQWG7qxXDPY1N9aw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTY3OSwibmJmIjoxNzk3NzUxMzc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3tcPTd-93J-Y4xvb5Oy2a6SjvGcPFox7XBYkrGxGFuU&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 5731799,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:22:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-67-automated-parcel-sorter-palletizer.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer.mtl",
+          "size": 4516,
+          "sha256": "6836f2ba42a95b831a2ca3bbf22df363da4c3da4282d9dc8f62ef44b7790cf16",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4813a2af-9364-4bdf-abef-18a1b1887ad6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A16%3A52Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A16%3A40Z&ske=2026-12-20T08%3A16%3A52Z&sks=b&skv=2018-11-09&sig=P3cKZn6HI2jZYgpEUhV07uqm2yv2ZrNyiBqwFaNu9Jc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTY4MCwibmJmIjoxNzk3NzUxMzgwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KksuN2JWcnQpBeE6N9eAxX4s0MKcjD1PQVDcDSH0Dm0&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4516,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:23:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-67-automated-parcel-sorter-palletizer.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 67,230 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer.stl",
+          "size": 3361584,
+          "sha256": "52e9d419ee66981dc5b853e579cc89c4ce6c3f025060b9d7d8dba3043dcd01dd",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cfed453f-5735-455d-bdc0-7b378bc6c4b1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A01%3A54Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A01%3A51Z&ske=2026-12-20T08%3A01%3A54Z&sks=b&skv=2018-11-09&sig=X%2FCI9YpT%2BcemRG7cMNjbz5WY3VJMF61Vu5kf73VJipo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTY4MCwibmJmIjoxNzk3NzUxMzgwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KksuN2JWcnQpBeE6N9eAxX4s0MKcjD1PQVDcDSH0Dm0&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3361584,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:23:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-67-automated-parcel-sorter-palletizer_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer_textures_2k.zip",
+          "size": 5552239,
+          "sha256": "b2d697e8cf9a013698ac90f7cd70a5bb4f180c0b83cbced7544d9814a41fc2dc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7ea8a24-3292-4c6d-885d-5e44b3df74ee?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A05%3A33Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A05%3A00Z&ske=2026-12-20T08%3A05%3A33Z&sks=b&skv=2018-11-09&sig=8iVulEeagsDUdHvClIi3ecp8eCo3VDFDezWQdMJdkro%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTY4MCwibmJmIjoxNzk3NzUxMzgwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KksuN2JWcnQpBeE6N9eAxX4s0MKcjD1PQVDcDSH0Dm0&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5552239,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:23:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-67-automated-parcel-sorter-palletizer_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer_complete.zip",
+          "size": 17208416,
+          "sha256": "683095cafa650545fc8f8c8e698f9db23092ac95a3e8d8a259f0571fa7e28888",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/754bdf37-ccc8-46a9-ab3a-21c34af8f313?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A19%3A27Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A18%3A42Z&ske=2026-12-20T08%3A19%3A27Z&sks=b&skv=2018-11-09&sig=glENfzQwkQzdGFOWDxYF1Gu5RPqHkxZQZYKVlKvrn3w%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MzE4MSwibmJmIjoxNzk3NzUxMzgxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bthteJIKqfLSg8zCldPQeGzeLyrLp0cIDlEu2OuElSs&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 17208416,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:23:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-67-automated-parcel-sorter-palletizer.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 67,230 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer.glb",
+            "size": 7365328,
+            "sha256": "fffc0787fbb53b377daab47bb1661da16c269d9aa6fe6abb81b3a5905b779247",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6ce9bbfc-6bd9-4ee7-a771-bbbfbd66e163?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A13%3A05Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A12%3A40Z&ske=2026-12-20T08%3A13%3A05Z&sks=b&skv=2018-11-09&sig=45WedjrztXgdmC8AniokIIq9LMkVi%2BD2Mgn3XCdyXNo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTY3OCwibmJmIjoxNzk3NzUxMzc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2Zdo7Ka9wNgOnOksGsbwhQyQ7QGZ8J26S5lrpUKJzC8&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7365328,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:22:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-67-automated-parcel-sorter-palletizer_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer_gltf.zip",
+            "size": 5870110,
+            "sha256": "e65d866f8dd1a9fe3253a0487e300c7b1a377c97a24c676df954132114878033",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/434d9df1-3011-4cdd-8d4b-e6f093146eca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A19%3A54Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A19%3A50Z&ske=2026-12-20T08%3A19%3A54Z&sks=b&skv=2018-11-09&sig=AvULDecPQ%2F%2FYeOdp9Kjiyo8rXhjNkhNVcLEHDtzKoxk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTY3OCwibmJmIjoxNzk3NzUxMzc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2Zdo7Ka9wNgOnOksGsbwhQyQ7QGZ8J26S5lrpUKJzC8&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5870110,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:22:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-67-automated-parcel-sorter-palletizer.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 67,230 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer.blend",
+            "size": 4875168,
+            "sha256": "f819e6e24b2f3fe469175ec98d5b65bfd65945221bc63a7a5fb954da2b1c9dee",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/560013c9-1490-470e-be1f-6d0ff0709ca5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A04%3A04Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A03%3A21Z&ske=2026-12-20T08%3A04%3A04Z&sks=b&skv=2018-11-09&sig=TVmrFiGc9jcoaIYn43mKDmY1Ak%2F4EVZr1wGiQ9AYN80%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTY3OSwibmJmIjoxNzk3NzUxMzc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3tcPTd-93J-Y4xvb5Oy2a6SjvGcPFox7XBYkrGxGFuU&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4875168,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:22:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-67-automated-parcel-sorter-palletizer.fbx",
+            "format": "FBX",
+            "description": "FBX · 67,230 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer.fbx",
+            "size": 3446412,
+            "sha256": "1d57ec3c23abf09eb7e7cd8b0fab5d4d56ead86f866200062daeabd981d5202c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3f253948-1f6d-44f8-8ebb-5e4146d7e2b4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A06%3A48Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A06%3A15Z&ske=2026-12-20T08%3A06%3A48Z&sks=b&skv=2018-11-09&sig=sJvZHnigPAqWYk2xl1ycEUjWRzxfcO99l6mXrrMZK2g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTY3OSwibmJmIjoxNzk3NzUxMzc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3tcPTd-93J-Y4xvb5Oy2a6SjvGcPFox7XBYkrGxGFuU&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 3446412,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:22:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-67-automated-parcel-sorter-palletizer.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 67,230 삼각형 · UV/노멀 · mtllib props-67-automated-parcel-sorter-palletizer.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer.obj",
+            "size": 5731799,
+            "sha256": "8184954273404ed9353ac519d5a972dec8c33695efefa5ea3144cc1907b0988b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2436401e-a868-4ed7-9b5a-6b7cde48aeb1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A13%3A44Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A13%3A38Z&ske=2026-12-20T08%3A13%3A44Z&sks=b&skv=2018-11-09&sig=56NI11CBzT6Oy4THI7W8PNKuvV9TQWG7qxXDPY1N9aw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTY3OSwibmJmIjoxNzk3NzUxMzc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3tcPTd-93J-Y4xvb5Oy2a6SjvGcPFox7XBYkrGxGFuU&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 5731799,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:22:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-67-automated-parcel-sorter-palletizer.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer.mtl",
+            "size": 4516,
+            "sha256": "6836f2ba42a95b831a2ca3bbf22df363da4c3da4282d9dc8f62ef44b7790cf16",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4813a2af-9364-4bdf-abef-18a1b1887ad6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A16%3A52Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A16%3A40Z&ske=2026-12-20T08%3A16%3A52Z&sks=b&skv=2018-11-09&sig=P3cKZn6HI2jZYgpEUhV07uqm2yv2ZrNyiBqwFaNu9Jc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTY4MCwibmJmIjoxNzk3NzUxMzgwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KksuN2JWcnQpBeE6N9eAxX4s0MKcjD1PQVDcDSH0Dm0&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4516,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:23:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-67-automated-parcel-sorter-palletizer.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 67,230 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer.stl",
+            "size": 3361584,
+            "sha256": "52e9d419ee66981dc5b853e579cc89c4ce6c3f025060b9d7d8dba3043dcd01dd",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cfed453f-5735-455d-bdc0-7b378bc6c4b1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A01%3A54Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A01%3A51Z&ske=2026-12-20T08%3A01%3A54Z&sks=b&skv=2018-11-09&sig=X%2FCI9YpT%2BcemRG7cMNjbz5WY3VJMF61Vu5kf73VJipo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTY4MCwibmJmIjoxNzk3NzUxMzgwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KksuN2JWcnQpBeE6N9eAxX4s0MKcjD1PQVDcDSH0Dm0&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3361584,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:23:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-67-automated-parcel-sorter-palletizer_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer_textures_2k.zip",
+            "size": 5552239,
+            "sha256": "b2d697e8cf9a013698ac90f7cd70a5bb4f180c0b83cbced7544d9814a41fc2dc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7ea8a24-3292-4c6d-885d-5e44b3df74ee?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A05%3A33Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A05%3A00Z&ske=2026-12-20T08%3A05%3A33Z&sks=b&skv=2018-11-09&sig=8iVulEeagsDUdHvClIi3ecp8eCo3VDFDezWQdMJdkro%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTY4MCwibmJmIjoxNzk3NzUxMzgwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KksuN2JWcnQpBeE6N9eAxX4s0MKcjD1PQVDcDSH0Dm0&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5552239,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:23:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-67-automated-parcel-sorter-palletizer_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-67-automated-parcel-sorter-palletizer/props-67-automated-parcel-sorter-palletizer_complete.zip",
+            "size": 17208416,
+            "sha256": "683095cafa650545fc8f8c8e698f9db23092ac95a3e8d8a259f0571fa7e28888",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/754bdf37-ccc8-46a9-ab3a-21c34af8f313?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A19%3A27Z&rscd=attachment%3B+filename%3Dprops-67-automated-parcel-sorter-palletizer_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A18%3A42Z&ske=2026-12-20T08%3A19%3A27Z&sks=b&skv=2018-11-09&sig=glENfzQwkQzdGFOWDxYF1Gu5RPqHkxZQZYKVlKvrn3w%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MzE4MSwibmJmIjoxNzk3NzUxMzgxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bthteJIKqfLSg8zCldPQeGzeLyrLp0cIDlEu2OuElSs&response-content-disposition=attachment%3B%20filename%3Dprops-67-automated-parcel-sorter-palletizer_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 17208416,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:23:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T07:23:01Z"
     }
   ]
 }
