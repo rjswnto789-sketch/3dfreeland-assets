@@ -1,0 +1,575 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "modular-kitchen-cabinet-l-corner-set",
+ "name": {
+  "ko": "모듈형 주방 상하부장 L자 코너 세트",
+  "en": "Modular Kitchen L-Shaped Base & Upper Cabinet Corner Set"
+ },
+ "category": {
+  "id": "furniture",
+  "ko": "가구",
+  "en": "Furniture"
+ },
+ "description": {
+  "ko": "모듈형 주방 상하부장 L자 코너 세트(Modular Kitchen L-Shaped Base & Upper Cabinet Corner Set) — Free 3D Model · Free 3D Asset. 4000 x 4000 x 2350 mm(그리드 2 m) 모듈형 주방 상하부장 L자 코너 세트입니다. 세이지 그린 L자 하부장(블라인드 코너·서랍 3단·2도어·싱크장·쿡탑장·식기세척기 도어·바 손잡이·걸레받이), 쿼츠 상판과 워터폴 단부·걸침, 언더마운트 스테인리스 싱크와 구스넥 수전·세제 디스펜서, 블랙 글라스 인덕션(버너 링 4구)·스테인리스 처마 후드(굴뚝·필터·버튼), 화이트오크 상부장(유리 진열문·접시·오픈 선반·밀폐용기·스택 볼), 지하철 타일 백스플래시, 간접 LED 스트립, 주전자·냄비·도마와 토마토·부엌칼·허브 화분·캐니스터·과일볼 등 조리 소품이 포함됩니다. 크기 4.000 x 4.000 x 2.350 m · 삼각형 19,701개 · 오브젝트 206개 · 재질 20개 · PBR 텍스처 11세트(whiteoak·quartz·subwaytile·steel_brushed·chrome·powder_black·workoak·ceramic·leaf·soil·terracotta). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-19-modular-kitchen-cabinet-l-corner-set · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 주방·아파트 인테리어 아키비즈, 주거 시뮬레이션, 게임·VR 실내 환경 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "주방",
+  "상하부장",
+  "싱크대",
+  "L자주방",
+  "코너주방",
+  "인덕션",
+  "후드",
+  "식기세척기",
+  "쿼츠",
+  "타일",
+  "모듈형",
+  "가구",
+  "Kitchen",
+  "Cabinet",
+  "L-Shaped Kitchen",
+  "Sink",
+  "Induction Hob",
+  "Range Hood",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"모듈형 주방 상하부장 L자 코너 세트 (Modular Kitchen L-Shaped Base & Upper Cabinet Corner Set)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modular-kitchen-cabinet-l-corner-set",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 4.0,
+   "y": 4.0,
+   "z": 2.35
+  },
+  "dimensions_mm": [
+   4000,
+   4000,
+   2350
+  ],
+  "polygons": {
+   "triangles": 19701,
+   "vertices": null,
+   "meshes": 206,
+   "materials": 20
+  },
+  "materials": {
+   "count": 20,
+   "pbr": true,
+   "texture_sets": [
+    "whiteoak",
+    "quartz",
+    "subwaytile",
+    "steel_brushed",
+    "chrome",
+    "powder_black",
+    "workoak",
+    "ceramic",
+    "leaf",
+    "soil",
+    "terracotta"
+   ],
+   "texture_sets_count": 11,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    2.35
+   ],
+   "position_mm": [
+    0,
+    0,
+    2350
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -2.0,
+    1.175
+   ],
+   "position_mm": [
+    0,
+    -2000,
+    1175
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    2.0,
+    1.175
+   ],
+   "position_mm": [
+    0,
+    2000,
+    1175
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -2.0,
+    0.0,
+    1.175
+   ],
+   "position_mm": [
+    -2000,
+    0,
+    1175
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    2.0,
+    0.0,
+    1.175
+   ],
+   "position_mm": [
+    2000,
+    0,
+    1175
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "counter_surface_a",
+   "role": "level",
+   "position_m": [
+    0.0,
+    1.4,
+    0.9
+   ],
+   "position_mm": [
+    0,
+    1400,
+    900
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "counter",
+   "compatible": [
+    "counter",
+    "prop_place"
+   ]
+  },
+  {
+   "name": "counter_surface_b",
+   "role": "level",
+   "position_m": [
+    1.4,
+    -0.3,
+    0.9
+   ],
+   "position_mm": [
+    1400,
+    -300,
+    900
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "counter",
+   "compatible": [
+    "counter",
+    "prop_place"
+   ]
+  },
+  {
+   "name": "cabinet_run_a_end_left",
+   "role": "connector",
+   "position_m": [
+    -1.95,
+    1.6,
+    0.0
+   ],
+   "position_mm": [
+    -1950,
+    1600,
+    0
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "cabinet_end",
+   "compatible": [
+    "cabinet_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "cabinet_run_b_end_front",
+   "role": "connector",
+   "position_m": [
+    1.6,
+    -1.9,
+    0.0
+   ],
+   "position_mm": [
+    1600,
+    -1900,
+    0
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "cabinet_end",
+   "compatible": [
+    "cabinet_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "corner_inside",
+   "role": "connector",
+   "position_m": [
+    1.6,
+    1.6,
+    0.0
+   ],
+   "position_mm": [
+    1600,
+    1600,
+    0
+   ],
+   "normal": [
+    -0.7071,
+    -0.7071,
+    0.0
+   ],
+   "snap": "corner_snap",
+   "compatible": [
+    "corner_snap"
+   ]
+  },
+  {
+   "name": "backsplash_wall_plane_a",
+   "role": "wall",
+   "position_m": [
+    0.0,
+    1.9,
+    1.5
+   ],
+   "position_mm": [
+    0,
+    1900,
+    1500
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "wall_plane",
+   "compatible": [
+    "wall_plane"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   4.0,
+   4.0
+  ],
+  "height_m": 2.35,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "counter_surface_a",
+   "counter_surface_b",
+   "cabinet_run_a_end_left",
+   "cabinet_run_b_end_front",
+   "corner_inside",
+   "backsplash_wall_plane_a"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "corner"
+  ],
+  "tile_period_m": [
+   4.0,
+   4.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 4 m x 4 m L자 코너 주방: 후면 벽면 y=+1.9, 우측 벽면 x=+1.9, 상판 높이 z=0.9. cabinet_end 지점으로 좌우 런 연장, corner_snap이 L자 코너 기준점입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 4.0,
+   "y": 4.0,
+   "z": 2.35
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.175
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "furniture-19-modular-kitchen-cabinet-l-corner-set.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-19-modular-kitchen-cabinet-l-corner-set/furniture-19-modular-kitchen-cabinet-l-corner-set.glb",
+   "bytes": 6921472,
+   "sha256": "4ec6b3503ac1222d3a285b338604fd26a0a16d7d6cc095f98bed3df69ea51fd5"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modular-kitchen-cabinet-l-corner-set"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modular-kitchen-cabinet-l-corner-set",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "furniture-19-modular-kitchen-cabinet-l-corner-set",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-19-modular-kitchen-cabinet-l-corner-set",
+  "release_title": "모듈형 주방 상하부장 L자 코너 세트 (Modular Kitchen L-Shaped Base & Upper Cabinet Corner Set) — 원본 19,701 tris · 2K PBR",
+  "published_at": "2026-12-20T12:32:36Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "furniture-19-modular-kitchen-cabinet-l-corner-set.glb",
+    "format": "GLB",
+    "bytes": 6921472,
+    "sha256": "4ec6b3503ac1222d3a285b338604fd26a0a16d7d6cc095f98bed3df69ea51fd5",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-19-modular-kitchen-cabinet-l-corner-set/furniture-19-modular-kitchen-cabinet-l-corner-set.glb",
+    "description": "GLB 단일 파일 · 19,701 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "furniture-19-modular-kitchen-cabinet-l-corner-set_gltf.zip",
+    "format": "GLTF",
+    "bytes": 5936879,
+    "sha256": "8b4e2086e8627487ff17d5f762e0559e2dddd2a191003f10fb58e4d6b0581b06",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-19-modular-kitchen-cabinet-l-corner-set/furniture-19-modular-kitchen-cabinet-l-corner-set_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "furniture-19-modular-kitchen-cabinet-l-corner-set.blend",
+    "format": "BLEND",
+    "bytes": 6533596,
+    "sha256": "4ad946b19b43b4eb8dfaaa9375c9508f3b16433a4fea67e8faf53cf4b55a1bc4",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-19-modular-kitchen-cabinet-l-corner-set/furniture-19-modular-kitchen-cabinet-l-corner-set.blend",
+    "description": "Blender 5.0 · 19,701 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "furniture-19-modular-kitchen-cabinet-l-corner-set.fbx",
+    "format": "FBX",
+    "bytes": 987628,
+    "sha256": "abd29a571766e160880e19293842e4335fff709d85aca2d497be802086f54e6b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-19-modular-kitchen-cabinet-l-corner-set/furniture-19-modular-kitchen-cabinet-l-corner-set.fbx",
+    "description": "FBX · 19,701 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "furniture-19-modular-kitchen-cabinet-l-corner-set.obj",
+    "format": "OBJ",
+    "bytes": 1604576,
+    "sha256": "ec3d620da7b33c0dddf5346a10d7fa726e61aaa96524ca26f4874a4b13f53c27",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-19-modular-kitchen-cabinet-l-corner-set/furniture-19-modular-kitchen-cabinet-l-corner-set.obj",
+    "description": "Wavefront OBJ · 19,701 삼각형 · UV/노멀 · mtllib furniture-19-modular-kitchen-cabinet-l-corner-set.mtl"
+   },
+   {
+    "filename": "furniture-19-modular-kitchen-cabinet-l-corner-set.mtl",
+    "format": "MTL",
+    "bytes": 4262,
+    "sha256": "d47b8c9351e3f627ebb30bff42ecaeefd86c9ef12bb86c5a43f8b05fd84c8b4c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-19-modular-kitchen-cabinet-l-corner-set/furniture-19-modular-kitchen-cabinet-l-corner-set.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "furniture-19-modular-kitchen-cabinet-l-corner-set.stl",
+    "format": "STL",
+    "bytes": 985134,
+    "sha256": "d8a2302d481e0d6e929ed16a4e4c13699c722d46cba7445bd51c5b2e33da5e2a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-19-modular-kitchen-cabinet-l-corner-set/furniture-19-modular-kitchen-cabinet-l-corner-set.stl",
+    "description": "STL 바이너리 · 19,701 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "furniture-19-modular-kitchen-cabinet-l-corner-set_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 5797644,
+    "sha256": "1dba73bfad1d512107e27e9bc1e1b1b906e3a3601e8a6eb718ab1795650b9f95",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-19-modular-kitchen-cabinet-l-corner-set/furniture-19-modular-kitchen-cabinet-l-corner-set_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "furniture-19-modular-kitchen-cabinet-l-corner-set_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 18874029,
+    "sha256": "5352e99390d6563e012f298c9d7e5d3e5f2b6bc0c6ad276da10c568c9095310e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-19-modular-kitchen-cabinet-l-corner-set/furniture-19-modular-kitchen-cabinet-l-corner-set_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-20T12:57:39Z"
+}

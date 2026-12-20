@@ -1,0 +1,524 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "asphalt-road-sidewalk-module",
+ "name": {
+  "ko": "아스팔트 2차선 직선 도로 & 보도블록 모듈",
+  "en": "Asphalt Two-Lane Straight Road & Sidewalk Paver Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "아스팔트 2차선 직선 도로 & 보도블록 모듈(Asphalt Two-Lane Straight Road & Sidewalk Paver Module) — Free 3D Model · Free 3D Asset. 10040 x 8000 x 6428 mm(그리드 2 m) 아스팔트 2차선 직선 도로 & 보도블록 모듈입니다. 6.4 m 아스팔트 차도(황색 중앙 이중선·백색 가장자리선·진행방향 화살표·노면 제한속도 30), 화강석 연석(1 m 줄눈)·콘크리트 측구와 배수 그레이팅, 양쪽 1.65 m 보도블록 인도(경계석·황색 시선유도선), 맨홀 2기, LED 가로등 2기, 30 km/h 원형 속도표지와 3DF AVE 도로명판, 소화전, 반사 밴드 볼라드 6기, 가로 설비함, 라바콘 2기가 포함됩니다. 양 끝단이 정확히 8 m로 맞물려 직선 도로 모듈을 이어 붙일 수 있습니다. 크기 10.040 x 8.000 x 6.428 m · 삼각형 18,000개 · 오브젝트 220개 · 재질 17개 · PBR 텍스처 8세트(asphalt·paver·granite·formcrete·steel_brushed·powder_black·zinc·iron). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-34-asphalt-road-sidewalk-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 도시·도로 아키비즈, 교통 시뮬레이션, 게임·VR 도시 맵 모듈 조립 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "도로",
+  "아스팔트",
+  "2차선",
+  "보도블록",
+  "인도",
+  "가로등",
+  "연석",
+  "배수구",
+  "맨홀",
+  "속도표지",
+  "도로모듈",
+  "모듈형",
+  "Road",
+  "Street Module",
+  "Asphalt Road",
+  "Sidewalk",
+  "Two Lane",
+  "Modular Road",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"아스팔트 2차선 직선 도로 & 보도블록 모듈 (Asphalt Two-Lane Straight Road & Sidewalk Paver Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/asphalt-road-sidewalk-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 10.04,
+   "y": 8.0,
+   "z": 6.428
+  },
+  "dimensions_mm": [
+   10040,
+   8000,
+   6428
+  ],
+  "polygons": {
+   "triangles": 18000,
+   "vertices": null,
+   "meshes": 220,
+   "materials": 17
+  },
+  "materials": {
+   "count": 17,
+   "pbr": true,
+   "texture_sets": [
+    "asphalt",
+    "paver",
+    "granite",
+    "formcrete",
+    "steel_brushed",
+    "powder_black",
+    "zinc",
+    "iron"
+   ],
+   "texture_sets_count": 8,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    6.428
+   ],
+   "position_mm": [
+    0,
+    0,
+    6428
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    3.214
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    3214
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    3.214
+   ],
+   "position_mm": [
+    0,
+    4000,
+    3214
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -5.02,
+    0.0,
+    3.214
+   ],
+   "position_mm": [
+    -5020,
+    0,
+    3214
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    5.02,
+    0.0,
+    3.214
+   ],
+   "position_mm": [
+    5020,
+    0,
+    3214
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "road_end_north",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    4.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    4000,
+    0
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "road_end",
+   "compatible": [
+    "road_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "road_end_south",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    0
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "road_end",
+   "compatible": [
+    "road_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "sidewalk_edge_west",
+   "role": "connector",
+   "position_m": [
+    -5.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    -5000,
+    0,
+    0
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "module_edge",
+   "compatible": [
+    "module_edge",
+    "sidewalk_edge"
+   ]
+  },
+  {
+   "name": "sidewalk_edge_east",
+   "role": "connector",
+   "position_m": [
+    5.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    5000,
+    0,
+    0
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "module_edge",
+   "compatible": [
+    "module_edge",
+    "sidewalk_edge"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   10.0,
+   8.0
+  ],
+  "height_m": 6.428,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "road_end_north",
+   "road_end_south",
+   "sidewalk_edge_west",
+   "sidewalk_edge_east"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "y"
+  ],
+  "tile_period_m": [
+   null,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 직선 도로 모듈: Y축 8 m 주기로 양 끝단(road_end_north/south)이 정확히 맞물립니다. 차도 폭 6.4 m, 보도 ±5.0 m.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 10.04,
+   "y": 8.0,
+   "z": 6.428
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   3.214
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-34-asphalt-road-sidewalk-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.glb",
+   "bytes": 5611296,
+   "sha256": "bad12a22449c574b3cd9f69dd2f73a3bece33eec59dc130a20997f87d0a1e904"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/asphalt-road-sidewalk-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/asphalt-road-sidewalk-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-34-asphalt-road-sidewalk-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-34-asphalt-road-sidewalk-module",
+  "release_title": "아스팔트 2차선 직선 도로 & 보도블록 모듈 (Asphalt Two-Lane Straight Road & Sidewalk Paver Module) — 원본 18,000 tris · 2K PBR",
+  "published_at": "2026-12-20T12:28:06Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "arch-34-asphalt-road-sidewalk-module.glb",
+    "format": "GLB",
+    "bytes": 5611296,
+    "sha256": "bad12a22449c574b3cd9f69dd2f73a3bece33eec59dc130a20997f87d0a1e904",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.glb",
+    "description": "GLB 단일 파일 · 18,000 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-34-asphalt-road-sidewalk-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 5472684,
+    "sha256": "fc64597675ca6bcdb129843e9f82d7e3ef591fdb06353ec4a9c83489bf7653e0",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-34-asphalt-road-sidewalk-module.blend",
+    "format": "BLEND",
+    "bytes": 5340882,
+    "sha256": "2b2a8ef47b421f40abf83f865c3e70c87911065f5ce74c80f1e325193cebb6b3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.blend",
+    "description": "Blender 5.0 · 18,000 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-34-asphalt-road-sidewalk-module.fbx",
+    "format": "FBX",
+    "bytes": 911996,
+    "sha256": "fcc52669d998b94041e93a6cfd18f20d8e9f8bfcd31b75578e700cd230a6dded",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.fbx",
+    "description": "FBX · 18,000 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-34-asphalt-road-sidewalk-module.obj",
+    "format": "OBJ",
+    "bytes": 1390091,
+    "sha256": "5b9e52e9681c4dda6b0b12d7f1e82af1bd73c7aecc3971b7edf9c6ea3db712c8",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.obj",
+    "description": "Wavefront OBJ · 18,000 삼각형 · UV/노멀 · mtllib arch-34-asphalt-road-sidewalk-module.mtl"
+   },
+   {
+    "filename": "arch-34-asphalt-road-sidewalk-module.mtl",
+    "format": "MTL",
+    "bytes": 3547,
+    "sha256": "915f4dbe30a610744bb63247d3fcb65c0c098613c978d74a8dce12825c6d9c5d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-34-asphalt-road-sidewalk-module.stl",
+    "format": "STL",
+    "bytes": 900084,
+    "sha256": "781a5ce043a5fd24389c2cddb7b5936e6fabbbbd5ade284b9b1ceb376f184769",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.stl",
+    "description": "STL 바이너리 · 18,000 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-34-asphalt-road-sidewalk-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 5358637,
+    "sha256": "aea282a0024a70fbec1c553f86ccd82fa6cbd726d4b47c2f95d8a9c2df19fcd9",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-34-asphalt-road-sidewalk-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 16056040,
+    "sha256": "f21a8b785811443e5e9da7271c120da8cfb7000a610ee5fa5fd1f449076ba271",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-20T12:57:39Z"
+}

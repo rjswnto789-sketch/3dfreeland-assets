@@ -1,0 +1,549 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "medieval-stone-castle-wall-tower-module",
+ "name": {
+  "ko": "중세 석재 성벽 & 망루 코너 모듈",
+  "en": "Medieval Stone Castle Wall & Watchtower Corner Module"
+ },
+ "category": {
+  "id": "game-props",
+  "ko": "게임 소품",
+  "en": "Game Props"
+ },
+ "description": {
+  "ko": "중세 석재 성벽 & 망루 코너 모듈(Medieval Stone Castle Wall & Watchtower Corner Module) — Free 3D Model · Free 3D Asset. 12815 x 13002 x 12120 mm(그리드 4 m) 중세 석재 성벽 & 망루 코너 모듈입니다. 1.1 m 두께 아실러 석재 성벽 2면(경사 기단·상단 테·순찰로·외/내측 총안벽·메를론 총안·부벽·화살구멍·배수로), 3.6 m 정사각 망루(모서리 번갈아 장석·버팀돌·4면 총안·옥상 데크·깃대와 3DF 적색 깃발), 외벽의 아치형 오크 성문(문설주·아치 보강석·판재·철띠·링손잡이·낙하식 창살·횃불 2기), 벽면 3DF CASTLE 깃발과 방패 트로피, 술통 2개·목상자·여분 석재, 성벽 담쟁이 잎이 포함됩니다. +X·+Y 두 방향으로 성벽을 이어 붙일 수 있습니다. 크기 12.815 x 13.002 x 12.120 m · 삼각형 25,430개 · 오브젝트 282개 · 재질 13개 · PBR 텍스처 7세트(castle_stone·granite·workoak·planks·iron·steel_brushed·rope). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-01-medieval-stone-castle-wall-tower-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 중세 판타지 게임 성벽 모듈, 성채 아키비즈, VR 판타지 월드 조립 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "성벽",
+  "망루",
+  "성",
+  "중세",
+  "석재",
+  "탑",
+  "성문",
+  "총안",
+  "부벽",
+  "화살구멍",
+  "모듈형",
+  "게임모듈",
+  "Castle",
+  "Castle Wall",
+  "Watchtower",
+  "Medieval",
+  "Stone Wall",
+  "Fortress",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"중세 석재 성벽 & 망루 코너 모듈 (Medieval Stone Castle Wall & Watchtower Corner Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-stone-castle-wall-tower-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 12.815,
+   "y": 13.002,
+   "z": 12.12
+  },
+  "dimensions_mm": [
+   12815,
+   13002,
+   12120
+  ],
+  "polygons": {
+   "triangles": 25430,
+   "vertices": null,
+   "meshes": 282,
+   "materials": 13
+  },
+  "materials": {
+   "count": 13,
+   "pbr": true,
+   "texture_sets": [
+    "castle_stone",
+    "granite",
+    "workoak",
+    "planks",
+    "iron",
+    "steel_brushed",
+    "rope"
+   ],
+   "texture_sets_count": 7,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 4.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    12.12
+   ],
+   "position_mm": [
+    0,
+    0,
+    12120
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -6.501,
+    6.06
+   ],
+   "position_mm": [
+    0,
+    -6501,
+    6060
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    6.501,
+    6.06
+   ],
+   "position_mm": [
+    0,
+    6501,
+    6060
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -6.4075,
+    0.0,
+    6.06
+   ],
+   "position_mm": [
+    -6408,
+    0,
+    6060
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    6.4075,
+    0.0,
+    6.06
+   ],
+   "position_mm": [
+    6408,
+    0,
+    6060
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "wall_end_east",
+   "role": "connector",
+   "position_m": [
+    6.5,
+    -5.35,
+    0.3
+   ],
+   "position_mm": [
+    6500,
+    -5350,
+    300
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "wall_end",
+   "compatible": [
+    "wall_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "wall_end_north",
+   "role": "connector",
+   "position_m": [
+    -5.35,
+    6.5,
+    0.3
+   ],
+   "position_mm": [
+    -5350,
+    6500,
+    300
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "wall_end",
+   "compatible": [
+    "wall_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "wall_walk_level",
+   "role": "level",
+   "position_m": [
+    0.0,
+    -5.35,
+    5.5
+   ],
+   "position_mm": [
+    0,
+    -5350,
+    5500
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "walk_level",
+   "compatible": [
+    "walk_level",
+    "floor_level"
+   ]
+  },
+  {
+   "name": "tower_roof",
+   "role": "level",
+   "position_m": [
+    -4.1,
+    -4.1,
+    8.5
+   ],
+   "position_mm": [
+    -4100,
+    -4100,
+    8500
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "roof",
+   "compatible": [
+    "roof",
+    "viewpoint"
+   ]
+  },
+  {
+   "name": "gate_threshold",
+   "role": "entrance",
+   "position_m": [
+    -4.1,
+    -5.9,
+    0.3
+   ],
+   "position_mm": [
+    -4100,
+    -5900,
+    300
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "gate",
+   "compatible": [
+    "gate",
+    "entrance"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 4.0,
+  "footprint_m": [
+   12.0,
+   12.0
+  ],
+  "height_m": 12.12,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "wall_end_east",
+   "wall_end_north",
+   "wall_walk_level",
+   "tower_roof",
+   "gate_threshold"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x",
+   "y"
+  ],
+  "tile_period_m": [
+   12.0,
+   12.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "4 m 그리드. L자 성벽 코너 모듈: 성벽 중심선이 -5.35 m에 있어 wall_end_east(+X)·wall_end_north(+Y)에서 12 m 주기로 성벽을 이어 붙입니다. 망루 데크 z=8.5, 순찰로 z=5.5.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 12.815,
+   "y": 13.002,
+   "z": 12.12
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   6.06
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 4.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "game-props-01-medieval-stone-castle-wall-tower-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.glb",
+   "bytes": 4406668,
+   "sha256": "06e4bda09ecc7efb01a9caff0843438ebd7ca6983f334618264b418b01d05136"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-stone-castle-wall-tower-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-stone-castle-wall-tower-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "game-props-01-medieval-stone-castle-wall-tower-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-01-medieval-stone-castle-wall-tower-module",
+  "release_title": "중세 석재 성벽 & 망루 코너 모듈 (Medieval Stone Castle Wall & Watchtower Corner Module) — 원본 25,430 tris · 2K PBR",
+  "published_at": "2026-12-20T12:31:28Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "game-props-01-medieval-stone-castle-wall-tower-module.glb",
+    "format": "GLB",
+    "bytes": 4406668,
+    "sha256": "06e4bda09ecc7efb01a9caff0843438ebd7ca6983f334618264b418b01d05136",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.glb",
+    "description": "GLB 단일 파일 · 25,430 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "game-props-01-medieval-stone-castle-wall-tower-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 4527654,
+    "sha256": "7826681ff9b127196bd43a601434c5fbe2494b72040ff015e772ea7a3377ddbe",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "game-props-01-medieval-stone-castle-wall-tower-module.blend",
+    "format": "BLEND",
+    "bytes": 3682737,
+    "sha256": "b297835d32dfbf22822179b741165c61409ae82c5608221cb211728ce4907a9e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.blend",
+    "description": "Blender 5.0 · 25,430 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "game-props-01-medieval-stone-castle-wall-tower-module.fbx",
+    "format": "FBX",
+    "bytes": 1338988,
+    "sha256": "094d0db67ba8be1b7756dc8555d357615a8c1cf476aaef01378ced6529ae7616",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.fbx",
+    "description": "FBX · 25,430 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "game-props-01-medieval-stone-castle-wall-tower-module.obj",
+    "format": "OBJ",
+    "bytes": 2395895,
+    "sha256": "2542c39080c9b6c3ad9869f7ca52fd081108d5f3a1d2a0e7dce39db672f66737",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.obj",
+    "description": "Wavefront OBJ · 25,430 삼각형 · UV/노멀 · mtllib game-props-01-medieval-stone-castle-wall-tower-module.mtl"
+   },
+   {
+    "filename": "game-props-01-medieval-stone-castle-wall-tower-module.mtl",
+    "format": "MTL",
+    "bytes": 2621,
+    "sha256": "1afd3f4382243695cbaff67deb5fb8b96fa665df29eb8d51aad4a990264af740",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "game-props-01-medieval-stone-castle-wall-tower-module.stl",
+    "format": "STL",
+    "bytes": 1271584,
+    "sha256": "823f31b4ee21fbb54878c19a86405fbf1da08e160527b291676348dedf0b3dff",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.stl",
+    "description": "STL 바이너리 · 25,430 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "game-props-01-medieval-stone-castle-wall-tower-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 4410571,
+    "sha256": "68b06c3d070886bf1424047d2bdc22110f08899e5b845c7cd61a877bd80d7e07",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "game-props-01-medieval-stone-castle-wall-tower-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 12255772,
+    "sha256": "1c4995266dd492c2d24dbb89d0cf59c6aa86dfe017b761919fa9625164b06f8c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-20T12:57:39Z"
+}

@@ -1,0 +1,548 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "modular-office-wall-door-window-set",
+ "name": {
+  "ko": "모듈형 오피스·아파트 벽체·문·창문 프레임 세트",
+  "en": "Modular Office & Apartment Partition Wall, Door & Window Frame Set"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "모듈형 오피스·아파트 벽체·문·창문 프레임 세트(Modular Office & Apartment Partition Wall, Door & Window Frame Set) — Free 3D Model · Free 3D Asset. 8200 x 1120 x 3680 mm(그리드 2 m) 모듈형 오피스·아파트 벽체·문·창문 프레임 세트입니다. 경량 철골 스터드 프레이밍 컷어웨이(상·하부 트랙·600 mm 간격 C형 스터드·가로대·암면 단열재·전선관·콘센트 박스·스위치 박스·타공), 석고보드 벽체와 오크 문틀·반열림 오크 사무실 문(비전 패널·레버 핸들·경첩 3개·도어 클로저·OFFICE 101 명판·문지방·킥플레이트), 알루미늄 2짝 창(유리·고무씰·중앙 멀리언·시트·핸들·롤블라인드 슬랫), 흡음 패브릭 패널 벽체(패널 홈·걸레받이·스위치·콘센트·3DF STUDIO 간판), 상부 트랙·모듈 연결핀·정션 박스·선형 LED, 콘크리트 기단이 포함됩니다. 크기 8.200 x 1.120 x 3.680 m · 삼각형 11,500개 · 오브젝트 122개 · 재질 17개 · PBR 텍스처 9세트(plaster·officewall·zinc·alu_brushed·whiteoak·walnut·rockwool·steel_brushed·formcrete). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-37-modular-office-wall-door-window-set · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 오피스·아파트 인테리어 아키비즈, 평면도 모듈 조립, 게임·VR 실내 환경 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "벽체모듈",
+  "오피스벽",
+  "문프레임",
+  "창문프레임",
+  "파티션",
+  "스터드",
+  "석고보드",
+  "사무실문",
+  "알루미늄창",
+  "흡음패널",
+  "모듈형",
+  "인테리어",
+  "Partition Wall",
+  "Wall Module",
+  "Door Frame",
+  "Window Frame",
+  "Office",
+  "Apartment",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"모듈형 오피스·아파트 벽체·문·창문 프레임 세트 (Modular Office & Apartment Partition Wall, Door & Window Frame Set)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modular-office-wall-door-window-set",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.2,
+   "y": 1.12,
+   "z": 3.68
+  },
+  "dimensions_mm": [
+   8200,
+   1120,
+   3680
+  ],
+  "polygons": {
+   "triangles": 11500,
+   "vertices": null,
+   "meshes": 122,
+   "materials": 17
+  },
+  "materials": {
+   "count": 17,
+   "pbr": true,
+   "texture_sets": [
+    "plaster",
+    "officewall",
+    "zinc",
+    "alu_brushed",
+    "whiteoak",
+    "walnut",
+    "rockwool",
+    "steel_brushed",
+    "formcrete"
+   ],
+   "texture_sets_count": 9,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.68
+   ],
+   "position_mm": [
+    0,
+    0,
+    3680
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -0.56,
+    1.84
+   ],
+   "position_mm": [
+    0,
+    -560,
+    1840
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    0.56,
+    1.84
+   ],
+   "position_mm": [
+    0,
+    560,
+    1840
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.1,
+    0.0,
+    1.84
+   ],
+   "position_mm": [
+    -4100,
+    0,
+    1840
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.1,
+    0.0,
+    1.84
+   ],
+   "position_mm": [
+    4100,
+    0,
+    1840
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "wall_end_left",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    0
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "wall_end",
+   "compatible": [
+    "wall_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "wall_end_right",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    4000,
+    0,
+    0
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "wall_end",
+   "compatible": [
+    "wall_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "ceiling_track_top",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.6
+   ],
+   "position_mm": [
+    0,
+    0,
+    3600
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "door_center",
+   "role": "doorway",
+   "position_m": [
+    -0.19,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    -190,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "doorway",
+   "compatible": [
+    "doorway",
+    "passage"
+   ]
+  },
+  {
+   "name": "window_center",
+   "role": "window",
+   "position_m": [
+    1.9,
+    0.0,
+    1.6
+   ],
+   "position_mm": [
+    1900,
+    0,
+    1600
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "window",
+   "compatible": [
+    "window"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   0.24
+  ],
+  "height_m": 3.68,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "wall_end_left",
+   "wall_end_right",
+   "ceiling_track_top",
+   "door_center",
+   "window_center"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8.0 m(2 m x 4칸) x 0.24 m 벽체 세트: wall_end_left/right에서 X축 8 m 주기로 벽체를 이어 붙이고 ceiling_track_top(z=3.6)이 상부 트랙에 맞물립니다. 문 개구부 중심 x=-0.19 m, 창 중심 x=+1.9 m.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.2,
+   "y": 1.12,
+   "z": 3.68
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.84
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-37-modular-office-wall-door-window-set.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-37-modular-office-wall-door-window-set/arch-37-modular-office-wall-door-window-set.glb",
+   "bytes": 5186364,
+   "sha256": "f7c30c07f887c6e56f4457c960e8753c434f946e4cff7bf3c709e8b03492dfc4"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modular-office-wall-door-window-set"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modular-office-wall-door-window-set",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-37-modular-office-wall-door-window-set",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-37-modular-office-wall-door-window-set",
+  "release_title": "모듈형 오피스·아파트 벽체·문·창문 프레임 세트 (Modular Office & Apartment Partition Wall, Door & Window Frame Set) — 원본 11,500 tris · 2K PBR",
+  "published_at": "2026-12-20T12:32:01Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "arch-37-modular-office-wall-door-window-set.glb",
+    "format": "GLB",
+    "bytes": 5186364,
+    "sha256": "f7c30c07f887c6e56f4457c960e8753c434f946e4cff7bf3c709e8b03492dfc4",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-37-modular-office-wall-door-window-set/arch-37-modular-office-wall-door-window-set.glb",
+    "description": "GLB 단일 파일 · 11,500 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-37-modular-office-wall-door-window-set_gltf.zip",
+    "format": "GLTF",
+    "bytes": 5368615,
+    "sha256": "b9accfc6a71258df680e7567da0b296a5370b381890423d44f2c681c5f6af893",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-37-modular-office-wall-door-window-set/arch-37-modular-office-wall-door-window-set_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-37-modular-office-wall-door-window-set.blend",
+    "format": "BLEND",
+    "bytes": 5090429,
+    "sha256": "2503c07e5c268d780ca9ce9964187281f6003265fa97bf024a179258478e21f7",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-37-modular-office-wall-door-window-set/arch-37-modular-office-wall-door-window-set.blend",
+    "description": "Blender 5.0 · 11,500 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-37-modular-office-wall-door-window-set.fbx",
+    "format": "FBX",
+    "bytes": 565180,
+    "sha256": "c87cb8a3e5b71459922e8202ff68c241e29d2c93f9f4ba51e24f2cfcdb6e8be3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-37-modular-office-wall-door-window-set/arch-37-modular-office-wall-door-window-set.fbx",
+    "description": "FBX · 11,500 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-37-modular-office-wall-door-window-set.obj",
+    "format": "OBJ",
+    "bytes": 908769,
+    "sha256": "5f61d37d59b733c1e34fc8f1781ab7fe8e3e113a3edcc39aa3c42786944c080b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-37-modular-office-wall-door-window-set/arch-37-modular-office-wall-door-window-set.obj",
+    "description": "Wavefront OBJ · 11,500 삼각형 · UV/노멀 · mtllib arch-37-modular-office-wall-door-window-set.mtl"
+   },
+   {
+    "filename": "arch-37-modular-office-wall-door-window-set.mtl",
+    "format": "MTL",
+    "bytes": 3594,
+    "sha256": "70fdefe485d8059f132a63a2a9cbe9161bbf8837334f1705d1b1f70f3b7bea94",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-37-modular-office-wall-door-window-set/arch-37-modular-office-wall-door-window-set.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-37-modular-office-wall-door-window-set.stl",
+    "format": "STL",
+    "bytes": 575084,
+    "sha256": "59abc3f571f2056e0279115c2f8d0df50fc876ef822c8802b75986648f665138",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-37-modular-office-wall-door-window-set/arch-37-modular-office-wall-door-window-set.stl",
+    "description": "STL 바이너리 · 11,500 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-37-modular-office-wall-door-window-set_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 5301848,
+    "sha256": "9d693d178aa36c4b2951dd8a03a4bd8e864109f585463344fd7d6f1dcf3fd1ac",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-37-modular-office-wall-door-window-set/arch-37-modular-office-wall-door-window-set_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-37-modular-office-wall-door-window-set_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 15214198,
+    "sha256": "5887c5681741c07b42a878e700253203d3a4e8b015259f1aba135a2376748fed",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-37-modular-office-wall-door-window-set/arch-37-modular-office-wall-door-window-set_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-20T12:57:39Z"
+}

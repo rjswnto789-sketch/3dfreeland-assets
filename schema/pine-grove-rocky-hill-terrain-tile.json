@@ -1,0 +1,550 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "pine-grove-rocky-hill-terrain-tile",
+ "name": {
+  "ko": "소나무 군락 & 바위 언덕 지형 타일",
+  "en": "Korean Red Pine Grove & Rocky Hill Terrain Tile"
+ },
+ "category": {
+  "id": "nature",
+  "ko": "자연",
+  "en": "Nature"
+ },
+ "description": {
+  "ko": "소나무 군락 & 바위 언덕 지형 타일(Korean Red Pine Grove & Rocky Hill Terrain Tile) — Free 3D Model · Free 3D Asset. 12040 x 12040 x 8485 mm(그리드 4 m) 소나무 군락 & 바위 언덕 지형 타일입니다. 이끼 낀 바위 흙 언덕(높이 약 2.4 m, 가장자리 평탄)과 5그루의 한국 적송(구불구불한 줄기·가지·층층이 겹친 바늘잎 패드), 화강암 바위 9개, 이끼 쿠션 8개, 음지·양지 관목 잎 로제트 12곳, 등산로 계단식 디딤돌 9개, 이끼 낀 쓰러진 통나무와 버섯, 3DF PINE GROVE 원목 표지판이 포함됩니다. 타일 네 변이 평탄해 지형 타일을 사방으로 이어 붙일 수 있습니다. 크기 12.040 x 12.040 x 8.485 m · 삼각형 89,982개 · 오브젝트 170개 · 재질 11개 · PBR 텍스처 8세트(mossrock·granite·pinebark·pineneedle·leaf·leaf_dark·soil·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/nature-01-pine-grove-rocky-hill-terrain-tile · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 자연 지형 타일·숲 배경 아키비즈, 오픈월드 게임 지형 모듈, VR 자연 환경 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "소나무",
+  "적송",
+  "바위",
+  "언덕",
+  "지형타일",
+  "자연모듈",
+  "이끼",
+  "화강암",
+  "숲",
+  "풀",
+  "정원",
+  "모듈형",
+  "Pine Tree",
+  "Rocky Hill",
+  "Terrain Tile",
+  "Nature Module",
+  "Moss",
+  "Boulder",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"소나무 군락 & 바위 언덕 지형 타일 (Korean Red Pine Grove & Rocky Hill Terrain Tile)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/pine-grove-rocky-hill-terrain-tile",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 12.04,
+   "y": 12.04,
+   "z": 8.485
+  },
+  "dimensions_mm": [
+   12040,
+   12040,
+   8485
+  ],
+  "polygons": {
+   "triangles": 89982,
+   "vertices": null,
+   "meshes": 170,
+   "materials": 11
+  },
+  "materials": {
+   "count": 11,
+   "pbr": true,
+   "texture_sets": [
+    "mossrock",
+    "granite",
+    "pinebark",
+    "pineneedle",
+    "leaf",
+    "leaf_dark",
+    "soil",
+    "workoak"
+   ],
+   "texture_sets_count": 8,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 4.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    8.485
+   ],
+   "position_mm": [
+    0,
+    0,
+    8485
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -6.02,
+    4.2425
+   ],
+   "position_mm": [
+    0,
+    -6020,
+    4242
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    6.02,
+    4.2425
+   ],
+   "position_mm": [
+    0,
+    6020,
+    4242
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -6.02,
+    0.0,
+    4.2425
+   ],
+   "position_mm": [
+    -6020,
+    0,
+    4242
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    6.02,
+    0.0,
+    4.2425
+   ],
+   "position_mm": [
+    6020,
+    0,
+    4242
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "tile_edge_north",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    6.02,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    6020,
+    0
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "terrain_edge",
+   "compatible": [
+    "terrain_edge",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "tile_edge_south",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    -6.02,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    -6020,
+    0
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "terrain_edge",
+   "compatible": [
+    "terrain_edge",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "tile_edge_east",
+   "role": "connector",
+   "position_m": [
+    6.02,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    6020,
+    0,
+    0
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "terrain_edge",
+   "compatible": [
+    "terrain_edge",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "tile_edge_west",
+   "role": "connector",
+   "position_m": [
+    -6.02,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    -6020,
+    0,
+    0
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "terrain_edge",
+   "compatible": [
+    "terrain_edge",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "hill_top",
+   "role": "spawn",
+   "position_m": [
+    0.0,
+    0.0,
+    2.4
+   ],
+   "position_mm": [
+    0,
+    0,
+    2400
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop_place",
+   "compatible": [
+    "prop_place",
+    "viewpoint"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 4.0,
+  "footprint_m": [
+   12.0,
+   12.0
+  ],
+  "height_m": 8.485,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "tile_edge_north",
+   "tile_edge_south",
+   "tile_edge_east",
+   "tile_edge_west",
+   "hill_top"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x",
+   "y"
+  ],
+  "tile_period_m": [
+   12.0,
+   12.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "4 m 그리드. 12 m x 12 m 정사각 지형 타일: 네 변이 평탄(z=0)해 상·하·좌·우 어느 방향으로도 이어 붙일 수 있습니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 12.04,
+   "y": 12.04,
+   "z": 8.485
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   4.2425
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 4.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "nature-01-pine-grove-rocky-hill-terrain-tile.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-01-pine-grove-rocky-hill-terrain-tile/nature-01-pine-grove-rocky-hill-terrain-tile.glb",
+   "bytes": 10827992,
+   "sha256": "e6516ff863e728fd39911a8cf1e286f314cff0cb1486c64e9a18530323774113"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/pine-grove-rocky-hill-terrain-tile"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/pine-grove-rocky-hill-terrain-tile",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "nature-01-pine-grove-rocky-hill-terrain-tile",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/nature-01-pine-grove-rocky-hill-terrain-tile",
+  "release_title": "소나무 군락 & 바위 언덕 지형 타일 (Korean Red Pine Grove & Rocky Hill Terrain Tile) — 원본 89,982 tris · 2K PBR",
+  "published_at": "2026-12-20T12:30:01Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "nature-01-pine-grove-rocky-hill-terrain-tile.glb",
+    "format": "GLB",
+    "bytes": 10827992,
+    "sha256": "e6516ff863e728fd39911a8cf1e286f314cff0cb1486c64e9a18530323774113",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-01-pine-grove-rocky-hill-terrain-tile/nature-01-pine-grove-rocky-hill-terrain-tile.glb",
+    "description": "GLB 단일 파일 · 89,982 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "nature-01-pine-grove-rocky-hill-terrain-tile_gltf.zip",
+    "format": "GLTF",
+    "bytes": 9945223,
+    "sha256": "3a5163ce77e67eeaf68b8173cf9d3d4aeab070bca4265d968d57eabb20dc6b81",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-01-pine-grove-rocky-hill-terrain-tile/nature-01-pine-grove-rocky-hill-terrain-tile_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "nature-01-pine-grove-rocky-hill-terrain-tile.blend",
+    "format": "BLEND",
+    "bytes": 9599762,
+    "sha256": "94bbd6e34bb551f1d93a447531b07e2b4340d582d7dfac20645f9c34298881ea",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-01-pine-grove-rocky-hill-terrain-tile/nature-01-pine-grove-rocky-hill-terrain-tile.blend",
+    "description": "Blender 5.0 · 89,982 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "nature-01-pine-grove-rocky-hill-terrain-tile.fbx",
+    "format": "FBX",
+    "bytes": 4324732,
+    "sha256": "d5a68293da8bddc1d30f324f734f7164ac127a3465ffe9119ea6163ffbbd5986",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-01-pine-grove-rocky-hill-terrain-tile/nature-01-pine-grove-rocky-hill-terrain-tile.fbx",
+    "description": "FBX · 89,982 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "nature-01-pine-grove-rocky-hill-terrain-tile.obj",
+    "format": "OBJ",
+    "bytes": 11832022,
+    "sha256": "2f8c1aafa66ed9703eda30f726fe7c72ee12e6cf7cc0ec173c40ba32a4100b91",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-01-pine-grove-rocky-hill-terrain-tile/nature-01-pine-grove-rocky-hill-terrain-tile.obj",
+    "description": "Wavefront OBJ · 89,982 삼각형 · UV/노멀 · mtllib nature-01-pine-grove-rocky-hill-terrain-tile.mtl"
+   },
+   {
+    "filename": "nature-01-pine-grove-rocky-hill-terrain-tile.mtl",
+    "format": "MTL",
+    "bytes": 2460,
+    "sha256": "22612711cdc2c8ce8d7d38080bfca049e02b7b19f0165cdc17fa2117e140984e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-01-pine-grove-rocky-hill-terrain-tile/nature-01-pine-grove-rocky-hill-terrain-tile.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "nature-01-pine-grove-rocky-hill-terrain-tile.stl",
+    "format": "STL",
+    "bytes": 4499184,
+    "sha256": "1709835df16f6d06bc0ef64bf7e7e8fe447dc39209b7d2399f38f085045a3da6",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-01-pine-grove-rocky-hill-terrain-tile/nature-01-pine-grove-rocky-hill-terrain-tile.stl",
+    "description": "STL 바이너리 · 89,982 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "nature-01-pine-grove-rocky-hill-terrain-tile_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 7391710,
+    "sha256": "2a9de75d8f108cec6a9e91c1c0681fb0ecd01e456692ac129f9e12f49d221c1f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-01-pine-grove-rocky-hill-terrain-tile/nature-01-pine-grove-rocky-hill-terrain-tile_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "nature-01-pine-grove-rocky-hill-terrain-tile_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 37636330,
+    "sha256": "bca4650df91469c4f0b575761ba2991697d4e313e879156b91b835e1240f4cc2",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-01-pine-grove-rocky-hill-terrain-tile/nature-01-pine-grove-rocky-hill-terrain-tile_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-20T12:57:39Z"
+}

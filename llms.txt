@@ -1,16 +1,16 @@
 # 3DFreeland AI Agent Asset Network
 
-> 3DFreeland(3D 프리랜드)가 공개하는 무료 3D 에셋 284종을 AI 에이전트가 자연어로 검색·조회·추천받아 로그인 없이 다운로드받을 수 있게 정리한 공개 정적 JSON API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 출처 표시(3DFreeland · 최건주) 시 상업 이용·개작이 가능합니다. 사람이 쓰는 페이지: https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html
+> 3DFreeland(3D 프리랜드)가 공개하는 무료 3D 에셋 294종을 AI 에이전트가 자연어로 검색·조회·추천받아 로그인 없이 다운로드받을 수 있게 정리한 공개 정적 JSON API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 출처 표시(3DFreeland · 최건주) 시 상업 이용·개작이 가능합니다. 사람이 쓰는 페이지: https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html
 
 ## API 엔드포인트
-- [assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json): 에셋 284종 전체 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100), 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game, pc-game, web, vr-ar, archviz, render, 3d-printing), 비로그인 직링크 다운로드 URL (HTTP 200, CORS `*`)
+- [assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json): 에셋 294종 전체 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100), 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game, pc-game, web, vr-ar, archviz, render, 3d-printing), 비로그인 직링크 다운로드 URL (HTTP 200, CORS `*`) · 모듈형 에셋은 `modular_schema`(그리드·attachment_points·collision) 포함
 - [mcp-manifest.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/mcp-manifest.json): MCP 도구 정의 9종 — `search_3d_assets`, `get_3d_asset`, `get_ready_to_use_asset`, `batch_get_3d_assets`, `convert_3d_model`, `optimize_3d_model`, `repair_3d_model`, `check_3d_license`, `generate_3d_scene` + 전송(stdio·Streamable HTTP·SSE)·설치 안내
 - [3dfreeland_mcp_server.py](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/3dfreeland_mcp_server.py): 위 9개 도구를 구현한 MCP 서버 v2.1.0 (Python 3.9+ 표준 라이브러리만, stdio + `--http` Streamable HTTP/SSE/REST)
 - [AI 장면 생성기](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/scene_generator): 자연어 → 카탈로그 에셋 자동 배치 + 절차적 환경 → 실제 .glb 엔진(Python·JS) · 브라우저 페이지 https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html
 - [openapi.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/openapi/openapi.json): OpenAPI 3.1.0 명세 (ChatGPT Custom GPT Actions·REST 클라이언트용)
 - [SDK] Python `sdk/python` (`from dfreeland import Client`) · JavaScript/TypeScript `sdk/js` (`import { Client } from "3dfreeland"`) — 검색·바로쓰기·다운로드·변환·최적화·복구 내장
 - [AI 연결 설정](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/ai-configs): Claude Desktop/Code, Cursor, VS Code Copilot, Windsurf, Cline, Roo Code, Codex, Gemini, ChatGPT 설정 파일
-- [catalog/assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/catalog/assets.json): GitHub Releases 원본 7종 포맷 패키지 카탈로그 (130종, SHA-256·직링크)
+- [catalog/assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/catalog/assets.json): GitHub Releases 원본 7종 포맷 패키지 카탈로그 (140종, SHA-256·직링크)
 - [Live 3DFreeland 사이트](https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site): 사람이 보는 에셋 페이지 · 각 에셋 페이지 `https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/{id}`
 
 ## 빠른 사용법
@@ -48,16 +48,13 @@ MCP 서버 (도구 9종, 의존성 0):
 - Claude Desktop 예: `{"mcpServers": {"3dfreeland-assets": {"command": "python3", "args": ["/절대경로/3dfreeland_mcp_server.py"]}}}`
 - 다른 AI 설정 파일: `https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/ai-configs` · OpenAPI 3.1: `https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/openapi/openapi.json` · 설치 문서: `https://rjswnto789-sketch.github.io/3dfreeland-assets/`
 
-## 무료 에디터 플러그인
-- Unreal Engine 5.1~5.5 에디터 플러그인: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/unreal-addon-v1.0.0 (`3dfreeland_unreal_plugin.zip`, `DFreelandAssets/`) — Tools > 3DFreeland Asset Browser(Qt → Tkinter → 로컬 Web UI 자동 선택)에서 한/영 검색·썸네일·삼각형·크기(m)·CC BY 4.0 표시, 원클릭 임포트(크기/SHA-256 검증 → `/Game/3DFreeland/<id>/` → 현재 레벨에 바닥 z=0 배치, `df_asset_id`·`df_license`·`df_attribution` 기록)
-- SketchUp 2017+ 확장 프로그램: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sketchup-addon-v1.0.0 (`3dfreeland_sketchup_extension.rbz`) — Extensions > 3DFreeland: 무료 3D 에셋 브라우저(HtmlDialog)에서 한/영 검색·카테고리·정렬·JPEG 썸네일·CC BY 4.0 표시, 원클릭 임포트(OBJ+MTL+2K 텍스처 → STL → GLB(SketchUp 2024+) → 통합 ZIP 자동 폴백, 크기/SHA-256 검증 → `model.import` → 바닥 z=0·XY 원점 그룹, `AttributeDictionary("3DFreeland")`에 `df_asset_id`·`df_license`·`df_attribution` 기록)
-- VS Code 1.85+ 확장 프로그램: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/vscode-addon-v1.0.0 (`3dfreeland_vscode_extension-1.0.0.vsix`, 의존성 0) — 명령 팔레트 `3DFreeland: Open Asset Browser` / Activity Bar 3DFreeland → 3D Assets / `3DFreeland: Search Assets...`(Quick Pick), 한/영 검색·카테고리·정렬·오프라인 캐시, three.js 3D 미리보기, 원클릭 워크스페이스 다운로드(GLB·OBJ+MTL+2K 텍스처·STL 등, 크기/SHA-256 검증, `ATTRIBUTION.txt`·`dfreeland.json`), 코드 스니펫 삽입(Three.js · React Three Fiber · Babylon.js · A-Frame · HTML `<model-viewer>` + CC BY 4.0 출처 주석)
 ## 에셋 데이터 요약
-- 전체 284종 · GitHub Releases 원본 7종 포맷 패키지 130종 · 치수 공개 284종
-- 카테고리: 가구 38, 소품 111, 건축 53, 건축·도시 21, SF 20, 게임 소품 20, 자연 20, 캐릭터·동물 1
-- 용도별 태그: mobile-game 130, pc-game 274, web 238, vr-ar 273, archviz 244, render 255, 3d-printing 130
+- 전체 294종 · GitHub Releases 원본 7종 포맷 패키지 140종 · 치수 공개 294종
+- 카테고리: 가구 39, 소품 112, 건축 57, 자연 22, 건축·도시 21, SF 21, 게임 소품 21, 캐릭터·동물 1
+- 용도별 태그: mobile-game 139, pc-game 284, web 248, vr-ar 283, archviz 252, render 265, 3d-printing 140
 - 품질 점수: PBR 텍스처(30) + 메시 밀도(25) + 텍스처 해상도(20) + 완성도(25) = 0~100점
-- 실제 치수: GLB POSITION bounds 실측 267종, 릴리스 스펙 10종, 설명 표기 4종, 커뮤니티 스펙 3종
+- 실제 치수: GLB POSITION bounds 실측 267종, 릴리스 스펙 20종, 설명 표기 4종, 라이브 스펙 3종
+- 모듈형 표준 스키마(modular_schema): 그리드 2/4 m · 원점 floor_center · Z-up/-Y · attachment_points · collision · license — 10종 포함
 
 ## 대표 에셋 (품질 점수 상위)
 - `wine-cellar-cabinet-oak` — 대형 원목 와인 셀러 & 진열장 / Large Oak Wine Cellar Cabinet & Glass-Door Wine Display · 가구 · 116,974 tris · 품질 97 · 2.50×0.81×2.73 m · CC BY 4.0

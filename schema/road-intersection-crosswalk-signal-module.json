@@ -1,0 +1,577 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "road-intersection-crosswalk-signal-module",
+ "name": {
+  "ko": "도로 사거리 교차로 & 횡단보도 신호등 모듈",
+  "en": "Four-Way Road Intersection with Crosswalks & Traffic Signals Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "도로 사거리 교차로 & 횡단보도 신호등 모듈(Four-Way Road Intersection with Crosswalks & Traffic Signals Module) — Free 3D Model · Free 3D Asset. 16000 x 16000 x 6796 mm(그리드 4 m) 도로 사거리 교차로 모듈입니다. 6.4 m 차도가 십자로 만나는 교차로, 모서리가 둥근(golden radius 1.8 m) 4개 보도블록 코너와 곡선 연석·점자블록, 4방향 제브라 횡단보도(각 11줄)·정지선·진행방향 화살표·중앙 이중황선, 4면 차량신호등(4구 LED 헤드·바이저·암 4.2 m·점검문), 보행신호등 4기, 3DF AVE 도로명판, 가로등 2기, 맨홀 4기, 배수 그레이팅 4기, 코너 볼라드 12기, 설비함이 포함됩니다. 4 m 그리드로 어느 방향에서도 도로 모듈과 맞물립니다. 크기 16.000 x 16.000 x 6.796 m · 삼각형 31,376개 · 오브젝트 320개 · 재질 20개 · PBR 텍스처 8세트(asphalt·paver·granite·formcrete·steel_brushed·powder_black·zinc·iron). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-35-road-intersection-crosswalk-signal-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 도심 교차로·교통 인프라 아키비즈, 스마트시티 시뮬레이션, 게임·VR 도시 맵 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "교차로",
+  "사거리",
+  "횡단보도",
+  "신호등",
+  "교차로모듈",
+  "도로모듈",
+  "보도블록",
+  "정지선",
+  "점자블록",
+  "보행신호",
+  "가로등",
+  "도시",
+  "Intersection",
+  "Crosswalk",
+  "Traffic Light",
+  "Signal",
+  "Road Module",
+  "Zebra Crossing",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"도로 사거리 교차로 & 횡단보도 신호등 모듈 (Four-Way Road Intersection with Crosswalks & Traffic Signals Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/road-intersection-crosswalk-signal-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 16.0,
+   "y": 16.0,
+   "z": 6.796
+  },
+  "dimensions_mm": [
+   16000,
+   16000,
+   6796
+  ],
+  "polygons": {
+   "triangles": 31376,
+   "vertices": null,
+   "meshes": 320,
+   "materials": 20
+  },
+  "materials": {
+   "count": 20,
+   "pbr": true,
+   "texture_sets": [
+    "asphalt",
+    "paver",
+    "granite",
+    "formcrete",
+    "steel_brushed",
+    "powder_black",
+    "zinc",
+    "iron"
+   ],
+   "texture_sets_count": 8,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 4.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    6.796
+   ],
+   "position_mm": [
+    0,
+    0,
+    6796
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -8.0,
+    3.398
+   ],
+   "position_mm": [
+    0,
+    -8000,
+    3398
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    8.0,
+    3.398
+   ],
+   "position_mm": [
+    0,
+    8000,
+    3398
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -8.0,
+    0.0,
+    3.398
+   ],
+   "position_mm": [
+    -8000,
+    0,
+    3398
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    8.0,
+    0.0,
+    3.398
+   ],
+   "position_mm": [
+    8000,
+    0,
+    3398
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "road_end_north",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    8.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    8000,
+    0
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "road_end",
+   "compatible": [
+    "road_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "road_end_south",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    -8.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    -8000,
+    0
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "road_end",
+   "compatible": [
+    "road_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "road_end_east",
+   "role": "connector",
+   "position_m": [
+    8.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    8000,
+    0,
+    0
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "road_end",
+   "compatible": [
+    "road_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "road_end_west",
+   "role": "connector",
+   "position_m": [
+    -8.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    -8000,
+    0,
+    0
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "road_end",
+   "compatible": [
+    "road_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "corner_plaza_northeast",
+   "role": "spawn",
+   "position_m": [
+    5.4,
+    5.4,
+    0.0
+   ],
+   "position_mm": [
+    5400,
+    5400,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "corner_plaza",
+   "compatible": [
+    "corner_plaza",
+    "prop_place"
+   ]
+  },
+  {
+   "name": "corner_plaza_southwest",
+   "role": "spawn",
+   "position_m": [
+    -5.4,
+    -5.4,
+    0.0
+   ],
+   "position_mm": [
+    -5400,
+    -5400,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "corner_plaza",
+   "compatible": [
+    "corner_plaza",
+    "prop_place"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 4.0,
+  "footprint_m": [
+   16.0,
+   16.0
+  ],
+  "height_m": 6.796,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "road_end_north",
+   "road_end_south",
+   "road_end_east",
+   "road_end_west",
+   "corner_plaza_northeast",
+   "corner_plaza_southwest"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "north",
+   "south",
+   "east",
+   "west"
+  ],
+  "tile_period_m": [
+   16.0,
+   16.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "4 m 그리드. 사방 16 m(4 m x 4칸) 허브 모듈: 4개 road_end 지점에서 직선 도로 모듈과 어느 방향으로도 맞물립니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 16.0,
+   "y": 16.0,
+   "z": 6.796
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   3.398
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 4.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-35-road-intersection-crosswalk-signal-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.glb",
+   "bytes": 6011624,
+   "sha256": "04fe59e5efa65612aeceb8ee10b99dc1fc025a20a3f766b2740a857c7fb349c1"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/road-intersection-crosswalk-signal-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/road-intersection-crosswalk-signal-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-35-road-intersection-crosswalk-signal-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-35-road-intersection-crosswalk-signal-module",
+  "release_title": "도로 사거리 교차로 & 횡단보도 신호등 모듈 (Four-Way Road Intersection with Crosswalks & Traffic Signals Module) — 원본 31,376 tris · 2K PBR",
+  "published_at": "2026-12-20T12:28:45Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "arch-35-road-intersection-crosswalk-signal-module.glb",
+    "format": "GLB",
+    "bytes": 6011624,
+    "sha256": "04fe59e5efa65612aeceb8ee10b99dc1fc025a20a3f766b2740a857c7fb349c1",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.glb",
+    "description": "GLB 단일 파일 · 31,376 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-35-road-intersection-crosswalk-signal-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 5522400,
+    "sha256": "41b4243c49da44452a4561fc270b6da80729278c03cb8b4d165a91047e8d983c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-35-road-intersection-crosswalk-signal-module.blend",
+    "format": "BLEND",
+    "bytes": 5386658,
+    "sha256": "fadc1427a16ca584f71dbe55f8ab4ced12acf38981e515a0c9d05ef7087fd62a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.blend",
+    "description": "Blender 5.0 · 31,376 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-35-road-intersection-crosswalk-signal-module.fbx",
+    "format": "FBX",
+    "bytes": 1382460,
+    "sha256": "bf6c68cf31d000a1e1350b208d15167dfef2bb7ffaebb05ada287fc36407b6a8",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.fbx",
+    "description": "FBX · 31,376 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-35-road-intersection-crosswalk-signal-module.obj",
+    "format": "OBJ",
+    "bytes": 2455067,
+    "sha256": "37aae45dafb0fcbbcc63039e2d1e8dcde18a17b79697097f9b428cdd4b85a81c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.obj",
+    "description": "Wavefront OBJ · 31,376 삼각형 · UV/노멀 · mtllib arch-35-road-intersection-crosswalk-signal-module.mtl"
+   },
+   {
+    "filename": "arch-35-road-intersection-crosswalk-signal-module.mtl",
+    "format": "MTL",
+    "bytes": 3935,
+    "sha256": "14ecea74b76b2fbd2fc57dd3cd9a655789aadb11524eaf70d5a4c09de497c65d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-35-road-intersection-crosswalk-signal-module.stl",
+    "format": "STL",
+    "bytes": 1568884,
+    "sha256": "8c96fdcea9b44079654815074271b94a9de230578354ebd8051830c7c2e16fba",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.stl",
+    "description": "STL 바이너리 · 31,376 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-35-road-intersection-crosswalk-signal-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 5358662,
+    "sha256": "0c5a74fde98d9fef1b04550b0b591703284790aa8f161e98a7ee60c50a47718a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-35-road-intersection-crosswalk-signal-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 16614854,
+    "sha256": "f3054cb49221baedbc40b559f47f92ee46dcf30412a08b799b60320ae9e2bca5",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-20T12:57:39Z"
+}
