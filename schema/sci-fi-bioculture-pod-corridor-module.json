@@ -1,0 +1,677 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "sci-fi-bioculture-pod-corridor-module",
+ "name": {
+  "ko": "SF 생체배양실·포드 복도 모듈",
+  "en": "Sci-Fi Bioculture Pod Corridor Module"
+ },
+ "category": {
+  "id": "sci-fi",
+  "ko": "SF",
+  "en": "Sci-Fi"
+ },
+ "description": {
+  "ko": "SF 생체배양실·포드 복도 모듈(Sci-Fi Bioculture Pod Corridor Module) — Free 3D Model · Free 3D Asset. 8060 x 4224 x 3650 mm(그리드 2 m, X축 8 m 타일) SF 생체배양실·포드 복도 모듈입니다. 그레이팅 복도와 시안 유도등·바닥 광판 5개, 양측 서비스 단(안전 스트라이프)과 배양 포드 6기(강재 기단·해저드 밴드·발광 젤과 배양체·기포·착색 유리 원통과 스틸 프레임·상단 칼라·트렁크관·공급 호스·상태등), 포드별 콘솔(lab 화면·버튼 3개), 벽면 모니터와 시편 용기 선반 4세트(유리 용기·젤·뚜껑), 서비스 필러, 천장 리브·조명 열·주배관·보조배관·케이블 트레이·상부 호스, 외벽 클래드와 리브가 포함됩니다. 크기 8.060 x 4.224 x 3.650 m · 삼각형 42,420개 · 오브젝트 460개 · 재질 23개 · PBR 텍스처 13세트(alu_brushed·bio_gel·grate·hazardstripe·lab_panel·powder_black·rubber·scifi_floor·scifi_panel·steel_brushed·treadplate·ui_lab·ui_monitor). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-05-sci-fi-bioculture-pod-corridor-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 SF 실험실·우주정거장·사이버펑크 시설 게임 레벨 모듈, VR SF 배경 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "SF",
+  "생체배양",
+  "배양포드",
+  "복도",
+  "실험실",
+  "사이언스피션",
+  "발광",
+  "젤",
+  "콘솔",
+  "모니터",
+  "모듈형",
+  "Bio Pod",
+  "Sci-Fi",
+  "Laboratory",
+  "Corridor",
+  "Cloning",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"SF 생체배양실·포드 복도 모듈 (Sci-Fi Bioculture Pod Corridor Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-bioculture-pod-corridor-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.06,
+   "y": 4.224,
+   "z": 3.65
+  },
+  "dimensions_mm": [
+   8060,
+   4224,
+   3650
+  ],
+  "polygons": {
+   "triangles": 42420,
+   "vertices": null,
+   "meshes": 460,
+   "materials": 23
+  },
+  "materials": {
+   "count": 23,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "bio_gel",
+    "grate",
+    "hazardstripe",
+    "lab_panel",
+    "powder_black",
+    "rubber",
+    "scifi_floor",
+    "scifi_panel",
+    "steel_brushed",
+    "treadplate",
+    "ui_lab",
+    "ui_monitor"
+   ],
+   "texture_sets_count": 13,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.65
+   ],
+   "position_mm": [
+    0,
+    0,
+    3650
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -2.112,
+    1.825
+   ],
+   "position_mm": [
+    0,
+    -2112,
+    1825
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    2.112,
+    1.825
+   ],
+   "position_mm": [
+    0,
+    2112,
+    1825
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.03,
+    0.0,
+    1.825
+   ],
+   "position_mm": [
+    -4030,
+    0,
+    1825
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.03,
+    0.0,
+    1.825
+   ],
+   "position_mm": [
+    4030,
+    0,
+    1825
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "corridor_end_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.14
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    140
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "corridor_tile",
+   "compatible": [
+    "corridor_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "corridor_end_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.14
+   ],
+   "position_mm": [
+    4000,
+    0,
+    140
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "corridor_tile",
+   "compatible": [
+    "corridor_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "pod_north_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    1.31,
+    0.28
+   ],
+   "position_mm": [
+    0,
+    1310,
+    280
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "bio_pod",
+   "compatible": [
+    "bio_pod",
+    "specimen"
+   ]
+  },
+  {
+   "name": "pod_north_west",
+   "role": "base",
+   "position_m": [
+    -2.4,
+    1.31,
+    0.28
+   ],
+   "position_mm": [
+    -2400,
+    1310,
+    280
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "bio_pod",
+   "compatible": [
+    "bio_pod",
+    "specimen"
+   ]
+  },
+  {
+   "name": "pod_north_east",
+   "role": "base",
+   "position_m": [
+    2.4,
+    1.31,
+    0.28
+   ],
+   "position_mm": [
+    2400,
+    1310,
+    280
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "bio_pod",
+   "compatible": [
+    "bio_pod",
+    "specimen"
+   ]
+  },
+  {
+   "name": "pod_south_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    -1.31,
+    0.28
+   ],
+   "position_mm": [
+    0,
+    -1310,
+    280
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "bio_pod",
+   "compatible": [
+    "bio_pod",
+    "specimen"
+   ]
+  },
+  {
+   "name": "console_slot_north",
+   "role": "front",
+   "position_m": [
+    -0.8,
+    1.01,
+    0.28
+   ],
+   "position_mm": [
+    -800,
+    1010,
+    280
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "console_slot",
+   "compatible": [
+    "console",
+    "terminal"
+   ]
+  },
+  {
+   "name": "wall_monitor_north",
+   "role": "mount",
+   "position_m": [
+    -1.2,
+    1.68,
+    1.76
+   ],
+   "position_mm": [
+    -1200,
+    1680,
+    1760
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "wall_monitor",
+   "compatible": [
+    "monitor",
+    "display"
+   ]
+  },
+  {
+   "name": "trunk_duct",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    1.31,
+    3.4
+   ],
+   "position_mm": [
+    0,
+    1310,
+    3400
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "trunk_duct",
+   "compatible": [
+    "pipe_trunk",
+    "hose"
+   ]
+  },
+  {
+   "name": "floor_light_panel",
+   "role": "ceiling",
+   "position_m": [
+    0.8,
+    0.0,
+    0.16
+   ],
+   "position_mm": [
+    800,
+    0,
+    160
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "floor_light",
+   "compatible": [
+    "light_panel",
+    "fx"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.06,
+   4.224
+  ],
+  "height_m": 3.65,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "corridor_end_west",
+   "corridor_end_east",
+   "pod_north_center",
+   "pod_north_west",
+   "pod_north_east",
+   "pod_south_center",
+   "console_slot_north",
+   "wall_monitor_north",
+   "trunk_duct",
+   "floor_light_panel"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 4 m SF 생체배양실·포드 복도 모듈(복도 축 = X): corridor_end_west/east에서 X축 8 m 주기로 복도를 이어 붙입니다. 바닥 z=0.14, 서비스 단 z=0.28, 배양 포드 6기(중심 x=-2.4/0/+2.4, y=±1.31, 포드 높이 약 2.7 m), 천장 하면 z=3.5.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.06,
+   "y": 4.224,
+   "z": 3.65
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.825
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "sci-fi-05-sci-fi-bioculture-pod-corridor-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-05-sci-fi-bioculture-pod-corridor-module/sci-fi-05-sci-fi-bioculture-pod-corridor-module.glb",
+   "bytes": 6686184,
+   "sha256": "c989123cd5e41fd7add466de8c72b3fae297b796d6b9284baf7d6eacbea41802"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-bioculture-pod-corridor-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-bioculture-pod-corridor-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "sci-fi-05-sci-fi-bioculture-pod-corridor-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-05-sci-fi-bioculture-pod-corridor-module",
+  "release_title": "SF 생체배양실·포드 복도 모듈 (Sci-Fi Bioculture Pod Corridor Module) — 원본 42,420 tris · 2K PBR",
+  "published_at": "2026-12-20T19:30:34Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "sci-fi-05-sci-fi-bioculture-pod-corridor-module.glb",
+    "format": "GLB",
+    "bytes": 6686184,
+    "sha256": "c989123cd5e41fd7add466de8c72b3fae297b796d6b9284baf7d6eacbea41802",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-05-sci-fi-bioculture-pod-corridor-module/sci-fi-05-sci-fi-bioculture-pod-corridor-module.glb",
+    "description": "GLB 단일 파일 · 42,420 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "sci-fi-05-sci-fi-bioculture-pod-corridor-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 5075882,
+    "sha256": "aef152996467dbea174d01b6629dddc2eee1d63f2b8b46830a9e5683231b6b31",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-05-sci-fi-bioculture-pod-corridor-module/sci-fi-05-sci-fi-bioculture-pod-corridor-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "sci-fi-05-sci-fi-bioculture-pod-corridor-module.blend",
+    "format": "BLEND",
+    "bytes": 4983153,
+    "sha256": "e74994fb03dc9866e7b7085026911ab68e4fe03bf99bc06915d4ed4e4324c09d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-05-sci-fi-bioculture-pod-corridor-module/sci-fi-05-sci-fi-bioculture-pod-corridor-module.blend",
+    "description": "Blender 5.0 · 42,420 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "sci-fi-05-sci-fi-bioculture-pod-corridor-module.fbx",
+    "format": "FBX",
+    "bytes": 2044012,
+    "sha256": "908ad3133fa02e5a65f3d6d371c9fffe50f61be9e14e2a482454c3c82a3aaa0f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-05-sci-fi-bioculture-pod-corridor-module/sci-fi-05-sci-fi-bioculture-pod-corridor-module.fbx",
+    "description": "FBX · 42,420 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "sci-fi-05-sci-fi-bioculture-pod-corridor-module.obj",
+    "format": "OBJ",
+    "bytes": 3656502,
+    "sha256": "16f5e46f2cd85a4acdfa7707d77259bf9057ca41da2b3635af243878c2619d21",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-05-sci-fi-bioculture-pod-corridor-module/sci-fi-05-sci-fi-bioculture-pod-corridor-module.obj",
+    "description": "Wavefront OBJ · 42,420 삼각형 · UV/노멀 · mtllib sci-fi-05-sci-fi-bioculture-pod-corridor-module.mtl"
+   },
+   {
+    "filename": "sci-fi-05-sci-fi-bioculture-pod-corridor-module.mtl",
+    "format": "MTL",
+    "bytes": 4619,
+    "sha256": "018e59b761d3f1d7abd07965fe48127f7aab5b1d93fc6c8121b247d0bfc219e5",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-05-sci-fi-bioculture-pod-corridor-module/sci-fi-05-sci-fi-bioculture-pod-corridor-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "sci-fi-05-sci-fi-bioculture-pod-corridor-module.stl",
+    "format": "STL",
+    "bytes": 2121084,
+    "sha256": "f5ece0ba4749d8255e904c4bc8b49d033af3cbbdcb106cee6f1b86c096882afb",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-05-sci-fi-bioculture-pod-corridor-module/sci-fi-05-sci-fi-bioculture-pod-corridor-module.stl",
+    "description": "STL 바이너리 · 42,420 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "sci-fi-05-sci-fi-bioculture-pod-corridor-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 4799432,
+    "sha256": "f6c9a996a7618afcc1ad4f2717b89f2edddd9f1ee4214aef6a04b3ef8f799acb",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-05-sci-fi-bioculture-pod-corridor-module/sci-fi-05-sci-fi-bioculture-pod-corridor-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "sci-fi-05-sci-fi-bioculture-pod-corridor-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 15892843,
+    "sha256": "3a295290740db6d7b07f13ce582066379d06f4e92fb0fe482b399df75aa78feb",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-05-sci-fi-bioculture-pod-corridor-module/sci-fi-05-sci-fi-bioculture-pod-corridor-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-20T19:57:55Z"
+}

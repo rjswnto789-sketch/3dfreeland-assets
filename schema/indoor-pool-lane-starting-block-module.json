@@ -1,0 +1,671 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "indoor-pool-lane-starting-block-module",
+ "name": {
+  "ko": "실내 수영장 레인·스타트대 모듈",
+  "en": "Indoor Pool Lane and Starting Block Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "실내 수영장 레인·스타트대 모듈(Indoor Pool Lane and Starting Block Module) — Free 3D Model · Free 3D Asset. 8280 x 8584 x 4900 mm(그리드 2 m) 실내 수영장 레인·스타트대 모듈입니다. 모자이크 타일 6.4 x 5.4 m 수조(수심 1.45 m·진남색 레인 중심선과 T 끝·수위 밴드·오버플로우 그레이트·터치패드 6면·반투명 수면·거품), 출발대 3기(받침·기둥·경사 미끄럼 상판·배영 레지·번호 1~3·출발 그립·타이밍 배선·안전 매트), 레인 부표 로프 4줄(빨강·노랑·흰색·연파랑 부표), 스테인리스 풀 사다리 2기, 배영 깃발 줄(삼각기 17개), 감시의자(구조 튜브·호루라기), 페이스 클럭, DEPTH 2.0 m 표지판, 구명환 거치대, 레인 로프 릴 카트, 데크 벤치가 포함됩니다. 크기 8.300 x 8.344 x 4.900 m · 삼각형 28,282개 · 오브젝트 317개 · 재질 23개 · PBR 텍스처 7세트(grate·granite·pool_tile·rubber·steel_brushed·terrazzo·whiteoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-61-indoor-pool-lane-starting-block-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 수영장·체육관 아키비즈, 스포츠 게임·VR, 수영 대회 시각화 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "수영장",
+  "레인",
+  "스타트대",
+  "수조",
+  "부표",
+  "배영깃발",
+  "사다리",
+  "페이스클럭",
+  "감시의자",
+  "모자이크타일",
+  "모듈형",
+  "Swimming Pool",
+  "Starting Block",
+  "Lane",
+  "Pool Deck",
+  "Aquatic Center",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"실내 수영장 레인·스타트대 모듈 (Indoor Pool Lane and Starting Block Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/indoor-pool-lane-starting-block-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.3,
+   "y": 8.344,
+   "z": 4.9
+  },
+  "dimensions_mm": [
+   8300,
+   8344,
+   4900
+  ],
+  "polygons": {
+   "triangles": 28282,
+   "vertices": null,
+   "meshes": 317,
+   "materials": 23
+  },
+  "materials": {
+   "count": 23,
+   "pbr": true,
+   "texture_sets": [
+    "grate",
+    "granite",
+    "pool_tile",
+    "rubber",
+    "steel_brushed",
+    "terrazzo",
+    "whiteoak"
+   ],
+   "texture_sets_count": 7,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    4.9
+   ],
+   "position_mm": [
+    0,
+    0,
+    4900
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.172,
+    2.45
+   ],
+   "position_mm": [
+    0,
+    -4172,
+    2450
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.172,
+    2.45
+   ],
+   "position_mm": [
+    0,
+    4172,
+    2450
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.15,
+    0.0,
+    2.45
+   ],
+   "position_mm": [
+    -4150,
+    0,
+    2450
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.15,
+    0.0,
+    2.45
+   ],
+   "position_mm": [
+    4150,
+    0,
+    2450
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "pool_basin_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    1.25
+   ],
+   "position_mm": [
+    0,
+    0,
+    1250
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "pool_water",
+   "compatible": [
+    "water",
+    "swimmer"
+   ]
+  },
+  {
+   "name": "start_block_1",
+   "role": "front",
+   "position_m": [
+    -3.72,
+    -1.8,
+    1.45
+   ],
+   "position_mm": [
+    -3720,
+    -1800,
+    1450
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "starting_block",
+   "compatible": [
+    "swimmer_start",
+    "lane"
+   ]
+  },
+  {
+   "name": "start_block_2",
+   "role": "front",
+   "position_m": [
+    -3.72,
+    0.0,
+    1.45
+   ],
+   "position_mm": [
+    -3720,
+    0,
+    1450
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "starting_block",
+   "compatible": [
+    "swimmer_start",
+    "lane"
+   ]
+  },
+  {
+   "name": "start_block_3",
+   "role": "front",
+   "position_m": [
+    -3.72,
+    1.8,
+    1.45
+   ],
+   "position_mm": [
+    -3720,
+    1800,
+    1450
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "starting_block",
+   "compatible": [
+    "swimmer_start",
+    "lane"
+   ]
+  },
+  {
+   "name": "lane1_touchpad",
+   "role": "connector",
+   "position_m": [
+    3.2,
+    -1.8,
+    1.05
+   ],
+   "position_mm": [
+    3200,
+    -1800,
+    1050
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "touch_pad",
+   "compatible": [
+    "timing_pad",
+    "lane"
+   ]
+  },
+  {
+   "name": "lane2_touchpad",
+   "role": "connector",
+   "position_m": [
+    3.2,
+    0.0,
+    1.05
+   ],
+   "position_mm": [
+    3200,
+    0,
+    1050
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "touch_pad",
+   "compatible": [
+    "timing_pad",
+    "lane"
+   ]
+  },
+  {
+   "name": "lane3_touchpad",
+   "role": "connector",
+   "position_m": [
+    3.2,
+    1.8,
+    1.05
+   ],
+   "position_mm": [
+    3200,
+    1800,
+    1050
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "touch_pad",
+   "compatible": [
+    "timing_pad",
+    "lane"
+   ]
+  },
+  {
+   "name": "deck_east",
+   "role": "base",
+   "position_m": [
+    3.75,
+    0.0,
+    1.45
+   ],
+   "position_mm": [
+    3750,
+    0,
+    1450
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "pool_deck",
+   "compatible": [
+    "prop_floor",
+    "deck"
+   ]
+  },
+  {
+   "name": "lifeguard_chair",
+   "role": "base",
+   "position_m": [
+    2.8,
+    -3.2,
+    1.45
+   ],
+   "position_mm": [
+    2800,
+    -3200,
+    1450
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "lifeguard",
+   "compatible": [
+    "lifeguard",
+    "observer"
+   ]
+  },
+  {
+   "name": "flag_line",
+   "role": "ceiling",
+   "position_m": [
+    1.75,
+    0.0,
+    4.6
+   ],
+   "position_mm": [
+    1750,
+    0,
+    4600
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "flag_line",
+   "compatible": [
+    "backstroke_flag",
+    "signage"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.3,
+   8.344
+  ],
+  "height_m": 4.9,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "pool_basin_center",
+   "start_block_1",
+   "start_block_2",
+   "start_block_3",
+   "lane1_touchpad",
+   "lane2_touchpad",
+   "lane3_touchpad",
+   "deck_east",
+   "lifeguard_chair",
+   "flag_line"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "pool"
+  ],
+  "tile_period_m": [
+   8.0,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 실내 수영장 레인·스타트대 모듈: 수조 바닥 z=0(6.4 x 5.4 m), 수면 z=1.25, 수조 벽 상단·데크 z=1.45, 레인 중심 y=-1.8/0/+1.8(폭 1.8 m), 출발대 3기 x=-3.72, 터치패드 x=±3.2, 배영 깃발 줄 x=1.75·z=4.6.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.3,
+   "y": 8.344,
+   "z": 4.9
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   2.45
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-61-indoor-pool-lane-starting-block-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.glb",
+   "bytes": 6435068,
+   "sha256": "85fa937f6e28a09aa321f6c6d507105de1c29bd9040a5e51ee9d2b48f65f31f2"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/indoor-pool-lane-starting-block-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/indoor-pool-lane-starting-block-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-61-indoor-pool-lane-starting-block-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-61-indoor-pool-lane-starting-block-module",
+  "release_title": "실내 수영장 레인·스타트대 모듈 (Indoor Pool Lane and Starting Block Module) — 원본 28,282 tris · 2K PBR",
+  "published_at": "2026-12-20T19:29:56Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "arch-61-indoor-pool-lane-starting-block-module.glb",
+    "format": "GLB",
+    "bytes": 6435068,
+    "sha256": "85fa937f6e28a09aa321f6c6d507105de1c29bd9040a5e51ee9d2b48f65f31f2",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.glb",
+    "description": "GLB 단일 파일 · 28,282 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-61-indoor-pool-lane-starting-block-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 5423112,
+    "sha256": "27d7ffdd5e56d97db0d70c4d7355cff485f19bf92ae39356d8229b604c7fdaad",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-61-indoor-pool-lane-starting-block-module.blend",
+    "format": "BLEND",
+    "bytes": 5443236,
+    "sha256": "2fc29bc561b7409a9c08287726c723ff140e13be2de8fc48cfd158c8cb63f50d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.blend",
+    "description": "Blender 5.0 · 28,282 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-61-indoor-pool-lane-starting-block-module.fbx",
+    "format": "FBX",
+    "bytes": 1226844,
+    "sha256": "8e8d369de0f74e46386786050aff7bf61d8eb578ac16f0f15624b9c96a543b65",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.fbx",
+    "description": "FBX · 28,282 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-61-indoor-pool-lane-starting-block-module.obj",
+    "format": "OBJ",
+    "bytes": 2016234,
+    "sha256": "82a174de15e513e4cf986fdc41f249e743ff2449c267d8d03aaaf10c47741c56",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.obj",
+    "description": "Wavefront OBJ · 28,282 삼각형 · UV/노멀 · mtllib arch-61-indoor-pool-lane-starting-block-module.mtl"
+   },
+   {
+    "filename": "arch-61-indoor-pool-lane-starting-block-module.mtl",
+    "format": "MTL",
+    "bytes": 4139,
+    "sha256": "5987e205315402d3ba697da36cae4c4937cfca744e3a1b5a0066355b3d13cfb7",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-61-indoor-pool-lane-starting-block-module.stl",
+    "format": "STL",
+    "bytes": 1414184,
+    "sha256": "947e8ed92a8f33961a189e60de656592a0fe1e008499fe006f74812a5e600884",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.stl",
+    "description": "STL 바이너리 · 28,282 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-61-indoor-pool-lane-starting-block-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 5315970,
+    "sha256": "d8365da30b00f0feaba06469f9fc89a89d5978c92cd25f37f452b008973b706b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-61-indoor-pool-lane-starting-block-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 16370046,
+    "sha256": "5759d1dec51202506067c05ba16c581240d6530c1ee0984f6c3dcdb5772ac69e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-20T19:57:55Z"
+}

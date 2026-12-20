@@ -1,0 +1,650 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "university-lecture-hall-tiered-module",
+ "name": {
+  "ko": "대학교 강당 계단식 강의실 모듈",
+  "en": "University Lecture Hall Tiered Seating Module"
+ },
+ "category": {
+  "id": "furniture",
+  "ko": "가구",
+  "en": "Furniture"
+ },
+ "description": {
+  "ko": "대학교 강당 계단식 강의실 모듈(University Lecture Hall Tiered Seating Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 5460 mm(그리드 2 m, -Y 개방) 대학교 강당 계단식 강의실 모듈입니다. 카펫 바닥과 5단 상승 관람석(단 전면 목재 마감·황색 단차 코), 행마다 이어지는 참나무 경사 필기 책상(강재 보·다리·가림판·노트북·노트)과 접이식 패브릭 좌석 55석(번호판·팔걸이), 좌측 통로 계단과 스테인리스 손잡이, 전방 강단(경사 상판·독서대·구즈넥 마이크·모니터·황동 문장·물병), 실험대와 스툴·유리 종·플라스크, 프로젝션 스크린과 강의 화면, 녹색 칠판 2면과 분필받침, 벽시계·스피커, 목재 슬랫 흡음 측벽, 천장 들보·선형 조명 9열·디퓨저가 포함됩니다. 크기 8.000 x 8.000 x 5.460 m · 삼각형 90,204개 · 오브젝트 846개 · 재질 24개 · PBR 텍스처 10세트(cinema_carpet·felt2·lecture_slat·officewall·plaster·powder_black·steel_brushed·walnut_veneer·whiteoak·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-25-university-lecture-hall-tiered-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 대학·강당·컨퍼런스 아키비즈, 캠퍼스 게임·VR, 교육 시뮬레이션 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "강의실",
+  "강당",
+  "계단식",
+  "대학교",
+  "좌석",
+  "책상",
+  "강단",
+  "프로젝션",
+  "칠판",
+  "흡음판",
+  "캠퍼스",
+  "모듈형",
+  "Lecture Hall",
+  "Auditorium",
+  "Tiered Seating",
+  "University",
+  "Classroom",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"대학교 강당 계단식 강의실 모듈 (University Lecture Hall Tiered Seating Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/university-lecture-hall-tiered-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 5.46
+  },
+  "dimensions_mm": [
+   8000,
+   8000,
+   5460
+  ],
+  "polygons": {
+   "triangles": 90204,
+   "vertices": null,
+   "meshes": 846,
+   "materials": 24
+  },
+  "materials": {
+   "count": 24,
+   "pbr": true,
+   "texture_sets": [
+    "cinema_carpet",
+    "felt2",
+    "lecture_slat",
+    "officewall",
+    "plaster",
+    "powder_black",
+    "steel_brushed",
+    "walnut_veneer",
+    "whiteoak",
+    "workoak"
+   ],
+   "texture_sets_count": 10,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    5.46
+   ],
+   "position_mm": [
+    0,
+    0,
+    5460
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    2.73
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    2730
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    2.73
+   ],
+   "position_mm": [
+    0,
+    4000,
+    2730
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    2.73
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    2730
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    2.73
+   ],
+   "position_mm": [
+    4000,
+    0,
+    2730
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "room_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.12
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    120
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "room_entry",
+   "compatible": [
+    "room_entry",
+    "visitor_flow"
+   ]
+  },
+  {
+   "name": "lectern_slot",
+   "role": "front",
+   "position_m": [
+    2.15,
+    2.5,
+    0.15
+   ],
+   "position_mm": [
+    2150,
+    2500,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "lectern",
+   "compatible": [
+    "lectern",
+    "presenter"
+   ]
+  },
+  {
+   "name": "demo_bench",
+   "role": "base",
+   "position_m": [
+    -1.9,
+    2.55,
+    0.15
+   ],
+   "position_mm": [
+    -1900,
+    2550,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "demo_bench",
+   "compatible": [
+    "demo_bench",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "projection_screen",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    3.65,
+    2.33
+   ],
+   "position_mm": [
+    0,
+    3650,
+    2330
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "projection_screen",
+   "compatible": [
+    "screen",
+    "display"
+   ]
+  },
+  {
+   "name": "tier_row_front",
+   "role": "base",
+   "position_m": [
+    0.5,
+    -0.54,
+    0.42
+   ],
+   "position_mm": [
+    500,
+    -540,
+    420
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seat_row",
+   "compatible": [
+    "spectator",
+    "seat_row"
+   ]
+  },
+  {
+   "name": "tier_row_mid",
+   "role": "base",
+   "position_m": [
+    0.5,
+    -1.52,
+    0.72
+   ],
+   "position_mm": [
+    500,
+    -1520,
+    720
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seat_row",
+   "compatible": [
+    "spectator",
+    "seat_row"
+   ]
+  },
+  {
+   "name": "tier_row_rear",
+   "role": "base",
+   "position_m": [
+    0.5,
+    -3.38,
+    1.62
+   ],
+   "position_mm": [
+    500,
+    -3380,
+    1620
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seat_row",
+   "compatible": [
+    "spectator",
+    "seat_row"
+   ]
+  },
+  {
+   "name": "aisle_foot",
+   "role": "connector",
+   "position_m": [
+    -3.22,
+    -3.9,
+    0.12
+   ],
+   "position_mm": [
+    -3220,
+    -3900,
+    120
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "aisle_entry",
+   "compatible": [
+    "aisle",
+    "stairs"
+   ]
+  },
+  {
+   "name": "ceiling_mount",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    5.35
+   ],
+   "position_mm": [
+    0,
+    0,
+    5350
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "ceiling_mount",
+   "compatible": [
+    "projector",
+    "light"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.0
+  ],
+  "height_m": 5.46,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "room_entry",
+   "lectern_slot",
+   "demo_bench",
+   "projection_screen",
+   "tier_row_front",
+   "tier_row_mid",
+   "tier_row_rear",
+   "aisle_foot",
+   "ceiling_mount"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "hall"
+  ],
+  "tile_period_m": [
+   8.0,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 대학교 강당 계단식 강의실 모듈(-Y 개방): 바닥 z=0.12, 5단 관람석(1단 0.42 m ~ 5단 1.62 m, 단당 깊이 0.98 m), 좌측 통로 x=-3.22, 강단 (2.15, 2.5), 프로젝션 스크린 벽 y=3.7, 천장 하면 z=5.35.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 5.46
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   2.73
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "furniture-25-university-lecture-hall-tiered-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.glb",
+   "bytes": 10638164,
+   "sha256": "47e9f774faa6114294b757a177282259590f95ecd919df667934b17293418632"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/university-lecture-hall-tiered-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/university-lecture-hall-tiered-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "furniture-25-university-lecture-hall-tiered-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-25-university-lecture-hall-tiered-module",
+  "release_title": "대학교 강당 계단식 강의실 모듈 (University Lecture Hall Tiered Seating Module) — 원본 90,204 tris · 2K PBR",
+  "published_at": "2026-12-20T19:26:43Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "furniture-25-university-lecture-hall-tiered-module.glb",
+    "format": "GLB",
+    "bytes": 10638164,
+    "sha256": "47e9f774faa6114294b757a177282259590f95ecd919df667934b17293418632",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.glb",
+    "description": "GLB 단일 파일 · 90,204 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "furniture-25-university-lecture-hall-tiered-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 7454615,
+    "sha256": "b52f78d61b2d0ea5feb6ee9367717d02200f274ee80444277ab10efb9415d2d6",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "furniture-25-university-lecture-hall-tiered-module.blend",
+    "format": "BLEND",
+    "bytes": 7774581,
+    "sha256": "cbae7355183f081635e61914ac311f5413d4034a06a8c7a562fa8c12c8be1d6c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.blend",
+    "description": "Blender 5.0 · 90,204 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "furniture-25-university-lecture-hall-tiered-module.fbx",
+    "format": "FBX",
+    "bytes": 4124076,
+    "sha256": "300b6c930630efca26aaa42b014f87c9a35089b00b1aaa0fd52773a1e6672eef",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.fbx",
+    "description": "FBX · 90,204 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "furniture-25-university-lecture-hall-tiered-module.obj",
+    "format": "OBJ",
+    "bytes": 8940892,
+    "sha256": "beed04270cb3982e525640601beb8dfdd0b3e193935bb76d257437b0dd5e516f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.obj",
+    "description": "Wavefront OBJ · 90,204 삼각형 · UV/노멀 · mtllib furniture-25-university-lecture-hall-tiered-module.mtl"
+   },
+   {
+    "filename": "furniture-25-university-lecture-hall-tiered-module.mtl",
+    "format": "MTL",
+    "bytes": 4890,
+    "sha256": "a3c330847f6fbf525c457199faf8d1c8ff6cbf7eb0b2ac48a1d0e1bf603f5be4",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "furniture-25-university-lecture-hall-tiered-module.stl",
+    "format": "STL",
+    "bytes": 4510284,
+    "sha256": "8ef8db37119ee90ed58551baec69d22d6c1d00554482eeffa2110641ebe0870d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.stl",
+    "description": "STL 바이너리 · 90,204 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "furniture-25-university-lecture-hall-tiered-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 7055223,
+    "sha256": "738eb651fd015c2de862dabd01074676167df40d74ca101912d2d417b92a301e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "furniture-25-university-lecture-hall-tiered-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 25240233,
+    "sha256": "3fcaebadeded31b6204d692ddc5b8c065438f9161f3ac79ebc1fa6422e4d521c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-20T19:57:55Z"
+}

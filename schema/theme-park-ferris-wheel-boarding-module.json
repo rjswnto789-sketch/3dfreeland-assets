@@ -1,0 +1,652 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "theme-park-ferris-wheel-boarding-module",
+ "name": {
+  "ko": "테마파크 대관람차 승강장 모듈",
+  "en": "Theme Park Ferris Wheel Boarding Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "테마파크 대관람차 승강장 모듈(Theme Park Ferris Wheel Boarding Module) — Free 3D Model · Free 3D Asset. 9045 x 8972 x 8840 mm(그리드 2 m) 테마파크 대관람차 승강장 모듈입니다. 목재 승강 데크(계단 4단·연석 난간·승차 안전선), 대관람차 하부 아크(반지름 5.4 m 백색 이중 림 튜브·림 조인트·스포크·허브 드럼과 플랜지 액슬·A프레임 다리 4본·가새·기초·구동 기어박스와 모터), 행잉 곤돌라 5대(행거·유리 창밴드·벤치·지붕·번호판, 노랑·빨강·청록·파랑), 입구 아치(FERRIS WHEEL 입체 글씨·전구 30개·삼각기), 팔각 매표소(줄무늬 천 지붕·TICKETS 간판·요금표), 스위치백 줄서기 벨트, CONTROL 운전실과 제어 콘솔, 지구 가로등, 벤치·쓰레기통·화단·삼각기 줄이 포함됩니다. 크기 9.045 x 8.972 x 8.840 m · 삼각형 46,932개 · 오브젝트 572개 · 재질 26개 · PBR 텍스처 13세트(awning·brass_brushed·castcrete·forgediron·hazardstripe·leaf·planks·powder_black·steel_brushed·terracotta·terrazzo·treadplate·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-60-theme-park-ferris-wheel-boarding-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 테마파크·놀이공원 아키비즈, 파티·행사 공간, 게임·VR 놀이공원 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "대관람차",
+  "놀이공원",
+  "테마파크",
+  "승강장",
+  "곤돌라",
+  "매표소",
+  "입구아치",
+  "전구",
+  "줄서기",
+  "운전실",
+  "모듈형",
+  "Ferris Wheel",
+  "Theme Park",
+  "Amusement",
+  "Gondola",
+  "Boarding Platform",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"테마파크 대관람차 승강장 모듈 (Theme Park Ferris Wheel Boarding Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/theme-park-ferris-wheel-boarding-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 9.045,
+   "y": 8.972,
+   "z": 8.84
+  },
+  "dimensions_mm": [
+   9045,
+   8972,
+   8840
+  ],
+  "polygons": {
+   "triangles": 46932,
+   "vertices": null,
+   "meshes": 572,
+   "materials": 26
+  },
+  "materials": {
+   "count": 26,
+   "pbr": true,
+   "texture_sets": [
+    "awning",
+    "brass_brushed",
+    "castcrete",
+    "forgediron",
+    "hazardstripe",
+    "leaf",
+    "planks",
+    "powder_black",
+    "steel_brushed",
+    "terracotta",
+    "terrazzo",
+    "treadplate",
+    "workoak"
+   ],
+   "texture_sets_count": 13,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    8.84
+   ],
+   "position_mm": [
+    0,
+    0,
+    8840
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.486,
+    4.42
+   ],
+   "position_mm": [
+    0,
+    -4486,
+    4420
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.486,
+    4.42
+   ],
+   "position_mm": [
+    0,
+    4486,
+    4420
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.5225,
+    0.0,
+    4.42
+   ],
+   "position_mm": [
+    -4522,
+    0,
+    4420
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.5225,
+    0.0,
+    4.42
+   ],
+   "position_mm": [
+    4522,
+    0,
+    4420
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "deck_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.15,
+    0.06
+   ],
+   "position_mm": [
+    0,
+    -4150,
+    60
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "deck_steps",
+   "compatible": [
+    "stairs",
+    "visitor_flow"
+   ]
+  },
+  {
+   "name": "boarding_line",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -0.35,
+    0.7
+   ],
+   "position_mm": [
+    0,
+    -350,
+    700
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "boarding_line",
+   "compatible": [
+    "boarding",
+    "queue"
+   ]
+  },
+  {
+   "name": "gondola_bay",
+   "role": "base",
+   "position_m": [
+    0.0,
+    1.15,
+    0.7
+   ],
+   "position_mm": [
+    0,
+    1150,
+    700
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "gondola_boarding",
+   "compatible": [
+    "gondola",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "queue_start",
+   "role": "front",
+   "position_m": [
+    -1.25,
+    -1.7,
+    0.7
+   ],
+   "position_mm": [
+    -1250,
+    -1700,
+    700
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "queue_entry",
+   "compatible": [
+    "queue",
+    "visitor_flow"
+   ]
+  },
+  {
+   "name": "ticket_kiosk",
+   "role": "base",
+   "position_m": [
+    -2.95,
+    -2.9,
+    0.7
+   ],
+   "position_mm": [
+    -2950,
+    -2900,
+    700
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ticket_booth",
+   "compatible": [
+    "ticket_booth",
+    "vendor"
+   ]
+  },
+  {
+   "name": "control_booth",
+   "role": "base",
+   "position_m": [
+    3.0,
+    -0.56,
+    0.7
+   ],
+   "position_mm": [
+    3000,
+    -560,
+    700
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "operator_booth",
+   "compatible": [
+    "operator",
+    "control"
+   ]
+  },
+  {
+   "name": "wheel_hub",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    1.15,
+    8.2
+   ],
+   "position_mm": [
+    0,
+    1150,
+    8200
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "ferris_axle",
+   "compatible": [
+    "ferris_wheel",
+    "bearing"
+   ]
+  },
+  {
+   "name": "drive_unit",
+   "role": "base",
+   "position_m": [
+    0.0,
+    2.2,
+    0.7
+   ],
+   "position_mm": [
+    0,
+    2200,
+    700
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "drive_unit",
+   "compatible": [
+    "motor",
+    "machinery"
+   ]
+  },
+  {
+   "name": "entrance_arch",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -3.81,
+    0.7
+   ],
+   "position_mm": [
+    0,
+    -3810,
+    700
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance_arch",
+   "compatible": [
+    "entrance",
+    "signage"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   9.045,
+   8.972
+  ],
+  "height_m": 8.84,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "deck_entry",
+   "boarding_line",
+   "gondola_bay",
+   "queue_start",
+   "ticket_kiosk",
+   "control_booth",
+   "wheel_hub",
+   "drive_unit",
+   "entrance_arch"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "deck"
+  ],
+  "tile_period_m": [
+   8.0,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 테마파크 대관람차 승강장 모듈: 광장 z=0.06, 승강 데크 z=0.70, 전면 계단 (0, -4.15), 대관람차 중심 (0, 1.15, 8.2)·림 반지름 5.4 m(림 하단 z=2.8), 곤돌라 5대, 입구 아치 y=-3.81, 매표소 (-2.95, -2.9), 운전실 (3.0, -0.56).",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 9.045,
+   "y": 8.972,
+   "z": 8.84
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   4.42
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-60-theme-park-ferris-wheel-boarding-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.glb",
+   "bytes": 7123852,
+   "sha256": "13180e52ec34022c081dcc60850282ac9498f701b13b906580aa3de929164e78"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/theme-park-ferris-wheel-boarding-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/theme-park-ferris-wheel-boarding-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-60-theme-park-ferris-wheel-boarding-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-60-theme-park-ferris-wheel-boarding-module",
+  "release_title": "테마파크 대관람차 승강장 모듈 (Theme Park Ferris Wheel Boarding Module) — 원본 46,932 tris · 2K PBR",
+  "published_at": "2026-12-20T19:28:37Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "arch-60-theme-park-ferris-wheel-boarding-module.glb",
+    "format": "GLB",
+    "bytes": 7123852,
+    "sha256": "13180e52ec34022c081dcc60850282ac9498f701b13b906580aa3de929164e78",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.glb",
+    "description": "GLB 단일 파일 · 46,932 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-60-theme-park-ferris-wheel-boarding-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 6673402,
+    "sha256": "7cf9f7612ceaf911c538667a9800d44bc50b2264957090971238fb49cc5e9d53",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-60-theme-park-ferris-wheel-boarding-module.blend",
+    "format": "BLEND",
+    "bytes": 5771342,
+    "sha256": "64b8ed2be64fd3a59e8f67c6cac9abd7821634f74a507f66fcf281a600ebf377",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.blend",
+    "description": "Blender 5.0 · 46,932 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-60-theme-park-ferris-wheel-boarding-module.fbx",
+    "format": "FBX",
+    "bytes": 2344588,
+    "sha256": "fc1c26e132952658eba567dab3f17ffe0e2750f1588ce851fd318e74677f2b82",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.fbx",
+    "description": "FBX · 46,932 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-60-theme-park-ferris-wheel-boarding-module.obj",
+    "format": "OBJ",
+    "bytes": 3913843,
+    "sha256": "8ce3673029010469c5b1116bc5b2a4a3a5697707a7f2aefe4ee3e6babaf3ae70",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.obj",
+    "description": "Wavefront OBJ · 46,932 삼각형 · UV/노멀 · mtllib arch-60-theme-park-ferris-wheel-boarding-module.mtl"
+   },
+   {
+    "filename": "arch-60-theme-park-ferris-wheel-boarding-module.mtl",
+    "format": "MTL",
+    "bytes": 4655,
+    "sha256": "16880b2fa38e10658e0846677c2f1c98c9c6197e74a291f326c6969f4297a51c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-60-theme-park-ferris-wheel-boarding-module.stl",
+    "format": "STL",
+    "bytes": 2346684,
+    "sha256": "51d07852c2df092b3116547734ec3d530bf4f5c2980b78f0ca3a7d3b0382887f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.stl",
+    "description": "STL 바이너리 · 46,932 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-60-theme-park-ferris-wheel-boarding-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 6430702,
+    "sha256": "4b3fabb05c4626adb64f2cbd746cb2e4894c8865b7a8d0f3a8f01b6432ee7db4",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-60-theme-park-ferris-wheel-boarding-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 19032153,
+    "sha256": "d94f7a78a5259400c24e8d0d21be373be09c3b920343a67f5210c8dc9a78e881",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-20T19:57:55Z"
+}
