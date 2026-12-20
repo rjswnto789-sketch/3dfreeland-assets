@@ -1,0 +1,726 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "sci-fi-cyber-cooling-rack-corridor-module",
+ "name": {
+  "ko": "SF 사이버네틱 서버실 쿨링 랙 복도 모듈",
+  "en": "Sci-Fi Cybernetic Server Room Cooling Rack Corridor Module"
+ },
+ "category": {
+  "id": "sci-fi",
+  "ko": "SF",
+  "en": "Sci-Fi"
+ },
+ "description": {
+  "ko": "SF 사이버네틱 서버실 쿨링 랙 복도 모듈(Sci-Fi Cybernetic Server Room Cooling Rack Corridor Module) — Free 3D Model · Free 3D Asset. 8000 x 8023 x 5180 mm(그리드 2 m, -Y 개방 실내) SF 사이버네틱 서버실 쿨링 랙 복도 모듈입니다. 트레드플레이트 데크·중앙 그레이팅 통로·발광 유도선·안전 스트립, scifi 패널 벽과 리브·파이프·라인등, 좌우 쿨링 랙 10대(R-01~R-10, 유리 도어·서버 블레이드 10단·상태 LED·냉각 라이저·상부 매니폴드·상승관·번호판), 냉각 주관 3열(플랜지·행거·발광선), 케이블 트레이 2열과 색상 케이블, 천장 빔·라이트 바, 후벽 모니터월(ui_dc)·밸브 휠·배관 매니폴드·계기판·\"COOLANT LOOP B · SECTOR 09\", 측벽 스크린(ui_cyber)·상태판, 콘솔 페데스탈(ui_cyber), 공구 카트(툴박스·냉각 캔), 냉각 드럼, 바닥 케이블, 전면 헤더 \"COOLING CORRIDOR 09 / 냉각 랙 복도\"가 포함됩니다. 크기 8.000 x 8.023 x 5.180 m · 삼각형 73,358개 · 오브젝트 987개 · 재질 27개 · PBR 텍스처 11세트(alu_brushed·grate·hazardstripe·powder_black·scifi_floor·scifi_panel·steel_brushed·treadplate·ui_console·ui_cyber·ui_dc). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 SF 서버실·사이버펑크 게임 배경, 데이터센터 시각화, VR SF 공간 용도로 사용할 수 있습니다.",
+  "en": "Sci-Fi Cybernetic Server Room Cooling Rack Corridor Module — free 3D model from 3DFreeland. Category: Sci-Fi. Dimensions: 8.000 × 8.023 × 5.180 m (X width × Y depth × Z height). Triangles: 73,358, 987 meshes. Materials: 27. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-cyber-cooling-rack-corridor-module"
+ },
+ "tags": [
+  "서버실",
+  "쿨링",
+  "서버랙",
+  "냉각관",
+  "사이버펑크",
+  "복도",
+  "트러스",
+  "모니터월",
+  "발광",
+  "데이터센터",
+  "모듈형",
+  "SF",
+  "Sci-Fi",
+  "Server Room",
+  "Cooling Rack",
+  "Data Center",
+  "Corridor",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"SF 사이버네틱 서버실 쿨링 랙 복도 모듈 (Sci-Fi Cybernetic Server Room Cooling Rack Corridor Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-cyber-cooling-rack-corridor-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.023,
+   "z": 5.18
+  },
+  "dimensions_mm": [
+   8000,
+   8023,
+   5180
+  ],
+  "polygons": {
+   "triangles": 73358,
+   "vertices": null,
+   "meshes": 987,
+   "materials": 27
+  },
+  "materials": {
+   "count": 27,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "grate",
+    "hazardstripe",
+    "powder_black",
+    "scifi_floor",
+    "scifi_panel",
+    "steel_brushed",
+    "treadplate",
+    "ui_console",
+    "ui_cyber",
+    "ui_dc"
+   ],
+   "texture_sets_count": 11,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    5.18
+   ],
+   "position_mm": [
+    0,
+    0,
+    5180
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0115,
+    2.59
+   ],
+   "position_mm": [
+    0,
+    -4012,
+    2590
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0115,
+    2.59
+   ],
+   "position_mm": [
+    0,
+    4012,
+    2590
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    2.59
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    2590
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    2.59
+   ],
+   "position_mm": [
+    4000,
+    0,
+    2590
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "corridor_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "corridor_entry",
+   "compatible": [
+    "corridor_entry",
+    "crew_flow"
+   ]
+  },
+  {
+   "name": "corridor_exit",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "corridor_exit",
+   "compatible": [
+    "corridor_exit",
+    "next_module"
+   ]
+  },
+  {
+   "name": "rack_row_west",
+   "role": "base",
+   "position_m": [
+    -1.95,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -1950,
+    0,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "rack_slot",
+   "compatible": [
+    "cooling_rack",
+    "server"
+   ]
+  },
+  {
+   "name": "rack_row_east",
+   "role": "base",
+   "position_m": [
+    1.95,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    1950,
+    0,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "rack_slot",
+   "compatible": [
+    "cooling_rack",
+    "server"
+   ]
+  },
+  {
+   "name": "monitor_wall",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    3.57,
+    2.03
+   ],
+   "position_mm": [
+    0,
+    3570,
+    2030
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "display_mount",
+   "compatible": [
+    "monitor_wall",
+    "screen"
+   ]
+  },
+  {
+   "name": "valve_manifold",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    3.3,
+    0.62
+   ],
+   "position_mm": [
+    0,
+    3300,
+    620
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "valve",
+   "compatible": [
+    "coolant_valve",
+    "pipe"
+   ]
+  },
+  {
+   "name": "console_pedestal",
+   "role": "base",
+   "position_m": [
+    1.02,
+    -2.75,
+    0.15
+   ],
+   "position_mm": [
+    1020,
+    -2750,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "console_slot",
+   "compatible": [
+    "console",
+    "terminal"
+   ]
+  },
+  {
+   "name": "tool_cart",
+   "role": "base",
+   "position_m": [
+    -1.03,
+    -2.85,
+    0.15
+   ],
+   "position_mm": [
+    -1030,
+    -2850,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "cart",
+   "compatible": [
+    "tool_cart",
+    "maintenance"
+   ]
+  },
+  {
+   "name": "coolant_pipe_run",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    4.36
+   ],
+   "position_mm": [
+    0,
+    0,
+    4360
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "pipe_mount",
+   "compatible": [
+    "coolant_pipe",
+    "ceiling"
+   ]
+  },
+  {
+   "name": "ceiling_light",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.6
+   ],
+   "position_mm": [
+    0,
+    0,
+    3600
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "light_bar",
+    "light"
+   ]
+  },
+  {
+   "name": "wall_screen_west",
+   "role": "mount",
+   "position_m": [
+    -3.58,
+    1.5,
+    3.2
+   ],
+   "position_mm": [
+    -3580,
+    1500,
+    3200
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "display_mount",
+   "compatible": [
+    "screen",
+    "status"
+   ]
+  },
+  {
+   "name": "coolant_drum",
+   "role": "base",
+   "position_m": [
+    1.1,
+    2.5,
+    0.15
+   ],
+   "position_mm": [
+    1100,
+    2500,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop",
+   "compatible": [
+    "coolant_drum",
+    "canister"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.023
+  ],
+  "height_m": 5.18,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "corridor_entry",
+   "corridor_exit",
+   "rack_row_west",
+   "rack_row_east",
+   "monitor_wall",
+   "valve_manifold",
+   "console_pedestal",
+   "tool_cart",
+   "coolant_pipe_run",
+   "ceiling_light",
+   "wall_screen_west",
+   "coolant_drum"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "corridor"
+  ],
+  "tile_period_m": [
+   8.0,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m SF 사이버네틱 서버실 쿨링 랙 복도 모듈(-Y 개방 실내): 데크 z=0.15, 중앙 그레이팅 통로 폭 1.8 m, 좌우 쿨링 랙 10대(x ±1.42~±2.48, y -3.32~1.36, 높이 2.6 m), 냉각 주관 z≈4.36, 천장 z=5.0, 후벽 모니터월 y=3.57.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.023,
+   "z": 5.18
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   2.59
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module.glb",
+   "bytes": 7239740,
+   "sha256": "5df4e8b45c91e952861f5cdf4ace73ba55d095875d1b6f50de4bcf0aa9cbd2d1"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/sci-fi-cyber-cooling-rack-corridor-module/f-44269fd18b53e1e1589cdfe547488aed75f2671e009535ecf22b61eb115109e2",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-cyber-cooling-rack-corridor-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-cyber-cooling-rack-corridor-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module",
+  "release_title": "SF 사이버네틱 서버실 쿨링 랙 복도 모듈 (Sci-Fi Cybernetic Server Room Cooling Rack Corridor Module) — 원본 73,358 tris · 2K PBR",
+  "published_at": "2026-12-20T23:00:44Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module.glb",
+    "format": "GLB",
+    "bytes": 7239740,
+    "sha256": "5df4e8b45c91e952861f5cdf4ace73ba55d095875d1b6f50de4bcf0aa9cbd2d1",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module.glb",
+    "description": "GLB 단일 파일 · 73,358 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 4389459,
+    "sha256": "4517d370fc0954db576abc12a940afe99d2180f0f498f77044b2e4ef24144ecb",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module.blend",
+    "format": "BLEND",
+    "bytes": 4517661,
+    "sha256": "5c7bda07abacdad28c09fc2a4dac3e636e0d533d60511cd82e9f61fbef9328ec",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module.blend",
+    "description": "Blender 5.0 · 73,358 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module.fbx",
+    "format": "FBX",
+    "bytes": 3732988,
+    "sha256": "8cf08d0f88174cf0297a047396a63f25450bcfbfa27e3faa64d2d37d7b7cffdb",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module.fbx",
+    "description": "FBX · 73,358 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module.obj",
+    "format": "OBJ",
+    "bytes": 5803606,
+    "sha256": "62cce6dbbfdc1c1f5695fe1285aac35cc05327a6fe8b6bfe5b7d71067b9e824d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module.obj",
+    "description": "Wavefront OBJ · 73,358 삼각형 · UV/노멀 · mtllib sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module.mtl"
+   },
+   {
+    "filename": "sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module.mtl",
+    "format": "MTL",
+    "bytes": 5465,
+    "sha256": "420e6033d24623282de0001cc992ae5b23b26f8807c2142fd2a62d22a409c3d8",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module.stl",
+    "format": "STL",
+    "bytes": 3667984,
+    "sha256": "b5c755c5a4a576ca8239388799081d3fa89bdb47a5928c6b6f7f12717590345f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module.stl",
+    "description": "STL 바이너리 · 73,358 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 3979576,
+    "sha256": "9baa1bccb58ce546411965919f8261cdbbc91ecf4d759450eedca0836bc623ec",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 14965609,
+    "sha256": "fac57abb765148218a57d3489af187bb8610161ca8ecd7965fc4be8e6995a17f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module/sci-fi-07-sci-fi-cyber-cooling-rack-corridor-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 94,
+ "updated_at": "2026-12-20T23:58:01Z"
+}

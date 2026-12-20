@@ -1,0 +1,677 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "rooftop-helipad-railing-light-module",
+ "name": {
+  "ko": "옥상 헬기장·난간·조명 모듈",
+  "en": "Rooftop Helipad, Railing and Light Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "옥상 헬기장·난간·조명 모듈(Rooftop Helipad, Railing and Light Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 3930 mm(그리드 2 m, X축 8 m 타일) 옥상 헬기장·난간·조명 모듈입니다. 헬리데크 매트와 방수 슬래브, 앵글 난간(기둥·상단·중간 난간대)과 석재 코핑 패러펫, 흰색 원형 접근원과 노란 H 착륙표지·20개 점선 마커·\"MAX 6.0 t\"·\"HELIPAD\" 도색 문자, 주변 경계등 12기(전면 녹색·후면 황색), 옥상 출입 포탑(문·표지), 소화기함, 루버 환기구, 배기 캡, 풍향 주머니(마스트·스트립 원뿔·적색 장애물등), 투광등 폴 2기, 실외기 2대, 스테인리스 물탱크(프레임·사다리), 통기관, 안테나 마스트, 위성 접시 안테나가 포함됩니다. 크기 8.000 x 8.000 x 3.930 m · 삼각형 32,096개 · 오브젝트 309개 · 재질 25개 · PBR 텍스처 11세트(alu_brushed·apt_concrete·copper·formcrete·grate·hazardstripe·helideck·powder_black·rubber·steel_brushed·zinc). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-69-rooftop-helipad-railing-light-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 옥상·병원 헬기장 아키비즈, 도심 게임 배경, 건축 프레젠테이션 용도로 사용할 수 있습니다.",
+  "en": "Rooftop Helipad, Railing and Light Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.000 × 8.000 × 3.930 m (X width × Y depth × Z height). Triangles: 32,096, 309 meshes. Materials: 22. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/rooftop-helipad-railing-light-module"
+ },
+ "tags": [
+  "옥상",
+  "헬기장",
+  "헬리패드",
+  "난간",
+  "경계등",
+  "풍향주머니",
+  "옥상설비",
+  "물탱크",
+  "실외기",
+  "투광등",
+  "안테나",
+  "모듈형",
+  "Rooftop",
+  "Helipad",
+  "Helideck",
+  "Railing",
+  "Windsock",
+  "Floodlight",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"옥상 헬기장·난간·조명 모듈 (Rooftop Helipad, Railing and Light Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/rooftop-helipad-railing-light-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 3.93
+  },
+  "dimensions_mm": [
+   8000,
+   8000,
+   3930
+  ],
+  "polygons": {
+   "triangles": 32096,
+   "vertices": null,
+   "meshes": 309,
+   "materials": 25
+  },
+  "materials": {
+   "count": 25,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "apt_concrete",
+    "copper",
+    "formcrete",
+    "grate",
+    "hazardstripe",
+    "helideck",
+    "powder_black",
+    "rubber",
+    "steel_brushed",
+    "zinc"
+   ],
+   "texture_sets_count": 11,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.93
+   ],
+   "position_mm": [
+    0,
+    0,
+    3930
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    1.965
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    1965
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    1.965
+   ],
+   "position_mm": [
+    0,
+    4000,
+    1965
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    1.965
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    1965
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    1.965
+   ],
+   "position_mm": [
+    4000,
+    0,
+    1965
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.13
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    130
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "rooftop_tile",
+   "compatible": [
+    "rooftop_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.13
+   ],
+   "position_mm": [
+    4000,
+    0,
+    130
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "rooftop_tile",
+   "compatible": [
+    "rooftop_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "landing_pad",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.4,
+    0.13
+   ],
+   "position_mm": [
+    0,
+    400,
+    130
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "helipad_touchdown",
+   "compatible": [
+    "helipad",
+    "touchdown"
+   ]
+  },
+  {
+   "name": "roof_access_door",
+   "role": "front",
+   "position_m": [
+    2.4,
+    2.6,
+    0.13
+   ],
+   "position_mm": [
+    2400,
+    2600,
+    130
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "door_entry",
+   "compatible": [
+    "door",
+    "roof_access"
+   ]
+  },
+  {
+   "name": "windsock_mast",
+   "role": "mount",
+   "position_m": [
+    -1.5,
+    3.4,
+    0.13
+   ],
+   "position_mm": [
+    -1500,
+    3400,
+    130
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "windsock",
+   "compatible": [
+    "windsock",
+    "wind"
+   ]
+  },
+  {
+   "name": "floodlight_west",
+   "role": "mount",
+   "position_m": [
+    -3.2,
+    -3.1,
+    0.13
+   ],
+   "position_mm": [
+    -3200,
+    -3100,
+    130
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "light_pole",
+   "compatible": [
+    "floodlight",
+    "light"
+   ]
+  },
+  {
+   "name": "floodlight_east",
+   "role": "mount",
+   "position_m": [
+    3.2,
+    3.1,
+    0.13
+   ],
+   "position_mm": [
+    3200,
+    3100,
+    130
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "light_pole",
+   "compatible": [
+    "floodlight",
+    "light"
+   ]
+  },
+  {
+   "name": "water_tank",
+   "role": "base",
+   "position_m": [
+    2.8,
+    2.1,
+    0.13
+   ],
+   "position_mm": [
+    2800,
+    2100,
+    130
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "water_tank",
+   "compatible": [
+    "water_tank",
+    "utility"
+   ]
+  },
+  {
+   "name": "condenser",
+   "role": "base",
+   "position_m": [
+    2.5,
+    -0.7,
+    0.13
+   ],
+   "position_mm": [
+    2500,
+    -700,
+    130
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "hvac",
+   "compatible": [
+    "condenser",
+    "hvac"
+   ]
+  },
+  {
+   "name": "antenna_mast",
+   "role": "mount",
+   "position_m": [
+    1.45,
+    3.43,
+    0.13
+   ],
+   "position_mm": [
+    1450,
+    3430,
+    130
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "antenna",
+   "compatible": [
+    "antenna",
+    "communications"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.0
+  ],
+  "height_m": 3.93,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "landing_pad",
+   "roof_access_door",
+   "windsock_mast",
+   "floodlight_west",
+   "floodlight_east",
+   "water_tank",
+   "condenser",
+   "antenna_mast"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 옥상 헬기장·난간·조명 모듈(정면 -Y): 슬래브 상면 z=0.13, 헬리데크 착륙원 중심 (0, 0.4) r 1.8 m, 노란 H 표지, 풍향 주머니 마스트 상단 z≈3.93, 난간 높이 약 1.1 m. edge_west/east에서 X축 8 m 주기로 옥상을 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 3.93
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.965
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-69-rooftop-helipad-railing-light-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-69-rooftop-helipad-railing-light-module/arch-69-rooftop-helipad-railing-light-module.glb",
+   "bytes": 6102008,
+   "sha256": "a34e4228eca26e567ee33b50cd350762e2e57b69b229081c3503e851d5811fe9"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/rooftop-helipad-railing-light-module/f-e86bc6260df4d2fcb78a9be9066dd29fa29b5efbdda0c9b982c5d98995586748",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/rooftop-helipad-railing-light-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/rooftop-helipad-railing-light-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-69-rooftop-helipad-railing-light-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-69-rooftop-helipad-railing-light-module",
+  "release_title": "옥상 헬기장·난간·조명 모듈 (Rooftop Helipad, Railing and Light Module) — 원본 32,096 tris · 2K PBR",
+  "published_at": "2026-12-20T22:57:40Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-69-rooftop-helipad-railing-light-module.glb",
+    "format": "GLB",
+    "bytes": 6102008,
+    "sha256": "a34e4228eca26e567ee33b50cd350762e2e57b69b229081c3503e851d5811fe9",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-69-rooftop-helipad-railing-light-module/arch-69-rooftop-helipad-railing-light-module.glb",
+    "description": "GLB 단일 파일 · 32,096 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-69-rooftop-helipad-railing-light-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 5963116,
+    "sha256": "06633a537e907491f870a8f416fbf4907fafe9c8ba38ace6a4aedb76e686d084",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-69-rooftop-helipad-railing-light-module/arch-69-rooftop-helipad-railing-light-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-69-rooftop-helipad-railing-light-module.blend",
+    "format": "BLEND",
+    "bytes": 5038591,
+    "sha256": "c696f10d26afcc01c9821799258906942cbc18a44b58fdc0c4aed2e18f0b8a8e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-69-rooftop-helipad-railing-light-module/arch-69-rooftop-helipad-railing-light-module.blend",
+    "description": "Blender 5.0 · 32,096 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-69-rooftop-helipad-railing-light-module.fbx",
+    "format": "FBX",
+    "bytes": 1441964,
+    "sha256": "7fefa339f57f0841fbd6a8406f81506320d3cc5669ea7c4f600318f1df62c04a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-69-rooftop-helipad-railing-light-module/arch-69-rooftop-helipad-railing-light-module.fbx",
+    "description": "FBX · 32,096 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-69-rooftop-helipad-railing-light-module.obj",
+    "format": "OBJ",
+    "bytes": 2526737,
+    "sha256": "0d924d9c6309dbebc2833e6be79a3e76f976a93aabf86b146bc7ed93059c139e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-69-rooftop-helipad-railing-light-module/arch-69-rooftop-helipad-railing-light-module.obj",
+    "description": "Wavefront OBJ · 32,096 삼각형 · UV/노멀 · mtllib arch-69-rooftop-helipad-railing-light-module.mtl"
+   },
+   {
+    "filename": "arch-69-rooftop-helipad-railing-light-module.mtl",
+    "format": "MTL",
+    "bytes": 4624,
+    "sha256": "6817016a1e9978cbc67109e748ce84c10f671d6ca94d828b406ad3ea2ebacf04",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-69-rooftop-helipad-railing-light-module/arch-69-rooftop-helipad-railing-light-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-69-rooftop-helipad-railing-light-module.stl",
+    "format": "STL",
+    "bytes": 1604884,
+    "sha256": "af1f8fb5a2450545bca1462147dc5d2da8928a4d4383c7a2b27400fba3368732",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-69-rooftop-helipad-railing-light-module/arch-69-rooftop-helipad-railing-light-module.stl",
+    "description": "STL 바이너리 · 32,096 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-69-rooftop-helipad-railing-light-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 5720604,
+    "sha256": "0964526dd05e8acbd47d19f8edaad440675338d809faeab0d44d48091594776d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-69-rooftop-helipad-railing-light-module/arch-69-rooftop-helipad-railing-light-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-69-rooftop-helipad-railing-light-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 16445294,
+    "sha256": "855c5cb7efefa0befd25104197707e6207f764e1f1f6d1ebb48a836b5c099bcf",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-69-rooftop-helipad-railing-light-module/arch-69-rooftop-helipad-railing-light-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 90,
+ "updated_at": "2026-12-20T23:58:01Z"
+}

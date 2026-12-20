@@ -1,0 +1,730 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "medieval-blacksmith-forge-anvil-workshop-module",
+ "name": {
+  "ko": "중세 대장간·화덕·모루 작업장 모듈",
+  "en": "Medieval Blacksmith Forge Anvil Workshop Module"
+ },
+ "category": {
+  "id": "game-props",
+  "ko": "게임 소품",
+  "en": "Game Props"
+ },
+ "description": {
+  "ko": "중세 대장간·화덕·모루 작업장 모듈(Medieval Blacksmith Forge Anvil Workshop Module) — Free 3D Model · Free 3D Asset. 8020 x 8019 x 5540 mm(그리드 2 m, -Y 개방 실내) 중세 대장간·화덕·모루 작업장 모듈입니다. 석판 바닥, 석축 후벽·좌벽과 반목조 회벽 우벽, 참나무 골조 기둥·보·사재, 전면 상부보와 간판 \"BLACKSMITH · 대장간 / 3DF FORGE\", 널 지붕(용마루·서까래·퍼린·박공벽)과 석재 굴뚝, 석재 화덕(아궁이 숯불·화상 숯·장작·불꽃·쇠살·회벽 후드·기둥), 풀무(나무판·가죽 주름·손잡이·노줄·받침대), 모루(그루터기·받침·몸통·뿔·꼬리·하디구멍·망치·집게), 담금질 통과 물통, 작업대(바이스·망치·끌·편자·검 소재)와 공구 걸이판, 숫돌(목재 틀·돌·크랭크·물그릇), 무기 걸이판(검 2자루·원형 방패·투구·창), 장작 더미, 석탄 더미, 술통, 나무상자 3개, 자루, 매달린 랜턴, 가죽 앞치마가 포함됩니다. 크기 8.020 x 8.019 x 5.540 m · 삼각형 26,082개 · 오브젝트 266개 · 재질 23개 · PBR 텍스처 14세트(aqua_water·cabin_shingle·canvas_white·castle_stone·charred·forgediron·leather·pinebark·plaster·rope·searock·slate·steel_brushed·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-07-medieval-blacksmith-forge-anvil-workshop-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 중세 판타지 게임 배경, 대장간 디오라마, RPG 작업장 소품 용도로 사용할 수 있습니다.",
+  "en": "Medieval Blacksmith Forge Anvil Workshop Module — free 3D model from 3DFreeland. Category: Game Props. Dimensions: 8.020 × 8.019 × 5.540 m (X width × Y depth × Z height). Triangles: 26,082, 266 meshes. Materials: 22. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-blacksmith-forge-anvil-workshop-module"
+ },
+ "tags": [
+  "대장간",
+  "화덕",
+  "모루",
+  "중세",
+  "작업장",
+  "풀무",
+  "숫돌",
+  "담금질",
+  "편자",
+  "검",
+  "반목조",
+  "모듈형",
+  "Blacksmith",
+  "Forge",
+  "Anvil",
+  "Medieval",
+  "Workshop",
+  "Bellows",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"중세 대장간·화덕·모루 작업장 모듈 (Medieval Blacksmith Forge Anvil Workshop Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-blacksmith-forge-anvil-workshop-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.02,
+   "y": 8.019,
+   "z": 5.54
+  },
+  "dimensions_mm": [
+   8020,
+   8019,
+   5540
+  ],
+  "polygons": {
+   "triangles": 26082,
+   "vertices": null,
+   "meshes": 266,
+   "materials": 23
+  },
+  "materials": {
+   "count": 23,
+   "pbr": true,
+   "texture_sets": [
+    "aqua_water",
+    "cabin_shingle",
+    "canvas_white",
+    "castle_stone",
+    "charred",
+    "forgediron",
+    "leather",
+    "pinebark",
+    "plaster",
+    "rope",
+    "searock",
+    "slate",
+    "steel_brushed",
+    "workoak"
+   ],
+   "texture_sets_count": 14,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    5.54
+   ],
+   "position_mm": [
+    0,
+    0,
+    5540
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0095,
+    2.77
+   ],
+   "position_mm": [
+    0,
+    -4010,
+    2770
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0095,
+    2.77
+   ],
+   "position_mm": [
+    0,
+    4010,
+    2770
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.01,
+    0.0,
+    2.77
+   ],
+   "position_mm": [
+    -4010,
+    0,
+    2770
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.01,
+    0.0,
+    2.77
+   ],
+   "position_mm": [
+    4010,
+    0,
+    2770
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "workshop_tile",
+   "compatible": [
+    "workshop_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    4000,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "workshop_tile",
+   "compatible": [
+    "workshop_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "workshop_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "visitor_flow"
+   ]
+  },
+  {
+   "name": "forge_hearth",
+   "role": "base",
+   "position_m": [
+    -2.5,
+    3.0,
+    0.15
+   ],
+   "position_mm": [
+    -2500,
+    3000,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "fire_source",
+   "compatible": [
+    "forge",
+    "fire"
+   ]
+  },
+  {
+   "name": "anvil",
+   "role": "base",
+   "position_m": [
+    -0.2,
+    0.35,
+    0.15
+   ],
+   "position_mm": [
+    -200,
+    350,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "anvil",
+   "compatible": [
+    "anvil",
+    "craft"
+   ]
+  },
+  {
+   "name": "bellows",
+   "role": "base",
+   "position_m": [
+    -1.08,
+    3.15,
+    0.15
+   ],
+   "position_mm": [
+    -1080,
+    3150,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "bellows",
+   "compatible": [
+    "bellows",
+    "air"
+   ]
+  },
+  {
+   "name": "quench_trough",
+   "role": "base",
+   "position_m": [
+    0.7,
+    -0.3,
+    0.15
+   ],
+   "position_mm": [
+    700,
+    -300,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "water_tub",
+   "compatible": [
+    "quench_tank",
+    "water"
+   ]
+  },
+  {
+   "name": "workbench",
+   "role": "base",
+   "position_m": [
+    2.3,
+    3.5,
+    0.15
+   ],
+   "position_mm": [
+    2300,
+    3500,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "workbench",
+   "compatible": [
+    "workbench",
+    "tools"
+   ]
+  },
+  {
+   "name": "grindstone",
+   "role": "base",
+   "position_m": [
+    2.85,
+    2.35,
+    0.15
+   ],
+   "position_mm": [
+    2850,
+    2350,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "grindstone",
+   "compatible": [
+    "grindstone",
+    "tool"
+   ]
+  },
+  {
+   "name": "weapon_rack",
+   "role": "mount",
+   "position_m": [
+    3.67,
+    1.65,
+    1.7
+   ],
+   "position_mm": [
+    3670,
+    1650,
+    1700
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "weapon_mount",
+   "compatible": [
+    "sword",
+    "shield"
+   ]
+  },
+  {
+   "name": "hanging_lantern",
+   "role": "ceiling",
+   "position_m": [
+    0.6,
+    1.35,
+    2.55
+   ],
+   "position_mm": [
+    600,
+    1350,
+    2550
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "lantern",
+    "light"
+   ]
+  },
+  {
+   "name": "coal_heap",
+   "role": "base",
+   "position_m": [
+    -1.42,
+    2.15,
+    0.15
+   ],
+   "position_mm": [
+    -1420,
+    2150,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "fuel",
+   "compatible": [
+    "coal",
+    "fuel"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.02,
+   8.019
+  ],
+  "height_m": 5.54,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "workshop_entry",
+   "forge_hearth",
+   "anvil",
+   "bellows",
+   "quench_trough",
+   "workbench",
+   "grindstone",
+   "weapon_rack",
+   "hanging_lantern",
+   "coal_heap"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 중세 대장간·화덕·모루 작업장 모듈(-Y 개방 실내): 바닥 z=0.15, 화덕 x -3.45~-1.55 / y 2.25~3.8(화상 z≈1.3, 후드·굴뚝 상단 z≈5.54), 모루 (-0.2, 0.35), 작업대 x 1.1~3.5 / y 3.25~3.75, 최고 높이 굴뚝 z=5.54. edge_west/east에서 X축 8 m 주기로 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.02,
+   "y": 8.019,
+   "z": 5.54
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   2.77
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "game-props-07-medieval-blacksmith-forge-anvil-workshop-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-07-medieval-blacksmith-forge-anvil-workshop-module/game-props-07-medieval-blacksmith-forge-anvil-workshop-module.glb",
+   "bytes": 8319756,
+   "sha256": "ab9285d406ffd1fb8962e846e38f7a9a28a8c9c486aaaad9b24e9b4e7ebf98a6"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/medieval-blacksmith-forge-anvil-workshop-module/f-b816d1d41e59a44b723c9fa0f1320e5c189796f603cde09d6e8dd75d1067f0c1",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-blacksmith-forge-anvil-workshop-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-blacksmith-forge-anvil-workshop-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "game-props-07-medieval-blacksmith-forge-anvil-workshop-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-07-medieval-blacksmith-forge-anvil-workshop-module",
+  "release_title": "중세 대장간·화덕·모루 작업장 모듈 (Medieval Blacksmith Forge Anvil Workshop Module) — 원본 26,082 tris · 2K PBR",
+  "published_at": "2026-12-20T23:01:59Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "game-props-07-medieval-blacksmith-forge-anvil-workshop-module.glb",
+    "format": "GLB",
+    "bytes": 8319756,
+    "sha256": "ab9285d406ffd1fb8962e846e38f7a9a28a8c9c486aaaad9b24e9b4e7ebf98a6",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-07-medieval-blacksmith-forge-anvil-workshop-module/game-props-07-medieval-blacksmith-forge-anvil-workshop-module.glb",
+    "description": "GLB 단일 파일 · 26,082 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "game-props-07-medieval-blacksmith-forge-anvil-workshop-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 8886069,
+    "sha256": "b70fed9704056bb675176af6df0e8645fe6055a60c2f339c85695b7fd81b9f7b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-07-medieval-blacksmith-forge-anvil-workshop-module/game-props-07-medieval-blacksmith-forge-anvil-workshop-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "game-props-07-medieval-blacksmith-forge-anvil-workshop-module.blend",
+    "format": "BLEND",
+    "bytes": 7748530,
+    "sha256": "eaedc3588b587eae9a7a321514ba88b2a86bab93ba5fe10f66e9b307d02612e2",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-07-medieval-blacksmith-forge-anvil-workshop-module/game-props-07-medieval-blacksmith-forge-anvil-workshop-module.blend",
+    "description": "Blender 5.0 · 26,082 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "game-props-07-medieval-blacksmith-forge-anvil-workshop-module.fbx",
+    "format": "FBX",
+    "bytes": 1313852,
+    "sha256": "37c30f6bfdce95fb107c18b33067baae2898e0ce41b1b5d121405f6784b48b22",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-07-medieval-blacksmith-forge-anvil-workshop-module/game-props-07-medieval-blacksmith-forge-anvil-workshop-module.fbx",
+    "description": "FBX · 26,082 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "game-props-07-medieval-blacksmith-forge-anvil-workshop-module.obj",
+    "format": "OBJ",
+    "bytes": 2382228,
+    "sha256": "9749705d7ef9971155ccab2eb6cf8543804a1ca29c6cdf87aa1ecf1efeb42149",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-07-medieval-blacksmith-forge-anvil-workshop-module/game-props-07-medieval-blacksmith-forge-anvil-workshop-module.obj",
+    "description": "Wavefront OBJ · 26,082 삼각형 · UV/노멀 · mtllib game-props-07-medieval-blacksmith-forge-anvil-workshop-module.mtl"
+   },
+   {
+    "filename": "game-props-07-medieval-blacksmith-forge-anvil-workshop-module.mtl",
+    "format": "MTL",
+    "bytes": 4759,
+    "sha256": "40b2b9e5968a4932a20e6d4feae02daa8131e92b7e2d0f1d4717964701db8986",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-07-medieval-blacksmith-forge-anvil-workshop-module/game-props-07-medieval-blacksmith-forge-anvil-workshop-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "game-props-07-medieval-blacksmith-forge-anvil-workshop-module.stl",
+    "format": "STL",
+    "bytes": 1304184,
+    "sha256": "195f4fae0197b7591e6e52e0efa4236c16c78efa55399f666c8b21828bcb2244",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-07-medieval-blacksmith-forge-anvil-workshop-module/game-props-07-medieval-blacksmith-forge-anvil-workshop-module.stl",
+    "description": "STL 바이너리 · 26,082 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "game-props-07-medieval-blacksmith-forge-anvil-workshop-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 8707689,
+    "sha256": "9117ef22b92a9d0df461b7095ff4b0131ed30d0dc55a7852cd119dc683de60e7",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-07-medieval-blacksmith-forge-anvil-workshop-module/game-props-07-medieval-blacksmith-forge-anvil-workshop-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "game-props-07-medieval-blacksmith-forge-anvil-workshop-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 24421892,
+    "sha256": "8dfdbf0fc9c03eecff770cd316001073f6d6c5792216dc9fd18afdfdfa95cf03",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-07-medieval-blacksmith-forge-anvil-workshop-module/game-props-07-medieval-blacksmith-forge-anvil-workshop-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 93,
+ "updated_at": "2026-12-20T23:58:01Z"
+}

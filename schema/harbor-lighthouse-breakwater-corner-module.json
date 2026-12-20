@@ -1,0 +1,704 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "harbor-lighthouse-breakwater-corner-module",
+ "name": {
+  "ko": "항구 등대·방파제 석축 코너 모듈",
+  "en": "Harbor Lighthouse and Breakwater Corner Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "항구 등대·방파제 석축 코너 모듈(Harbor Lighthouse and Breakwater Corner Module) — Free 3D Model · Free 3D Asset. 8044 x 8000 x 7960 mm(그리드 2 m, 정면 -Y) 항구 등대·방파제 석축 코너 모듈입니다. 바다 수면과 심부 수체, L자형 방파제(코너 플랫폼·후면·좌측 암거), 포장면과 화강암 갓돌, 3단 화강암 석축 블록, 수면 대형 방호 바위 25개와 이끼 덮개, 흰색·적색 띠 원형 등대(석재 기단·철문·명판·창 3개·코벨 12개·갤러리 데크·난간·데빗·감시실·유리 등실·멀리언·프레넬 등불·청동 돔·피뢰침), 석재·회벽 등대 창고(적색 문·창·루버·슬레이트 지붕·빗물통·간판), 주철 계선주 5기와 계류 밧줄, 구명튜브 거치대, 철제 현수 사다리, \"제1 방파제 등대\" 안내판, 깃대와 적색 깃발, 부표, 밧줄 코일이 포함됩니다. 크기 8.044 x 8.000 x 7.960 m · 삼각형 57,434개 · 오브젝트 295개 · 재질 23개 · PBR 텍스처 13세트(aqua_water·forgediron·granite·hazardstripe·mossrock·patina·paver·planks·plaster·rope·searock·slate·steel_brushed). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-71-harbor-lighthouse-breakwater-corner-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 항구·해안 등대 아키비즈, 해양 게임 배경, 디오라마 용도로 사용할 수 있습니다.",
+  "en": "Harbor Lighthouse and Breakwater Corner Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.044 × 8.000 × 7.960 m (X width × Y depth × Z height). Triangles: 57,434, 295 meshes. Materials: 22. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/harbor-lighthouse-breakwater-corner-module"
+ },
+ "tags": [
+  "등대",
+  "방파제",
+  "항구",
+  "석축",
+  "바다",
+  "화강암",
+  "계선주",
+  "구명튜브",
+  "부표",
+  "갓돌",
+  "방호바위",
+  "모듈형",
+  "Lighthouse",
+  "Breakwater",
+  "Harbor",
+  "Quay",
+  "Granite Wall",
+  "Bollard",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"항구 등대·방파제 석축 코너 모듈 (Harbor Lighthouse and Breakwater Corner Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/harbor-lighthouse-breakwater-corner-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.044,
+   "y": 8.0,
+   "z": 7.96
+  },
+  "dimensions_mm": [
+   8044,
+   8000,
+   7960
+  ],
+  "polygons": {
+   "triangles": 57434,
+   "vertices": null,
+   "meshes": 295,
+   "materials": 23
+  },
+  "materials": {
+   "count": 23,
+   "pbr": true,
+   "texture_sets": [
+    "aqua_water",
+    "forgediron",
+    "granite",
+    "hazardstripe",
+    "mossrock",
+    "patina",
+    "paver",
+    "planks",
+    "plaster",
+    "rope",
+    "searock",
+    "slate",
+    "steel_brushed"
+   ],
+   "texture_sets_count": 13,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    7.96
+   ],
+   "position_mm": [
+    0,
+    0,
+    7960
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    3.98
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    3980
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    3.98
+   ],
+   "position_mm": [
+    0,
+    4000,
+    3980
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.022,
+    0.0,
+    3.98
+   ],
+   "position_mm": [
+    -4022,
+    0,
+    3980
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.022,
+    0.0,
+    3.98
+   ],
+   "position_mm": [
+    4022,
+    0,
+    3980
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "quay_surface",
+   "role": "base",
+   "position_m": [
+    0.0,
+    2.4,
+    1.15
+   ],
+   "position_mm": [
+    0,
+    2400,
+    1150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "quay",
+   "compatible": [
+    "quay",
+    "walkway"
+   ]
+  },
+  {
+   "name": "lighthouse_base",
+   "role": "base",
+   "position_m": [
+    -2.4,
+    2.4,
+    1.15
+   ],
+   "position_mm": [
+    -2400,
+    2400,
+    1150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "lighthouse",
+   "compatible": [
+    "lighthouse",
+    "landmark"
+   ]
+  },
+  {
+   "name": "lantern_room",
+   "role": "mount",
+   "position_m": [
+    -2.4,
+    2.4,
+    5.6
+   ],
+   "position_mm": [
+    -2400,
+    2400,
+    5600
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "lantern",
+    "light"
+   ]
+  },
+  {
+   "name": "storehouse",
+   "role": "base",
+   "position_m": [
+    -0.1,
+    3.2,
+    1.15
+   ],
+   "position_mm": [
+    -100,
+    3200,
+    1150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "storehouse",
+   "compatible": [
+    "storehouse",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "mooring_bollard_1",
+   "role": "base",
+   "position_m": [
+    0.98,
+    2.31,
+    1.23
+   ],
+   "position_mm": [
+    980,
+    2310,
+    1230
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "bollard",
+   "compatible": [
+    "mooring",
+    "bollard"
+   ]
+  },
+  {
+   "name": "mooring_bollard_2",
+   "role": "base",
+   "position_m": [
+    2.16,
+    2.31,
+    1.23
+   ],
+   "position_mm": [
+    2160,
+    2310,
+    1230
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "bollard",
+   "compatible": [
+    "mooring",
+    "bollard"
+   ]
+  },
+  {
+   "name": "lifebuoy_post",
+   "role": "base",
+   "position_m": [
+    3.62,
+    2.6,
+    1.15
+   ],
+   "position_mm": [
+    3620,
+    2600,
+    1150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "lifebuoy",
+   "compatible": [
+    "lifebuoy",
+    "safety"
+   ]
+  },
+  {
+   "name": "quay_ladder",
+   "role": "mount",
+   "position_m": [
+    2.85,
+    2.13,
+    0.6
+   ],
+   "position_mm": [
+    2850,
+    2130,
+    600
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "ladder",
+   "compatible": [
+    "ladder",
+    "quay_wall"
+   ]
+  },
+  {
+   "name": "sign_board",
+   "role": "base",
+   "position_m": [
+    -3.1,
+    -3.65,
+    1.15
+   ],
+   "position_mm": [
+    -3100,
+    -3650,
+    1150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "sign",
+    "board"
+   ]
+  },
+  {
+   "name": "navigation_buoy",
+   "role": "base",
+   "position_m": [
+    1.7,
+    -1.75,
+    0.7
+   ],
+   "position_mm": [
+    1700,
+    -1750,
+    700
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "buoy",
+   "compatible": [
+    "buoy",
+    "navigation"
+   ]
+  },
+  {
+   "name": "sea_water",
+   "role": "base",
+   "position_m": [
+    3.2,
+    -3.2,
+    0.7
+   ],
+   "position_mm": [
+    3200,
+    -3200,
+    700
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "water",
+   "compatible": [
+    "sea",
+    "water"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.044,
+   8.0
+  ],
+  "height_m": 7.96,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "quay_surface",
+   "lighthouse_base",
+   "lantern_room",
+   "storehouse",
+   "mooring_bollard_1",
+   "mooring_bollard_2",
+   "lifebuoy_post",
+   "quay_ladder",
+   "sign_board",
+   "navigation_buoy",
+   "sea_water"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "corner"
+  ],
+  "tile_period_m": [
+   8.0,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 항구 등대·방파제 석축 코너 모듈(정면 -Y): 수면 z=0.70, 방파제 포장면 z=1.15, L자형 플랫폼(코너 x -4.0~-0.8 / y 0.8~4.0, 후면 암거 y 2.2~4.0, 좌측 암거 x -4.0~-2.2), 등대 중심 (-2.4, 2.4) 기단 r 1.46 m · 등실 상단 z≈7.96, 등대 창고 x -0.6~0.8 / y 2.5~3.9.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.044,
+   "y": 8.0,
+   "z": 7.96
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   3.98
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-71-harbor-lighthouse-breakwater-corner-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-71-harbor-lighthouse-breakwater-corner-module/arch-71-harbor-lighthouse-breakwater-corner-module.glb",
+   "bytes": 8479952,
+   "sha256": "608070374415415468cee776a67fd1301bea3d583634368555edf9d5846f411e"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/harbor-lighthouse-breakwater-corner-module/f-4dc9eb377a866bfa708dc6d401d3bd129b8ff9641b45dc637f66e3fc43fd61f2",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/harbor-lighthouse-breakwater-corner-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/harbor-lighthouse-breakwater-corner-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-71-harbor-lighthouse-breakwater-corner-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-71-harbor-lighthouse-breakwater-corner-module",
+  "release_title": "항구 등대·방파제 석축 코너 모듈 (Harbor Lighthouse and Breakwater Corner Module) — 원본 57,434 tris · 2K PBR",
+  "published_at": "2026-12-20T22:58:53Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-71-harbor-lighthouse-breakwater-corner-module.glb",
+    "format": "GLB",
+    "bytes": 8479952,
+    "sha256": "608070374415415468cee776a67fd1301bea3d583634368555edf9d5846f411e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-71-harbor-lighthouse-breakwater-corner-module/arch-71-harbor-lighthouse-breakwater-corner-module.glb",
+    "description": "GLB 단일 파일 · 57,434 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-71-harbor-lighthouse-breakwater-corner-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 7549334,
+    "sha256": "5c5dc83f41ca920a5ed2bd47c8d1354d3030471da02fcdd2e4783812e609ee4e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-71-harbor-lighthouse-breakwater-corner-module/arch-71-harbor-lighthouse-breakwater-corner-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-71-harbor-lighthouse-breakwater-corner-module.blend",
+    "format": "BLEND",
+    "bytes": 7091322,
+    "sha256": "db0b46dc2be386a8f1775a7f1f0e766027a59d98409eb6125b899052f7cc62bd",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-71-harbor-lighthouse-breakwater-corner-module/arch-71-harbor-lighthouse-breakwater-corner-module.blend",
+    "description": "Blender 5.0 · 57,434 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-71-harbor-lighthouse-breakwater-corner-module.fbx",
+    "format": "FBX",
+    "bytes": 1985900,
+    "sha256": "6eac28458fd9accd5dbc46a0961c9e26d37165da9997990c4ad16e60fdcda148",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-71-harbor-lighthouse-breakwater-corner-module/arch-71-harbor-lighthouse-breakwater-corner-module.fbx",
+    "description": "FBX · 57,434 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-71-harbor-lighthouse-breakwater-corner-module.obj",
+    "format": "OBJ",
+    "bytes": 4979659,
+    "sha256": "0376f17d6d5a60f8234333f5528de3d73e4ac3b7767c937bd33dcb81b35cb6b8",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-71-harbor-lighthouse-breakwater-corner-module/arch-71-harbor-lighthouse-breakwater-corner-module.obj",
+    "description": "Wavefront OBJ · 57,434 삼각형 · UV/노멀 · mtllib arch-71-harbor-lighthouse-breakwater-corner-module.mtl"
+   },
+   {
+    "filename": "arch-71-harbor-lighthouse-breakwater-corner-module.mtl",
+    "format": "MTL",
+    "bytes": 4688,
+    "sha256": "c44201ca0dcd8ebea8ea837872825f31998242b8e2fa0e826b4dbf9f692fddc8",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-71-harbor-lighthouse-breakwater-corner-module/arch-71-harbor-lighthouse-breakwater-corner-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-71-harbor-lighthouse-breakwater-corner-module.stl",
+    "format": "STL",
+    "bytes": 2871784,
+    "sha256": "bc4900fe847d327cd81bb721c7cce4f6b8c0b9ff326f0a2ff1684b74940733b5",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-71-harbor-lighthouse-breakwater-corner-module/arch-71-harbor-lighthouse-breakwater-corner-module.stl",
+    "description": "STL 바이너리 · 57,434 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-71-harbor-lighthouse-breakwater-corner-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 7029995,
+    "sha256": "59a3922ac2e358cb40afec909705094707e093b4bfe9f281b001fcbc56d20b29",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-71-harbor-lighthouse-breakwater-corner-module/arch-71-harbor-lighthouse-breakwater-corner-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-71-harbor-lighthouse-breakwater-corner-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 23430553,
+    "sha256": "7af6a3798e07e8679f457038c240b0b0005d105108ce217a256ac945a93cc330",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-71-harbor-lighthouse-breakwater-corner-module/arch-71-harbor-lighthouse-breakwater-corner-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 97,
+ "updated_at": "2026-12-20T23:58:01Z"
+}

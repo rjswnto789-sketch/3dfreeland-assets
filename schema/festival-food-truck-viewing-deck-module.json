@@ -1,0 +1,703 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "festival-food-truck-viewing-deck-module",
+ "name": {
+  "ko": "야외 음악 페스티벌 푸드트럭·관람 데크 모듈",
+  "en": "Outdoor Music Festival Food Truck and Viewing Deck Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "야외 음악 페스티벌 푸드트럭·관람 데크 모듈(Outdoor Music Festival Food Truck and Viewing Deck Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 4324 mm(그리드 2 m, 정면 -Y) 야외 음악 페스티벌 푸드트럭·관람 데크 모듈입니다. 잔디 마당과 자갈 패드, 빈티지 스텝밴 푸드트럭(크림·딥그린 도색, 캡·앞유리·전조등·그릴·바퀴 4개·루프 벤트·적재함·발전기·가스통), 서빙 해치(롤 셔터·카운터·어닝·내부 발광·튀김기·그릴·소스병·쟁반·팁자), 메뉴판(food_menu)·\"FESTIVAL EATS\" 간판·루프 전구, 원목 관람 데크(계단 3단·로프 기둥 8기·로프 난간), 비어 테이블 3개(쟁반·컵·병·랜턴), 굿즈 팝업 천막(발란스·배너·테이블·티셔츠 더미·에코백·가격표), 조명 폴 4기와 늘어진 전구 줄 5열·만국기 2열, 건초 베일 4개, A형 칠판 메뉴, 라인업 토템 보드, 페넌트 폴, 분리수거함 2개, 강철 군중 바리케이드가 포함됩니다. 크기 8.000 x 8.000 x 4.324 m · 삼각형 38,336개 · 오브젝트 350개 · 재질 30개 · PBR 텍스처 12세트(alu_brushed·awning·canvas_white·chrome·food_menu·planks·powder_black·rubber·steel_brushed·straw·turf·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-72-festival-food-truck-viewing-deck-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 야외 페스티벌·행사 공간 시각화, 캐주얼 게임 배경, 이벤트 부스 용도로 사용할 수 있습니다.",
+  "en": "Outdoor Music Festival Food Truck and Viewing Deck Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.000 × 8.000 × 4.324 m (X width × Y depth × Z height). Triangles: 38,336, 350 meshes. Materials: 30. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/festival-food-truck-viewing-deck-module"
+ },
+ "tags": [
+  "페스티벌",
+  "푸드트럭",
+  "관람데크",
+  "음악축제",
+  "전구줄",
+  "비어테이블",
+  "굿즈",
+  "천막",
+  "파라솔",
+  "건초",
+  "배리어",
+  "모듈형",
+  "Festival",
+  "Food Truck",
+  "Viewing Deck",
+  "String Lights",
+  "Beer Table",
+  "Merch Tent",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"야외 음악 페스티벌 푸드트럭·관람 데크 모듈 (Outdoor Music Festival Food Truck and Viewing Deck Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/festival-food-truck-viewing-deck-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 4.324
+  },
+  "dimensions_mm": [
+   8000,
+   8000,
+   4324
+  ],
+  "polygons": {
+   "triangles": 38336,
+   "vertices": null,
+   "meshes": 350,
+   "materials": 30
+  },
+  "materials": {
+   "count": 30,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "awning",
+    "canvas_white",
+    "chrome",
+    "food_menu",
+    "planks",
+    "powder_black",
+    "rubber",
+    "steel_brushed",
+    "straw",
+    "turf",
+    "workoak"
+   ],
+   "texture_sets_count": 12,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    4.324
+   ],
+   "position_mm": [
+    0,
+    0,
+    4324
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    2.162
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    2162
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    2.162
+   ],
+   "position_mm": [
+    0,
+    4000,
+    2162
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    2.162
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    2162
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    2.162
+   ],
+   "position_mm": [
+    4000,
+    0,
+    2162
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.1
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    100
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "festival_tile",
+   "compatible": [
+    "festival_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.1
+   ],
+   "position_mm": [
+    4000,
+    0,
+    100
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "festival_tile",
+   "compatible": [
+    "festival_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "festival_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.1
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "pathway",
+   "compatible": [
+    "pathway",
+    "visitor_flow"
+   ]
+  },
+  {
+   "name": "food_truck",
+   "role": "base",
+   "position_m": [
+    -1.95,
+    2.72,
+    0.1
+   ],
+   "position_mm": [
+    -1950,
+    2720,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "food_truck",
+   "compatible": [
+    "food_truck",
+    "vendor"
+   ]
+  },
+  {
+   "name": "serving_window",
+   "role": "front",
+   "position_m": [
+    -2.15,
+    1.6,
+    1.25
+   ],
+   "position_mm": [
+    -2150,
+    1600,
+    1250
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "service_window",
+   "compatible": [
+    "serving",
+    "counter"
+   ]
+  },
+  {
+   "name": "viewing_deck",
+   "role": "base",
+   "position_m": [
+    2.05,
+    -2.17,
+    0.56
+   ],
+   "position_mm": [
+    2050,
+    -2170,
+    560
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "deck",
+   "compatible": [
+    "deck",
+    "viewing"
+   ]
+  },
+  {
+   "name": "beer_table_1",
+   "role": "base",
+   "position_m": [
+    1.35,
+    -2.45,
+    0.56
+   ],
+   "position_mm": [
+    1350,
+    -2450,
+    560
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "beer_table",
+    "seating"
+   ]
+  },
+  {
+   "name": "merch_tent",
+   "role": "base",
+   "position_m": [
+    2.45,
+    2.45,
+    0.1
+   ],
+   "position_mm": [
+    2450,
+    2450,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "stall_slot",
+   "compatible": [
+    "merch",
+    "tent"
+   ]
+  },
+  {
+   "name": "light_pole_1",
+   "role": "base",
+   "position_m": [
+    0.23,
+    -0.83,
+    0.56
+   ],
+   "position_mm": [
+    230,
+    -830,
+    560
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "light_pole",
+   "compatible": [
+    "string_light",
+    "pole"
+   ]
+  },
+  {
+   "name": "hay_bale",
+   "role": "base",
+   "position_m": [
+    -1.12,
+    0.9,
+    0.1
+   ],
+   "position_mm": [
+    -1120,
+    900,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop",
+   "compatible": [
+    "hay_bale",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "crowd_barrier",
+   "role": "front",
+   "position_m": [
+    2.4,
+    -3.66,
+    0.1
+   ],
+   "position_mm": [
+    2400,
+    -3660,
+    100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "barrier",
+   "compatible": [
+    "barrier",
+    "safety"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.0
+  ],
+  "height_m": 4.324,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "festival_entry",
+   "food_truck",
+   "serving_window",
+   "viewing_deck",
+   "beer_table_1",
+   "merch_tent",
+   "light_pole_1",
+   "hay_bale",
+   "crowd_barrier"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 야외 음악 페스티벌 푸드트럭·관람 데크 모듈(정면 -Y): 잔디 z=0.10, 관람 데크 x 0.25~3.85 / y -3.5~-0.85 상면 z=0.56, 푸드트럭 x -3.75~-0.15 / y 1.65~3.8(서빙 해치 -Y 방향), 굿즈 천막 x 1.25~3.65 / y 1.25~3.65, 조명 폴 4기 상단 z≈4.18. edge_west/east에서 X축 8 m 주기로 잔디·데크를 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 4.324
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   2.162
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-72-festival-food-truck-viewing-deck-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-72-festival-food-truck-viewing-deck-module/arch-72-festival-food-truck-viewing-deck-module.glb",
+   "bytes": 7532328,
+   "sha256": "e966e57f732f778ba790403844ba90de6f18186b42e5e143583549ca436d3057"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/festival-food-truck-viewing-deck-module/f-959190c558937c668ae388f8d2a722c366b2055d947abe242241770736486d37",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/festival-food-truck-viewing-deck-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/festival-food-truck-viewing-deck-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-72-festival-food-truck-viewing-deck-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-72-festival-food-truck-viewing-deck-module",
+  "release_title": "야외 음악 페스티벌 푸드트럭·관람 데크 모듈 (Outdoor Music Festival Food Truck and Viewing Deck Module) — 원본 38,336 tris · 2K PBR",
+  "published_at": "2026-12-20T22:59:29Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-72-festival-food-truck-viewing-deck-module.glb",
+    "format": "GLB",
+    "bytes": 7532328,
+    "sha256": "e966e57f732f778ba790403844ba90de6f18186b42e5e143583549ca436d3057",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-72-festival-food-truck-viewing-deck-module/arch-72-festival-food-truck-viewing-deck-module.glb",
+    "description": "GLB 단일 파일 · 38,336 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-72-festival-food-truck-viewing-deck-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 6706562,
+    "sha256": "d4205ba0218a62de9de15d4ac880c27cff20fc84e85695c755bd24a07f353a8d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-72-festival-food-truck-viewing-deck-module/arch-72-festival-food-truck-viewing-deck-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-72-festival-food-truck-viewing-deck-module.blend",
+    "format": "BLEND",
+    "bytes": 6566170,
+    "sha256": "e6f9c56ce82c746cf5d2b32f4cdc35d0261c38ed7b44c153ddc68acc408f44bc",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-72-festival-food-truck-viewing-deck-module/arch-72-festival-food-truck-viewing-deck-module.blend",
+    "description": "Blender 5.0 · 38,336 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-72-festival-food-truck-viewing-deck-module.fbx",
+    "format": "FBX",
+    "bytes": 1641676,
+    "sha256": "c2cde7b87ae628a36504776d55ac2326c29e98c1d633dc7385ae0aa4a0096800",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-72-festival-food-truck-viewing-deck-module/arch-72-festival-food-truck-viewing-deck-module.fbx",
+    "description": "FBX · 38,336 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-72-festival-food-truck-viewing-deck-module.obj",
+    "format": "OBJ",
+    "bytes": 2947261,
+    "sha256": "88cf428d24629276f6e278d2f035fab4e3a3e6ba781ab7a7bb5f5351f4f26b6b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-72-festival-food-truck-viewing-deck-module/arch-72-festival-food-truck-viewing-deck-module.obj",
+    "description": "Wavefront OBJ · 38,336 삼각형 · UV/노멀 · mtllib arch-72-festival-food-truck-viewing-deck-module.mtl"
+   },
+   {
+    "filename": "arch-72-festival-food-truck-viewing-deck-module.mtl",
+    "format": "MTL",
+    "bytes": 6092,
+    "sha256": "84fa133f32d0abb94b898f9205e1adc487aa563af50e16f3d0a49faa8789fe26",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-72-festival-food-truck-viewing-deck-module/arch-72-festival-food-truck-viewing-deck-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-72-festival-food-truck-viewing-deck-module.stl",
+    "format": "STL",
+    "bytes": 1916884,
+    "sha256": "79d9887f1c0e5c8070f0d835ed8b9b53764bf57bb18a0f1840ce89a6bd2d1be4",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-72-festival-food-truck-viewing-deck-module/arch-72-festival-food-truck-viewing-deck-module.stl",
+    "description": "STL 바이너리 · 38,336 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-72-festival-food-truck-viewing-deck-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 6430384,
+    "sha256": "b102fd0c8ed108ac953e502b8d5dcfe4e8717efa14340c1279a339f8536c18cd",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-72-festival-food-truck-viewing-deck-module/arch-72-festival-food-truck-viewing-deck-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-72-festival-food-truck-viewing-deck-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 20447410,
+    "sha256": "4fc16154986d4bdb64353bd4c90ff24a75b62b55547098a592ce35a70fdfb4f6",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-72-festival-food-truck-viewing-deck-module/arch-72-festival-food-truck-viewing-deck-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 93,
+ "updated_at": "2026-12-20T23:58:01Z"
+}
