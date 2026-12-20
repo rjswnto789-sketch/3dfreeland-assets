@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T07:28:29Z",
+  "updated_at": "2026-12-20T07:29:06Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -47773,6 +47773,452 @@
         ]
       },
       "updated_at": "2026-12-20T07:24:59Z"
+    },
+    {
+      "id": "mri-scanner-machine",
+      "index": 70,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "병원 MRI 스캐너 & 환자 테이블",
+        "en": "Hospital MRI Scanner Gantry & Patient Table with Console"
+      },
+      "description": "병원 MRI 스캐너 & 환자 테이블(Hospital MRI Scanner Gantry & Patient Table with Console) — Free 3D Model · Free 3D Asset. 4200 x 3905 x 2560 mm 병원 MRI 스캐너 세트입니다. 3.0T MRI 갠트리(라운드 화이트 하우징·환형 전면 커버·LED 링 보어·내부 조명 링·보어 레일), 모터식 환자 테이블(매트리스 2단·시트·머리받침·담요·헤드코일 케이지·무릎받침·고정 스트랩·호출벌룬), 오퍼레이터 콘솔 카트(듀얼 모니터 ui_mri·키보드·마우스·인터콤·경고판), 조영제 주입기(듀얼 실린더·화면·IV 폴·수액백), MRI 룸 경고 입간판·ZONE IV 바닥선·트롤리(환자복·예비 코일)·백월 패널(MRI SUITE 01·MAGNET ON 램프)이 포함됩니다. 크기 4.200 x 3.905 x 2.560 m · 삼각형 44,134개 · 오브젝트 193개 · 재질 31개 · PBR 텍스처 11세트(alu_brushed·chrome·formcrete·grille·linen·plaster·powder_black·powderw·rubber·steel_brushed·ui_mri). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-70-mri-scanner-machine · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 병원·영상의학과·의료기기 시각화, 의료 아키비즈, 제품 렌더, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "MRI",
+        "자기공명영상",
+        "의료장비",
+        "병원",
+        "스캐너",
+        "갠트리",
+        "환자테이블",
+        "조영제주입기",
+        "콘솔",
+        "의료기기",
+        "아키비즈",
+        "MRI Scanner",
+        "MRI Machine",
+        "Medical Equipment",
+        "Hospital",
+        "Gantry",
+        "Patient Table",
+        "Contrast Injector",
+        "Radiology",
+        "Console",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/mri-scanner-machine",
+      "previews": [],
+      "specs": {
+        "triangles": 44134,
+        "objects": 193,
+        "materials": 31,
+        "dimensions_mm": [
+          4200,
+          3905,
+          2560
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "chrome",
+          "formcrete",
+          "grille",
+          "linen",
+          "plaster",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "steel_brushed",
+          "ui_mri"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-70-mri-scanner-machine",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-70-mri-scanner-machine",
+        "release_id": 489799103,
+        "title": "병원 MRI 스캐너 & 환자 테이블 (Hospital MRI Scanner Gantry & Patient Table with Console) — 원본 44,134 tris · 2K PBR",
+        "published_at": "2026-12-20T07:28:44Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-70-mri-scanner-machine.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 44,134 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine.glb",
+          "size": 6698484,
+          "sha256": "c5d8bc64f795289a43f83dd79770657b37bc854e742eb35aea808e0a04397fa4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a24b8767-6be1-4f2e-93a8-8c9f833fc31f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A08%3A52Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A08%3A49Z&ske=2026-12-20T08%3A08%3A52Z&sks=b&skv=2018-11-09&sig=7p1ZM8l8yUsaI3zZaWtiG%2BdS142apnx5m3IFWFqP%2F7k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MjA0MywibmJmIjoxNzk3NzUxNzQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QFwr-1hFDOf-hDUrkIyQKAJFe81uwgxqyISYnQ8wq2k&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6698484,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:29:03Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-70-mri-scanner-machine_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine_gltf.zip",
+          "size": 5747127,
+          "sha256": "b24f690c7c854d242c1641124caa9b5cb3cbefce7a829570df9f6cc996151c41",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7eacaea-f70c-4dee-a7d8-e9af74dd28a5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A07%3A41Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A07%3A06Z&ske=2026-12-20T08%3A07%3A41Z&sks=b&skv=2018-11-09&sig=hegebuY%2BvwUE%2FNJeI8QsCOxTHqtS3xfuncnVfjaMOTM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MjA0MywibmJmIjoxNzk3NzUxNzQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QFwr-1hFDOf-hDUrkIyQKAJFe81uwgxqyISYnQ8wq2k&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5747127,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:29:03Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-70-mri-scanner-machine.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 44,134 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine.blend",
+          "size": 5606556,
+          "sha256": "a7652d5d771f6bfa8aa37b432ddd386ec6f7351cada5f8bdbdb761e1ffa16fc5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5563a827-25fa-4982-bab2-b44b0426ae10?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A29%3A09Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A28%3A51Z&ske=2026-12-20T08%3A29%3A09Z&sks=b&skv=2018-11-09&sig=%2F9WjmNISIyhDpJNxfS0twSVMU34mi1um7q%2BMAxrada8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MjA0NCwibmJmIjoxNzk3NzUxNzQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0R1dJKmtCwK8htuEHdfLw7eko5Q0YYw8X_9yAwVBX9A&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5606556,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:29:03Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-70-mri-scanner-machine.fbx",
+          "format": "FBX",
+          "description": "FBX · 44,134 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine.fbx",
+          "size": 1300396,
+          "sha256": "d4015faba883e6c0d15ae47e6a2a4e19dcf7ab5b9da02d98883422a2a1d95660",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e15fa642-8f8b-4492-bb0f-c73ed236cd11?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A06%3A12Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A05%3A28Z&ske=2026-12-20T08%3A06%3A12Z&sks=b&skv=2018-11-09&sig=Oy4yy9qoDV%2BHSLtUfjLYUKHje%2FkJq2jMymKJCjOiECA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MjA0NCwibmJmIjoxNzk3NzUxNzQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0R1dJKmtCwK8htuEHdfLw7eko5Q0YYw8X_9yAwVBX9A&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1300396,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:29:04Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-70-mri-scanner-machine.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 44,134 삼각형 · UV/노멀 · mtllib props-70-mri-scanner-machine.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine.obj",
+          "size": 3163625,
+          "sha256": "af964c69797dc3962421088e5e691a1de0f6d1293e811bf0fe706a11c9cff635",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6b35a0a4-4c88-4913-bb41-f4a2c473f543?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A23%3A46Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A23%3A33Z&ske=2026-12-20T08%3A23%3A46Z&sks=b&skv=2018-11-09&sig=nF4tWE0oFG2EN%2BYvhK%2F0zaHMhka7wC%2F3oYLwoDg0lws%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MjA0NCwibmJmIjoxNzk3NzUxNzQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0R1dJKmtCwK8htuEHdfLw7eko5Q0YYw8X_9yAwVBX9A&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3163625,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:29:04Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-70-mri-scanner-machine.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine.mtl",
+          "size": 6098,
+          "sha256": "c0314f81243725ce8894abc13856b9e76e76d55e0b7cd6b59f5f4a10b2b9c37c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ec796e4a-3e93-4425-bbdd-20bb9a9ee63d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A16%3A21Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A15%3A59Z&ske=2026-12-20T08%3A16%3A21Z&sks=b&skv=2018-11-09&sig=pYLsaJMUkEh0hw1jdpDV4XrrqkePMTdRiQj4o0mOP%2BI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MjA0NSwibmJmIjoxNzk3NzUxNzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wFaT37s2227U-VCq3o1ngkCf40uOnpsEeNo_InSJbH4&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6098,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:29:04Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-70-mri-scanner-machine.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 44,134 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine.stl",
+          "size": 2206784,
+          "sha256": "9d264fcf600a3ae6029fc9c9da5b737054e910d8e19734890e073b418d28d071",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7b70f42c-98db-40a5-bc3f-9205d439bb70?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A06%3A29Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A06%3A27Z&ske=2026-12-20T08%3A06%3A29Z&sks=b&skv=2018-11-09&sig=3WmxPxDCtl0v1upmnyl3PEr9A6HUXnQVQsrX9Z6vkK0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MjA0NSwibmJmIjoxNzk3NzUxNzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wFaT37s2227U-VCq3o1ngkCf40uOnpsEeNo_InSJbH4&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2206784,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:29:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-70-mri-scanner-machine_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine_textures_2k.zip",
+          "size": 5358106,
+          "sha256": "bee9539894c211228ce0cc18847c363ff2b69550c598d0d86b5e976d1a981db8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/32d2b89b-2078-44b7-93bc-93f585d475f1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A14%3A43Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A14%3A08Z&ske=2026-12-20T08%3A14%3A43Z&sks=b&skv=2018-11-09&sig=Ehea96vIewetRb9rkplWVmx4275gfg8neMaS2eSoEKM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MjA0NSwibmJmIjoxNzk3NzUxNzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wFaT37s2227U-VCq3o1ngkCf40uOnpsEeNo_InSJbH4&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5358106,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:29:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-70-mri-scanner-machine_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine_complete.zip",
+          "size": 17785340,
+          "sha256": "fbc171154342f3ef97fe3dd42c8a57e68ebe275432050bb430e12dc511bd0509",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f7c3493b-f7a7-488d-9c9a-e176b2afd793?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A27%3A13Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A26%3A38Z&ske=2026-12-20T08%3A27%3A13Z&sks=b&skv=2018-11-09&sig=CmYKqZ11BJIZsQb3r9wKfMc8KBbBb2RBmYLbeFajvt4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MzU0NiwibmJmIjoxNzk3NzUxNzQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GpUbpegMWRbJAXMBtdhu-cXe90iKtuyBpxuMaaJY5Oo&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 17785340,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:29:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-70-mri-scanner-machine.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 44,134 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine.glb",
+            "size": 6698484,
+            "sha256": "c5d8bc64f795289a43f83dd79770657b37bc854e742eb35aea808e0a04397fa4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a24b8767-6be1-4f2e-93a8-8c9f833fc31f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A08%3A52Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A08%3A49Z&ske=2026-12-20T08%3A08%3A52Z&sks=b&skv=2018-11-09&sig=7p1ZM8l8yUsaI3zZaWtiG%2BdS142apnx5m3IFWFqP%2F7k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MjA0MywibmJmIjoxNzk3NzUxNzQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QFwr-1hFDOf-hDUrkIyQKAJFe81uwgxqyISYnQ8wq2k&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6698484,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:29:03Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-70-mri-scanner-machine_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine_gltf.zip",
+            "size": 5747127,
+            "sha256": "b24f690c7c854d242c1641124caa9b5cb3cbefce7a829570df9f6cc996151c41",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7eacaea-f70c-4dee-a7d8-e9af74dd28a5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A07%3A41Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A07%3A06Z&ske=2026-12-20T08%3A07%3A41Z&sks=b&skv=2018-11-09&sig=hegebuY%2BvwUE%2FNJeI8QsCOxTHqtS3xfuncnVfjaMOTM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MjA0MywibmJmIjoxNzk3NzUxNzQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QFwr-1hFDOf-hDUrkIyQKAJFe81uwgxqyISYnQ8wq2k&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5747127,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:29:03Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-70-mri-scanner-machine.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 44,134 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine.blend",
+            "size": 5606556,
+            "sha256": "a7652d5d771f6bfa8aa37b432ddd386ec6f7351cada5f8bdbdb761e1ffa16fc5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5563a827-25fa-4982-bab2-b44b0426ae10?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A29%3A09Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A28%3A51Z&ske=2026-12-20T08%3A29%3A09Z&sks=b&skv=2018-11-09&sig=%2F9WjmNISIyhDpJNxfS0twSVMU34mi1um7q%2BMAxrada8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MjA0NCwibmJmIjoxNzk3NzUxNzQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0R1dJKmtCwK8htuEHdfLw7eko5Q0YYw8X_9yAwVBX9A&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5606556,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:29:03Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-70-mri-scanner-machine.fbx",
+            "format": "FBX",
+            "description": "FBX · 44,134 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine.fbx",
+            "size": 1300396,
+            "sha256": "d4015faba883e6c0d15ae47e6a2a4e19dcf7ab5b9da02d98883422a2a1d95660",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e15fa642-8f8b-4492-bb0f-c73ed236cd11?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A06%3A12Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A05%3A28Z&ske=2026-12-20T08%3A06%3A12Z&sks=b&skv=2018-11-09&sig=Oy4yy9qoDV%2BHSLtUfjLYUKHje%2FkJq2jMymKJCjOiECA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MjA0NCwibmJmIjoxNzk3NzUxNzQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0R1dJKmtCwK8htuEHdfLw7eko5Q0YYw8X_9yAwVBX9A&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1300396,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:29:04Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-70-mri-scanner-machine.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 44,134 삼각형 · UV/노멀 · mtllib props-70-mri-scanner-machine.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine.obj",
+            "size": 3163625,
+            "sha256": "af964c69797dc3962421088e5e691a1de0f6d1293e811bf0fe706a11c9cff635",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6b35a0a4-4c88-4913-bb41-f4a2c473f543?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A23%3A46Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A23%3A33Z&ske=2026-12-20T08%3A23%3A46Z&sks=b&skv=2018-11-09&sig=nF4tWE0oFG2EN%2BYvhK%2F0zaHMhka7wC%2F3oYLwoDg0lws%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MjA0NCwibmJmIjoxNzk3NzUxNzQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0R1dJKmtCwK8htuEHdfLw7eko5Q0YYw8X_9yAwVBX9A&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3163625,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:29:04Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-70-mri-scanner-machine.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine.mtl",
+            "size": 6098,
+            "sha256": "c0314f81243725ce8894abc13856b9e76e76d55e0b7cd6b59f5f4a10b2b9c37c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ec796e4a-3e93-4425-bbdd-20bb9a9ee63d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A16%3A21Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A15%3A59Z&ske=2026-12-20T08%3A16%3A21Z&sks=b&skv=2018-11-09&sig=pYLsaJMUkEh0hw1jdpDV4XrrqkePMTdRiQj4o0mOP%2BI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MjA0NSwibmJmIjoxNzk3NzUxNzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wFaT37s2227U-VCq3o1ngkCf40uOnpsEeNo_InSJbH4&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6098,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:29:04Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-70-mri-scanner-machine.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 44,134 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine.stl",
+            "size": 2206784,
+            "sha256": "9d264fcf600a3ae6029fc9c9da5b737054e910d8e19734890e073b418d28d071",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7b70f42c-98db-40a5-bc3f-9205d439bb70?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A06%3A29Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A06%3A27Z&ske=2026-12-20T08%3A06%3A29Z&sks=b&skv=2018-11-09&sig=3WmxPxDCtl0v1upmnyl3PEr9A6HUXnQVQsrX9Z6vkK0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MjA0NSwibmJmIjoxNzk3NzUxNzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wFaT37s2227U-VCq3o1ngkCf40uOnpsEeNo_InSJbH4&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2206784,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:29:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-70-mri-scanner-machine_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine_textures_2k.zip",
+            "size": 5358106,
+            "sha256": "bee9539894c211228ce0cc18847c363ff2b69550c598d0d86b5e976d1a981db8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/32d2b89b-2078-44b7-93bc-93f585d475f1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A14%3A43Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A14%3A08Z&ske=2026-12-20T08%3A14%3A43Z&sks=b&skv=2018-11-09&sig=Ehea96vIewetRb9rkplWVmx4275gfg8neMaS2eSoEKM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MjA0NSwibmJmIjoxNzk3NzUxNzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wFaT37s2227U-VCq3o1ngkCf40uOnpsEeNo_InSJbH4&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5358106,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:29:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-70-mri-scanner-machine_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-70-mri-scanner-machine/props-70-mri-scanner-machine_complete.zip",
+            "size": 17785340,
+            "sha256": "fbc171154342f3ef97fe3dd42c8a57e68ebe275432050bb430e12dc511bd0509",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f7c3493b-f7a7-488d-9c9a-e176b2afd793?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A27%3A13Z&rscd=attachment%3B+filename%3Dprops-70-mri-scanner-machine_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A26%3A38Z&ske=2026-12-20T08%3A27%3A13Z&sks=b&skv=2018-11-09&sig=CmYKqZ11BJIZsQb3r9wKfMc8KBbBb2RBmYLbeFajvt4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MzU0NiwibmJmIjoxNzk3NzUxNzQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GpUbpegMWRbJAXMBtdhu-cXe90iKtuyBpxuMaaJY5Oo&response-content-disposition=attachment%3B%20filename%3Dprops-70-mri-scanner-machine_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 17785340,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:29:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T07:29:06Z"
     }
   ]
 }
