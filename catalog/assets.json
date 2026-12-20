@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T23:01:08Z",
+  "updated_at": "2026-12-20T23:01:45Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -115942,6 +115942,457 @@
         ]
       },
       "updated_at": "2026-12-20T08:46:19Z"
+    },
+    {
+      "id": "european-tram-stop-stone-pavement-module",
+      "index": 73,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "유럽풍 트램 정류장·석재 보도 모듈",
+        "en": "European Tram Stop and Stone Pavement Module"
+      },
+      "description": "유럽풍 트램 정류장·석재 보도 모듈(European Tram Stop and Stone Pavement Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 5560 mm(그리드 2 m, 정면 -Y) 유럽풍 트램 정류장·석재 보도 모듈입니다. 코블스톤 차도와 매설 트램 레일 2열(홈·플랜지), 화강암 연석, 석재 보도, 승강장 석판과 갓돌·점자블록·안전선, 주철·유리 트램 쉘터(홈 파이프 기둥 4기·피치 유리 지붕·서까래·크레스팅·유리 후벽·측면 유리·원목 벤치·쓰레기통·노선도 화면(ui_station)·시간표·광고 라이트박스·역명판 \"CENTRAL STATION · TRAM 12 · 14\"), 주철 정류장 표지(녹색 H 원판), 주철 가로등 2기(육각 랜턴), 모리스 광고 기둥(포스터 원통·녹청 지붕), 화강암 화단 3개(관목·꽃), 자전거 거치대 3기, 차단 볼라드 4기, 전차선 가선 폴과 지지 암·전차선이 포함됩니다. 크기 8.000 x 8.000 x 5.560 m · 삼각형 28,998개 · 오브젝트 214개 · 재질 25개 · PBR 텍스처 13세트(ad_poster·cobble·forgediron·granite·leaf·leaf_dark·patina·paver·slate·steel_brushed·tactile_paving·ui_station·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-73-european-tram-stop-stone-pavement-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 유럽 도시·트램 거리 아키비즈, 도시 게임 배경, 관광 VR 용도로 사용할 수 있습니다.",
+      "tags": [
+        "트램",
+        "정류장",
+        "유럽",
+        "석재보도",
+        "코블스톤",
+        "선로",
+        "쉘터",
+        "가로등",
+        "모리스기둥",
+        "점자블록",
+        "전차선",
+        "모듈형",
+        "Tram Stop",
+        "Streetcar",
+        "European",
+        "Cobblestone",
+        "Shelter",
+        "Street Lamp",
+        "Advertising Column",
+        "Tactile Paving",
+        "Catenary",
+        "Rails",
+        "Transit",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/european-tram-stop-stone-pavement-module",
+      "previews": [],
+      "specs": {
+        "triangles": 28998,
+        "objects": 214,
+        "materials": 25,
+        "dimensions_mm": [
+          8000,
+          8000,
+          5560
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "ad_poster",
+          "cobble",
+          "forgediron",
+          "granite",
+          "leaf",
+          "leaf_dark",
+          "patina",
+          "paver",
+          "slate",
+          "steel_brushed",
+          "tactile_paving",
+          "ui_station",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-73-european-tram-stop-stone-pavement-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-73-european-tram-stop-stone-pavement-module",
+        "release_id": 490486278,
+        "title": "유럽풍 트램 정류장·석재 보도 모듈 (European Tram Stop and Stone Pavement Module) — 원본 28,998 tris · 2K PBR",
+        "published_at": "2026-12-20T23:01:21Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-73-european-tram-stop-stone-pavement-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 28,998 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module.glb",
+          "size": 7225156,
+          "sha256": "fc9a2e1fba228b0c15760214039de61ed66f04ddae03d729c90b96204366f92b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cc9a2374-38a7-4042-985a-d4866590e22e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A50%3A06Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A49%3A27Z&ske=2026-12-20T23%3A50%3A06Z&sks=b&skv=2018-11-09&sig=OX9%2BLi6BmQWvq4mtY4b70kQ%2BPhF56Mgn0HZ4%2FglGgQg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwODAwMiwibmJmIjoxNzk3ODA3NzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CP1Ayjl1ffps96Pt_h9KwNIIfr8LgVHunmI9urk3fI8&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7225156,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:01:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-73-european-tram-stop-stone-pavement-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module_gltf.zip",
+          "size": 7018995,
+          "sha256": "467521abda39627fe6179010eb2285d19eb965841e7b835427109ad8c1997776",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/39a728c9-bb30-417e-9139-db0f1be72d1e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A49%3A34Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A48%3A45Z&ske=2026-12-20T23%3A49%3A34Z&sks=b&skv=2018-11-09&sig=0MtphAIPb%2BvnzdzHhkduvLYPvhuOjmO7dIuH7RTSUWo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwODAwMywibmJmIjoxNzk3ODA3NzAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.l0A9BLOh4ZAXcCxOdK7HLGU__WOSUgVcwrLWg1rZ0X8&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7018995,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:01:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-73-european-tram-stop-stone-pavement-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 28,998 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module.blend",
+          "size": 6601097,
+          "sha256": "96865b908bbcf58ebe79bd339b2151c0b57930287bc4dcdbae36fcb04c756a8a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/aa30c8e0-bdea-41e8-b6fc-d65b578107aa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A47%3A25Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A46%3A26Z&ske=2026-12-20T23%3A47%3A25Z&sks=b&skv=2018-11-09&sig=WAhrUAyCeNhXONXR0uPHURWZiNQX1MEIKBpCg5Dc3F8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwODAwMywibmJmIjoxNzk3ODA3NzAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.l0A9BLOh4ZAXcCxOdK7HLGU__WOSUgVcwrLWg1rZ0X8&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6601097,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:01:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-73-european-tram-stop-stone-pavement-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 28,998 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module.fbx",
+          "size": 1147164,
+          "sha256": "d36294e87bd1b2385638ad7d8931ed9a43435c5fd35ba5af040ddd7ca5cbc8c5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5893127e-54cd-466c-bcdd-a1b9f58c509c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A46%3A41Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A46%3A20Z&ske=2026-12-20T23%3A46%3A41Z&sks=b&skv=2018-11-09&sig=J8bBpdCpajDYNJvJtSY8VZ7FOkRx6bEQrJNI9k84%2Fy4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwODAwNCwibmJmIjoxNzk3ODA3NzA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TQYJWpWoXOyhJ3uDlcTzlPgzTlpXX7a_9J2T0cydbg0&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1147164,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:01:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-73-european-tram-stop-stone-pavement-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 28,998 삼각형 · UV/노멀 · mtllib arch-73-european-tram-stop-stone-pavement-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module.obj",
+          "size": 2199958,
+          "sha256": "f1b7c880eb127ddddcb09584d5e004fc45986adfe99c36ae44d342147b221c45",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f75b01fd-1a37-4aa6-a09d-128292b5c7db?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A50%3A16Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A49%3A56Z&ske=2026-12-20T23%3A50%3A16Z&sks=b&skv=2018-11-09&sig=G9204xx61DvuDWJ9AXvlm9TzVuwOZEedPkTSMAQPGqM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwODAwNCwibmJmIjoxNzk3ODA3NzA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TQYJWpWoXOyhJ3uDlcTzlPgzTlpXX7a_9J2T0cydbg0&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2199958,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:01:44Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-73-european-tram-stop-stone-pavement-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module.mtl",
+          "size": 4805,
+          "sha256": "ae431a2d8d9fb109c6548bc24c6c714c022ac1384604c9865e6887bd93c3c930",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ddc66c93-3de9-46aa-a95b-5f4f4cc4b243?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A36%3A03Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A35%3A11Z&ske=2026-12-20T23%3A36%3A03Z&sks=b&skv=2018-11-09&sig=igQZVw7TWEUOQW17xvlanESs311xQ2Sk2q2047d%2BTjI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwODAwNCwibmJmIjoxNzk3ODA3NzA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TQYJWpWoXOyhJ3uDlcTzlPgzTlpXX7a_9J2T0cydbg0&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4805,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:01:44Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-73-european-tram-stop-stone-pavement-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 28,998 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module.stl",
+          "size": 1449984,
+          "sha256": "4c0738c2b22246b84a9d30f4d1c7a776b277805514cd5a3a84475a5c61bfee7d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f7a0e75b-793c-4046-9481-3c2f9f4a2914?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A50%3A18Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A49%3A27Z&ske=2026-12-20T23%3A50%3A18Z&sks=b&skv=2018-11-09&sig=tpaAuAWwpMIQgpO8miM%2BA2KNA9TscucCaN9a2SjZjFs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwODAwNCwibmJmIjoxNzk3ODA3NzA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TQYJWpWoXOyhJ3uDlcTzlPgzTlpXX7a_9J2T0cydbg0&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1449984,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:01:44Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-73-european-tram-stop-stone-pavement-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module_textures_2k.zip",
+          "size": 6759301,
+          "sha256": "d1271cb186d09f7c5648bf6a31a22a2c980d9bad65c243ace3ab1e2981e45513",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a2b266a2-c97a-4694-b555-0b3dcc3c4b48?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A49%3A28Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A49%3A28Z&ske=2026-12-20T23%3A49%3A28Z&sks=b&skv=2018-11-09&sig=kH5npKwzSV289RZtH3EqN4joLvyFTl9qVfa4RrD6vvA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwODAwNSwibmJmIjoxNzk3ODA3NzA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Xc001AAKeIAeATzxvjIny0b4V402Ar7-HElgNyEm9UE&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6759301,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:01:45Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-73-european-tram-stop-stone-pavement-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module_complete.zip",
+          "size": 20494996,
+          "sha256": "23a8c2669e330484027a52e8aab910461148d22c5d63c1eb7eab6c3a1d096f64",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bc0a5374-d032-4b9d-b74f-22c49b56f7fd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A55%3A32Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A54%3A50Z&ske=2026-12-20T23%3A55%3A32Z&sks=b&skv=2018-11-09&sig=9N8d3kuVgl0sK3RA6%2FjGKeCAaz7%2F8%2B26Heh8IBdQ300%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwOTUwNSwibmJmIjoxNzk3ODA3NzA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lkZDVsfI_DGVBYxQZDIOozHswNCYnmQgees8lh1aYEY&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 20494996,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:01:45Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-73-european-tram-stop-stone-pavement-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 28,998 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module.glb",
+            "size": 7225156,
+            "sha256": "fc9a2e1fba228b0c15760214039de61ed66f04ddae03d729c90b96204366f92b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cc9a2374-38a7-4042-985a-d4866590e22e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A50%3A06Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A49%3A27Z&ske=2026-12-20T23%3A50%3A06Z&sks=b&skv=2018-11-09&sig=OX9%2BLi6BmQWvq4mtY4b70kQ%2BPhF56Mgn0HZ4%2FglGgQg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwODAwMiwibmJmIjoxNzk3ODA3NzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CP1Ayjl1ffps96Pt_h9KwNIIfr8LgVHunmI9urk3fI8&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7225156,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:01:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-73-european-tram-stop-stone-pavement-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module_gltf.zip",
+            "size": 7018995,
+            "sha256": "467521abda39627fe6179010eb2285d19eb965841e7b835427109ad8c1997776",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/39a728c9-bb30-417e-9139-db0f1be72d1e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A49%3A34Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A48%3A45Z&ske=2026-12-20T23%3A49%3A34Z&sks=b&skv=2018-11-09&sig=0MtphAIPb%2BvnzdzHhkduvLYPvhuOjmO7dIuH7RTSUWo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwODAwMywibmJmIjoxNzk3ODA3NzAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.l0A9BLOh4ZAXcCxOdK7HLGU__WOSUgVcwrLWg1rZ0X8&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7018995,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:01:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-73-european-tram-stop-stone-pavement-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 28,998 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module.blend",
+            "size": 6601097,
+            "sha256": "96865b908bbcf58ebe79bd339b2151c0b57930287bc4dcdbae36fcb04c756a8a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/aa30c8e0-bdea-41e8-b6fc-d65b578107aa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A47%3A25Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A46%3A26Z&ske=2026-12-20T23%3A47%3A25Z&sks=b&skv=2018-11-09&sig=WAhrUAyCeNhXONXR0uPHURWZiNQX1MEIKBpCg5Dc3F8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwODAwMywibmJmIjoxNzk3ODA3NzAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.l0A9BLOh4ZAXcCxOdK7HLGU__WOSUgVcwrLWg1rZ0X8&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6601097,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:01:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-73-european-tram-stop-stone-pavement-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 28,998 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module.fbx",
+            "size": 1147164,
+            "sha256": "d36294e87bd1b2385638ad7d8931ed9a43435c5fd35ba5af040ddd7ca5cbc8c5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5893127e-54cd-466c-bcdd-a1b9f58c509c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A46%3A41Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A46%3A20Z&ske=2026-12-20T23%3A46%3A41Z&sks=b&skv=2018-11-09&sig=J8bBpdCpajDYNJvJtSY8VZ7FOkRx6bEQrJNI9k84%2Fy4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwODAwNCwibmJmIjoxNzk3ODA3NzA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TQYJWpWoXOyhJ3uDlcTzlPgzTlpXX7a_9J2T0cydbg0&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1147164,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:01:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-73-european-tram-stop-stone-pavement-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 28,998 삼각형 · UV/노멀 · mtllib arch-73-european-tram-stop-stone-pavement-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module.obj",
+            "size": 2199958,
+            "sha256": "f1b7c880eb127ddddcb09584d5e004fc45986adfe99c36ae44d342147b221c45",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f75b01fd-1a37-4aa6-a09d-128292b5c7db?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A50%3A16Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A49%3A56Z&ske=2026-12-20T23%3A50%3A16Z&sks=b&skv=2018-11-09&sig=G9204xx61DvuDWJ9AXvlm9TzVuwOZEedPkTSMAQPGqM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwODAwNCwibmJmIjoxNzk3ODA3NzA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TQYJWpWoXOyhJ3uDlcTzlPgzTlpXX7a_9J2T0cydbg0&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2199958,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:01:44Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-73-european-tram-stop-stone-pavement-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module.mtl",
+            "size": 4805,
+            "sha256": "ae431a2d8d9fb109c6548bc24c6c714c022ac1384604c9865e6887bd93c3c930",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ddc66c93-3de9-46aa-a95b-5f4f4cc4b243?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A36%3A03Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A35%3A11Z&ske=2026-12-20T23%3A36%3A03Z&sks=b&skv=2018-11-09&sig=igQZVw7TWEUOQW17xvlanESs311xQ2Sk2q2047d%2BTjI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwODAwNCwibmJmIjoxNzk3ODA3NzA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TQYJWpWoXOyhJ3uDlcTzlPgzTlpXX7a_9J2T0cydbg0&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4805,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:01:44Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-73-european-tram-stop-stone-pavement-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 28,998 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module.stl",
+            "size": 1449984,
+            "sha256": "4c0738c2b22246b84a9d30f4d1c7a776b277805514cd5a3a84475a5c61bfee7d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f7a0e75b-793c-4046-9481-3c2f9f4a2914?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A50%3A18Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A49%3A27Z&ske=2026-12-20T23%3A50%3A18Z&sks=b&skv=2018-11-09&sig=tpaAuAWwpMIQgpO8miM%2BA2KNA9TscucCaN9a2SjZjFs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwODAwNCwibmJmIjoxNzk3ODA3NzA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TQYJWpWoXOyhJ3uDlcTzlPgzTlpXX7a_9J2T0cydbg0&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1449984,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:01:44Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-73-european-tram-stop-stone-pavement-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module_textures_2k.zip",
+            "size": 6759301,
+            "sha256": "d1271cb186d09f7c5648bf6a31a22a2c980d9bad65c243ace3ab1e2981e45513",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a2b266a2-c97a-4694-b555-0b3dcc3c4b48?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A49%3A28Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A49%3A28Z&ske=2026-12-20T23%3A49%3A28Z&sks=b&skv=2018-11-09&sig=kH5npKwzSV289RZtH3EqN4joLvyFTl9qVfa4RrD6vvA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwODAwNSwibmJmIjoxNzk3ODA3NzA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Xc001AAKeIAeATzxvjIny0b4V402Ar7-HElgNyEm9UE&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6759301,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:01:45Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-73-european-tram-stop-stone-pavement-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-73-european-tram-stop-stone-pavement-module/arch-73-european-tram-stop-stone-pavement-module_complete.zip",
+            "size": 20494996,
+            "sha256": "23a8c2669e330484027a52e8aab910461148d22c5d63c1eb7eab6c3a1d096f64",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bc0a5374-d032-4b9d-b74f-22c49b56f7fd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A55%3A32Z&rscd=attachment%3B+filename%3Darch-73-european-tram-stop-stone-pavement-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A54%3A50Z&ske=2026-12-20T23%3A55%3A32Z&sks=b&skv=2018-11-09&sig=9N8d3kuVgl0sK3RA6%2FjGKeCAaz7%2F8%2B26Heh8IBdQ300%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwOTUwNSwibmJmIjoxNzk3ODA3NzA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lkZDVsfI_DGVBYxQZDIOozHswNCYnmQgees8lh1aYEY&response-content-disposition=attachment%3B%20filename%3Darch-73-european-tram-stop-stone-pavement-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 20494996,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:01:45Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T23:01:45Z"
     },
     {
       "id": "airport-self-service-baggage-drop-kiosk",
