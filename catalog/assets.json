@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T19:28:20Z",
+  "updated_at": "2026-12-20T19:29:00Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -88594,6 +88594,450 @@
         ]
       },
       "updated_at": "2026-12-20T04:14:00Z"
+    },
+    {
+      "id": "theme-park-ferris-wheel-boarding-module",
+      "index": 60,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "테마파크 대관람차 승강장 모듈",
+        "en": "Theme Park Ferris Wheel Boarding Module"
+      },
+      "description": "테마파크 대관람차 승강장 모듈(Theme Park Ferris Wheel Boarding Module) — Free 3D Model · Free 3D Asset. 9045 x 8972 x 8840 mm(그리드 2 m) 테마파크 대관람차 승강장 모듈입니다. 목재 승강 데크(계단 4단·연석 난간·승차 안전선), 대관람차 하부 아크(반지름 5.4 m 백색 이중 림 튜브·림 조인트·스포크·허브 드럼과 플랜지 액슬·A프레임 다리 4본·가새·기초·구동 기어박스와 모터), 행잉 곤돌라 5대(행거·유리 창밴드·벤치·지붕·번호판, 노랑·빨강·청록·파랑), 입구 아치(FERRIS WHEEL 입체 글씨·전구 30개·삼각기), 팔각 매표소(줄무늬 천 지붕·TICKETS 간판·요금표), 스위치백 줄서기 벨트, CONTROL 운전실과 제어 콘솔, 지구 가로등, 벤치·쓰레기통·화단·삼각기 줄이 포함됩니다. 크기 9.045 x 8.972 x 8.840 m · 삼각형 46,932개 · 오브젝트 572개 · 재질 26개 · PBR 텍스처 13세트(awning·brass_brushed·castcrete·forgediron·hazardstripe·leaf·planks·powder_black·steel_brushed·terracotta·terrazzo·treadplate·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-60-theme-park-ferris-wheel-boarding-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 테마파크·놀이공원 아키비즈, 파티·행사 공간, 게임·VR 놀이공원 용도로 사용할 수 있습니다.",
+      "tags": [
+        "대관람차",
+        "놀이공원",
+        "테마파크",
+        "승강장",
+        "곤돌라",
+        "매표소",
+        "입구아치",
+        "전구",
+        "줄서기",
+        "운전실",
+        "모듈형",
+        "Ferris Wheel",
+        "Theme Park",
+        "Amusement",
+        "Gondola",
+        "Boarding Platform",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/theme-park-ferris-wheel-boarding-module",
+      "previews": [],
+      "specs": {
+        "triangles": 46932,
+        "objects": 572,
+        "materials": 26,
+        "dimensions_mm": [
+          9045,
+          8972,
+          8840
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "awning",
+          "brass_brushed",
+          "castcrete",
+          "forgediron",
+          "hazardstripe",
+          "leaf",
+          "planks",
+          "powder_black",
+          "steel_brushed",
+          "terracotta",
+          "terrazzo",
+          "treadplate",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-60-theme-park-ferris-wheel-boarding-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-60-theme-park-ferris-wheel-boarding-module",
+        "release_id": 490334268,
+        "title": "테마파크 대관람차 승강장 모듈 (Theme Park Ferris Wheel Boarding Module) — 원본 46,932 tris · 2K PBR",
+        "published_at": "2026-12-20T19:28:37Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-60-theme-park-ferris-wheel-boarding-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 46,932 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.glb",
+          "size": 7123852,
+          "sha256": "13180e52ec34022c081dcc60850282ac9498f701b13b906580aa3de929164e78",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/63183a2a-1a5e-4044-b27d-0848d6e44387?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A17%3A04Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A16%3A38Z&ske=2026-12-20T20%3A17%3A04Z&sks=b&skv=2018-11-09&sig=9vC%2BUPsad7k3EA0Pag5ULRkILfYEDxkP8NFmgJFkCXU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIzNywibmJmIjoxNzk3Nzk0OTM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qmxd9WGoWVoXVKCflTQyRhnDx3EUrFk_f-giuJzZ8Wk&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7123852,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:28:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-60-theme-park-ferris-wheel-boarding-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module_gltf.zip",
+          "size": 6673402,
+          "sha256": "7cf9f7612ceaf911c538667a9800d44bc50b2264957090971238fb49cc5e9d53",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2447d1d4-513a-4ef9-b202-0f703882a58c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A14%3A41Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A14%3A12Z&ske=2026-12-20T20%3A14%3A41Z&sks=b&skv=2018-11-09&sig=gTWFazqE3aecah3qNYEcwF3ybdz%2BqXIen9h2r5e6L2w%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIzOCwibmJmIjoxNzk3Nzk0OTM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Nsnq1zfql1x-ym-TN2prYP92PW405YfXV1bJ71MG7_c&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6673402,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:28:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-60-theme-park-ferris-wheel-boarding-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 46,932 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.blend",
+          "size": 5771342,
+          "sha256": "64b8ed2be64fd3a59e8f67c6cac9abd7821634f74a507f66fcf281a600ebf377",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/43cff95f-daf8-4368-8ba7-aa4f2020ecf4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A13%3A02Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A47Z&ske=2026-12-20T20%3A13%3A02Z&sks=b&skv=2018-11-09&sig=BmZrhrU55%2BcN4mazx23cUshYA6Zb%2BmlCuYlCwFlYguA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIzOCwibmJmIjoxNzk3Nzk0OTM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Nsnq1zfql1x-ym-TN2prYP92PW405YfXV1bJ71MG7_c&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5771342,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:28:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-60-theme-park-ferris-wheel-boarding-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 46,932 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.fbx",
+          "size": 2344588,
+          "sha256": "fc1c26e132952658eba567dab3f17ffe0e2750f1588ce851fd318e74677f2b82",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3ab3a48d-5ac5-4101-a886-1d21cdf49afa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A18%3A40Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A18%3A37Z&ske=2026-12-20T20%3A18%3A40Z&sks=b&skv=2018-11-09&sig=bjNW1bhgxwVOWYAliNX2PUBov%2Bad6zv%2BS8fT3vXcTM8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIzOCwibmJmIjoxNzk3Nzk0OTM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Nsnq1zfql1x-ym-TN2prYP92PW405YfXV1bJ71MG7_c&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2344588,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:28:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-60-theme-park-ferris-wheel-boarding-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 46,932 삼각형 · UV/노멀 · mtllib arch-60-theme-park-ferris-wheel-boarding-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.obj",
+          "size": 3913843,
+          "sha256": "8ce3673029010469c5b1116bc5b2a4a3a5697707a7f2aefe4ee3e6babaf3ae70",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/39c2783f-3f80-46db-8f69-45ef3fb0c0eb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A22%3A07Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A21%3A18Z&ske=2026-12-20T20%3A22%3A07Z&sks=b&skv=2018-11-09&sig=fNE2r3Ee7uqKVOlFr9cj8piFAbo1mNqKVkwdmXaeFC4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIzOSwibmJmIjoxNzk3Nzk0OTM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OEfI6IRpAbfCP-8qJT9l0nUohQm832Ajv4As8MHhGZg&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3913843,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:28:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-60-theme-park-ferris-wheel-boarding-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.mtl",
+          "size": 4655,
+          "sha256": "16880b2fa38e10658e0846677c2f1c98c9c6197e74a291f326c6969f4297a51c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b9d81feb-bc4e-448f-8e16-8cb16dc569b2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A24%3A40Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A24%3A16Z&ske=2026-12-20T20%3A24%3A40Z&sks=b&skv=2018-11-09&sig=wEXS2nR7uAyNjaVytJReKo3vsQwiz0nuPjQM1GOEMvU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIzOSwibmJmIjoxNzk3Nzk0OTM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OEfI6IRpAbfCP-8qJT9l0nUohQm832Ajv4As8MHhGZg&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4655,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:28:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-60-theme-park-ferris-wheel-boarding-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 46,932 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.stl",
+          "size": 2346684,
+          "sha256": "51d07852c2df092b3116547734ec3d530bf4f5c2980b78f0ca3a7d3b0382887f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/609df9e7-a8c5-428d-a65c-68078eabf829?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A10%3A12Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A10%3A07Z&ske=2026-12-20T20%3A10%3A12Z&sks=b&skv=2018-11-09&sig=eOLhRl4H6F4j3N63apCLJyOsEJFw%2BDcHIB%2BFqD1Mgdc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIzOSwibmJmIjoxNzk3Nzk0OTM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OEfI6IRpAbfCP-8qJT9l0nUohQm832Ajv4As8MHhGZg&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2346684,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:28:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-60-theme-park-ferris-wheel-boarding-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module_textures_2k.zip",
+          "size": 6430702,
+          "sha256": "4b3fabb05c4626adb64f2cbd746cb2e4894c8865b7a8d0f3a8f01b6432ee7db4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c4c56078-0ccb-420b-9637-1d295331a377?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A02%3A49Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A02%3A41Z&ske=2026-12-20T20%3A02%3A49Z&sks=b&skv=2018-11-09&sig=SvRii8FpHelUUkN4S3mYP9gXqOUpxvCEmmpafdPJUTY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI0MCwibmJmIjoxNzk3Nzk0OTQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.F7ea-6h2M7Zwp3Ih7SWRKsi0bN4fGmzg4LcWzbjMdbY&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6430702,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:28:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-60-theme-park-ferris-wheel-boarding-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module_complete.zip",
+          "size": 19032153,
+          "sha256": "d94f7a78a5259400c24e8d0d21be373be09c3b920343a67f5210c8dc9a78e881",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/609843b1-cab9-494a-a162-32017729240c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A17%3A45Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A17%3A08Z&ske=2026-12-20T20%3A17%3A45Z&sks=b&skv=2018-11-09&sig=HRsdlIrZsWPbjNfXUG2PeJCfZSWt%2BeeVN7grIcWDxAg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5Njc0MCwibmJmIjoxNzk3Nzk0OTQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7tM03Tuv81-ZvEChvjr7wnkOK79Z3rPg28BxEgPAy-M&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 19032153,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:29:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-60-theme-park-ferris-wheel-boarding-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 46,932 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.glb",
+            "size": 7123852,
+            "sha256": "13180e52ec34022c081dcc60850282ac9498f701b13b906580aa3de929164e78",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/63183a2a-1a5e-4044-b27d-0848d6e44387?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A17%3A04Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A16%3A38Z&ske=2026-12-20T20%3A17%3A04Z&sks=b&skv=2018-11-09&sig=9vC%2BUPsad7k3EA0Pag5ULRkILfYEDxkP8NFmgJFkCXU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIzNywibmJmIjoxNzk3Nzk0OTM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qmxd9WGoWVoXVKCflTQyRhnDx3EUrFk_f-giuJzZ8Wk&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7123852,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:28:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-60-theme-park-ferris-wheel-boarding-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module_gltf.zip",
+            "size": 6673402,
+            "sha256": "7cf9f7612ceaf911c538667a9800d44bc50b2264957090971238fb49cc5e9d53",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2447d1d4-513a-4ef9-b202-0f703882a58c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A14%3A41Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A14%3A12Z&ske=2026-12-20T20%3A14%3A41Z&sks=b&skv=2018-11-09&sig=gTWFazqE3aecah3qNYEcwF3ybdz%2BqXIen9h2r5e6L2w%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIzOCwibmJmIjoxNzk3Nzk0OTM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Nsnq1zfql1x-ym-TN2prYP92PW405YfXV1bJ71MG7_c&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6673402,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:28:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-60-theme-park-ferris-wheel-boarding-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 46,932 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.blend",
+            "size": 5771342,
+            "sha256": "64b8ed2be64fd3a59e8f67c6cac9abd7821634f74a507f66fcf281a600ebf377",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/43cff95f-daf8-4368-8ba7-aa4f2020ecf4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A13%3A02Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A47Z&ske=2026-12-20T20%3A13%3A02Z&sks=b&skv=2018-11-09&sig=BmZrhrU55%2BcN4mazx23cUshYA6Zb%2BmlCuYlCwFlYguA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIzOCwibmJmIjoxNzk3Nzk0OTM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Nsnq1zfql1x-ym-TN2prYP92PW405YfXV1bJ71MG7_c&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5771342,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:28:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-60-theme-park-ferris-wheel-boarding-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 46,932 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.fbx",
+            "size": 2344588,
+            "sha256": "fc1c26e132952658eba567dab3f17ffe0e2750f1588ce851fd318e74677f2b82",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3ab3a48d-5ac5-4101-a886-1d21cdf49afa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A18%3A40Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A18%3A37Z&ske=2026-12-20T20%3A18%3A40Z&sks=b&skv=2018-11-09&sig=bjNW1bhgxwVOWYAliNX2PUBov%2Bad6zv%2BS8fT3vXcTM8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIzOCwibmJmIjoxNzk3Nzk0OTM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Nsnq1zfql1x-ym-TN2prYP92PW405YfXV1bJ71MG7_c&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2344588,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:28:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-60-theme-park-ferris-wheel-boarding-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 46,932 삼각형 · UV/노멀 · mtllib arch-60-theme-park-ferris-wheel-boarding-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.obj",
+            "size": 3913843,
+            "sha256": "8ce3673029010469c5b1116bc5b2a4a3a5697707a7f2aefe4ee3e6babaf3ae70",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/39c2783f-3f80-46db-8f69-45ef3fb0c0eb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A22%3A07Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A21%3A18Z&ske=2026-12-20T20%3A22%3A07Z&sks=b&skv=2018-11-09&sig=fNE2r3Ee7uqKVOlFr9cj8piFAbo1mNqKVkwdmXaeFC4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIzOSwibmJmIjoxNzk3Nzk0OTM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OEfI6IRpAbfCP-8qJT9l0nUohQm832Ajv4As8MHhGZg&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3913843,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:28:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-60-theme-park-ferris-wheel-boarding-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.mtl",
+            "size": 4655,
+            "sha256": "16880b2fa38e10658e0846677c2f1c98c9c6197e74a291f326c6969f4297a51c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b9d81feb-bc4e-448f-8e16-8cb16dc569b2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A24%3A40Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A24%3A16Z&ske=2026-12-20T20%3A24%3A40Z&sks=b&skv=2018-11-09&sig=wEXS2nR7uAyNjaVytJReKo3vsQwiz0nuPjQM1GOEMvU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIzOSwibmJmIjoxNzk3Nzk0OTM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OEfI6IRpAbfCP-8qJT9l0nUohQm832Ajv4As8MHhGZg&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4655,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:28:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-60-theme-park-ferris-wheel-boarding-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 46,932 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module.stl",
+            "size": 2346684,
+            "sha256": "51d07852c2df092b3116547734ec3d530bf4f5c2980b78f0ca3a7d3b0382887f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/609df9e7-a8c5-428d-a65c-68078eabf829?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A10%3A12Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A10%3A07Z&ske=2026-12-20T20%3A10%3A12Z&sks=b&skv=2018-11-09&sig=eOLhRl4H6F4j3N63apCLJyOsEJFw%2BDcHIB%2BFqD1Mgdc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIzOSwibmJmIjoxNzk3Nzk0OTM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OEfI6IRpAbfCP-8qJT9l0nUohQm832Ajv4As8MHhGZg&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2346684,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:28:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-60-theme-park-ferris-wheel-boarding-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module_textures_2k.zip",
+            "size": 6430702,
+            "sha256": "4b3fabb05c4626adb64f2cbd746cb2e4894c8865b7a8d0f3a8f01b6432ee7db4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c4c56078-0ccb-420b-9637-1d295331a377?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A02%3A49Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A02%3A41Z&ske=2026-12-20T20%3A02%3A49Z&sks=b&skv=2018-11-09&sig=SvRii8FpHelUUkN4S3mYP9gXqOUpxvCEmmpafdPJUTY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTI0MCwibmJmIjoxNzk3Nzk0OTQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.F7ea-6h2M7Zwp3Ih7SWRKsi0bN4fGmzg4LcWzbjMdbY&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6430702,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:28:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-60-theme-park-ferris-wheel-boarding-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-60-theme-park-ferris-wheel-boarding-module/arch-60-theme-park-ferris-wheel-boarding-module_complete.zip",
+            "size": 19032153,
+            "sha256": "d94f7a78a5259400c24e8d0d21be373be09c3b920343a67f5210c8dc9a78e881",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/609843b1-cab9-494a-a162-32017729240c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A17%3A45Z&rscd=attachment%3B+filename%3Darch-60-theme-park-ferris-wheel-boarding-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A17%3A08Z&ske=2026-12-20T20%3A17%3A45Z&sks=b&skv=2018-11-09&sig=HRsdlIrZsWPbjNfXUG2PeJCfZSWt%2BeeVN7grIcWDxAg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5Njc0MCwibmJmIjoxNzk3Nzk0OTQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7tM03Tuv81-ZvEChvjr7wnkOK79Z3rPg28BxEgPAy-M&response-content-disposition=attachment%3B%20filename%3Darch-60-theme-park-ferris-wheel-boarding-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 19032153,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:29:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T19:29:00Z"
     },
     {
       "id": "cinema-recliner-seats-triple",
