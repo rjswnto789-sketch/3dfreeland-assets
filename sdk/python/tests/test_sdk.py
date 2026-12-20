@@ -37,9 +37,17 @@ class TestSDK(unittest.TestCase):
 
     def test_meta(self):
         self.assertEqual(self.df.asset_count, 274)
-        self.assertEqual(len(self.df.tools()), 8)
+        self.assertEqual(len(self.df.tools()), 9)
+        self.assertIn('generate_3d_scene', [t['name'] for t in self.df.tools()])
         self.assertGreaterEqual(len(self.df.categories), 8)
         self.assertGreaterEqual(len(self.df.usecases), 7)
+
+    def test_generate_scene_plan(self):
+        r = self.df.generate_scene('우주정거장, 동력 코어와 에어록', preset='space-station', seed=99, mode='plan_only', max_assets=10)
+        self.assertTrue(r.get('ok'))
+        self.assertEqual(r['preset']['id'], 'space-station')
+        self.assertIsNone(r['glb'])
+        self.assertGreaterEqual(len(r['assets']), 6)
 
     def test_search_and_asset_attr(self):
         r = self.df.search('모바일 게임 주방 가전 5만 트라이 이하 CC BY', limit=3)

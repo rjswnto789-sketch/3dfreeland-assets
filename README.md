@@ -140,7 +140,7 @@ https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modern-fabric-3se
 
 ---
 
-## 7. MCP 서버 · SDK · AI 연결 (v2.0.0)
+## 7. MCP 서버 · SDK · AI 연결 (v2.1.0)
 
 [![3DFreeland MCP server on Glama](https://glama.ai/mcp/servers/rjswnto789-sketch/3dfreeland-assets/badges/score.svg)](https://glama.ai/mcp/servers/rjswnto789-sketch/3dfreeland-assets)
 
@@ -148,7 +148,7 @@ https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modern-fabric-3se
 
 - Glama MCP 서버 목록: <https://glama.ai/mcp/servers/rjswnto789-sketch/3dfreeland-assets> — 도구 목록·품질 점수를 브라우저에서 확인하고 [MCP Inspector](https://glama.ai/mcp/inspector)로 온라인 테스트할 수 있습니다.
 
-### 7.1 MCP 도구 8종
+### 7.1 MCP 도구 9종
 
 | # | 도구 | 설명 |
 | --- | --- | --- |
@@ -160,6 +160,7 @@ https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modern-fabric-3se
 | 6 | `optimize_3d_model` | 용도별 프리셋(`mobile-game` 1.5만 · `web` 3만 · `vr-ar` 4.5만 · `pc-game` 8만 · `archviz` 50퍼센트 · `render` 70퍼센트 · `3d-printing` 용접만) 또는 `ratio`/`target_triangles`. 버텍스 클러스터링 디시메이션 + 연속 격자 해상도 탐색, **GLB 재질·텍스처 이미지 보존** |
 | 7 | `repair_3d_model` | 진단(삼각형·정점·z_min·watertight·경계/비매니폴드 엣지·퇴화 삼각형·노멀·감김)과 복구(퇴화 제거·UV 심 보존 용접·누락/0벡터 노멀 재계산·감김 보정·바닥 z=0·XY 정렬) |
 | 8 | `check_3d_license` | CC BY 4.0 상업 이용·재배포·개작 판정, 의무·금지 사항, plain/HTML/Markdown/짧은 크레딧·개작 고지 문구 자동 생성. 비상업 에셋 경고 |
+| 9 | `generate_3d_scene` | 자연어 한 줄 → 프리셋 6종(중세 마을·미래 도시·좀비 생존게임 맵·우주정거장·숲과 강·실사형 아파트 내부)+자유 키워드 → 카탈로그 에셋 자동 검색·선정 → 실측 치수 기반 충돌 회피 배치(바닥 y=0) + 절차적 지형·도로·담장·강·플랫폼·방 → **실제 `.glb` + 배치 매니페스트 `.json`** 저장 |
 
 ### 7.2 실행 방법 (Python / Node / Docker)
 
@@ -200,7 +201,8 @@ docker run --rm -p 8787:8787 3dfreeland-mcp --http --host 0.0.0.0 --port 8787
 | [`serverless/`](serverless) | Vercel Edge · HuggingFace Docker Space 무료 배포 구성 |
 | [`docs/`](docs) | GitHub Pages 문서 — <https://rjswnto789-sketch.github.io/3dfreeland-assets/> |
 | [`scripts/`](scripts) | `sync_core.py` (단일 원본 동기화) · `build_manifest.py` · `build_openapi.py` |
-| [`api/v1/mcp-manifest.json`](api/v1/mcp-manifest.json) | 도구 8종 JSON Schema + 전송·설치·엔드포인트 매니페스트 |
+| [`scene_generator/`](scene_generator) | AI 장면 생성 엔진 (Python `scene_generator.py` + JS 트윈 `scene_generator.mjs`, 패리티 테스트) · 브라우저 씬 LOD 팩 112종 · [README](scene_generator/README.md) |
+| [`api/v1/mcp-manifest.json`](api/v1/mcp-manifest.json) | 도구 9종 JSON Schema + 전송·설치·엔드포인트 매니페스트 |
 | [`llms.txt`](llms.txt) | AI 에이전트·크롤러용 안내 |
 
 ### 7.4 빠른 사용 (SDK)
@@ -238,11 +240,30 @@ const opt = await df.optimize('model.glb', { preset: 'web', output_path: 'model_
 
 ---
 
+### 7.7 AI 장면 생성기 — `generate_3d_scene`
+
+자연어 한 줄로 3DFreeland 카탈로그 에셋과 절차적 환경을 조합한 **진짜 `.glb` 장면**을 만듭니다 (외부 유료 AI API 없음, 비용 0원).
+
+```bash
+python3 3dfreeland_mcp_server.py scene "해 질 녘 중세 마을, 우물과 대장간, 나무 4그루" --seed 42 -o scene.glb
+# → scene.glb (glTF 2.0, 카탈로그 에셋 포함) + scene.manifest.json (배치 좌표·회전·역할·치수·라이선스)
+
+curl -X POST http://127.0.0.1:8787/api/v1/scene -H 'Content-Type: application/json' \
+  -d '{"prompt":"우주정거장, 동력 코어와 에어록","preset":"space-station"}'
+```
+
+- **프리셋 6종**: `medieval-village` 중세 마을 · `future-city` 미래 도시 · `zombie-survival-map` 좀비 생존게임 맵 · `space-station` 우주정거장 · `forest-river` 숲과 강 자연환경 · `apartment-interior` 실사형 아파트 내부 (+ 자유 키워드 조합 `freeform`)
+- **수정자**: 밤/노을/낮, 비/눈/안개, 크게/작게, 조밀/여유, 사막/설원, "나무 4그루" 같은 개수 지정
+- **동작**: `api/v1/assets.json` 검색·선정(중복 없음) → 실측 치수 AABB 충돌 회피 배치(바닥 `y=0`, 3/4지수 회전) → 절차적 지형·도로·광장·담벽·울타리·강·물·징검다리·플랫폼·방 벽/창/문/마루 생성 → 에셋 GLB를 병합한 실제 GLB + 배치 매니페스트 JSON
+- **엔진**: [`scene_generator/scene_generator.py`](scene_generator/scene_generator.py)(Python 표준 라이브러리) · [`scene_generator/scene_generator.mjs`](scene_generator/scene_generator.mjs)(JS 트윈, Node 패리티 테스트 통과) · 브라우저 페이지 <https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html> (Three.js 미리보기 + `GLTFExporter` 원클릭 GLB)
+- **씬 LOD 팩**: `scene_generator/pack/` 112종 (브라우저 raw GitHub CORS 로딩용 파생 LOD ≤ 약 4.8k tris·≤384px 텍스처, 원본 풀퀄은 카탈로그/Release 그대로)
+
 ## 8. AI Agent Asset Network API (`api/v1` · `llms.txt`)
 
 [`api/v1/assets.json`](api/v1/assets.json) 은 에셋 274종 통합 데이터(id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수, 포맷, 라이선스, 용도 태그, 비로그인 직링크)입니다. 정적 JSON은 CORS `*`로 브라우저에서 바로 fetch할 수 있습니다.
 
-- MCP 매니페스트: [`api/v1/mcp-manifest.json`](api/v1/mcp-manifest.json) (v2.0.0 · 도구 8종 · 전송·설치·엔드포인트)
+- MCP 매니페스트: [`api/v1/mcp-manifest.json`](api/v1/mcp-manifest.json) (v2.1.0 · 도구 9종 · 전송·설치·엔드포인트)
+- AI 장면 생성기(브라우저 3D 미리보기 + 원클릭 GLB): <https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html>
 - 서버 단일 파일: [`api/v1/3dfreeland_mcp_server.py`](api/v1/3dfreeland_mcp_server.py) (= `mcp/python/3dfreeland_mcp_server.py`)
 - 사람이 쓰는 페이지: <https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html>
 - 데이터 출처: `catalog/assets.json`(GitHub Releases 원본 패키지) + 라이브 3DFreeland 사이트 `/api/assets` 메타데이터, 치수는 실제 GLB POSITION bounds 실측

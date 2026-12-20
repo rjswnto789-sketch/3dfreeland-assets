@@ -1,16 +1,17 @@
 # AUTO-GENERATED from mcp/python/3dfreeland_mcp_server.py by scripts/sync_core.py — do not edit here.
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""3DFreeland AI Agent Asset Network — MCP server v2.0.0 (Python 3.9+, standard library only).
+"""3DFreeland AI Agent Asset Network — MCP server v2.1.0 (Python 3.9+, standard library only).
 
 Transports:
   stdio                python3 3dfreeland_mcp_server.py
   Streamable HTTP      python3 3dfreeland_mcp_server.py --http --port 8787   (POST /mcp)
   legacy HTTP+SSE      GET /sse  ->  POST /messages?sessionId=...
 
-Tools (8):
+Tools (9):
   search_3d_assets, get_3d_asset, get_ready_to_use_asset, batch_get_3d_assets,
-  convert_3d_model, optimize_3d_model, repair_3d_model, check_3d_license
+  convert_3d_model, optimize_3d_model, repair_3d_model, check_3d_license,
+  generate_3d_scene   (자연어 -> 카탈로그 에셋 자동 배치 + 절차적 환경 -> 실제 .glb + 배치 매니페스트)
 
 Data: https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json
 Override with env DF_ASSETS_URL (URL or local file path).
@@ -21,7 +22,7 @@ from socketserver import ThreadingMixIn
 
 SERVER_NAME = '3dfreeland-assets'
 SERVER_TITLE = '3DFreeland AI Agent Asset Network'
-SERVER_VERSION = '2.0.0'
+SERVER_VERSION = '2.1.0'
 PROTOCOL = '2025-06-18'
 SUPPORTED_PROTOCOLS = ('2024-11-05', '2025-03-26', '2025-06-18')
 DEFAULT_ASSETS_URL = 'https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json'
@@ -2622,6 +2623,144 @@ def tool_repair(idx, args):
 
 
 # ---------------------------------------------------------------------------
+# Scene generator — natural language -> catalog assets + procedural env -> real GLB
+# (engine: scene_generator/scene_generator.py, shared with the JS twin + browser page)
+# ---------------------------------------------------------------------------
+_SCENE_ENGINE = None
+
+
+def _find_repo_subpath(rel):
+    """Walk up from this file (and the cwd) to find a repo-relative path such as scene_generator/scene_generator.py."""
+    here = os.path.dirname(os.path.abspath(__file__))
+    cur = here
+    for _ in range(7):
+        p = os.path.join(cur, rel)
+        if os.path.exists(p):
+            return os.path.abspath(p)
+        nxt = os.path.dirname(cur)
+        if nxt == cur:
+            break
+        cur = nxt
+    p = os.path.join(os.getcwd(), rel)
+    return os.path.abspath(p) if os.path.exists(p) else None
+
+
+def _scene_engine():
+    """Load scene_generator/scene_generator.py — local repo copy first, then GitHub raw (single-file installs)."""
+    global _SCENE_ENGINE
+    if _SCENE_ENGINE is not None:
+        return _SCENE_ENGINE
+    import importlib.util as _ilu
+    src_path = _find_repo_subpath(os.path.join('scene_generator', 'scene_generator.py'))
+    if src_path is None:
+        cache = os.path.join(tempfile.gettempdir(), 'df_scene_generator.py')
+        if not os.path.exists(cache):
+            url = RAW_BASE + '/scene_generator/scene_generator.py'
+            req = urllib.request.Request(url, headers={'User-Agent': '3dfreeland-mcp/%s' % SERVER_VERSION})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                with open(cache, 'wb') as f:
+                    f.write(r.read())
+        src_path = cache
+    spec = _ilu.spec_from_file_location('df_scene_generator', src_path)
+    mod = _ilu.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    _SCENE_ENGINE = mod
+    return mod
+
+
+def _scene_pack_index(eng):
+    pj = _find_repo_subpath(os.path.join('scene_generator', 'pack', 'pack.json'))
+    if pj:
+        pd = os.path.dirname(pj)
+        return eng.load_pack_index(pd), pd
+    cache_dir = os.path.join(tempfile.gettempdir(), 'df_scene_pack')
+    os.makedirs(cache_dir, exist_ok=True)
+    pack_json = os.path.join(cache_dir, 'pack.json')
+    if not os.path.exists(pack_json):
+        try:
+            url = RAW_BASE + '/scene_generator/pack/pack.json'
+            req = urllib.request.Request(url, headers={'User-Agent': '3dfreeland-mcp/%s' % SERVER_VERSION})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                with open(pack_json, 'wb') as f:
+                    f.write(r.read())
+        except Exception:
+            return {}, cache_dir
+    return eng.load_pack_index(cache_dir), cache_dir
+
+
+def tool_generate_scene(idx, args):
+    prompt = (args.get('prompt') or args.get('query') or '').strip()
+    if not prompt:
+        return {'ok': False, 'error': 'prompt가 필요합니다. 예: "해 질 녘 중세 마을, 우물과 대장간, 나무 4그루"',
+                'presets': ['medieval-village', 'future-city', 'zombie-survival-map', 'space-station', 'forest-river', 'apartment-interior', 'freeform'],
+                'web_page': 'https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html'}
+    try:
+        eng = _scene_engine()
+    except Exception as e:
+        return {'ok': False, 'error': 'scene_generator engine을 불러오지 못했습니다: %s' % e,
+                'local_command': 'python3 scene_generator/scene_generator.py "%s"' % prompt.replace('"', ' ')}
+    pack_index, pack_dir = _scene_pack_index(eng)
+    mode = str(args.get('mode') or 'auto').lower()
+    include_glb = (args.get('include_glb', True) is not False) and mode != 'plan_only'
+    options = {
+        'preset': args.get('preset') or None,
+        'seed': args.get('seed'),
+        'max_assets': int(args.get('max_assets') or 18),
+        'only_pack': bool(args.get('only_pack', True)),
+        'allow_remote_assets': bool(args.get('allow_remote_assets', True)),
+    }
+    options['max_assets'] = max(4, min(36, options['max_assets']))
+    if options['preset'] and options['preset'] not in getattr(eng, 'PRESETS', {}):
+        return {'ok': False, 'error': 'unknown preset: %s' % options['preset'], 'presets': list(eng.PRESETS.keys())}
+    t0 = time.time()
+    try:
+        res = eng.generate_scene(prompt, options, catalog=idx['data'], pack_index=pack_index,
+                                 include_glb=include_glb, pack_dir=pack_dir)
+    except Exception as e:
+        return {'ok': False, 'error': 'scene generation failed: %s: %s' % (type(e).__name__, e),
+                'local_command': 'python3 scene_generator/scene_generator.py "%s"' % prompt.replace('"', ' ')}
+    m = res['manifest']
+    preset_id = m['preset']['id']
+    seed = m['seed']
+    stem = '3dfreeland_scene_%s_%d' % (preset_id, seed)
+    out = {'ok': True, 'executed': True, 'prompt': prompt, 'preset': m['preset'], 'seed': seed,
+           'parsed': m['parsed'], 'stats': m['stats'],
+           'assets': [{'id': a['id'], 'title': a['title'], 'role': a['role'], 'position': a['position'],
+                       'rotation_y_deg': a['rotation_y_deg'], 'scale': a['scale'], 'dimensions_m': a['dimensions_m'],
+                       'geometry_source': a['geometry_source'], 'page_url': a['page_url']} for a in m['assets']],
+           'environment': m['environment'], 'coordinate_system': m['coordinate_system'],
+           'license': m['license'], 'attribution': m['attribution'],
+           'web_page': 'https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html',
+           'elapsed_s': round(time.time() - t0, 2)}
+    if include_glb and res.get('glb') is not None:
+        out_path = _out_path(args.get('output_path'), stem + '.glb')
+        try:
+            with open(out_path, 'wb') as f:
+                f.write(res['glb'])
+        except Exception as e:
+            out['ok'] = False
+            out['error'] = 'GLB 저장 실패: %s' % e
+            out['glb'] = res.get('glb_info')
+            return out
+        out['glb'] = dict(res['glb_info'], output_path=out_path)
+        manifest_path = args.get('manifest_path') or (os.path.splitext(out_path)[0] + '.manifest.json')
+        try:
+            with open(manifest_path, 'w', encoding='utf-8') as f:
+                json.dump(m, f, ensure_ascii=False, indent=2)
+            out['manifest_path'] = manifest_path
+        except Exception as e:
+            out['manifest_path_error'] = str(e)
+    else:
+        out['glb'] = None
+        out['note'] = 'plan_only — GLB는 생성하지 않았습니다.'
+    if args.get('include_manifest'):
+        out['manifest'] = m
+    out['next_steps'] = ['브라우저에서 3D 미리보기·다시 내보내기: https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html',
+                         '출처 표기: ' + m['attribution']]
+    return out
+
+
+# ---------------------------------------------------------------------------
 # Tool registry (schemas)
 # ---------------------------------------------------------------------------
 def _tools(idx=None):
@@ -2792,6 +2931,32 @@ def _tools(idx=None):
             },
             'annotations': {'readOnlyHint': True, 'idempotentHint': True, 'openWorldHint': False},
         },
+        {
+            'name': 'generate_3d_scene',
+            'title': '자연어 3D 장면 생성 · 에셋 자동 배치 · GLB (Generate 3D scene)',
+            'description': ('자연어 한 줄로 완성된 3D 장면을 만듭니다. 6개 프리셋(중세 마을 medieval-village · 미래 도시 future-city · '
+                            '좀비 생존게임 맵 zombie-survival-map · 우주정거장 space-station · 숲과 강 forest-river · 실사형 아파트 내부 apartment-interior)과 '
+                            '자유 키워드 조합을 해석해 api/v1/assets.json 카탈로그에서 알맞은 에셋을 자동 검색·선정하고, 실측 치수 기반 간격·충돌 회피 배치(바닥 y=0)와 '
+                            '절차적 지형·도로·광장·담장·강·플랫폼·방 벽체를 생성한 뒤 실제 .glb(glTF 2.0 바이너리, 에셋 포함)와 배치 매니페스트 .json을 저장합니다. '
+                            '예: "해 질 녘 중세 마을, 우물과 대장간, 나무 4그루", "노을 지는 미래 도시, 가로등과 충전소", "숲과 강, 나무다리와 모닥불". 비용 0원·외부 AI API 없음.'),
+            'inputSchema': {
+                'type': 'object',
+                'properties': {
+                    'prompt': {'type': 'string', 'description': '자연어 장면 설명 (한/영). 예: "중세 마을, 우물과 대장간, 밤, 나무 4그루"'},
+                    'preset': {'type': 'string', 'enum': ['medieval-village', 'future-city', 'zombie-survival-map', 'space-station', 'forest-river', 'apartment-interior', 'freeform'], 'description': '프리셋 강제 지정 (없으면 문장에서 자동 감지)'},
+                    'seed': {'type': 'integer', 'minimum': 0, 'description': '배치 난수 시드 (같은 프롬프트·시드 = 같은 장면, 없으면 프롬프트 해시)'},
+                    'max_assets': {'type': 'integer', 'minimum': 4, 'maximum': 36, 'default': 18, 'description': '최대 배치 에셋 수'},
+                    'output_path': {'type': 'string', 'description': '출력 .glb 경로 (기본: DF_OUTPUT_DIR 또는 임시 폴더/3dfreeland_scene_<preset>_<seed>.glb)'},
+                    'manifest_path': {'type': 'string', 'description': '배치 매니페스트 .json 경로 (기본: GLB와 같은 이름 + .manifest.json)'},
+                    'include_glb': {'type': 'boolean', 'default': True},
+                    'include_manifest': {'type': 'boolean', 'default': False, 'description': 'true면 응답에 전체 배치 매니페스트 JSON 포함'},
+                    'only_pack': {'type': 'boolean', 'default': True, 'description': 'true(기본)면 GLB에 확실히 포함되는 scene LOD 팩(112종)에서만 선정 — 기본 카탈로그 274종 전체 검색은 false'},
+                    'mode': {'type': 'string', 'enum': ['auto', 'plan_only'], 'default': 'auto'},
+                },
+                'required': ['prompt'],
+            },
+            'annotations': {'readOnlyHint': False, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': True},
+        },
     ]
 
 
@@ -2839,6 +3004,8 @@ def _call_tool(idx, name, args):
         return tool_repair(idx, args)
     if name == 'check_3d_license':
         return tool_license(idx, args)
+    if name == 'generate_3d_scene':
+        return tool_generate_scene(idx, args)
     return {'error': 'unknown tool: %s' % name, 'available_tools': [t['name'] for t in _tools(idx)]}
 
 
@@ -2868,8 +3035,8 @@ class DFServer:
                 'capabilities': {'tools': {'listChanged': False}, 'resources': {'subscribe': False, 'listChanged': False}, 'prompts': {'listChanged': False}, 'logging': {}},
                 'serverInfo': {'name': SERVER_NAME, 'title': SERVER_TITLE, 'version': SERVER_VERSION},
                 'instructions': ('3DFreeland — 무료 3D 에셋 274종(CC BY 4.0). 검색은 search_3d_assets, 한 방에 받기는 get_ready_to_use_asset, 여러 개는 batch_get_3d_assets, '
-                                 '변환/최적화/복구는 convert_3d_model / optimize_3d_model / repair_3d_model, 출처 표기는 check_3d_license를 쓰세요. '
-                                 '모든 다운로드 URL은 로그인이 필요 없습니다.'),
+                                 '변환/최적화/복구는 convert_3d_model / optimize_3d_model / repair_3d_model, 출처 표기는 check_3d_license, '
+                                 '자연어로 완성된 3D 장면(.glb) 생성은 generate_3d_scene을 쓰세요. 모든 다운로드 URL은 로그인이 필요 없습니다.'),
             }
             return {'jsonrpc': '2.0', 'id': mid, 'result': result}
         if method == 'ping':
@@ -3159,7 +3326,7 @@ def make_handler(srv):
                 self.send_header('Content-Length', '0')
                 self.end_headers()
                 return
-            if path in ('/api/v1/batch', '/api/v1/convert', '/api/v1/optimize', '/api/v1/repair', '/api/v1/license', '/api/v1/search'):
+            if path in ('/api/v1/batch', '/api/v1/convert', '/api/v1/optimize', '/api/v1/repair', '/api/v1/license', '/api/v1/search', '/api/v1/scene'):
                 try:
                     args = json.loads(body.decode('utf-8')) if body else {}
                 except Exception:
@@ -3176,6 +3343,8 @@ def make_handler(srv):
                         out = tool_repair(idx, args)
                     elif path == '/api/v1/license':
                         out = tool_license(idx, args)
+                    elif path == '/api/v1/scene':
+                        out = tool_generate_scene(idx, args)
                     else:
                         out = tool_search(idx, args)
                     return self._json(200, out)
@@ -3204,7 +3373,7 @@ def run_http(host='127.0.0.1', port=8787):
 # ---------------------------------------------------------------------------
 def _cli():
     p = argparse.ArgumentParser(prog='3dfreeland_mcp_server.py', description='3DFreeland MCP server v%s — stdio (default), --http, or CLI subcommands.' % SERVER_VERSION)
-    p.add_argument('cmd', nargs='?', help='serve (default) | search | get | ready | batch | license | convert | optimize | repair | doctor')
+    p.add_argument('cmd', nargs='?', help='serve (default) | search | get | ready | batch | license | convert | optimize | repair | scene | doctor')
     p.add_argument('query', nargs='?', help='query or id or input path')
     p.add_argument('--http', action='store_true', help='run Streamable HTTP + SSE server')
     p.add_argument('--host', default='127.0.0.1')
@@ -3218,6 +3387,8 @@ def _cli():
     p.add_argument('--target-triangles', type=int, default=None)
     p.add_argument('--ratio', type=float, default=None)
     p.add_argument('--limit', type=int, default=6)
+    p.add_argument('--seed', type=int, default=None)
+    p.add_argument('--max-assets', type=int, default=None)
     p.add_argument('--category', default=None)
     p.add_argument('--license', default=None)
     p.add_argument('--format', default=None)
@@ -3262,6 +3433,8 @@ def _cli():
         print(json.dumps(tool_optimize(idx, {'input_path': a.query, 'asset_id': a.asset, 'url': a.url, 'preset': a.preset, 'target_triangles': a.target_triangles, 'ratio': a.ratio, 'output_format': a.to, 'output_path': a.output}), ensure_ascii=False, indent=2))
     elif cmd == 'repair':
         print(json.dumps(tool_repair(idx, {'input_path': a.query, 'asset_id': a.asset, 'url': a.url, 'output_format': a.to, 'output_path': a.output, 'floor_to_zero': a.floor_to_zero, 'center_xy': a.center_xy, 'recompute_normals': a.recompute_normals, 'weld': a.weld, 'fix_winding': a.fix_winding, 'remove_degenerate': a.remove_degenerate}), ensure_ascii=False, indent=2))
+    elif cmd == 'scene':
+        print(json.dumps(tool_generate_scene(idx, {'prompt': a.query or '', 'preset': a.preset, 'seed': a.seed, 'max_assets': a.max_assets, 'output_path': a.output}), ensure_ascii=False, indent=2))
     elif cmd == 'doctor':
         d = idx['data']
         print(json.dumps({'version': SERVER_VERSION, 'assets': len(d.get('assets', [])), 'data_url': idx['url'], 'tools': [t['name'] for t in _tools(idx)],

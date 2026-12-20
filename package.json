@@ -1,7 +1,7 @@
 {
   "name": "3dfreeland-mcp",
-  "version": "2.0.0",
-  "description": "3DFreeland MCP server (stdio + Streamable HTTP/SSE) — 8 tools for free 3D asset search, ready-to-use downloads, CC BY 4.0 licensing, and GLB/OBJ/STL convert/optimize/repair. Zero dependencies, Node 18+.",
+  "version": "2.1.0",
+  "description": "3DFreeland MCP server (stdio + Streamable HTTP/SSE) — free 3D asset search, ready-to-use downloads, CC BY 4.0 licensing, GLB/OBJ/STL convert/optimize/repair, and natural-language 3D scene generation. Zero dependencies, Node 18+.",
   "type": "module",
   "bin": {
     "3dfreeland-mcp": "./mcp/node/server.mjs",

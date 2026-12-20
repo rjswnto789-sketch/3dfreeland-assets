@@ -134,6 +134,14 @@ class Client:
         args.update(options)
         return _wrap(_server.tool_repair(self._idx, {k: v for k, v in args.items() if v is not None}))
 
+    def generate_scene(self, prompt, preset=None, seed=None, max_assets=None, output_path=None,
+                       manifest_path=None, include_glb=True, include_manifest=False, mode='auto', **options):
+        """Natural language -> catalog assets + procedural environment -> real .glb scene + manifest .json."""
+        args = {'prompt': prompt, 'preset': preset, 'seed': seed, 'max_assets': max_assets, 'output_path': output_path,
+                'manifest_path': manifest_path, 'include_glb': include_glb, 'include_manifest': include_manifest, 'mode': mode}
+        args.update(options)
+        return _wrap(_server.tool_generate_scene(self._idx, {k: v for k, v in args.items() if v is not None}))
+
     # ---------- download helper ----------
     def download(self, asset_id, format='GLB', output_path=None, verify_sha256=True, timeout=180):
         """Download an asset file (or web GLB) to disk and verify SHA-256 when available. Returns dict."""

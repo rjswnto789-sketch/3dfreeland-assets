@@ -24,7 +24,7 @@ def resp(desc, ref):
 
 PATHS = {
     '/health': {'get': {'operationId': 'getHealth', 'tags': ['Discovery'], 'summary': '서버 상태와 에셋 수', 'responses': {'200': resp('OK', 'HealthResponse')}}},
-    '/api/v1/tools': {'get': {'operationId': 'listTools', 'tags': ['Discovery'], 'summary': 'MCP 도구 8종 정의(JSON Schema) 목록', 'responses': {'200': resp('도구 목록', 'ToolsResponse')}}},
+    '/api/v1/tools': {'get': {'operationId': 'listTools', 'tags': ['Discovery'], 'summary': 'MCP 도구 정의(JSON Schema) 목록', 'responses': {'200': resp('도구 목록', 'ToolsResponse')}}},
     '/api/v1/search': {'get': {
         'operationId': 'search3dAssets', 'tags': ['Search'],
         'summary': '자연어·필터로 3D 에셋 검색 (검색 실패 시 유사 대체 모델 자동 제안)',
@@ -86,6 +86,12 @@ PATHS = {
     '/api/v1/repair': {'post': {
         'operationId': 'repair3dModel', 'tags': ['Geometry'], 'summary': '메시 진단·복구 (퇴화 삼각형·용접·노멀·감김·바닥 z=0)',
         'requestBody': body_ref('RepairRequest'), 'responses': {'200': resp('진단·복구 보고서', 'GeometryResponse')},
+    }},
+    '/api/v1/scene': {'post': {
+        'operationId': 'generate3dScene', 'tags': ['Scene'], 'summary': '자연어 3D 장면 생성 — 카탈로그 에셋 자동 배치 + 절차적 환경 → 실제 .glb + 배치 매니페스트',
+        'description': '6개 프리셋(medieval-village, future-city, zombie-survival-map, space-station, forest-river, apartment-interior)과 자유 키워드 조합을 해석해 에셋을 자동 선정·충돌 회피 배치(바닥 y=0)하고 절차적 지형·도로·담장·강·방을 생성한 뒤 실제 .glb(glTF 2.0)와 배치 매니페스트 .json을 저장합니다. prompt가 필요합니다. 예: {"prompt": "해 질 녘 중세 마을, 우물과 대장간, 나무 4그루", "seed": 42}.',
+        'requestBody': body_ref('SceneRequest'),
+        'responses': {'200': resp('장면 생성 결과 (GLB 경로·통계·에셋 배치)', 'SceneResponse'), '400': resp('잘못된 요청', 'ErrorResponse')},
     }},
     '/mcp': {
         'post': {
@@ -167,6 +173,19 @@ SCHEMAS = {
         'input_path': {'type': 'string'}, 'url': {'type': 'string'}, 'asset_id': {'type': 'string'}, 'output_format': {'type': 'string', 'enum': ['glb', 'obj', 'stl']}, 'output_path': {'type': 'string'},
         'floor_to_zero': {'type': 'boolean', 'default': True}, 'center_xy': {'type': 'boolean', 'default': False}, 'recompute_normals': {'type': 'boolean', 'default': False}, 'weld': {'type': 'boolean', 'default': True}, 'fix_winding': {'type': 'boolean', 'default': True}, 'remove_degenerate': {'type': 'boolean', 'default': True}, 'mode': {'type': 'string', 'enum': ['auto', 'command_only'], 'default': 'auto'},
     }},
+    'SceneRequest': {'type': 'object', 'properties': {
+        'prompt': {'type': 'string', 'description': '자연어 장면 설명 (한/영). 예: "중세 마을, 우물과 대장간, 밤, 나무 4그루"'},
+        'preset': {'type': 'string', 'enum': ['medieval-village', 'future-city', 'zombie-survival-map', 'space-station', 'forest-river', 'apartment-interior', 'freeform']},
+        'seed': {'type': 'integer', 'minimum': 0}, 'max_assets': {'type': 'integer', 'minimum': 4, 'maximum': 36, 'default': 18},
+        'output_path': {'type': 'string'}, 'manifest_path': {'type': 'string'}, 'include_glb': {'type': 'boolean', 'default': True},
+        'include_manifest': {'type': 'boolean', 'default': False}, 'only_pack': {'type': 'boolean', 'default': True}, 'mode': {'type': 'string', 'enum': ['auto', 'plan_only'], 'default': 'auto'},
+    }, 'required': ['prompt']},
+    'SceneResponse': {'type': 'object', 'properties': {
+        'ok': {'type': 'boolean'}, 'executed': {'type': 'boolean'}, 'prompt': {'type': 'string'}, 'preset': {'type': 'object'}, 'seed': {'type': 'integer'},
+        'parsed': {'type': 'object'}, 'stats': {'type': 'object'}, 'assets': {'type': 'array', 'items': {'type': 'object'}},
+        'environment': {'type': 'object'}, 'glb': {'type': ['object', 'null'], 'description': 'output_path·bytes·sha256·assets_embedded·assets_missing'}, 'manifest_path': {'type': 'string'},
+        'web_page': {'type': 'string'}, 'license': {'type': 'string'}, 'attribution': {'type': 'string'}, 'error': {'type': 'string'},
+    }},
     'GeometryResponse': {'type': 'object', 'properties': {
         'ok': {'type': 'boolean'}, 'executed': {'type': 'boolean'}, 'output_path': {'type': 'string'}, 'output_base64': {'type': 'string', 'description': '원격 모드에서 반환되는 결과 파일'}, 'filename': {'type': 'string'}, 'output_mtl_path': {'type': ['string', 'null']},
         'input_format': {'type': 'string'}, 'output_format': {'type': 'string'}, 'bytes_in': {'type': 'integer'}, 'bytes_out': {'type': 'integer'}, 'triangles_in': {'type': ['integer', 'null']}, 'triangles_out': {'type': ['integer', 'null']}, 'dimensions_m': {'type': ['object', 'null']}, 'z_min': {'type': ['number', 'null']},
@@ -178,11 +197,11 @@ SPEC = {
     'openapi': '3.1.0',
     'info': {
         'title': '3DFreeland AI Agent Asset Network API',
-        'version': '2.0.0',
-        'summary': '무료 3D 에셋 274종 검색·바로쓰기·일괄 다운로드·변환·최적화·복구·라이선스 API (MCP 8 도구의 REST/HTTP 표면)',
+        'version': '2.1.0',
+        'summary': '무료 3D 에셋 274종 검색·바로쓰기·일괄 다운로드·변환·최적화·복구·라이선스·자연어 3D 장면 생성 API (MCP 9 도구의 REST/HTTP 표면)',
         'description': ('3DFreeland(3D 프리랜드)의 무료 3D 에셋 네트워크 API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 로그인 없이 다운로드할 수 있습니다.\n\n'
                         '- 이 명세는 MCP 서버의 REST 엔드포인트(`/api/v1/*`)와 MCP Streamable HTTP(`POST /mcp`)를 설명합니다.\n'
-                        '- ChatGPT Custom GPT → Actions에 이 OpenAPI를 붙이면 8개 도구를 그대로 호출할 수 있습니다.\n'
+                        '- ChatGPT Custom GPT → Actions에 이 OpenAPI를 붙이면 MCP 도구(REST 표면)를 그대로 호출할 수 있습니다. 자연어 3D 장면 생성은 `POST /api/v1/scene`을 쓰세요.\n'
                         '- 로컬 실행: `python3 3dfreeland_mcp_server.py --http --port 8787` 또는 `node mcp/node/server.mjs --http --port 8787`\n'
                         '- 원격 배포: `mcp/worker/wrangler.toml` (Cloudflare Workers 무료) — servers의 worker URL을 배포 도메인으로 바꿔 쓰세요.\n'
                         '- 정적 데이터: https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json'),
@@ -195,6 +214,7 @@ SPEC = {
     ],
     'tags': [
         {'name': 'Discovery', 'description': '상태·도구·보조 정보'}, {'name': 'Search', 'description': '검색·상세·바로쓰기·일괄 조회'},
+        {'name': 'Scene', 'description': '자연어 3D 장면 생성(에셋 자동 배치 + 절차적 환경 → GLB)'},
         {'name': 'Geometry', 'description': 'GLB/OBJ/STL 변환·최적화·복구'}, {'name': 'License', 'description': '라이선스 판정·출처 표기 문구'},
         {'name': 'MCP', 'description': 'MCP Streamable HTTP (JSON-RPC 2.0)'},
     ],

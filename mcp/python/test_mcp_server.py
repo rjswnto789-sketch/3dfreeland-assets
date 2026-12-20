@@ -3,7 +3,7 @@
 """Unit + integration tests for 3dfreeland_mcp_server.py (standard library only).
 
 Run:  python3 mcp/python/test_mcp_server.py
-Tests: protocol handshake, tools/list (8 tools), every tools/call, geometry
+Tests: protocol handshake, tools/list (9 tools), every tools/call, geometry
 convert/optimize/repair roundtrips, stdio transport, Streamable HTTP /mcp,
 legacy SSE, and REST convenience endpoints.
 """
@@ -20,7 +20,7 @@ m = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(m)
 
 TOOL_NAMES = ['search_3d_assets', 'get_3d_asset', 'get_ready_to_use_asset', 'batch_get_3d_assets',
-              'convert_3d_model', 'optimize_3d_model', 'repair_3d_model', 'check_3d_license']
+              'convert_3d_model', 'optimize_3d_model', 'repair_3d_model', 'check_3d_license', 'generate_3d_scene']
 
 
 def make_sphere_glb(path):
@@ -72,7 +72,7 @@ class TestData(unittest.TestCase):
         r = self.srv.rpc({'jsonrpc': '2.0', 'id': 2, 'method': 'tools/list'})
         names = [t['name'] for t in r['result']['tools']]
         self.assertEqual(names, TOOL_NAMES)
-        self.assertEqual(len(names), 8)
+        self.assertEqual(len(names), 9)
         for t in r['result']['tools']:
             self.assertIn('inputSchema', t)
             self.assertIn('description', t)
@@ -269,6 +269,41 @@ class TestData(unittest.TestCase):
         self.assertIn('My Chair', r4['attribution']['plain_ko'])
 
 
+    # ---------- 9 generate_3d_scene ----------
+    def test_generate_3d_scene_glb_and_manifest(self):
+        outp = os.path.join(self.tmp, 'scene_medieval.glb')
+        resp, out = self.call('generate_3d_scene', {'prompt': '중세 마을, 우물과 대장간, 밤, 나무 4그루', 'seed': 42, 'max_assets': 12, 'output_path': outp, 'mode': 'auto'})
+        self.assertTrue(out.get('ok'), out)
+        self.assertEqual(out['preset']['id'], 'medieval-village')
+        self.assertEqual(out['seed'], 42)
+        self.assertTrue(os.path.exists(outp))
+        with open(outp, 'rb') as f:
+            self.assertEqual(f.read(4), b'glTF')
+        self.assertEqual(out['glb']['assets_missing'], [])
+        self.assertGreater(out['glb']['assets_embedded'], 5)
+        self.assertEqual(out['glb']['output_path'], outp)
+        self.assertTrue(os.path.exists(out['manifest_path']))
+        with open(out['manifest_path'], encoding='utf-8') as f:
+            man = json.load(f)
+        self.assertEqual(man['preset']['id'], 'medieval-village')
+        self.assertGreaterEqual(len(man['assets']), 6)
+        for a in man['assets']:
+            self.assertEqual(a['position'][1], 0.0)
+
+        _, out2 = self.call('generate_3d_scene', {'prompt': '우주정거장, 동력 코어와 에어록', 'preset': 'space-station', 'mode': 'plan_only', 'include_manifest': True})
+        self.assertEqual(out2['preset']['id'], 'space-station')
+        self.assertIsNone(out2['glb'])
+        self.assertIn('manifest', out2)
+        self.assertGreater(out2['stats']['procedural_count'], 10)
+
+        _, out3 = self.call('generate_3d_scene', {})
+        self.assertFalse(out3['ok'])
+        self.assertIn('presets', out3)
+
+        _, out4 = self.call('generate_3d_scene', {'prompt': '숲과 강, 나무다리', 'preset': 'no-such-preset'})
+        self.assertFalse(out4['ok'])
+
+
 class TestTransports(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -288,7 +323,7 @@ class TestTransports(unittest.TestCase):
             lines = [json.loads(l) for l in out.splitlines() if l.strip()]
             self.assertEqual(len(lines), 3)
             self.assertEqual(lines[0]['result']['serverInfo']['name'], '3dfreeland-assets')
-            self.assertEqual(len(lines[1]['result']['tools']), 8)
+            self.assertEqual(len(lines[1]['result']['tools']), 9)
             sc = lines[2]['result']['structuredContent']
             self.assertGreater(sc['count'], 0)
         finally:
@@ -335,7 +370,7 @@ class TestTransports(unittest.TestCase):
             with urllib.request.urlopen(base + '/api/v1/ready?q=' + urllib.parse.quote('소파') + '&usecase=web', timeout=30) as r:
                 d = json.load(r); self.assertTrue(d['ready'])
             with urllib.request.urlopen(base + '/api/v1/tools', timeout=30) as r:
-                d = json.load(r); self.assertEqual(len(d['tools']), 8)
+                d = json.load(r); self.assertEqual(len(d['tools']), 9)
             # SSE legacy: read endpoint event
             s = socket.create_connection(('127.0.0.1', port), timeout=10)
             s.sendall(b'GET /sse HTTP/1.1\r\nHost: 127.0.0.1\r\nAccept: text/event-stream\r\n\r\n')

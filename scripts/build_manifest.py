@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Build api/v1/mcp-manifest.json (v2.0.0, 8 tools) from assets.json + the MCP server tool schemas.
+"""Build api/v1/mcp-manifest.json (v2.1.0, 9 tools) from assets.json + the MCP server tool schemas.
 
 Usage:
   python3 scripts/build_manifest.py                       # refresh repo api/v1/mcp-manifest.json (+ llms.txt)
@@ -41,7 +41,7 @@ def build(assets_path, out_path, llms_path=None):
         'version': m.SERVER_VERSION,
         'generated_at': now,
         'description': ('3DFreeland 무료 3D 에셋 %d종(CC BY 4.0)을 AI 에이전트가 자연어 검색·규격 조회·바로 쓰기·일괄 다운로드하고, '
-                        'GLB/OBJ/STL 변환·최적화·복구·라이선스 표기까지 처리하는 MCP 서버 v%s (도구 8종, stdio + Streamable HTTP + SSE, 의존성 0).' % (n, m.SERVER_VERSION)),
+                        'GLB/OBJ/STL 변환·최적화·복구·라이선스 표기, 자연어 3D 장면 생성(에셋 자동 배치 + 절차적 환경 → .glb)까지 처리하는 MCP 서버 v%s (도구 %d종, stdio + Streamable HTTP + SSE, 의존성 0).' % (n, m.SERVER_VERSION, len(tools))),
         'homepage': PAGE,
         'repository': REPO,
         'docs': PAGES,
@@ -72,7 +72,7 @@ def build(assets_path, out_path, llms_path=None):
         'rest_api': {
             'health': '/health', 'tools': '/api/v1/tools', 'search': '/api/v1/search?q={query}&category=&license=&format=&module_spec=&usecase=&max_triangles=&limit=',
             'ready': '/api/v1/ready?q={query}&usecase=&format=', 'asset': '/api/v1/assets/{id}', 'license': '/api/v1/license/{id}',
-            'batch': 'POST /api/v1/batch', 'convert': 'POST /api/v1/convert', 'optimize': 'POST /api/v1/optimize', 'repair': 'POST /api/v1/repair',
+            'batch': 'POST /api/v1/batch', 'convert': 'POST /api/v1/convert', 'optimize': 'POST /api/v1/optimize', 'repair': 'POST /api/v1/repair', 'scene': 'POST /api/v1/scene',
             'openapi': RAW + '/openapi/openapi.json', 'openapi_pages': PAGES + '/openapi.json',
         },
         'install': {
@@ -87,6 +87,8 @@ def build(assets_path, out_path, llms_path=None):
             'assets': API + '/assets.json', 'mcp_manifest': API + '/mcp-manifest.json', 'mcp_server_python': API + '/3dfreeland_mcp_server.py',
             'openapi': RAW + '/openapi/openapi.json', 'llms_txt': RAW + '/llms.txt', 'catalog': RAW + '/catalog/assets.json',
             'sdk_python': RAW + '/sdk/python', 'sdk_js': RAW + '/sdk/js', 'ai_configs': RAW + '/ai-configs', 'examples': RAW + '/examples',
+            'scene_generator': RAW + '/scene_generator/scene_generator.py', 'scene_engine_js': RAW + '/scene_generator/scene_generator.mjs',
+            'scene_pack': RAW + '/scene_generator/pack/pack.json', 'scene_page': 'https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html',
             'live_api': 'https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/assets',
         },
         'tools': tools,
@@ -101,6 +103,7 @@ def build(assets_path, out_path, llms_path=None):
             'quality_score_components': assets.get('quality_score_method'),
             'presets': {k: v for k, v in m.PRESETS.items()},
             'module_specs': m.MODULE_SPECS,
+            'scene_generator': '자연어 → 프리셋 6종 + 자유 키워드 파싱 → api/v1/assets.json 카탈로그 검색·선정 → 실측 치수 기반 충돌 회피 배치(바닥 y=0) → 절차적 지형·도로·담장·강·플랫폼·방 → 실제 GLB(glTF 2.0)+배치 매니페스트. Python 엔진과 JS 트윈(scene_generator.mjs)은 동일 결과(패리티 테스트), 브라우저 페이지에서 Three.js 미리보기·GLB 내보내기. scene LOD 팩 112종(GitHub raw, CORS 공개) 사용.',
             'usecase_ids': [u['id'] for u in assets.get('usecases', [])],
             'category_ids': [c['id'] for c in assets.get('categories', [])],
         },
@@ -130,8 +133,9 @@ def build(assets_path, out_path, llms_path=None):
                 out.append('- `optimize_3d_model` — 용도별 프리셋(mobile-game/web/vr-ar/pc-game/archviz/render/3d-printing) 폴리곤 최적화, GLB 텍스처 보존')
                 out.append('- `repair_3d_model` — 퇴화 삼각형·중복 버텍스·노멀·감김·바닥 z=0 진단·복구')
                 out.append('- `check_3d_license` — CC BY 4.0 상업 이용 판정 + plain/HTML/Markdown 출처 표기 자동 생성')
+                out.append('- `generate_3d_scene` — 자연어 한 줄 → 프리셋 6종(중세 마을·미래 도시·좀비 생존게임 맵·우주정거장·숲과 강·아파트 내부)+자유 키워드 → 카탈로그 에셋 자동 배치 + 절차적 환경 → 실제 .glb + 배치 매니페스트 .json')
                 out.append('')
-                out.append('MCP 서버 (도구 8종, 의존성 0):')
+                out.append('MCP 서버 (도구 %d종, 의존성 0):' % len(tools))
                 out.append('- Python 단일 파일: `curl -fsSL -o 3dfreeland_mcp_server.py ' + API + '/3dfreeland_mcp_server.py && python3 3dfreeland_mcp_server.py` (stdio) · `--http --port 8787` (Streamable HTTP `/mcp`, SSE `/sse`, REST `/api/v1/*`)')
                 out.append('- Node: `npx -y github:rjswnto789-sketch/3dfreeland-assets` (stdio) · `--http --port 8787`')
                 out.append('- pip: `pip install "git+https://github.com/rjswnto789-sketch/3dfreeland-assets.git#subdirectory=sdk/python"` → `3dfreeland` CLI / `from dfreeland import Client`')
@@ -145,10 +149,11 @@ def build(assets_path, out_path, llms_path=None):
                 else:
                     continue
             if ln.startswith('- [mcp-manifest.json]('):
-                out.append('- [mcp-manifest.json](' + API + '/mcp-manifest.json): MCP 도구 정의 8종 — `search_3d_assets`, `get_3d_asset`, `get_ready_to_use_asset`, `batch_get_3d_assets`, `convert_3d_model`, `optimize_3d_model`, `repair_3d_model`, `check_3d_license` + 전송(stdio·Streamable HTTP·SSE)·설치 안내')
+                out.append('- [mcp-manifest.json](' + API + '/mcp-manifest.json): MCP 도구 정의 %d종 — `search_3d_assets`, `get_3d_asset`, `get_ready_to_use_asset`, `batch_get_3d_assets`, `convert_3d_model`, `optimize_3d_model`, `repair_3d_model`, `check_3d_license`, `generate_3d_scene` + 전송(stdio·Streamable HTTP·SSE)·설치 안내' % len(tools))
                 continue
             if ln.startswith('- [3dfreeland_mcp_server.py]('):
-                out.append('- [3dfreeland_mcp_server.py](' + API + '/3dfreeland_mcp_server.py): 위 8개 도구를 구현한 MCP 서버 v2 (Python 3.9+ 표준 라이브러리만, stdio + `--http` Streamable HTTP/SSE/REST)')
+                out.append('- [3dfreeland_mcp_server.py](' + API + '/3dfreeland_mcp_server.py): 위 %d개 도구를 구현한 MCP 서버 v%s (Python 3.9+ 표준 라이브러리만, stdio + `--http` Streamable HTTP/SSE/REST)' % (len(tools), m.SERVER_VERSION))
+                out.append('- [AI 장면 생성기](' + RAW + '/scene_generator): 자연어 → 카탈로그 에셋 자동 배치 + 절차적 환경 → 실제 .glb 엔진(Python·JS) · 브라우저 페이지 https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html')
                 if not inserted:
                     inserted = True
                     out.append('- [openapi.json](' + RAW + '/openapi/openapi.json): OpenAPI 3.1.0 명세 (ChatGPT Custom GPT Actions·REST 클라이언트용)')
