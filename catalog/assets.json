@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T02:34:44Z",
+  "updated_at": "2026-12-20T02:35:20Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -31422,6 +31422,443 @@
         ]
       },
       "updated_at": "2026-12-20T02:33:55Z"
+    },
+    {
+      "id": "conveyor-belt-sushi-bar",
+      "index": 51,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "회전초밥 컨베이어 카운터",
+        "en": "Conveyor-Belt Sushi Bar Counter"
+      },
+      "description": "회전초밥 컨베이어 카운터(Conveyor-Belt Sushi Bar Counter) — Free 3D Model · Free 3D Asset. 3880 x 1470 x 1340 mm 회전초밥 컨베이어 벨트 카운터입니다. 월넛 캐비닛과 월넛 상판·스테인리스 토대, 스테인리스 트로프와 둥근 끝단·컨베이어 벨트, 초밥 접시 9개(연어·참치·계란·새우·마키 니기리와 투명 뚜껑), 곡면 유리 스니즈가드와 스테인리스 포스트·웜 LED, KAISEN SUSHI 사인보드, 가죽 쿠션 스툴 3개, 젓가락·간장 접시·찻잔 플레이스 세팅 3세트, 젓가락함·양념 트레이, 온수 급수기·컵 스택·녹차 통, 주문 태블릿(ui_sushi 자체 발광 화면)이 포함됩니다. 크기 3.880 x 1.470 x 1.340 m · 삼각형 65,346개 · 오브젝트 218개 · 재질 27개 · PBR 텍스처 9세트(anodized·chrome·leather·porcelain·rubber·steel_brushed·sticker·ui_sushi·walnut_veneer). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-51-conveyor-belt-sushi-bar · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 카페·레스토랑·푸드서비스 아키비즈, 주방·카운터 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "회전초밥",
+        "초밥",
+        "컨베이어벨트",
+        "스시바",
+        "카운터",
+        "레스토랑",
+        "스시",
+        "아키비즈",
+        "Sushi Bar",
+        "Conveyor Belt",
+        "Kaiten Sushi",
+        "Restaurant",
+        "Counter",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/conveyor-belt-sushi-bar",
+      "previews": [],
+      "specs": {
+        "triangles": 65346,
+        "objects": 218,
+        "materials": 27,
+        "dimensions_mm": [
+          3880,
+          1470,
+          1340
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "anodized",
+          "chrome",
+          "leather",
+          "porcelain",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "ui_sushi",
+          "walnut_veneer"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-51-conveyor-belt-sushi-bar",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-51-conveyor-belt-sushi-bar",
+        "release_id": 489643840,
+        "title": "회전초밥 컨베이어 카운터 (Conveyor-Belt Sushi Bar Counter) — 원본 65,346 tris · 2K PBR",
+        "published_at": "2026-12-20T02:34:57Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-51-conveyor-belt-sushi-bar.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 65,346 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar.glb",
+          "size": 6124272,
+          "sha256": "0b022c7808e96ea92caac2efa3b2bd853746b3db432dffe5b1a909431e6b06bf",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/eefcdfac-f793-46e9-91c8-c9b1286542cf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A18%3A46Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A18%3A21Z&ske=2026-12-20T03%3A18%3A46Z&sks=b&skv=2018-11-09&sig=L%2FpqmeMxjrShc8t7glg2LneR7eqr8Iyqhdkh5tJMwdU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQxNiwibmJmIjoxNzk3NzM0MTE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vGTRSJr_lf94l0QxBgk2rSt2-17IsHzeZsLQoRMoPP4&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6124272,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-51-conveyor-belt-sushi-bar_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar_gltf.zip",
+          "size": 4845160,
+          "sha256": "e95c242a39aaccc7f75390a1d761ec05628e78f159648b159e00f2c7d2ab9ad1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e3efa23f-b9c1-4daf-a693-2bde659da55b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A27Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A05Z&ske=2026-12-20T03%3A21%3A27Z&sks=b&skv=2018-11-09&sig=bsyBXo%2BGhCBil2oMbb%2FTiXOfo4%2BjbqxTW7OWFsYvzzo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQxNywibmJmIjoxNzk3NzM0MTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.j1Gm0GooUFw-yvCVG8kclW2Gk2qDusXAalfyN6Djzrw&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4845160,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-51-conveyor-belt-sushi-bar.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 65,346 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar.blend",
+          "size": 4822712,
+          "sha256": "195dc165e5c4d5db2919efe1f4f3423d75a4625553a2799e0ee5c7b33ccde739",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7d70738c-3287-458f-962e-a771df26c0e8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A19%3A16Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A18%3A44Z&ske=2026-12-20T03%3A19%3A16Z&sks=b&skv=2018-11-09&sig=m1Z8doo03ExdggHATAdy04DYRScAoHkmi1EGWlbDQrI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQxNywibmJmIjoxNzk3NzM0MTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.j1Gm0GooUFw-yvCVG8kclW2Gk2qDusXAalfyN6Djzrw&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4822712,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:17Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-51-conveyor-belt-sushi-bar.fbx",
+          "format": "FBX",
+          "description": "FBX · 65,346 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar.fbx",
+          "size": 1779516,
+          "sha256": "5374d150432514dcee9caa7e7c985c2908d77c2057ea5e9204941c6be5464b57",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/566a6a2a-6671-41ec-ab82-35330847da44?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A34%3A07Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A33%3A15Z&ske=2026-12-20T03%3A34%3A07Z&sks=b&skv=2018-11-09&sig=pXcTl49vip4s65iCvKEbIQLlEjjjPprgMxQ2gKmnS%2BQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQxNywibmJmIjoxNzk3NzM0MTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.j1Gm0GooUFw-yvCVG8kclW2Gk2qDusXAalfyN6Djzrw&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1779516,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:17Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-51-conveyor-belt-sushi-bar.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 65,346 삼각형 · UV/노멀 · mtllib props-51-conveyor-belt-sushi-bar.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar.obj",
+          "size": 5099274,
+          "sha256": "00e9ef1684c5c767706151e8ce4eebfde0a3499653dad8cd4b4a78bd792253df",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2bb848c5-d8fe-4e44-9933-a73950d18cd9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A16%3A30Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A15%3A50Z&ske=2026-12-20T03%3A16%3A30Z&sks=b&skv=2018-11-09&sig=7nW8a9hjrtPkjwR%2BtVbkh%2FptXbSvVC8t%2Br2JnwvY0yA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQxOCwibmJmIjoxNzk3NzM0MTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0xPrQdnCBqaS0d8tPQ9a1dO2FpbOJJzd3R3VkG8NZ9Q&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 5099274,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:18Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-51-conveyor-belt-sushi-bar.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar.mtl",
+          "size": 5126,
+          "sha256": "dd3a5b1fdf88b033c13ef512639c16e1d5a41acfc455c7bd249b8f7469ae320f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/120276f9-f70c-4b79-8d8a-eae1808302ab?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A22%3A39Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A22%3A02Z&ske=2026-12-20T03%3A22%3A39Z&sks=b&skv=2018-11-09&sig=N6Ae7aARj8G%2FULT2NNnoo%2Be6S%2BLQfYJeZIeO%2BU5Mf0Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQxOCwibmJmIjoxNzk3NzM0MTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0xPrQdnCBqaS0d8tPQ9a1dO2FpbOJJzd3R3VkG8NZ9Q&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 5126,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:18Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-51-conveyor-belt-sushi-bar.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 65,346 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar.stl",
+          "size": 3267384,
+          "sha256": "83877854ff74161e035eb358ca7a5445e95588e8b22ccb28ac59b1fe899e39d6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/375176c2-900a-4011-a935-060002a96ad2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A20%3A56Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A20%3A53Z&ske=2026-12-20T03%3A20%3A56Z&sks=b&skv=2018-11-09&sig=ni2Tp9Y23mTkb69N2COfWKI326ripMtYPeNXdskfBnQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQxOCwibmJmIjoxNzk3NzM0MTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0xPrQdnCBqaS0d8tPQ9a1dO2FpbOJJzd3R3VkG8NZ9Q&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3267384,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:18Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-51-conveyor-belt-sushi-bar_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar_textures_2k.zip",
+          "size": 4239776,
+          "sha256": "1477b3b39f5e740399a139f496b3582f14b08c143bc022d232a18c0fe11926c4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/468a4d0c-787f-461e-87ce-889b4795a3eb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A19%3A16Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A18%3A32Z&ske=2026-12-20T03%3A19%3A16Z&sks=b&skv=2018-11-09&sig=bbLzZCMeVjCe6zF9nkM3nZGvqQZBrtic42ptA3Ld2Yk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQxOSwibmJmIjoxNzk3NzM0MTE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vRiqhCLR6-l_6ohc70QGn6YLq6O3idqPHF9UaXCAvtE&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4239776,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:19Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-51-conveyor-belt-sushi-bar_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar_complete.zip",
+          "size": 16472375,
+          "sha256": "6d67d5f88af072b046ccc35cf6e9d371c8efc96792d266828c4caf930f33740d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b2e8d490-0bde-48bd-99fa-1d725078aca2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A13%3A48Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A13%3A32Z&ske=2026-12-20T03%3A13%3A48Z&sks=b&skv=2018-11-09&sig=7AlRz65IA3typDlhhwv90j8AUk3kAbAZ2gM2iyaCfps%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNTkxOSwibmJmIjoxNzk3NzM0MTE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.zcmFVSgj5UFlu_K7E5SqAKxpo1H4n_vd2-pQvo3y7Eo&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 16472375,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:19Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-51-conveyor-belt-sushi-bar.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 65,346 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar.glb",
+            "size": 6124272,
+            "sha256": "0b022c7808e96ea92caac2efa3b2bd853746b3db432dffe5b1a909431e6b06bf",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/eefcdfac-f793-46e9-91c8-c9b1286542cf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A18%3A46Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A18%3A21Z&ske=2026-12-20T03%3A18%3A46Z&sks=b&skv=2018-11-09&sig=L%2FpqmeMxjrShc8t7glg2LneR7eqr8Iyqhdkh5tJMwdU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQxNiwibmJmIjoxNzk3NzM0MTE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vGTRSJr_lf94l0QxBgk2rSt2-17IsHzeZsLQoRMoPP4&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6124272,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-51-conveyor-belt-sushi-bar_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar_gltf.zip",
+            "size": 4845160,
+            "sha256": "e95c242a39aaccc7f75390a1d761ec05628e78f159648b159e00f2c7d2ab9ad1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e3efa23f-b9c1-4daf-a693-2bde659da55b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A27Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A05Z&ske=2026-12-20T03%3A21%3A27Z&sks=b&skv=2018-11-09&sig=bsyBXo%2BGhCBil2oMbb%2FTiXOfo4%2BjbqxTW7OWFsYvzzo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQxNywibmJmIjoxNzk3NzM0MTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.j1Gm0GooUFw-yvCVG8kclW2Gk2qDusXAalfyN6Djzrw&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4845160,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-51-conveyor-belt-sushi-bar.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 65,346 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar.blend",
+            "size": 4822712,
+            "sha256": "195dc165e5c4d5db2919efe1f4f3423d75a4625553a2799e0ee5c7b33ccde739",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7d70738c-3287-458f-962e-a771df26c0e8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A19%3A16Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A18%3A44Z&ske=2026-12-20T03%3A19%3A16Z&sks=b&skv=2018-11-09&sig=m1Z8doo03ExdggHATAdy04DYRScAoHkmi1EGWlbDQrI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQxNywibmJmIjoxNzk3NzM0MTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.j1Gm0GooUFw-yvCVG8kclW2Gk2qDusXAalfyN6Djzrw&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4822712,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:17Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-51-conveyor-belt-sushi-bar.fbx",
+            "format": "FBX",
+            "description": "FBX · 65,346 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar.fbx",
+            "size": 1779516,
+            "sha256": "5374d150432514dcee9caa7e7c985c2908d77c2057ea5e9204941c6be5464b57",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/566a6a2a-6671-41ec-ab82-35330847da44?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A34%3A07Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A33%3A15Z&ske=2026-12-20T03%3A34%3A07Z&sks=b&skv=2018-11-09&sig=pXcTl49vip4s65iCvKEbIQLlEjjjPprgMxQ2gKmnS%2BQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQxNywibmJmIjoxNzk3NzM0MTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.j1Gm0GooUFw-yvCVG8kclW2Gk2qDusXAalfyN6Djzrw&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1779516,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:17Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-51-conveyor-belt-sushi-bar.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 65,346 삼각형 · UV/노멀 · mtllib props-51-conveyor-belt-sushi-bar.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar.obj",
+            "size": 5099274,
+            "sha256": "00e9ef1684c5c767706151e8ce4eebfde0a3499653dad8cd4b4a78bd792253df",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2bb848c5-d8fe-4e44-9933-a73950d18cd9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A16%3A30Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A15%3A50Z&ske=2026-12-20T03%3A16%3A30Z&sks=b&skv=2018-11-09&sig=7nW8a9hjrtPkjwR%2BtVbkh%2FptXbSvVC8t%2Br2JnwvY0yA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQxOCwibmJmIjoxNzk3NzM0MTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0xPrQdnCBqaS0d8tPQ9a1dO2FpbOJJzd3R3VkG8NZ9Q&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 5099274,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:18Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-51-conveyor-belt-sushi-bar.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar.mtl",
+            "size": 5126,
+            "sha256": "dd3a5b1fdf88b033c13ef512639c16e1d5a41acfc455c7bd249b8f7469ae320f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/120276f9-f70c-4b79-8d8a-eae1808302ab?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A22%3A39Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A22%3A02Z&ske=2026-12-20T03%3A22%3A39Z&sks=b&skv=2018-11-09&sig=N6Ae7aARj8G%2FULT2NNnoo%2Be6S%2BLQfYJeZIeO%2BU5Mf0Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQxOCwibmJmIjoxNzk3NzM0MTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0xPrQdnCBqaS0d8tPQ9a1dO2FpbOJJzd3R3VkG8NZ9Q&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 5126,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:18Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-51-conveyor-belt-sushi-bar.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 65,346 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar.stl",
+            "size": 3267384,
+            "sha256": "83877854ff74161e035eb358ca7a5445e95588e8b22ccb28ac59b1fe899e39d6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/375176c2-900a-4011-a935-060002a96ad2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A20%3A56Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A20%3A53Z&ske=2026-12-20T03%3A20%3A56Z&sks=b&skv=2018-11-09&sig=ni2Tp9Y23mTkb69N2COfWKI326ripMtYPeNXdskfBnQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQxOCwibmJmIjoxNzk3NzM0MTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0xPrQdnCBqaS0d8tPQ9a1dO2FpbOJJzd3R3VkG8NZ9Q&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3267384,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:18Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-51-conveyor-belt-sushi-bar_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar_textures_2k.zip",
+            "size": 4239776,
+            "sha256": "1477b3b39f5e740399a139f496b3582f14b08c143bc022d232a18c0fe11926c4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/468a4d0c-787f-461e-87ce-889b4795a3eb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A19%3A16Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A18%3A32Z&ske=2026-12-20T03%3A19%3A16Z&sks=b&skv=2018-11-09&sig=bbLzZCMeVjCe6zF9nkM3nZGvqQZBrtic42ptA3Ld2Yk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQxOSwibmJmIjoxNzk3NzM0MTE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vRiqhCLR6-l_6ohc70QGn6YLq6O3idqPHF9UaXCAvtE&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4239776,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:19Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-51-conveyor-belt-sushi-bar_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-51-conveyor-belt-sushi-bar/props-51-conveyor-belt-sushi-bar_complete.zip",
+            "size": 16472375,
+            "sha256": "6d67d5f88af072b046ccc35cf6e9d371c8efc96792d266828c4caf930f33740d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b2e8d490-0bde-48bd-99fa-1d725078aca2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A13%3A48Z&rscd=attachment%3B+filename%3Dprops-51-conveyor-belt-sushi-bar_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A13%3A32Z&ske=2026-12-20T03%3A13%3A48Z&sks=b&skv=2018-11-09&sig=7AlRz65IA3typDlhhwv90j8AUk3kAbAZ2gM2iyaCfps%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNTkxOSwibmJmIjoxNzk3NzM0MTE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.zcmFVSgj5UFlu_K7E5SqAKxpo1H4n_vd2-pQvo3y7Eo&response-content-disposition=attachment%3B%20filename%3Dprops-51-conveyor-belt-sushi-bar_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 16472375,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:19Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T02:35:20Z"
     }
   ]
 }
