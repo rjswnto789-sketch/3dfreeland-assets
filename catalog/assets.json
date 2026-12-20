@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T08:44:27Z",
+  "updated_at": "2026-12-20T08:45:02Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -29241,6 +29241,451 @@
         ]
       },
       "updated_at": "2026-12-19T15:53:52Z"
+    },
+    {
+      "id": "automatic-car-wash-arch-gate",
+      "index": 26,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "자동 세차기 아치 게이트",
+        "en": "Automatic Rollover Car Wash Arch Gantry Station"
+      },
+      "description": "자동 세차기 아치 게이트(Automatic Rollover Car Wash Arch Gantry Station) — Free 3D Model · Free 3D Asset. 6600 x 4600 x 3370 mm 자동 세차기 아치 게이트입니다. 콘크리트 세차 패드와 중앙 배수 그레이팅, 노란 타이어 가이드 레일·볼트, 차선과 정지 표시, 블루 아치 게이트와 노란 스트라이프, 상단 간판(3DF CAR WASH)과 LED 바, 좌우 수직 브러시 2기와 상단 브러시(핀 가공), 전면 분사 노즐 파이프 아치, 쌍발 드라이 블로어(흡입 그릴·노즐), 결제 키오스크(ui_carwash 화면·카드리더·동전슬롯), 요금 사인 파일런, 약액 탱크 3기, 펌프 캐비닛과 배관·전원 케이블이 포함됩니다. 크기 6.600 x 4.600 x 3.370 m · 삼각형 33,446개 · 오브젝트 243개 · 재질 23개 · PBR 텍스처 13세트(alu_brushed·chrome·felt·felt2·formcrete·grille·powder_black·powderw·rubber·slotted·steel_brushed·sticker·ui_carwash). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-26-automatic-car-wash-arch-gate · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 주유소·세차장·정비소 아키비즈, 도시 거리, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "자동세차기",
+        "세차장",
+        "세차기",
+        "브러시",
+        "드라이어",
+        "게이트",
+        "카워시",
+        "주유소",
+        "배수그레이팅",
+        "아키비즈",
+        "Car Wash",
+        "Carwash",
+        "Rollover Wash",
+        "Brush Gantry",
+        "Wash Bay",
+        "Service Station",
+        "Gas Station",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/automatic-car-wash-arch-gate",
+      "previews": [],
+      "specs": {
+        "triangles": 33446,
+        "objects": 243,
+        "materials": 23,
+        "dimensions_mm": [
+          6600,
+          4600,
+          3370
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "chrome",
+          "felt",
+          "felt2",
+          "formcrete",
+          "grille",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "slotted",
+          "steel_brushed",
+          "sticker",
+          "ui_carwash"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-26-automatic-car-wash-arch-gate",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-26-automatic-car-wash-arch-gate",
+        "release_id": 489845021,
+        "title": "자동 세차기 아치 게이트 (Automatic Rollover Car Wash Arch Gantry Station) — 원본 33,446 tris · 2K PBR",
+        "published_at": "2026-12-20T08:44:41Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-26-automatic-car-wash-arch-gate.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 33,446 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate.glb",
+          "size": 6515632,
+          "sha256": "c6dceb2d58d5f8bd83b6c5e32425d4418db2b530cf12889b0001b54f2c54adf0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/86017ffc-ea8a-4f6a-aa01-13c130770658?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A22%3A28Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A15Z&ske=2026-12-20T09%3A22%3A28Z&sks=b&skv=2018-11-09&sig=54znOUbKLPcJ1Gq%2FO558nRFwml6q4EtwhauAy9gm%2FRM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjYwMCwibmJmIjoxNzk3NzU2MzAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IUKr3ILGMH9hhJp1bSHUO1XMOj-a_7w-TQNhbhmN3XU&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6515632,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:44:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-26-automatic-car-wash-arch-gate_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate_gltf.zip",
+          "size": 7252079,
+          "sha256": "9d17737f75b34ca19749208cc00013a7d9dd31365d723d72646ba956689fbe51",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cdb4178c-8373-4208-a959-d6d202982b0e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A41%3A50Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A41%3A26Z&ske=2026-12-20T09%3A41%3A50Z&sks=b&skv=2018-11-09&sig=ROtZkc%2FqI8zWOQLoStVjxzUgcctuqrHvpYNa4kxq8Wg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjYwMCwibmJmIjoxNzk3NzU2MzAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IUKr3ILGMH9hhJp1bSHUO1XMOj-a_7w-TQNhbhmN3XU&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7252079,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:45:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-26-automatic-car-wash-arch-gate.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 33,446 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate.blend",
+          "size": 5503339,
+          "sha256": "4f835515de072f4db8a928e8df5d8b22508217a5b0d11e30d78d2421ee2a2b31",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ecc634d2-f44a-44d5-a7f9-3dba8bb5f609?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A48Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A57Z&ske=2026-12-20T09%3A26%3A48Z&sks=b&skv=2018-11-09&sig=%2B1AdmHQkvKkr8NU%2BweQ6bHTBauq10P2xdZbfNzMHs44%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjYwMCwibmJmIjoxNzk3NzU2MzAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IUKr3ILGMH9hhJp1bSHUO1XMOj-a_7w-TQNhbhmN3XU&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5503339,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:45:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-26-automatic-car-wash-arch-gate.fbx",
+          "format": "FBX",
+          "description": "FBX · 33,446 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate.fbx",
+          "size": 1296732,
+          "sha256": "a840d74ff4f4ae74141465c429a966424768d88a70cc98770d6db0200b9d358d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/37b62ddb-92e0-4d15-9e19-29ea936d24d2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A38Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A59Z&ske=2026-12-20T09%3A26%3A38Z&sks=b&skv=2018-11-09&sig=%2BeKK6L69S9l%2F1Fynu9NX9avrLLrSVldPqYSQx5BOBJ8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjYwMSwibmJmIjoxNzk3NzU2MzAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZXWgShuHY1VmcclNqjeWEK7xA2NeV3oJvO-uwaITGDs&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1296732,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:45:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-26-automatic-car-wash-arch-gate.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 33,446 삼각형 · UV/노멀 · mtllib arch-26-automatic-car-wash-arch-gate.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate.obj",
+          "size": 2556613,
+          "sha256": "2307ea95431640c15a1bdd3c1ebcf91effd177bbdb6727585e1b54945e3e4e1c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/08b5d8dc-a88f-4900-8815-8334dae091d0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A45Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A54Z&ske=2026-12-20T09%3A26%3A45Z&sks=b&skv=2018-11-09&sig=zM3thT0M1iAA7ycJZbdE8Tq3RhajzO8lGmWy620fGIQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjYwMSwibmJmIjoxNzk3NzU2MzAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZXWgShuHY1VmcclNqjeWEK7xA2NeV3oJvO-uwaITGDs&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2556613,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:45:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-26-automatic-car-wash-arch-gate.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate.mtl",
+          "size": 4454,
+          "sha256": "f0eec8e4ebb3a47532bcbfff3b817c5c6245b78b7a9af1395b9015fd309549cc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b98dae16-ed36-4c2e-b163-33e885cbd84c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A40Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A59Z&ske=2026-12-20T09%3A23%3A40Z&sks=b&skv=2018-11-09&sig=FHQ2z6WGO9iZ888Gz9A4JivTqMDGqWQeXFgJdlxYkKc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjYwMSwibmJmIjoxNzk3NzU2MzAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZXWgShuHY1VmcclNqjeWEK7xA2NeV3oJvO-uwaITGDs&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4454,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:45:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-26-automatic-car-wash-arch-gate.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 33,446 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate.stl",
+          "size": 1672384,
+          "sha256": "5ac7f11f63312dd37cec89c06219f1a3b5bc0dcf04514fac43138d66832c5dfc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7923dd2a-9bb3-44eb-af9f-7786e2fc0335?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A25Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A36Z&ske=2026-12-20T09%3A23%3A25Z&sks=b&skv=2018-11-09&sig=rPaccCsGgM2oB9sjU2UonWs2rtlhhqJBbF6LMRcda2M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjYwMiwibmJmIjoxNzk3NzU2MzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2-gWgkgkL8eTxMJsuuBg_x71sSoIwZgNtcKQSmh294Y&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1672384,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:45:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-26-automatic-car-wash-arch-gate_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate_textures_2k.zip",
+          "size": 6970433,
+          "sha256": "01f5ef3886b22ddf46702965636528f050a402dedf252e38925a5036412589c0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/331723bd-970a-4136-b70a-3ba7f4e22ae9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A27Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A41Z&ske=2026-12-20T09%3A23%3A27Z&sks=b&skv=2018-11-09&sig=G2pd6mn4kFCVyZlvtOrSlr59xd6JWKI8%2BAeRnZJCabo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjYwMiwibmJmIjoxNzk3NzU2MzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2-gWgkgkL8eTxMJsuuBg_x71sSoIwZgNtcKQSmh294Y&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6970433,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:45:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-26-automatic-car-wash-arch-gate_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate_complete.zip",
+          "size": 18688627,
+          "sha256": "1f85f0340de4e36308c47987c4ea6df678820e4548449be2e3399eec63471efc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/20f812ab-708c-43c2-856f-59556b00821d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A47Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A58Z&ske=2026-12-20T09%3A23%3A47Z&sks=b&skv=2018-11-09&sig=9Vc7IIF%2Fea6YIJu1%2BL1bq%2BQrcTjn0%2BWp0rhB217QwB8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1ODEwMiwibmJmIjoxNzk3NzU2MzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jh3LUYIKx-mRGNCpUQczTrDOszSdX-BgnKyZXFoszI0&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 18688627,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:45:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-26-automatic-car-wash-arch-gate.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 33,446 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate.glb",
+            "size": 6515632,
+            "sha256": "c6dceb2d58d5f8bd83b6c5e32425d4418db2b530cf12889b0001b54f2c54adf0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/86017ffc-ea8a-4f6a-aa01-13c130770658?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A22%3A28Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A15Z&ske=2026-12-20T09%3A22%3A28Z&sks=b&skv=2018-11-09&sig=54znOUbKLPcJ1Gq%2FO558nRFwml6q4EtwhauAy9gm%2FRM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjYwMCwibmJmIjoxNzk3NzU2MzAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IUKr3ILGMH9hhJp1bSHUO1XMOj-a_7w-TQNhbhmN3XU&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6515632,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:44:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-26-automatic-car-wash-arch-gate_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate_gltf.zip",
+            "size": 7252079,
+            "sha256": "9d17737f75b34ca19749208cc00013a7d9dd31365d723d72646ba956689fbe51",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cdb4178c-8373-4208-a959-d6d202982b0e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A41%3A50Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A41%3A26Z&ske=2026-12-20T09%3A41%3A50Z&sks=b&skv=2018-11-09&sig=ROtZkc%2FqI8zWOQLoStVjxzUgcctuqrHvpYNa4kxq8Wg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjYwMCwibmJmIjoxNzk3NzU2MzAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IUKr3ILGMH9hhJp1bSHUO1XMOj-a_7w-TQNhbhmN3XU&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7252079,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:45:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-26-automatic-car-wash-arch-gate.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 33,446 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate.blend",
+            "size": 5503339,
+            "sha256": "4f835515de072f4db8a928e8df5d8b22508217a5b0d11e30d78d2421ee2a2b31",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ecc634d2-f44a-44d5-a7f9-3dba8bb5f609?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A48Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A57Z&ske=2026-12-20T09%3A26%3A48Z&sks=b&skv=2018-11-09&sig=%2B1AdmHQkvKkr8NU%2BweQ6bHTBauq10P2xdZbfNzMHs44%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjYwMCwibmJmIjoxNzk3NzU2MzAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IUKr3ILGMH9hhJp1bSHUO1XMOj-a_7w-TQNhbhmN3XU&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5503339,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:45:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-26-automatic-car-wash-arch-gate.fbx",
+            "format": "FBX",
+            "description": "FBX · 33,446 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate.fbx",
+            "size": 1296732,
+            "sha256": "a840d74ff4f4ae74141465c429a966424768d88a70cc98770d6db0200b9d358d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/37b62ddb-92e0-4d15-9e19-29ea936d24d2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A38Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A59Z&ske=2026-12-20T09%3A26%3A38Z&sks=b&skv=2018-11-09&sig=%2BeKK6L69S9l%2F1Fynu9NX9avrLLrSVldPqYSQx5BOBJ8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjYwMSwibmJmIjoxNzk3NzU2MzAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZXWgShuHY1VmcclNqjeWEK7xA2NeV3oJvO-uwaITGDs&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1296732,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:45:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-26-automatic-car-wash-arch-gate.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 33,446 삼각형 · UV/노멀 · mtllib arch-26-automatic-car-wash-arch-gate.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate.obj",
+            "size": 2556613,
+            "sha256": "2307ea95431640c15a1bdd3c1ebcf91effd177bbdb6727585e1b54945e3e4e1c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/08b5d8dc-a88f-4900-8815-8334dae091d0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A45Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A54Z&ske=2026-12-20T09%3A26%3A45Z&sks=b&skv=2018-11-09&sig=zM3thT0M1iAA7ycJZbdE8Tq3RhajzO8lGmWy620fGIQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjYwMSwibmJmIjoxNzk3NzU2MzAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZXWgShuHY1VmcclNqjeWEK7xA2NeV3oJvO-uwaITGDs&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2556613,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:45:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-26-automatic-car-wash-arch-gate.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate.mtl",
+            "size": 4454,
+            "sha256": "f0eec8e4ebb3a47532bcbfff3b817c5c6245b78b7a9af1395b9015fd309549cc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b98dae16-ed36-4c2e-b163-33e885cbd84c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A40Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A59Z&ske=2026-12-20T09%3A23%3A40Z&sks=b&skv=2018-11-09&sig=FHQ2z6WGO9iZ888Gz9A4JivTqMDGqWQeXFgJdlxYkKc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjYwMSwibmJmIjoxNzk3NzU2MzAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZXWgShuHY1VmcclNqjeWEK7xA2NeV3oJvO-uwaITGDs&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4454,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:45:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-26-automatic-car-wash-arch-gate.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 33,446 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate.stl",
+            "size": 1672384,
+            "sha256": "5ac7f11f63312dd37cec89c06219f1a3b5bc0dcf04514fac43138d66832c5dfc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7923dd2a-9bb3-44eb-af9f-7786e2fc0335?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A25Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A36Z&ske=2026-12-20T09%3A23%3A25Z&sks=b&skv=2018-11-09&sig=rPaccCsGgM2oB9sjU2UonWs2rtlhhqJBbF6LMRcda2M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjYwMiwibmJmIjoxNzk3NzU2MzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2-gWgkgkL8eTxMJsuuBg_x71sSoIwZgNtcKQSmh294Y&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1672384,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:45:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-26-automatic-car-wash-arch-gate_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate_textures_2k.zip",
+            "size": 6970433,
+            "sha256": "01f5ef3886b22ddf46702965636528f050a402dedf252e38925a5036412589c0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/331723bd-970a-4136-b70a-3ba7f4e22ae9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A27Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A41Z&ske=2026-12-20T09%3A23%3A27Z&sks=b&skv=2018-11-09&sig=G2pd6mn4kFCVyZlvtOrSlr59xd6JWKI8%2BAeRnZJCabo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjYwMiwibmJmIjoxNzk3NzU2MzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2-gWgkgkL8eTxMJsuuBg_x71sSoIwZgNtcKQSmh294Y&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6970433,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:45:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-26-automatic-car-wash-arch-gate_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-26-automatic-car-wash-arch-gate/arch-26-automatic-car-wash-arch-gate_complete.zip",
+            "size": 18688627,
+            "sha256": "1f85f0340de4e36308c47987c4ea6df678820e4548449be2e3399eec63471efc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/20f812ab-708c-43c2-856f-59556b00821d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A47Z&rscd=attachment%3B+filename%3Darch-26-automatic-car-wash-arch-gate_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A58Z&ske=2026-12-20T09%3A23%3A47Z&sks=b&skv=2018-11-09&sig=9Vc7IIF%2Fea6YIJu1%2BL1bq%2BQrcTjn0%2BWp0rhB217QwB8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1ODEwMiwibmJmIjoxNzk3NzU2MzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jh3LUYIKx-mRGNCpUQczTrDOszSdX-BgnKyZXFoszI0&response-content-disposition=attachment%3B%20filename%3Darch-26-automatic-car-wash-arch-gate_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 18688627,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:45:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T08:45:02Z"
     },
     {
       "id": "commercial-soft-serve-ice-cream-machine",
