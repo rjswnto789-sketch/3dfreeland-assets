@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T22:59:50Z",
+  "updated_at": "2026-12-20T23:00:29Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -24536,6 +24536,451 @@
         ],
         "schema": "schema/sci-fi-space-elevator-docking-gate-module.json"
       }
+    },
+    {
+      "id": "desert-oasis-palm-sandstone-tile",
+      "index": 6,
+      "category": "nature",
+      "category_ko": "자연",
+      "name": {
+        "ko": "사막 오아시스 야자수·사암 바위 타일",
+        "en": "Desert Oasis Palm and Sandstone Rock Tile"
+      },
+      "description": "사막 오아시스 야자수·사암 바위 타일(Desert Oasis Palm and Sandstone Rock Tile) — Free 3D Model · Free 3D Asset. 8036 x 8000 x 6902 mm(그리드 2 m, X·Y 8 m 타일) 사막 오아시스 야자수·사암 바위 타일입니다. 모래 기반과 28x28 격자 사구 지형(테두리 낙차), 움푹 파인 분지의 오아시스 연못(수면·젖은 모래 가장자리), 대추야자 6그루(굽은 마디 줄기·잎 9~14장·마른 잎·열매 송이), 사암 바위 10개(대형 3군·중형 8·자갈 18), 갈대 군락 3곳, 마른 풀 숲 9곳이 포함되어 X·Y 축 8 m 주기로 이어 붙일 수 있습니다. 크기 8.036 x 8.000 x 6.902 m · 삼각형 25,712개 · 오브젝트 337개 · 재질 12개 · PBR 텍스처 7세트(aqua_water·palmbark·palmfrond·reedleaf·sand·searock·straw). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/nature-06-desert-oasis-palm-sandstone-tile · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 사막·오아시스 타일맵, 어드벤처 게임 배경, 조경 시각화 용도로 사용할 수 있습니다.",
+      "tags": [
+        "사막",
+        "오아시스",
+        "야자수",
+        "대추야자",
+        "사암",
+        "바위",
+        "모래사구",
+        "연못",
+        "갈대",
+        "자갈",
+        "모래타일",
+        "모듈형",
+        "Desert",
+        "Oasis",
+        "Palm Tree",
+        "Date Palm",
+        "Sandstone",
+        "Dune",
+        "Rock Outcrop",
+        "Reed",
+        "Pebble",
+        "Sand Tile",
+        "Tileable",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/desert-oasis-palm-sandstone-tile",
+      "previews": [],
+      "specs": {
+        "triangles": 25712,
+        "objects": 337,
+        "materials": 12,
+        "dimensions_mm": [
+          8036,
+          8000,
+          6902
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "aqua_water",
+          "palmbark",
+          "palmfrond",
+          "reedleaf",
+          "sand",
+          "searock",
+          "straw"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "nature-06-desert-oasis-palm-sandstone-tile",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/nature-06-desert-oasis-palm-sandstone-tile",
+        "release_id": 490485366,
+        "title": "사막 오아시스 야자수·사암 바위 타일 (Desert Oasis Palm and Sandstone Rock Tile) — 원본 25,712 tris · 2K PBR",
+        "published_at": "2026-12-20T23:00:07Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "nature-06-desert-oasis-palm-sandstone-tile.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 25,712 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile.glb",
+          "size": 5649428,
+          "sha256": "0335cdee9ce71a7e0d0c5d354ab662d01905f077631dba4551317b89fdaf80ba",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c903c9b8-a7d0-4f14-9b26-410b90ce65a3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A34%3A50Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A34%3A21Z&ske=2026-12-20T23%3A34%3A50Z&sks=b&skv=2018-11-09&sig=tUrVUvdNX2kaJfdq%2FaYXPJgdQG0QtVEvHTSdHJFk4i8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzkyNiwibmJmIjoxNzk3ODA3NjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.XHAEFj3OTiOPys2pbiNLmQiPnb_DXDghktec5ktojkU&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 5649428,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:00:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-06-desert-oasis-palm-sandstone-tile_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile_gltf.zip",
+          "size": 5382337,
+          "sha256": "664ff8f4bba2664743d95e5f40d1c1bef8cad00cb6b32bd576342e4b8723f5c5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/46bcd781-8211-4386-af37-a70bdd40fb69?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A45%3A57Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A45%3A04Z&ske=2026-12-20T23%3A45%3A57Z&sks=b&skv=2018-11-09&sig=EMTkYt1LRxjJ8KwDYjkqe%2BtUSiSz4%2Bd0brjCvx6rB7c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzkyNiwibmJmIjoxNzk3ODA3NjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.XHAEFj3OTiOPys2pbiNLmQiPnb_DXDghktec5ktojkU&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5382337,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:00:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-06-desert-oasis-palm-sandstone-tile.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 25,712 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile.blend",
+          "size": 5225342,
+          "sha256": "aba5983e3d45a278cc5313e9f68358481002390028bfd90e4478aae03784fefc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/91bd1c6f-f8c7-4c29-b484-b9cb2f1554a5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A55%3A29Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A55%3A22Z&ske=2026-12-20T23%3A55%3A29Z&sks=b&skv=2018-11-09&sig=mPThM3j7L%2FTqxNquCZUF%2Brd2yJfgE6WnsJNWzJI%2BOKI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzkyNywibmJmIjoxNzk3ODA3NjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HZlX5IeX8XGofxYOEtLplJRHeuL3k0RQDk1dYumO2qk&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5225342,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:00:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-06-desert-oasis-palm-sandstone-tile.fbx",
+          "format": "FBX",
+          "description": "FBX · 25,712 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile.fbx",
+          "size": 1528396,
+          "sha256": "e4475fa687135903594b53389c0c717c2adf904b397495994fff28b2f42fdab2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/66edb5a5-9fe4-4f7e-b867-1c4d0ec8f20e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A58%3A32Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A58%3A04Z&ske=2026-12-20T23%3A58%3A32Z&sks=b&skv=2018-11-09&sig=XBgpzDny8UJNT1eOtITiEggj7NC6TgZ9PQQJ80%2B7k%2Bw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzkyNywibmJmIjoxNzk3ODA3NjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HZlX5IeX8XGofxYOEtLplJRHeuL3k0RQDk1dYumO2qk&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1528396,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:00:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-06-desert-oasis-palm-sandstone-tile.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 25,712 삼각형 · UV/노멀 · mtllib nature-06-desert-oasis-palm-sandstone-tile.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile.obj",
+          "size": 2318807,
+          "sha256": "9189219cea736bb35161485c9f733c0ff5e8187c3a90acd3bf0a08b1a8962dae",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/db477cfd-c623-4383-908c-ba61f9998b85?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A50%3A46Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A50%3A01Z&ske=2026-12-20T23%3A50%3A46Z&sks=b&skv=2018-11-09&sig=ZqLtW60njZZNAZdjmOcrEJoF890KcdpzjjClygWpgwQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzkyNywibmJmIjoxNzk3ODA3NjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HZlX5IeX8XGofxYOEtLplJRHeuL3k0RQDk1dYumO2qk&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2318807,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:00:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-06-desert-oasis-palm-sandstone-tile.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile.mtl",
+          "size": 2715,
+          "sha256": "b9e30e3d2fff8a8a7115b66d03b172ccfed864546c0274e0c480d657905fc0e3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/785772ba-24e8-4eab-b4de-220a923f713f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A42%3A10Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A41%3A51Z&ske=2026-12-20T23%3A42%3A10Z&sks=b&skv=2018-11-09&sig=mVreZbc5WzHg6NQRwyKi9ZR2xRpKmY4vrW3Agvq4Zwg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzkyOCwibmJmIjoxNzk3ODA3NjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AMJAl89tDy1Hg_VKuJw85Nx8i8jB05wCtNwZ1ybY6ug&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 2715,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:00:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-06-desert-oasis-palm-sandstone-tile.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 25,712 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile.stl",
+          "size": 1285684,
+          "sha256": "5b665478ba2880e359f85a51b7b4fb3802d4c17547d2c18baf14549ba6fb0b00",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/02463174-ef91-4674-83f3-33384f85a3dc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A46%3A51Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A46%3A41Z&ske=2026-12-20T23%3A46%3A51Z&sks=b&skv=2018-11-09&sig=TW0O6xQDvmuCbpA2HS8RM8Qj44w93k3aOrdnKu9pulA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzkyOCwibmJmIjoxNzk3ODA3NjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AMJAl89tDy1Hg_VKuJw85Nx8i8jB05wCtNwZ1ybY6ug&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1285684,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:00:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-06-desert-oasis-palm-sandstone-tile_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile_textures_2k.zip",
+          "size": 4980181,
+          "sha256": "ca72d7a2dfb3c94b7555ff034e507d0919ad92b35823fe6cc8ff39f9ab5e8a8a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6f516873-bbc8-4adb-b6ee-dff3cb3cb3c8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A58%3A19Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A57%3A57Z&ske=2026-12-20T23%3A58%3A19Z&sks=b&skv=2018-11-09&sig=KKbDvl%2Fe%2F7tcKYGdqTQLsvuVyr0Q01ZtsG4M0HDTCc8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzkyOCwibmJmIjoxNzk3ODA3NjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AMJAl89tDy1Hg_VKuJw85Nx8i8jB05wCtNwZ1ybY6ug&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4980181,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:00:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-06-desert-oasis-palm-sandstone-tile_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile_complete.zip",
+          "size": 17034137,
+          "sha256": "2e4b6bad9f27b36c050fa9d0d2a56e3d71751f043bb4570ff77d08b787897c4b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4f14dd3d-8e98-4c50-96e3-44bc4c5205b5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A53%3A58Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A53%3A02Z&ske=2026-12-20T23%3A53%3A58Z&sks=b&skv=2018-11-09&sig=YixlkpmU64aJ0C4h3Xy1otXmoB%2FJ%2BHnLNKvn7fGLW4k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwOTQyOSwibmJmIjoxNzk3ODA3NjI5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.51q_1ky6-erpz1uMcd6TJ-_8D1KL3aMCRdSnTv2Egk0&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 17034137,
+            "size_matches": true,
+            "checked_at": "2026-12-20T23:00:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "nature-06-desert-oasis-palm-sandstone-tile.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 25,712 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile.glb",
+            "size": 5649428,
+            "sha256": "0335cdee9ce71a7e0d0c5d354ab662d01905f077631dba4551317b89fdaf80ba",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c903c9b8-a7d0-4f14-9b26-410b90ce65a3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A34%3A50Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A34%3A21Z&ske=2026-12-20T23%3A34%3A50Z&sks=b&skv=2018-11-09&sig=tUrVUvdNX2kaJfdq%2FaYXPJgdQG0QtVEvHTSdHJFk4i8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzkyNiwibmJmIjoxNzk3ODA3NjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.XHAEFj3OTiOPys2pbiNLmQiPnb_DXDghktec5ktojkU&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 5649428,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:00:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "nature-06-desert-oasis-palm-sandstone-tile_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile_gltf.zip",
+            "size": 5382337,
+            "sha256": "664ff8f4bba2664743d95e5f40d1c1bef8cad00cb6b32bd576342e4b8723f5c5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/46bcd781-8211-4386-af37-a70bdd40fb69?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A45%3A57Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A45%3A04Z&ske=2026-12-20T23%3A45%3A57Z&sks=b&skv=2018-11-09&sig=EMTkYt1LRxjJ8KwDYjkqe%2BtUSiSz4%2Bd0brjCvx6rB7c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzkyNiwibmJmIjoxNzk3ODA3NjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.XHAEFj3OTiOPys2pbiNLmQiPnb_DXDghktec5ktojkU&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5382337,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:00:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "nature-06-desert-oasis-palm-sandstone-tile.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 25,712 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile.blend",
+            "size": 5225342,
+            "sha256": "aba5983e3d45a278cc5313e9f68358481002390028bfd90e4478aae03784fefc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/91bd1c6f-f8c7-4c29-b484-b9cb2f1554a5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A55%3A29Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A55%3A22Z&ske=2026-12-20T23%3A55%3A29Z&sks=b&skv=2018-11-09&sig=mPThM3j7L%2FTqxNquCZUF%2Brd2yJfgE6WnsJNWzJI%2BOKI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzkyNywibmJmIjoxNzk3ODA3NjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HZlX5IeX8XGofxYOEtLplJRHeuL3k0RQDk1dYumO2qk&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5225342,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:00:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "nature-06-desert-oasis-palm-sandstone-tile.fbx",
+            "format": "FBX",
+            "description": "FBX · 25,712 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile.fbx",
+            "size": 1528396,
+            "sha256": "e4475fa687135903594b53389c0c717c2adf904b397495994fff28b2f42fdab2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/66edb5a5-9fe4-4f7e-b867-1c4d0ec8f20e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A58%3A32Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A58%3A04Z&ske=2026-12-20T23%3A58%3A32Z&sks=b&skv=2018-11-09&sig=XBgpzDny8UJNT1eOtITiEggj7NC6TgZ9PQQJ80%2B7k%2Bw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzkyNywibmJmIjoxNzk3ODA3NjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HZlX5IeX8XGofxYOEtLplJRHeuL3k0RQDk1dYumO2qk&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1528396,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:00:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "nature-06-desert-oasis-palm-sandstone-tile.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 25,712 삼각형 · UV/노멀 · mtllib nature-06-desert-oasis-palm-sandstone-tile.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile.obj",
+            "size": 2318807,
+            "sha256": "9189219cea736bb35161485c9f733c0ff5e8187c3a90acd3bf0a08b1a8962dae",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/db477cfd-c623-4383-908c-ba61f9998b85?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A50%3A46Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A50%3A01Z&ske=2026-12-20T23%3A50%3A46Z&sks=b&skv=2018-11-09&sig=ZqLtW60njZZNAZdjmOcrEJoF890KcdpzjjClygWpgwQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzkyNywibmJmIjoxNzk3ODA3NjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HZlX5IeX8XGofxYOEtLplJRHeuL3k0RQDk1dYumO2qk&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2318807,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:00:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "nature-06-desert-oasis-palm-sandstone-tile.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile.mtl",
+            "size": 2715,
+            "sha256": "b9e30e3d2fff8a8a7115b66d03b172ccfed864546c0274e0c480d657905fc0e3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/785772ba-24e8-4eab-b4de-220a923f713f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A42%3A10Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A41%3A51Z&ske=2026-12-20T23%3A42%3A10Z&sks=b&skv=2018-11-09&sig=mVreZbc5WzHg6NQRwyKi9ZR2xRpKmY4vrW3Agvq4Zwg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzkyOCwibmJmIjoxNzk3ODA3NjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AMJAl89tDy1Hg_VKuJw85Nx8i8jB05wCtNwZ1ybY6ug&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 2715,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:00:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "nature-06-desert-oasis-palm-sandstone-tile.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 25,712 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile.stl",
+            "size": 1285684,
+            "sha256": "5b665478ba2880e359f85a51b7b4fb3802d4c17547d2c18baf14549ba6fb0b00",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/02463174-ef91-4674-83f3-33384f85a3dc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A46%3A51Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A46%3A41Z&ske=2026-12-20T23%3A46%3A51Z&sks=b&skv=2018-11-09&sig=TW0O6xQDvmuCbpA2HS8RM8Qj44w93k3aOrdnKu9pulA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzkyOCwibmJmIjoxNzk3ODA3NjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AMJAl89tDy1Hg_VKuJw85Nx8i8jB05wCtNwZ1ybY6ug&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1285684,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:00:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "nature-06-desert-oasis-palm-sandstone-tile_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile_textures_2k.zip",
+            "size": 4980181,
+            "sha256": "ca72d7a2dfb3c94b7555ff034e507d0919ad92b35823fe6cc8ff39f9ab5e8a8a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6f516873-bbc8-4adb-b6ee-dff3cb3cb3c8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A58%3A19Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A57%3A57Z&ske=2026-12-20T23%3A58%3A19Z&sks=b&skv=2018-11-09&sig=KKbDvl%2Fe%2F7tcKYGdqTQLsvuVyr0Q01ZtsG4M0HDTCc8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzkyOCwibmJmIjoxNzk3ODA3NjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AMJAl89tDy1Hg_VKuJw85Nx8i8jB05wCtNwZ1ybY6ug&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4980181,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:00:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "nature-06-desert-oasis-palm-sandstone-tile_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-06-desert-oasis-palm-sandstone-tile/nature-06-desert-oasis-palm-sandstone-tile_complete.zip",
+            "size": 17034137,
+            "sha256": "2e4b6bad9f27b36c050fa9d0d2a56e3d71751f043bb4570ff77d08b787897c4b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4f14dd3d-8e98-4c50-96e3-44bc4c5205b5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A53%3A58Z&rscd=attachment%3B+filename%3Dnature-06-desert-oasis-palm-sandstone-tile_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A53%3A02Z&ske=2026-12-20T23%3A53%3A58Z&sks=b&skv=2018-11-09&sig=YixlkpmU64aJ0C4h3Xy1otXmoB%2FJ%2BHnLNKvn7fGLW4k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwOTQyOSwibmJmIjoxNzk3ODA3NjI5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.51q_1ky6-erpz1uMcd6TJ-_8D1KL3aMCRdSnTv2Egk0&response-content-disposition=attachment%3B%20filename%3Dnature-06-desert-oasis-palm-sandstone-tile_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 17034137,
+              "size_matches": true,
+              "checked_at": "2026-12-20T23:00:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T23:00:29Z"
     },
     {
       "id": "round-stone-cafe-table",
