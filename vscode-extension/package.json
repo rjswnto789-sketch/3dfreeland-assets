@@ -1,0 +1,122 @@
+{
+  "name": "3dfreeland-assets",
+  "displayName": "3DFreeland Free 3D Assets",
+  "description": "Search 284+ free CC BY 4.0 3D assets from 3DFreeland, preview them in 3D (Three.js), download GLB/OBJ/STL into your workspace, and insert ready-to-use Three.js / React Three Fiber / Babylon.js / A-Frame / <model-viewer> snippets with CC BY 4.0 attribution.",
+  "version": "1.0.0",
+  "publisher": "3dfreeland",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Snippets"
+  ],
+  "keywords": [
+    "3d",
+    "3d assets",
+    "glb",
+    "gltf",
+    "obj",
+    "stl",
+    "three.js",
+    "react three fiber",
+    "babylon.js",
+    "aframe",
+    "model-viewer",
+    "3dfreeland"
+  ],
+  "icon": "media/icon.png",
+  "galleryBanner": {
+    "color": "#10131a",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets.git",
+    "directory": "vscode-extension"
+  },
+  "homepage": "https://github.com/rjswnto789-sketch/3dfreeland-assets/tree/main/vscode-extension",
+  "bugs": {
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/issues"
+  },
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "3dfreeland.openBrowser",
+        "title": "3DFreeland: Open Asset Browser",
+        "icon": "$(library)"
+      },
+      {
+        "command": "3dfreeland.searchAssets",
+        "title": "3DFreeland: Search Assets..."
+      },
+      {
+        "command": "3dfreeland.refreshCatalog",
+        "title": "3DFreeland: Refresh Catalog",
+        "icon": "$(refresh)"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "3dfreeland",
+          "title": "3DFreeland",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "3dfreeland": [
+        {
+          "type": "webview",
+          "id": "3dfreeland.browser",
+          "name": "3D Assets"
+        }
+      ]
+    },
+    "menus": {
+      "view/title": [
+        {
+          "command": "3dfreeland.refreshCatalog",
+          "when": "view == 3dfreeland.browser",
+          "group": "navigation"
+        },
+        {
+          "command": "3dfreeland.openBrowser",
+          "when": "view == 3dfreeland.browser",
+          "group": "navigation"
+        }
+      ],
+      "editor/context": [
+        {
+          "command": "3dfreeland.searchAssets",
+          "when": "editorTextFocus",
+          "group": "3dfreeland@1"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "3DFreeland",
+      "properties": {
+        "3dfreeland.downloadFolder": {
+          "type": "string",
+          "default": "3dfreeland-assets",
+          "description": "Workspace folder (relative to the workspace root) where downloaded assets are saved: <folder>/<asset-id>/."
+        },
+        "3dfreeland.catalogUrl": {
+          "type": "string",
+          "default": "https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json",
+          "scope": "application",
+          "description": "URL of the 3DFreeland catalog JSON (api/v1/assets.json)."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/test_core.mjs tests/test_extension.mjs",
+    "validate": "python3 tests/validate_vscode_extension.py",
+    "package": "node build_vsix.mjs"
+  }
+}

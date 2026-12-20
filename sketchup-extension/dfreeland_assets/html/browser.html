@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>3DFreeland Free 3D Assets — SketchUp</title>
+  <link rel="stylesheet" href="browser.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">3D</span>
+      <div class="brand-text">
+        <strong>3DFreeland Free 3D Assets</strong>
+        <span>무료 3D 에셋 284+종 · CC BY 4.0 · SketchUp 원클릭 임포트</span>
+      </div>
+    </div>
+    <div class="search-wrap">
+      <input id="search" type="search" placeholder="에셋 검색 (한/영, 예: 소파, sofa, CNC, 창고…)" autocomplete="off" spellcheck="false" />
+    </div>
+    <div class="filters">
+      <select id="category" title="카테고리"></select>
+      <select id="sort" title="정렬">
+        <option value="relevance">관련도순</option>
+        <option value="quality">품질 점수순</option>
+        <option value="triangles_desc">삼각형 많은 순</option>
+        <option value="triangles_asc">삼각형 적은 순</option>
+        <option value="name">이름순</option>
+        <option value="newest">최신순</option>
+      </select>
+      <label class="check" title="OBJ/STL/GLB 임포트가 가능한 에셋만 표시">
+        <input id="importable" type="checkbox" /> 임포트 가능만
+      </label>
+    </div>
+    <div class="top-actions">
+      <button id="refresh" class="btn ghost" title="api/v1/assets.json 다시 불러오기">↻ 새로고침</button>
+      <button id="open-cache" class="btn ghost" title="다운로드한 모델이 저장된 캐시 폴더 열기">📁 캐시 폴더</button>
+    </div>
+  </header>
+
+  <div class="statusbar">
+    <span id="status-text">카탈로그 불러오는 중…</span>
+    <span id="status-meta" class="muted"></span>
+  </div>
+
+  <main class="layout">
+    <section class="results" aria-label="에셋 목록">
+      <div id="grid" class="grid"></div>
+      <div id="empty" class="empty hidden">
+        <strong>검색 결과가 없습니다</strong>
+        <span>다른 키워드(한글/영문)나 카테고리를 시도해 보세요.</span>
+      </div>
+    </section>
+
+    <aside class="detail" aria-label="에셋 상세">
+      <div id="detail-empty" class="detail-empty">
+        <div class="detail-empty-icon">📦</div>
+        <strong>에셋을 선택하세요</strong>
+        <span>왼쪽 목록에서 에셋을 클릭하면 썸네일·규격·라이선스와<br/>원클릭 임포트 버튼이 표시됩니다.</span>
+      </div>
+
+      <div id="detail-body" class="detail-body hidden">
+        <div class="thumb-frame">
+          <img id="d-thumb" alt="" />
+          <div id="d-badges" class="badges"></div>
+        </div>
+        <h2 id="d-title-ko"></h2>
+        <p id="d-title-en" class="subtitle"></p>
+
+        <div class="actions">
+          <button id="import-btn" class="btn primary big">⬇ 원클릭 임포트</button>
+          <div class="actions-row">
+            <button id="page-btn" class="btn ghost small">에셋 페이지 열기</button>
+            <button id="copy-attr-btn" class="btn ghost small">출처 문구 복사</button>
+          </div>
+        </div>
+        <p id="d-plan-note" class="plan-note"></p>
+
+        <dl id="d-meta" class="meta"></dl>
+
+        <div class="section-title">설명</div>
+        <p id="d-desc" class="desc"></p>
+
+        <div class="section-title">라이선스 · 출처 (CC BY 4.0)</div>
+        <div id="d-license" class="license-box"></div>
+      </div>
+
+      <div id="progress-box" class="progress-box hidden">
+        <div class="progress-head">
+          <span id="progress-label">준비 중…</span>
+          <button id="cancel-btn" class="btn ghost tiny">취소</button>
+        </div>
+        <div class="progress-track"><div id="progress-bar" class="progress-bar"></div></div>
+        <div id="progress-log" class="progress-log"></div>
+      </div>
+
+      <div id="result-box" class="result-box hidden"></div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <span>에셋: <strong>CC BY 4.0</strong> — 출처 표시(3DFreeland · 최건주) 시 상업 이용·개작·재배포 가능 · 코드: MIT</span>
+    <span>데이터: <code>api/v1/assets.json</code> · 썸네일: <code>catalog/thumbs-jpg/</code></span>
+  </footer>
+
+  <script src="browser.js"></script>
+</body>
+</html>

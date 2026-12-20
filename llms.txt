@@ -50,6 +50,8 @@ MCP 서버 (도구 9종, 의존성 0):
 
 ## 무료 에디터 플러그인
 - Unreal Engine 5.1~5.5 에디터 플러그인: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/unreal-addon-v1.0.0 (`3dfreeland_unreal_plugin.zip`, `DFreelandAssets/`) — Tools > 3DFreeland Asset Browser(Qt → Tkinter → 로컬 Web UI 자동 선택)에서 한/영 검색·썸네일·삼각형·크기(m)·CC BY 4.0 표시, 원클릭 임포트(크기/SHA-256 검증 → `/Game/3DFreeland/<id>/` → 현재 레벨에 바닥 z=0 배치, `df_asset_id`·`df_license`·`df_attribution` 기록)
+- SketchUp 2017+ 확장 프로그램: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sketchup-addon-v1.0.0 (`3dfreeland_sketchup_extension.rbz`) — Extensions > 3DFreeland: 무료 3D 에셋 브라우저(HtmlDialog)에서 한/영 검색·카테고리·정렬·JPEG 썸네일·CC BY 4.0 표시, 원클릭 임포트(OBJ+MTL+2K 텍스처 → STL → GLB(SketchUp 2024+) → 통합 ZIP 자동 폴백, 크기/SHA-256 검증 → `model.import` → 바닥 z=0·XY 원점 그룹, `AttributeDictionary("3DFreeland")`에 `df_asset_id`·`df_license`·`df_attribution` 기록)
+- VS Code 1.85+ 확장 프로그램: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/vscode-addon-v1.0.0 (`3dfreeland_vscode_extension-1.0.0.vsix`, 의존성 0) — 명령 팔레트 `3DFreeland: Open Asset Browser` / Activity Bar 3DFreeland → 3D Assets / `3DFreeland: Search Assets...`(Quick Pick), 한/영 검색·카테고리·정렬·오프라인 캐시, three.js 3D 미리보기, 원클릭 워크스페이스 다운로드(GLB·OBJ+MTL+2K 텍스처·STL 등, 크기/SHA-256 검증, `ATTRIBUTION.txt`·`dfreeland.json`), 코드 스니펫 삽입(Three.js · React Three Fiber · Babylon.js · A-Frame · HTML `<model-viewer>` + CC BY 4.0 출처 주석)
 ## 에셋 데이터 요약
 - 전체 284종 · GitHub Releases 원본 7종 포맷 패키지 130종 · 치수 공개 284종
 - 카테고리: 가구 38, 소품 111, 건축 53, 건축·도시 21, SF 20, 게임 소품 20, 자연 20, 캐릭터·동물 1
