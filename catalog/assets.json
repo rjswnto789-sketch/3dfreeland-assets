@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T02:35:20Z",
+  "updated_at": "2026-12-20T02:35:55Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -31859,6 +31859,446 @@
         ]
       },
       "updated_at": "2026-12-20T02:35:20Z"
+    },
+    {
+      "id": "mini-excavator-digger",
+      "index": 52,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "소형 미니 굴삭기",
+        "en": "Compact Mini Excavator with Dozer Blade & Bucket"
+      },
+      "description": "소형 미니 굴삭기(Compact Mini Excavator with Dozer Blade & Bucket) — Free 3D Model · Free 3D Asset. 1550 x 4412 x 2097 mm 1.8톤급 소형 미니 굴삭기입니다. 러버 크롤러 트랙 2개(클리트·스프로킷·아이들러·하부롤러·사이드커버)와 전면 도저 블레이드, 선회링, 오렌지 엔진 하우스(루버 벤트·라디에이터 그릴·배기관·카운터웨이트·위험 스트라이프·EX-18 레터링), ROPS 캐노피 운전석(시트·조이스틱 2개·페달·비콘·작업등·자체 발광 대시 화면 ui_excavator), 2단 붐과 암, 리프트·스틱·버킷 유압 실린더 4개와 크롬 로드·유압 호스, 4날 이빨이 달린 버킷이 포함됩니다. 크기 1.550 x 4.412 x 2.097 m · 삼각형 40,226개 · 오브젝트 265개 · 재질 20개 · PBR 텍스처 12세트(anodized·chrome·grille·leather·powder_black·powderw·rubber·steel_brushed·sticker·tread·ui_excavator·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-52-mini-excavator-digger · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 건설·토목·중장비 시각화, 건설 현장 아키비즈, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "미니굴삭기",
+        "굴삭기",
+        "건설장비",
+        "중장비",
+        "크롤러",
+        "도저",
+        "토목",
+        "아키비즈",
+        "Mini Excavator",
+        "Excavator",
+        "Digger",
+        "Construction",
+        "Heavy Equipment",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/mini-excavator-digger",
+      "previews": [],
+      "specs": {
+        "triangles": 40226,
+        "objects": 265,
+        "materials": 20,
+        "dimensions_mm": [
+          1550,
+          4412,
+          2097
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "anodized",
+          "chrome",
+          "grille",
+          "leather",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "tread",
+          "ui_excavator",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-52-mini-excavator-digger",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-52-mini-excavator-digger",
+        "release_id": 489644152,
+        "title": "소형 미니 굴삭기 (Compact Mini Excavator with Dozer Blade & Bucket) — 원본 40,226 tris · 2K PBR",
+        "published_at": "2026-12-20T02:35:34Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-52-mini-excavator-digger.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 40,226 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger.glb",
+          "size": 7202156,
+          "sha256": "46cdd375e6b89211ef10b2006cbc8713c085bab6f1893abb27a521dd1a6b9bdd",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/54cdf676-572d-4149-b026-3b40c8f8c7cd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A22Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A04Z&ske=2026-12-20T03%3A21%3A22Z&sks=b&skv=2018-11-09&sig=%2FJUn40WDJNzg7D2wfvQfGDV1xlvLqgxhz%2FLR8s2VtrE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQ1MiwibmJmIjoxNzk3NzM0MTUyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZUFm7v9PPjVFp3ojmJaOSAQ-60WEAOmASY-VQwYC3_g&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7202156,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-52-mini-excavator-digger_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger_gltf.zip",
+          "size": 6064654,
+          "sha256": "087616cfd9818f47e6133f13b9982dc618a6ee3d7af84ca77da4dfdc4586da83",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f94b8d53-2108-4e4e-9a58-f6f3464a7369?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A10%3A55Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A10%3A49Z&ske=2026-12-20T03%3A10%3A55Z&sks=b&skv=2018-11-09&sig=98ODxjI%2Fl26%2FNVkB0DF9Q%2BTo5hcZji17EiUBMxdf%2FI8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQ1MywibmJmIjoxNzk3NzM0MTUzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ceBb9pdSMQ-8N_LzS1as1wX9fL__iVeDvFQHQn41ZbA&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6064654,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-52-mini-excavator-digger.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 40,226 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger.blend",
+          "size": 6009605,
+          "sha256": "4f88795296a13971700e99e49451a878ed444fbe16f4b7a778ccd4f78c6a42aa",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dba1628a-d03f-412f-850e-f39fdcf2d437?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A20%3A45Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A20%3A40Z&ske=2026-12-20T03%3A20%3A45Z&sks=b&skv=2018-11-09&sig=xCE1jgRd26V71gEXCZJyBvGFJn3DjTd6PCjX14CsnCw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQ1MywibmJmIjoxNzk3NzM0MTUzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ceBb9pdSMQ-8N_LzS1as1wX9fL__iVeDvFQHQn41ZbA&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6009605,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-52-mini-excavator-digger.fbx",
+          "format": "FBX",
+          "description": "FBX · 40,226 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger.fbx",
+          "size": 1575596,
+          "sha256": "ade6763522e52283536108e56768054c40331c78cffde584cb78170863dba162",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/33228433-0cd2-4e68-8869-0a30e266d367?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A17%3A22Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A17%3A10Z&ske=2026-12-20T03%3A17%3A22Z&sks=b&skv=2018-11-09&sig=R2lPnzEM2CGnQZu%2F2a9mTvtn%2BI8mvAoOTu3SkZ4j2QY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQ1MywibmJmIjoxNzk3NzM0MTUzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ceBb9pdSMQ-8N_LzS1as1wX9fL__iVeDvFQHQn41ZbA&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1575596,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-52-mini-excavator-digger.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 40,226 삼각형 · UV/노멀 · mtllib props-52-mini-excavator-digger.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger.obj",
+          "size": 3632193,
+          "sha256": "398df081d609e8c437abccffc10eaaee887d5d79753c9a62096181e02c7ac50a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c84c5144-82a3-4030-b9e1-c295a1940244?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A14%3A50Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A13%3A58Z&ske=2026-12-20T03%3A14%3A50Z&sks=b&skv=2018-11-09&sig=vbIyseKd2TavagdaBiyaNXuW%2BygyEL3JNxSePBnFsrk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQ1NCwibmJmIjoxNzk3NzM0MTU0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rklTgyjQdC04MPi0czqaL9UI6n975sGAd3rflDst6gU&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3632193,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-52-mini-excavator-digger.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger.mtl",
+          "size": 4180,
+          "sha256": "be08bfd37b710f9defa9909f9c4233b120ae3ecb14c8c52f413a9d999d0b7b13",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1b4c5478-6ab1-4d1a-bc37-1bb0ca38fb8b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A18%3A56Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A18%3A54Z&ske=2026-12-20T03%3A18%3A56Z&sks=b&skv=2018-11-09&sig=zL%2BuvMU9FdnuEMnPYnj8h%2FVTPfRcVYrgMyyd6%2BaXaFM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQ1NCwibmJmIjoxNzk3NzM0MTU0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rklTgyjQdC04MPi0czqaL9UI6n975sGAd3rflDst6gU&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4180,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-52-mini-excavator-digger.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 40,226 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger.stl",
+          "size": 2011384,
+          "sha256": "0640049bb8dc5b2c3ee3cd07322c7fdf99e2ea464e57929098c51f4eb61d4e2a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e4cbcc79-96ab-4aca-a725-7e36a30d5860?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A19%3A21Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A18%3A38Z&ske=2026-12-20T03%3A19%3A21Z&sks=b&skv=2018-11-09&sig=8ld9%2FcVwEt93VfuYu1vXtRbjYyF%2Fi8VfMUdrqq174pk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQ1NCwibmJmIjoxNzk3NzM0MTU0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rklTgyjQdC04MPi0czqaL9UI6n975sGAd3rflDst6gU&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2011384,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-52-mini-excavator-digger_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger_textures_2k.zip",
+          "size": 5790558,
+          "sha256": "189836463e7b7f4639d8e07fda6bfb9224ccda237c31c5df21ffc9e33a019a12",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/24f9568e-9fc8-4d17-88b9-9c87e386efa5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A20Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A13Z&ske=2026-12-20T03%3A21%3A20Z&sks=b&skv=2018-11-09&sig=7cJ8iE1eaRWq7T9aRD7YzRFyWHV3qOozW2ywRsh2od0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQ1NSwibmJmIjoxNzk3NzM0MTU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nVKA5hpdSSGLgH6cqBVXoennE2gmKbEr8j0PB8vNpPo&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5790558,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-52-mini-excavator-digger_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger_complete.zip",
+          "size": 18668942,
+          "sha256": "97698ad983ce7395d258f509fd7cb275b458d7afe40beccc2df34fdd53e1b0c7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4cd7c42b-d1a6-468f-87cb-380f68c8f6bf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A18%3A14Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A17%3A57Z&ske=2026-12-20T03%3A18%3A14Z&sks=b&skv=2018-11-09&sig=B93ycXxBfA5VuNKxt4bHSYjdVbNpFOi0jKKai7O2Uqs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNTk1NSwibmJmIjoxNzk3NzM0MTU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4rxehWEvN8a9ZtueIEMa6Rz9-qivWP1Jp6P5ofgNIw4&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 18668942,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:35:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-52-mini-excavator-digger.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 40,226 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger.glb",
+            "size": 7202156,
+            "sha256": "46cdd375e6b89211ef10b2006cbc8713c085bab6f1893abb27a521dd1a6b9bdd",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/54cdf676-572d-4149-b026-3b40c8f8c7cd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A22Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A04Z&ske=2026-12-20T03%3A21%3A22Z&sks=b&skv=2018-11-09&sig=%2FJUn40WDJNzg7D2wfvQfGDV1xlvLqgxhz%2FLR8s2VtrE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQ1MiwibmJmIjoxNzk3NzM0MTUyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZUFm7v9PPjVFp3ojmJaOSAQ-60WEAOmASY-VQwYC3_g&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7202156,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-52-mini-excavator-digger_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger_gltf.zip",
+            "size": 6064654,
+            "sha256": "087616cfd9818f47e6133f13b9982dc618a6ee3d7af84ca77da4dfdc4586da83",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f94b8d53-2108-4e4e-9a58-f6f3464a7369?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A10%3A55Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A10%3A49Z&ske=2026-12-20T03%3A10%3A55Z&sks=b&skv=2018-11-09&sig=98ODxjI%2Fl26%2FNVkB0DF9Q%2BTo5hcZji17EiUBMxdf%2FI8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQ1MywibmJmIjoxNzk3NzM0MTUzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ceBb9pdSMQ-8N_LzS1as1wX9fL__iVeDvFQHQn41ZbA&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6064654,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-52-mini-excavator-digger.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 40,226 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger.blend",
+            "size": 6009605,
+            "sha256": "4f88795296a13971700e99e49451a878ed444fbe16f4b7a778ccd4f78c6a42aa",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dba1628a-d03f-412f-850e-f39fdcf2d437?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A20%3A45Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A20%3A40Z&ske=2026-12-20T03%3A20%3A45Z&sks=b&skv=2018-11-09&sig=xCE1jgRd26V71gEXCZJyBvGFJn3DjTd6PCjX14CsnCw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQ1MywibmJmIjoxNzk3NzM0MTUzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ceBb9pdSMQ-8N_LzS1as1wX9fL__iVeDvFQHQn41ZbA&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6009605,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-52-mini-excavator-digger.fbx",
+            "format": "FBX",
+            "description": "FBX · 40,226 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger.fbx",
+            "size": 1575596,
+            "sha256": "ade6763522e52283536108e56768054c40331c78cffde584cb78170863dba162",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/33228433-0cd2-4e68-8869-0a30e266d367?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A17%3A22Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A17%3A10Z&ske=2026-12-20T03%3A17%3A22Z&sks=b&skv=2018-11-09&sig=R2lPnzEM2CGnQZu%2F2a9mTvtn%2BI8mvAoOTu3SkZ4j2QY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQ1MywibmJmIjoxNzk3NzM0MTUzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ceBb9pdSMQ-8N_LzS1as1wX9fL__iVeDvFQHQn41ZbA&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1575596,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-52-mini-excavator-digger.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 40,226 삼각형 · UV/노멀 · mtllib props-52-mini-excavator-digger.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger.obj",
+            "size": 3632193,
+            "sha256": "398df081d609e8c437abccffc10eaaee887d5d79753c9a62096181e02c7ac50a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c84c5144-82a3-4030-b9e1-c295a1940244?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A14%3A50Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A13%3A58Z&ske=2026-12-20T03%3A14%3A50Z&sks=b&skv=2018-11-09&sig=vbIyseKd2TavagdaBiyaNXuW%2BygyEL3JNxSePBnFsrk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQ1NCwibmJmIjoxNzk3NzM0MTU0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rklTgyjQdC04MPi0czqaL9UI6n975sGAd3rflDst6gU&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3632193,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-52-mini-excavator-digger.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger.mtl",
+            "size": 4180,
+            "sha256": "be08bfd37b710f9defa9909f9c4233b120ae3ecb14c8c52f413a9d999d0b7b13",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1b4c5478-6ab1-4d1a-bc37-1bb0ca38fb8b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A18%3A56Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A18%3A54Z&ske=2026-12-20T03%3A18%3A56Z&sks=b&skv=2018-11-09&sig=zL%2BuvMU9FdnuEMnPYnj8h%2FVTPfRcVYrgMyyd6%2BaXaFM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQ1NCwibmJmIjoxNzk3NzM0MTU0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rklTgyjQdC04MPi0czqaL9UI6n975sGAd3rflDst6gU&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4180,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-52-mini-excavator-digger.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 40,226 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger.stl",
+            "size": 2011384,
+            "sha256": "0640049bb8dc5b2c3ee3cd07322c7fdf99e2ea464e57929098c51f4eb61d4e2a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e4cbcc79-96ab-4aca-a725-7e36a30d5860?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A19%3A21Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A18%3A38Z&ske=2026-12-20T03%3A19%3A21Z&sks=b&skv=2018-11-09&sig=8ld9%2FcVwEt93VfuYu1vXtRbjYyF%2Fi8VfMUdrqq174pk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQ1NCwibmJmIjoxNzk3NzM0MTU0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rklTgyjQdC04MPi0czqaL9UI6n975sGAd3rflDst6gU&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2011384,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-52-mini-excavator-digger_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger_textures_2k.zip",
+            "size": 5790558,
+            "sha256": "189836463e7b7f4639d8e07fda6bfb9224ccda237c31c5df21ffc9e33a019a12",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/24f9568e-9fc8-4d17-88b9-9c87e386efa5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A20Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A13Z&ske=2026-12-20T03%3A21%3A20Z&sks=b&skv=2018-11-09&sig=7cJ8iE1eaRWq7T9aRD7YzRFyWHV3qOozW2ywRsh2od0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDQ1NSwibmJmIjoxNzk3NzM0MTU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nVKA5hpdSSGLgH6cqBVXoennE2gmKbEr8j0PB8vNpPo&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5790558,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-52-mini-excavator-digger_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-52-mini-excavator-digger/props-52-mini-excavator-digger_complete.zip",
+            "size": 18668942,
+            "sha256": "97698ad983ce7395d258f509fd7cb275b458d7afe40beccc2df34fdd53e1b0c7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4cd7c42b-d1a6-468f-87cb-380f68c8f6bf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A18%3A14Z&rscd=attachment%3B+filename%3Dprops-52-mini-excavator-digger_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A17%3A57Z&ske=2026-12-20T03%3A18%3A14Z&sks=b&skv=2018-11-09&sig=B93ycXxBfA5VuNKxt4bHSYjdVbNpFOi0jKKai7O2Uqs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNTk1NSwibmJmIjoxNzk3NzM0MTU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4rxehWEvN8a9ZtueIEMa6Rz9-qivWP1Jp6P5ofgNIw4&response-content-disposition=attachment%3B%20filename%3Dprops-52-mini-excavator-digger_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 18668942,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:35:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T02:35:55Z"
     }
   ]
 }
