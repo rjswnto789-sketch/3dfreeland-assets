@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T05:51:14Z",
+  "updated_at": "2026-12-20T05:51:53Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -42866,6 +42866,445 @@
         ]
       },
       "updated_at": "2026-12-20T05:49:49Z"
+    },
+    {
+      "id": "operating-room-surgical-table",
+      "index": 65,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "병원 수술실 전동 수술대 & 무영등",
+        "en": "Hospital Operating Room Electric Surgical Table & LED Surgical Lights"
+      },
+      "description": "병원 수술실 전동 수술대 & 무영등(Hospital Operating Room Electric Surgical Table & LED Surgical Lights) — Free 3D Model · Free 3D Asset. 3116 x 2440 x 2960 mm 수술실 전동 수술대와 무영등 세트입니다. H형 베이스(캐스터 8개·풋페달)와 3단 텔레스코픽 리프트 컬럼, 분절 수술대 상판(머리판·등판·좌판·다리판 2개)과 블루 매트리스 패드·박음선, 사이드 레일·클램프·암보드 2개·핸드 펜던트·드레이프 팩, 천장 갠트리 빔에 매단 트윈 LED 무영등 돔 2개(LED 포드 링·그린 링·스테인리스 핸들·스프링 암), 환자 모니터 카트(ui_icu 화면·호흡기 박스·리드선), 메이요 기구 트레이(신장접시·거즈·메스·겸자·가위·주사기·약컵·소독약병), IV 폴과 수액백 2개, 킥버킷이 포함됩니다. 크기 3.116 x 2.440 x 2.960 m · 삼각형 75,166개 · 오브젝트 541개 · 재질 24개 · PBR 텍스처 9세트(alu_brushed·canvas_white·chrome·leather·powder_black·powderw·rubber·steel_brushed·ui_icu). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-65-operating-room-surgical-table · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 병원 수술실·의료기기 시각화, 의료 아키비즈, 제품·교육 렌더, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "수술대",
+        "수술실",
+        "무영등",
+        "수술조명",
+        "전동수술대",
+        "병원",
+        "의료장비",
+        "수술기구",
+        "메이요",
+        "아키비즈",
+        "Operating Table",
+        "Surgical Light",
+        "Operating Room",
+        "Surgical Table",
+        "Hospital Equipment",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/operating-room-surgical-table",
+      "previews": [],
+      "specs": {
+        "triangles": 75166,
+        "objects": 541,
+        "materials": 24,
+        "dimensions_mm": [
+          3116,
+          2440,
+          2960
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "canvas_white",
+          "chrome",
+          "leather",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "steel_brushed",
+          "ui_icu"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-65-operating-room-surgical-table",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-65-operating-room-surgical-table",
+        "release_id": 489746844,
+        "title": "병원 수술실 전동 수술대 & 무영등 (Hospital Operating Room Electric Surgical Table & LED Surgical Lights) — 원본 75,166 tris · 2K PBR",
+        "published_at": "2026-12-20T05:51:28Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-65-operating-room-surgical-table.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 75,166 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table.glb",
+          "size": 6198460,
+          "sha256": "c0a35848e7050c5d46bc6207b51f531b3d307dacf4f208c023d939cd5f17eb23",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/85aed558-04c6-4869-b023-5286b4e3c72f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A46%3A24Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A45%3A51Z&ske=2026-12-20T06%3A46%3A24Z&sks=b&skv=2018-11-09&sig=SoAanfTc%2BTfmGpOdFE2myX6hQr1almSxDmgEoIgdJ0Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjIwOSwibmJmIjoxNzk3NzQ1OTA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mnXe9yxfXGnJ7G9w2JWuenBM2MkNBsM7lJpK_2-LRxo&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6198460,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:51:49Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-65-operating-room-surgical-table_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table_gltf.zip",
+          "size": 4882095,
+          "sha256": "5ae2032389d279284d2ef48af2d0c955941cceaa09ca62444d471ac8f5ed46a2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8eac2220-5e4c-4c1d-93db-bb91a8ae6dab?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A43%3A00Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A42%3A44Z&ske=2026-12-20T06%3A43%3A00Z&sks=b&skv=2018-11-09&sig=N9sQ067bm9JkrBZ%2F0u6njR8Oa8yKVoRX2FfYqep6700%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjIxMCwibmJmIjoxNzk3NzQ1OTEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NQtkCtPu1OKyMo7WwYXZEy6tp6RFtKGTHsXuknjVkwM&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4882095,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:51:50Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-65-operating-room-surgical-table.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 75,166 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table.blend",
+          "size": 4077112,
+          "sha256": "56c62f84e85995004c45acf476f5a576f2817a73aa0eb675bff88f6cb3a24ede",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3e34c30c-50ab-40d1-8e88-ee8583b65927?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A26%3A40Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A25%3A52Z&ske=2026-12-20T06%3A26%3A40Z&sks=b&skv=2018-11-09&sig=i8THHCLo6iJ%2BHcb0%2By9t0eUEgSq1kbKGXdNlT3MlogM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjIxMCwibmJmIjoxNzk3NzQ1OTEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NQtkCtPu1OKyMo7WwYXZEy6tp6RFtKGTHsXuknjVkwM&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4077112,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:51:50Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-65-operating-room-surgical-table.fbx",
+          "format": "FBX",
+          "description": "FBX · 75,166 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table.fbx",
+          "size": 2949596,
+          "sha256": "576ea05d852df22e69232334f717c984e293af52e75e473dfbd1c7d8d7bbcf1d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e741bd67-d161-45ed-a6e7-cb824662ce5d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A40%3A57Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A40%3A26Z&ske=2026-12-20T06%3A40%3A57Z&sks=b&skv=2018-11-09&sig=EpHo7oFy%2Bk9Xk6%2FHxZ9Ol1Dm48j0bTDyNZ9heuWog%2F8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjIxMSwibmJmIjoxNzk3NzQ1OTExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6iuzTOJvLB5mtm6JrrC8Mf2UhNELNkPlBhGEgaiO3Io&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2949596,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:51:50Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-65-operating-room-surgical-table.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 75,166 삼각형 · UV/노멀 · mtllib props-65-operating-room-surgical-table.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table.obj",
+          "size": 6738405,
+          "sha256": "b63fbeda2d166d305d7712645df9d61ed8ab8923681a0b98a473a8ebada59f66",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2fd0e34b-fd33-4587-9a69-6abe974dbdbd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A35%3A01Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A34%3A50Z&ske=2026-12-20T06%3A35%3A01Z&sks=b&skv=2018-11-09&sig=8GgBHLpKMiLDHLkOA3ZB2BJ9dIhKm%2FVspzlTR8QYkAU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjIxMSwibmJmIjoxNzk3NzQ1OTExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6iuzTOJvLB5mtm6JrrC8Mf2UhNELNkPlBhGEgaiO3Io&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 6738405,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:51:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-65-operating-room-surgical-table.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table.mtl",
+          "size": 4773,
+          "sha256": "8560f5d41e4b369d522f866147fc69f3796723dd080625e48bcf6031d4261dda",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ce5bb724-3364-4bce-8ae6-364fb9a5dfa6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A43%3A02Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A42%3A51Z&ske=2026-12-20T06%3A43%3A02Z&sks=b&skv=2018-11-09&sig=b%2FvFeTsSGpPjSaoAtblc95xHUsuZ%2F%2BNZqENDEjweTTk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjIxMSwibmJmIjoxNzk3NzQ1OTExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6iuzTOJvLB5mtm6JrrC8Mf2UhNELNkPlBhGEgaiO3Io&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4773,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:51:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-65-operating-room-surgical-table.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 75,166 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table.stl",
+          "size": 3758384,
+          "sha256": "01b83eb1ed8c7c7a869c8e521be69b688b9cd7584c54a7b92a0df56331e998d6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/45b02a2b-006b-4a29-800b-36d2e4e239d2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A36%3A29Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A35%3A49Z&ske=2026-12-20T06%3A36%3A29Z&sks=b&skv=2018-11-09&sig=oOdqaihGTzj9TDSpSRK%2B9dryRNb2jgs6AvpjwlCQ93g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjIxMiwibmJmIjoxNzk3NzQ1OTEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gMNwW9dhY2c780IJBOnOdb3XNc3OMzauMol5_zH9Kto&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3758384,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:51:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-65-operating-room-surgical-table_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table_textures_2k.zip",
+          "size": 4298198,
+          "sha256": "22b6541db48476b030b568a3c6d389fdc48e2f7d43cfa1f2cc3e89414fd432d2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f00a0990-6516-4211-b35f-a81a2412c240?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A30%3A23Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A29%3A29Z&ske=2026-12-20T06%3A30%3A23Z&sks=b&skv=2018-11-09&sig=t84ZTRNp8dZPLktaixV16nHz5ZfO%2Fa%2BnDqNCJWqDKUU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjIxMiwibmJmIjoxNzk3NzQ1OTEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gMNwW9dhY2c780IJBOnOdb3XNc3OMzauMol5_zH9Kto&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4298198,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:51:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-65-operating-room-surgical-table_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table_complete.zip",
+          "size": 15557393,
+          "sha256": "94401d15b37fe56649d262584352985c2c4dd861913bc05409293a0643a09241",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/70830310-a6fe-43fb-a5b6-b35de9af5943?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A32%3A35Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A32%3A34Z&ske=2026-12-20T06%3A32%3A35Z&sks=b&skv=2018-11-09&sig=SsqSkHMPko1wY1pn51Lxxqj0hEKA1T5QReDLC33N2Cg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NzcxMiwibmJmIjoxNzk3NzQ1OTEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.9DjSA1vI1qMODTuhKGw3sDVt1LOmsEFHcQirJ9ouAoE&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 15557393,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:51:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-65-operating-room-surgical-table.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 75,166 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table.glb",
+            "size": 6198460,
+            "sha256": "c0a35848e7050c5d46bc6207b51f531b3d307dacf4f208c023d939cd5f17eb23",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/85aed558-04c6-4869-b023-5286b4e3c72f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A46%3A24Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A45%3A51Z&ske=2026-12-20T06%3A46%3A24Z&sks=b&skv=2018-11-09&sig=SoAanfTc%2BTfmGpOdFE2myX6hQr1almSxDmgEoIgdJ0Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjIwOSwibmJmIjoxNzk3NzQ1OTA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mnXe9yxfXGnJ7G9w2JWuenBM2MkNBsM7lJpK_2-LRxo&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6198460,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:51:49Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-65-operating-room-surgical-table_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table_gltf.zip",
+            "size": 4882095,
+            "sha256": "5ae2032389d279284d2ef48af2d0c955941cceaa09ca62444d471ac8f5ed46a2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8eac2220-5e4c-4c1d-93db-bb91a8ae6dab?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A43%3A00Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A42%3A44Z&ske=2026-12-20T06%3A43%3A00Z&sks=b&skv=2018-11-09&sig=N9sQ067bm9JkrBZ%2F0u6njR8Oa8yKVoRX2FfYqep6700%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjIxMCwibmJmIjoxNzk3NzQ1OTEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NQtkCtPu1OKyMo7WwYXZEy6tp6RFtKGTHsXuknjVkwM&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4882095,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:51:50Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-65-operating-room-surgical-table.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 75,166 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table.blend",
+            "size": 4077112,
+            "sha256": "56c62f84e85995004c45acf476f5a576f2817a73aa0eb675bff88f6cb3a24ede",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3e34c30c-50ab-40d1-8e88-ee8583b65927?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A26%3A40Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A25%3A52Z&ske=2026-12-20T06%3A26%3A40Z&sks=b&skv=2018-11-09&sig=i8THHCLo6iJ%2BHcb0%2By9t0eUEgSq1kbKGXdNlT3MlogM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjIxMCwibmJmIjoxNzk3NzQ1OTEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NQtkCtPu1OKyMo7WwYXZEy6tp6RFtKGTHsXuknjVkwM&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4077112,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:51:50Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-65-operating-room-surgical-table.fbx",
+            "format": "FBX",
+            "description": "FBX · 75,166 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table.fbx",
+            "size": 2949596,
+            "sha256": "576ea05d852df22e69232334f717c984e293af52e75e473dfbd1c7d8d7bbcf1d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e741bd67-d161-45ed-a6e7-cb824662ce5d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A40%3A57Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A40%3A26Z&ske=2026-12-20T06%3A40%3A57Z&sks=b&skv=2018-11-09&sig=EpHo7oFy%2Bk9Xk6%2FHxZ9Ol1Dm48j0bTDyNZ9heuWog%2F8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjIxMSwibmJmIjoxNzk3NzQ1OTExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6iuzTOJvLB5mtm6JrrC8Mf2UhNELNkPlBhGEgaiO3Io&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2949596,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:51:50Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-65-operating-room-surgical-table.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 75,166 삼각형 · UV/노멀 · mtllib props-65-operating-room-surgical-table.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table.obj",
+            "size": 6738405,
+            "sha256": "b63fbeda2d166d305d7712645df9d61ed8ab8923681a0b98a473a8ebada59f66",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2fd0e34b-fd33-4587-9a69-6abe974dbdbd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A35%3A01Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A34%3A50Z&ske=2026-12-20T06%3A35%3A01Z&sks=b&skv=2018-11-09&sig=8GgBHLpKMiLDHLkOA3ZB2BJ9dIhKm%2FVspzlTR8QYkAU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjIxMSwibmJmIjoxNzk3NzQ1OTExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6iuzTOJvLB5mtm6JrrC8Mf2UhNELNkPlBhGEgaiO3Io&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 6738405,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:51:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-65-operating-room-surgical-table.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table.mtl",
+            "size": 4773,
+            "sha256": "8560f5d41e4b369d522f866147fc69f3796723dd080625e48bcf6031d4261dda",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ce5bb724-3364-4bce-8ae6-364fb9a5dfa6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A43%3A02Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A42%3A51Z&ske=2026-12-20T06%3A43%3A02Z&sks=b&skv=2018-11-09&sig=b%2FvFeTsSGpPjSaoAtblc95xHUsuZ%2F%2BNZqENDEjweTTk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjIxMSwibmJmIjoxNzk3NzQ1OTExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6iuzTOJvLB5mtm6JrrC8Mf2UhNELNkPlBhGEgaiO3Io&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4773,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:51:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-65-operating-room-surgical-table.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 75,166 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table.stl",
+            "size": 3758384,
+            "sha256": "01b83eb1ed8c7c7a869c8e521be69b688b9cd7584c54a7b92a0df56331e998d6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/45b02a2b-006b-4a29-800b-36d2e4e239d2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A36%3A29Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A35%3A49Z&ske=2026-12-20T06%3A36%3A29Z&sks=b&skv=2018-11-09&sig=oOdqaihGTzj9TDSpSRK%2B9dryRNb2jgs6AvpjwlCQ93g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjIxMiwibmJmIjoxNzk3NzQ1OTEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gMNwW9dhY2c780IJBOnOdb3XNc3OMzauMol5_zH9Kto&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3758384,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:51:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-65-operating-room-surgical-table_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table_textures_2k.zip",
+            "size": 4298198,
+            "sha256": "22b6541db48476b030b568a3c6d389fdc48e2f7d43cfa1f2cc3e89414fd432d2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f00a0990-6516-4211-b35f-a81a2412c240?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A30%3A23Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A29%3A29Z&ske=2026-12-20T06%3A30%3A23Z&sks=b&skv=2018-11-09&sig=t84ZTRNp8dZPLktaixV16nHz5ZfO%2Fa%2BnDqNCJWqDKUU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjIxMiwibmJmIjoxNzk3NzQ1OTEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gMNwW9dhY2c780IJBOnOdb3XNc3OMzauMol5_zH9Kto&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4298198,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:51:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-65-operating-room-surgical-table_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-65-operating-room-surgical-table/props-65-operating-room-surgical-table_complete.zip",
+            "size": 15557393,
+            "sha256": "94401d15b37fe56649d262584352985c2c4dd861913bc05409293a0643a09241",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/70830310-a6fe-43fb-a5b6-b35de9af5943?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A32%3A35Z&rscd=attachment%3B+filename%3Dprops-65-operating-room-surgical-table_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A32%3A34Z&ske=2026-12-20T06%3A32%3A35Z&sks=b&skv=2018-11-09&sig=SsqSkHMPko1wY1pn51Lxxqj0hEKA1T5QReDLC33N2Cg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NzcxMiwibmJmIjoxNzk3NzQ1OTEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.9DjSA1vI1qMODTuhKGw3sDVt1LOmsEFHcQirJ9ouAoE&response-content-disposition=attachment%3B%20filename%3Dprops-65-operating-room-surgical-table_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 15557393,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:51:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T05:51:53Z"
     }
   ]
 }
