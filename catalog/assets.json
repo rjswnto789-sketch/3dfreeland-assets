@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T14:19:24Z",
+  "updated_at": "2026-12-20T14:20:05Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -6303,6 +6303,451 @@
         ],
         "schema": "schema/riverside-boardwalk-stone-bridge-module.json"
       }
+    },
+    {
+      "id": "fantasy-dungeon-cell-arch-module",
+      "index": 2,
+      "category": "game-props",
+      "category_ko": "게임 소품",
+      "name": {
+        "ko": "판타지 던전 석조 감방 & 아치 회랑 모듈",
+        "en": "Fantasy Dungeon Stone Cell & Arched Corridor Module"
+      },
+      "description": "판타지 던전 석조 감방 & 아치 회랑 모듈(Fantasy Dungeon Stone Cell & Arched Corridor Module) — Free 3D Model · Free 3D Asset. 8390 x 8110 x 5500 mm(그리드 4 m) 판타지 던전 석조 감방 & 아치 회랑 모듈입니다. 판석 바닥과 배수 그레이팅·물웅덩이, 반원 아치 회랑(볼트석 13개·종석·측벽석·회랑 내부·화로 불빛), 철창 감방 전면(창살 9개·가로대·자물쇠· CELL 03 명판)과 안쪽으로 활짝 열린 두꺼운 판재 문(철띠·리벳·고리손잡이·경첩), 모서리 석주, 후면 천장 슬래브와 리브, 사슬·수갑(천장 3개·벽면 2개), 철제 랜턴, 벽 횃불 2기, 짚 침구·양동이·의자·깨진 통·나무 상자·잔해·이끼가 포함됩니다. -Y·+X면이 열린 컷어웨이 모듈입니다. 크기 8.390 x 8.110 x 5.500 m · 삼각형 29,500개 · 오브젝트 218개 · 재질 20개 · PBR 텍스처 12세트(dungeon_stone·castle_stone·dungeon_flag·granite·forgediron·iron·workoak·planks·straw·rope·charred·pineneedle). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-02-fantasy-dungeon-cell-arch-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 판타지 던전·감옥 게임 레벨 모듈, 중세 성채 아키비즈, VR 던전 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "던전",
+        "감방",
+        "감옥",
+        "아치회랑",
+        "철창",
+        "횃불",
+        "사슬",
+        "수갑",
+        "석조",
+        "던전모듈",
+        "게임모듈",
+        "모듈형",
+        "Dungeon",
+        "Prison Cell",
+        "Arched Corridor",
+        "Iron Bars",
+        "Torch",
+        "Fantasy Game Module",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/fantasy-dungeon-cell-arch-module",
+      "previews": [],
+      "specs": {
+        "triangles": 29500,
+        "objects": 218,
+        "materials": 20,
+        "dimensions_mm": [
+          8390,
+          8110,
+          5500
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "dungeon_stone",
+          "castle_stone",
+          "dungeon_flag",
+          "granite",
+          "forgediron",
+          "iron",
+          "workoak",
+          "planks",
+          "straw",
+          "rope",
+          "charred",
+          "pineneedle"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "game-props-02-fantasy-dungeon-cell-arch-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-02-fantasy-dungeon-cell-arch-module",
+        "release_id": 490089126,
+        "title": "판타지 던전 석조 감방 & 아치 회랑 모듈 (Fantasy Dungeon Stone Cell & Arched Corridor Module) — 원본 29,500 tris · 2K PBR",
+        "published_at": "2026-12-20T14:19:40Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "game-props-02-fantasy-dungeon-cell-arch-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 29,500 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.glb",
+          "size": 7549928,
+          "sha256": "dc5069dbe64f97acc87d19a00a817f61e5e72c7f63f3272cc7fca2e4b237570e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a1a06381-09c9-4655-a156-cd746c9572d0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A14%3A24Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A13%3A43Z&ske=2026-12-20T15%3A14%3A24Z&sks=b&skv=2018-11-09&sig=01dgawwmLUdU8dAIaPcMlPGj0UshiFJvJQ5JCChNiBw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjcwMSwibmJmIjoxNzk3Nzc2NDAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.by-0M8Yx5gRHWQ9y2a2SpggY0wQOucYQuOCs0iLQ4Uc&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7549928,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:20:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-02-fantasy-dungeon-cell-arch-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module_gltf.zip",
+          "size": 9002537,
+          "sha256": "efd2374aea4a113db1991c9316a51b0ac2df188e72508044f90015ba33720f45",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ffe8ade2-f08a-49fa-893e-1cbbe2a02141?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A53%3A57Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A53%3A54Z&ske=2026-12-20T14%3A53%3A57Z&sks=b&skv=2018-11-09&sig=BSLBUthZTB8D%2BSt3R4j4ifM%2B%2FhxWGPMutMbxHYYn5Y4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjcwMiwibmJmIjoxNzk3Nzc2NDAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mw875RTncL-iU9-3X2sZRUZcb7Z-ApZBesgMi8BzK7I&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9002537,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:20:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-02-fantasy-dungeon-cell-arch-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 29,500 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.blend",
+          "size": 7096590,
+          "sha256": "7307060209f5859cf9c93cfe5ddb54bd778acae39a4c8718cb3dad46ba53ddde",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b313b295-75df-42cd-97c4-af34ce999e9c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A10%3A46Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A10%3A19Z&ske=2026-12-20T15%3A10%3A46Z&sks=b&skv=2018-11-09&sig=jsf3%2BxA4odtb%2FU7UzVgtaEokdSWHi3oK2K4%2BDh8ztCI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjcwMiwibmJmIjoxNzk3Nzc2NDAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mw875RTncL-iU9-3X2sZRUZcb7Z-ApZBesgMi8BzK7I&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 7096590,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:20:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-02-fantasy-dungeon-cell-arch-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 29,500 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.fbx",
+          "size": 1245068,
+          "sha256": "a26e19f1c073d99831ea73500f663e7c117f941665c215e02db413e63743c16b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9afa98ff-5a20-4ce9-ac44-f6064adfdbf4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A17%3A06Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A16%3A49Z&ske=2026-12-20T15%3A17%3A06Z&sks=b&skv=2018-11-09&sig=LoKDhn6b%2B%2BBkB7LREstF0T1Jj4cCn0HKIxcAQNAOF44%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjcwMywibmJmIjoxNzk3Nzc2NDAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.aaOKUBvqc3lS3jo4mXJAmMtE3VGbqVAx84kRidbbQyM&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1245068,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:20:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-02-fantasy-dungeon-cell-arch-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 29,500 삼각형 · UV/노멀 · mtllib game-props-02-fantasy-dungeon-cell-arch-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.obj",
+          "size": 2557045,
+          "sha256": "157adb8aa35f8e0624e527be89fcf58494c3214d42b4eb54a6d943469d69eb8f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/172af1f1-923b-4914-975e-59330f1d9a53?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A17%3A24Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A16%3A25Z&ske=2026-12-20T15%3A17%3A24Z&sks=b&skv=2018-11-09&sig=aoN6nchYso3DRQI%2FUJdGmE7%2BQhxsLLCgn62zKkSotPU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjcwMywibmJmIjoxNzk3Nzc2NDAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.aaOKUBvqc3lS3jo4mXJAmMtE3VGbqVAx84kRidbbQyM&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2557045,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:20:03Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-02-fantasy-dungeon-cell-arch-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.mtl",
+          "size": 3639,
+          "sha256": "a3af7085992c545a15e5a385fd718972307a2b4d12b79c5d941bb2a1b024e124",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/35b4cc72-d029-404a-adde-a64d2755499d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A00%3A48Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A00%3A16Z&ske=2026-12-20T15%3A00%3A48Z&sks=b&skv=2018-11-09&sig=DbnkmaAdryk4KwDxftzpEDR8VDPelcILTtBf3wpSyRc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjcwMywibmJmIjoxNzk3Nzc2NDAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.aaOKUBvqc3lS3jo4mXJAmMtE3VGbqVAx84kRidbbQyM&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3639,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:20:03Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-02-fantasy-dungeon-cell-arch-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 29,500 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.stl",
+          "size": 1475084,
+          "sha256": "ed1cdee3f08811c28f8cff44ab6bb1c9d6f1e9eecd68aa49fda66b99f4b2638a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d8234df6-e6d1-40f0-bad5-3654ae99d596?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A18%3A59Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A18%3A23Z&ske=2026-12-20T15%3A18%3A59Z&sks=b&skv=2018-11-09&sig=Usk%2FLFHhJavKvQfDM88gDrvuC%2FUYicIO%2BJU4KGTc1%2Fg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjcwNCwibmJmIjoxNzk3Nzc2NDA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IkWpj9LZ4J4phzPS8BgDNm7cTffQO2d4INPgCEoQVAc&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1475084,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:20:03Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-02-fantasy-dungeon-cell-arch-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module_textures_2k.zip",
+          "size": 8755433,
+          "sha256": "32bcd6cf38c67a835620164aac07a3311c6e45346d20cae28e0ef21f582c6895",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/12677d31-c894-4cd5-a835-30e7a5db7a30?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A09%3A26Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A08%3A54Z&ske=2026-12-20T15%3A09%3A26Z&sks=b&skv=2018-11-09&sig=QArplFInXpFVzZ80ieolN89FlIS9bEozTyt%2BQ3r6evg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjcwNCwibmJmIjoxNzk3Nzc2NDA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IkWpj9LZ4J4phzPS8BgDNm7cTffQO2d4INPgCEoQVAc&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 8755433,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:20:04Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-02-fantasy-dungeon-cell-arch-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module_complete.zip",
+          "size": 23667240,
+          "sha256": "b9cc8105ea4a2dcf765772228eaade8fe21c8c1af3bc91db2741687e91446e58",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cf96fd49-338f-4989-b9e6-58f6830b9983?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A54%3A16Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A53%3A49Z&ske=2026-12-20T14%3A54%3A16Z&sks=b&skv=2018-11-09&sig=q7nGnedb3f15HiDAIZxqr%2BAhOI25Tk5QFZZQXcnJzRw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3ODIwNCwibmJmIjoxNzk3Nzc2NDA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lvjtSV5qZ0l3MLZJF2yxwHT7iTqbpVHByYiscmuw_YQ&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 23667240,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:20:04Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "game-props-02-fantasy-dungeon-cell-arch-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 29,500 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.glb",
+            "size": 7549928,
+            "sha256": "dc5069dbe64f97acc87d19a00a817f61e5e72c7f63f3272cc7fca2e4b237570e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a1a06381-09c9-4655-a156-cd746c9572d0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A14%3A24Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A13%3A43Z&ske=2026-12-20T15%3A14%3A24Z&sks=b&skv=2018-11-09&sig=01dgawwmLUdU8dAIaPcMlPGj0UshiFJvJQ5JCChNiBw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjcwMSwibmJmIjoxNzk3Nzc2NDAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.by-0M8Yx5gRHWQ9y2a2SpggY0wQOucYQuOCs0iLQ4Uc&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7549928,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:20:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "game-props-02-fantasy-dungeon-cell-arch-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module_gltf.zip",
+            "size": 9002537,
+            "sha256": "efd2374aea4a113db1991c9316a51b0ac2df188e72508044f90015ba33720f45",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ffe8ade2-f08a-49fa-893e-1cbbe2a02141?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A53%3A57Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A53%3A54Z&ske=2026-12-20T14%3A53%3A57Z&sks=b&skv=2018-11-09&sig=BSLBUthZTB8D%2BSt3R4j4ifM%2B%2FhxWGPMutMbxHYYn5Y4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjcwMiwibmJmIjoxNzk3Nzc2NDAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mw875RTncL-iU9-3X2sZRUZcb7Z-ApZBesgMi8BzK7I&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9002537,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:20:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "game-props-02-fantasy-dungeon-cell-arch-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 29,500 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.blend",
+            "size": 7096590,
+            "sha256": "7307060209f5859cf9c93cfe5ddb54bd778acae39a4c8718cb3dad46ba53ddde",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b313b295-75df-42cd-97c4-af34ce999e9c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A10%3A46Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A10%3A19Z&ske=2026-12-20T15%3A10%3A46Z&sks=b&skv=2018-11-09&sig=jsf3%2BxA4odtb%2FU7UzVgtaEokdSWHi3oK2K4%2BDh8ztCI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjcwMiwibmJmIjoxNzk3Nzc2NDAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mw875RTncL-iU9-3X2sZRUZcb7Z-ApZBesgMi8BzK7I&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 7096590,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:20:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "game-props-02-fantasy-dungeon-cell-arch-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 29,500 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.fbx",
+            "size": 1245068,
+            "sha256": "a26e19f1c073d99831ea73500f663e7c117f941665c215e02db413e63743c16b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9afa98ff-5a20-4ce9-ac44-f6064adfdbf4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A17%3A06Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A16%3A49Z&ske=2026-12-20T15%3A17%3A06Z&sks=b&skv=2018-11-09&sig=LoKDhn6b%2B%2BBkB7LREstF0T1Jj4cCn0HKIxcAQNAOF44%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjcwMywibmJmIjoxNzk3Nzc2NDAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.aaOKUBvqc3lS3jo4mXJAmMtE3VGbqVAx84kRidbbQyM&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1245068,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:20:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "game-props-02-fantasy-dungeon-cell-arch-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 29,500 삼각형 · UV/노멀 · mtllib game-props-02-fantasy-dungeon-cell-arch-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.obj",
+            "size": 2557045,
+            "sha256": "157adb8aa35f8e0624e527be89fcf58494c3214d42b4eb54a6d943469d69eb8f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/172af1f1-923b-4914-975e-59330f1d9a53?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A17%3A24Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A16%3A25Z&ske=2026-12-20T15%3A17%3A24Z&sks=b&skv=2018-11-09&sig=aoN6nchYso3DRQI%2FUJdGmE7%2BQhxsLLCgn62zKkSotPU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjcwMywibmJmIjoxNzk3Nzc2NDAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.aaOKUBvqc3lS3jo4mXJAmMtE3VGbqVAx84kRidbbQyM&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2557045,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:20:03Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "game-props-02-fantasy-dungeon-cell-arch-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.mtl",
+            "size": 3639,
+            "sha256": "a3af7085992c545a15e5a385fd718972307a2b4d12b79c5d941bb2a1b024e124",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/35b4cc72-d029-404a-adde-a64d2755499d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A00%3A48Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A00%3A16Z&ske=2026-12-20T15%3A00%3A48Z&sks=b&skv=2018-11-09&sig=DbnkmaAdryk4KwDxftzpEDR8VDPelcILTtBf3wpSyRc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjcwMywibmJmIjoxNzk3Nzc2NDAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.aaOKUBvqc3lS3jo4mXJAmMtE3VGbqVAx84kRidbbQyM&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3639,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:20:03Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "game-props-02-fantasy-dungeon-cell-arch-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 29,500 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.stl",
+            "size": 1475084,
+            "sha256": "ed1cdee3f08811c28f8cff44ab6bb1c9d6f1e9eecd68aa49fda66b99f4b2638a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d8234df6-e6d1-40f0-bad5-3654ae99d596?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A18%3A59Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A18%3A23Z&ske=2026-12-20T15%3A18%3A59Z&sks=b&skv=2018-11-09&sig=Usk%2FLFHhJavKvQfDM88gDrvuC%2FUYicIO%2BJU4KGTc1%2Fg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjcwNCwibmJmIjoxNzk3Nzc2NDA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IkWpj9LZ4J4phzPS8BgDNm7cTffQO2d4INPgCEoQVAc&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1475084,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:20:03Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "game-props-02-fantasy-dungeon-cell-arch-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module_textures_2k.zip",
+            "size": 8755433,
+            "sha256": "32bcd6cf38c67a835620164aac07a3311c6e45346d20cae28e0ef21f582c6895",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/12677d31-c894-4cd5-a835-30e7a5db7a30?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A09%3A26Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A08%3A54Z&ske=2026-12-20T15%3A09%3A26Z&sks=b&skv=2018-11-09&sig=QArplFInXpFVzZ80ieolN89FlIS9bEozTyt%2BQ3r6evg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjcwNCwibmJmIjoxNzk3Nzc2NDA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IkWpj9LZ4J4phzPS8BgDNm7cTffQO2d4INPgCEoQVAc&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 8755433,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:20:04Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "game-props-02-fantasy-dungeon-cell-arch-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module_complete.zip",
+            "size": 23667240,
+            "sha256": "b9cc8105ea4a2dcf765772228eaade8fe21c8c1af3bc91db2741687e91446e58",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cf96fd49-338f-4989-b9e6-58f6830b9983?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A54%3A16Z&rscd=attachment%3B+filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A53%3A49Z&ske=2026-12-20T14%3A54%3A16Z&sks=b&skv=2018-11-09&sig=q7nGnedb3f15HiDAIZxqr%2BAhOI25Tk5QFZZQXcnJzRw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3ODIwNCwibmJmIjoxNzk3Nzc2NDA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lvjtSV5qZ0l3MLZJF2yxwHT7iTqbpVHByYiscmuw_YQ&response-content-disposition=attachment%3B%20filename%3Dgame-props-02-fantasy-dungeon-cell-arch-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 23667240,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:20:04Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T14:20:05Z"
     },
     {
       "id": "nordic-boucle-accent-chair",
