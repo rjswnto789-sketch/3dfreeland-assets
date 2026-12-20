@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T16:20:53Z",
+  "updated_at": "2026-12-20T16:21:39Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -59775,6 +59775,450 @@
         ]
       },
       "updated_at": "2026-12-20T00:31:48Z"
+    },
+    {
+      "id": "highway-tollgate-plaza-module",
+      "index": 44,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "고속도로 톨게이트 & 요금소 모듈",
+        "en": "Highway Tollgate Plaza & Toll Booth Canopy Module"
+      },
+      "description": "고속도로 톨게이트 & 요금소 모듈(Highway Tollgate Plaza & Toll Booth Canopy Module) — Free 3D Model · Free 3D Asset. 16680 x 8250 x 7290 mm(그리드 4 m) 고속도로 톨게이트 & 요금소 모듈입니다. 아스팔트 4차로(3 m 차로·정지선·진행/출구 화살표·하이패스 청색 포장·ETC 노면문자·유도 해칭·30 서행표기·외곽 연석·황색선), 콘크리트 섬 3기(안전 스트라이프 노즈·충격흡수통·유도봉), 유리 요금소 부스 3기(패널 하부벽·유리창·창틀·요금표시함·문·책상·모니터·에어컨·부스 번호 1·2·3), 스틸 포털 기둥 4본과 캐노피(아연 상판·골판 밑판·차양빔·홈통·청색띠), 루프탑 LED 요금 전광판(ui_toll)과 3DF TOLLGATE·고속도로 요금소 표제, 차로 신호등 4기(적색 X·녹색 화살표·차로 번호·하이패스 표지), 적색·백색 스트라이프 차단기 4기, LED 등 8기, CCTV 3기·스피커가 포함됩니다. Y축 8 m 주기로 도로를 이어 붙일 수 있습니다. 크기 16.680 x 8.250 x 7.290 m · 삼각형 40,018개 · 오브젝트 414개 · 재질 25개 · PBR 텍스처 12세트(alu_brushed·asphalt·booth_panel·corrug·formcrete·granite·hazardstripe·iron·powder_black·steel_brushed·ui_toll·zinc). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-44-highway-tollgate-plaza-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 고속도로·유료도로 아키비즈, 교통 시뮬레이션, 게임·VR 도로 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "톨게이트",
+        "요금소",
+        "고속도로",
+        "차단기",
+        "하이패스",
+        "ETC",
+        "캐노피",
+        "차로신호",
+        "도로모듈",
+        "유료도로",
+        "모듈형",
+        "Tollgate",
+        "Toll Plaza",
+        "Highway",
+        "Boom Barrier",
+        "Toll Booth",
+        "Overpass Module",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/highway-tollgate-plaza-module",
+      "previews": [],
+      "specs": {
+        "triangles": 40018,
+        "objects": 414,
+        "materials": 25,
+        "dimensions_mm": [
+          16680,
+          8250,
+          7290
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "asphalt",
+          "booth_panel",
+          "corrug",
+          "formcrete",
+          "granite",
+          "hazardstripe",
+          "iron",
+          "powder_black",
+          "steel_brushed",
+          "ui_toll",
+          "zinc"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-44-highway-tollgate-plaza-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-44-highway-tollgate-plaza-module",
+        "release_id": 490188797,
+        "title": "고속도로 톨게이트 & 요금소 모듈 (Highway Tollgate Plaza & Toll Booth Canopy Module) — 원본 40,018 tris · 2K PBR",
+        "published_at": "2026-12-20T16:21:15Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-44-highway-tollgate-plaza-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 40,018 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module.glb",
+          "size": 7952912,
+          "sha256": "5e291870e94d1920b2a4619e2ed9ae59a7d5b787c69f3e8eda56955db610e450",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2676f821-24bc-4be1-90a8-1a1994081c87?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A08%3A01Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A07%3A18Z&ske=2026-12-20T17%3A08%3A01Z&sks=b&skv=2018-11-09&sig=JS33CN5nYlK7YvjxQQAYH%2Fd1keSDOuMaVJ4763Td1U8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4Mzk5NiwibmJmIjoxNzk3NzgzNjk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.31hLi2M8Yl1DQ6wkYLKBy8PsZjEYlzBxkvqQw73n0Co&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7952912,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:21:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-44-highway-tollgate-plaza-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module_gltf.zip",
+          "size": 7194722,
+          "sha256": "57ff16ab873f44ec8cb605b073622dbb57e9782f640f4e0e6d0f019a764b2855",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d8dc0100-6354-4bf4-a888-3877cf985a49?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T16%3A55%3A52Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T15%3A55%3A46Z&ske=2026-12-20T16%3A55%3A52Z&sks=b&skv=2018-11-09&sig=wGCELVRj9pSq7rf8ypOhfiD3dB3sfL4DNA%2FMhXE4OdI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4Mzk5NiwibmJmIjoxNzk3NzgzNjk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.31hLi2M8Yl1DQ6wkYLKBy8PsZjEYlzBxkvqQw73n0Co&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7194722,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:21:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-44-highway-tollgate-plaza-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 40,018 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module.blend",
+          "size": 6949110,
+          "sha256": "d9fc2fbe9599f7a0fefda48aa52cc5ab2d0dfc3302f109a413f3ee9896c64527",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/90c805a1-332f-4fdf-aa8d-28ba588e91a4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T16%3A55%3A13Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T15%3A54%3A31Z&ske=2026-12-20T16%3A55%3A13Z&sks=b&skv=2018-11-09&sig=R24Rqmcj5UQyPFKanH0jxV5d4BBrBvkr6AWmo9aMjuI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4Mzk5NywibmJmIjoxNzk3NzgzNjk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3xDioqcr0STSR-y6HQeuISa8C68rb3WPJEdlpM-ZEak&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6949110,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:21:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-44-highway-tollgate-plaza-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 40,018 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module.fbx",
+          "size": 1804812,
+          "sha256": "02391148ad5de252800d4f537d36b96cb546aefa8e95fd1e2bdf5c21600d18e4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/228fe8b0-708b-40ba-bdca-ca3a127e2c81?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A15%3A24Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A15%3A14Z&ske=2026-12-20T17%3A15%3A24Z&sks=b&skv=2018-11-09&sig=d4OppaT8cx2cTAekWDhhYnbx5EK6%2FbedUSqyNisIe1s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4Mzk5NywibmJmIjoxNzk3NzgzNjk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3xDioqcr0STSR-y6HQeuISa8C68rb3WPJEdlpM-ZEak&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1804812,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:21:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-44-highway-tollgate-plaza-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 40,018 삼각형 · UV/노멀 · mtllib arch-44-highway-tollgate-plaza-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module.obj",
+          "size": 3216752,
+          "sha256": "6211dca5783159e8e2f554740161e8066344c69bb60c33c926a1d8160f2484b3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/64ab3d1c-3aa8-4ae8-a370-03ab06a03b2b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A06%3A09Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A05%3A16Z&ske=2026-12-20T17%3A06%3A09Z&sks=b&skv=2018-11-09&sig=i%2FxTY3o7p7elnyMndSxuQMFKCjeAK2s4rWn0%2FjFS0XA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4Mzk5NywibmJmIjoxNzk3NzgzNjk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3xDioqcr0STSR-y6HQeuISa8C68rb3WPJEdlpM-ZEak&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3216752,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:21:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-44-highway-tollgate-plaza-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module.mtl",
+          "size": 5194,
+          "sha256": "6ad0fa4ea3d4e75ee391b81b7428463ae87fda2a3c11e075fc211cf063a639fe",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/445a9bbe-7ead-4f40-a5ca-fe37f4e5d9f4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T16%3A56%3A25Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T15%3A56%3A21Z&ske=2026-12-20T16%3A56%3A25Z&sks=b&skv=2018-11-09&sig=f6CekH4Q7HYGk2m4%2FpDtW0dSuaZZ8xEqMi4BNfDG2rs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4Mzk5OCwibmJmIjoxNzk3NzgzNjk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.cWl7gmDuuAVZ0mzwLrJGHJsFeoryrL8Y93PZUvACRxQ&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 5194,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:21:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-44-highway-tollgate-plaza-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 40,018 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module.stl",
+          "size": 2000984,
+          "sha256": "442d2ba4614dd3121465048637854f339cd3b8b3741cd7bb3478e6c3f2c3b7e8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/24cee254-5e67-4956-b2d9-f29e5071e1ba?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A08%3A44Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A07%3A54Z&ske=2026-12-20T17%3A08%3A44Z&sks=b&skv=2018-11-09&sig=%2FTMQ5m3pGA10r%2BtkTcp3pp6lHsHAfyGA%2FAw0aJJCFkQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4Mzk5OCwibmJmIjoxNzk3NzgzNjk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.cWl7gmDuuAVZ0mzwLrJGHJsFeoryrL8Y93PZUvACRxQ&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2000984,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:21:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-44-highway-tollgate-plaza-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module_textures_2k.zip",
+          "size": 6977861,
+          "sha256": "fec4e0e5d7c14475816e4bae223f2d7ad15836ca4721f8ab1c22fe8d4dad0726",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ec343195-3f6a-466b-9898-1eb2f9c7577a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A01%3A43Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A01%3A11Z&ske=2026-12-20T17%3A01%3A43Z&sks=b&skv=2018-11-09&sig=uqfBq0tT2MD%2Fe3afjr8QyvQk56fUn0aq2u%2BnWOaWhKw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4Mzk5OCwibmJmIjoxNzk3NzgzNjk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.cWl7gmDuuAVZ0mzwLrJGHJsFeoryrL8Y93PZUvACRxQ&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6977861,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:21:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-44-highway-tollgate-plaza-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module_complete.zip",
+          "size": 21477960,
+          "sha256": "4c230f33e7f14638d225b6b345d9d7d0b2bd9e1e8723af3dbcc80f135d349363",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5236696e-d391-4890-8b2f-a3641a36f5be?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A18%3A08Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A17%3A28Z&ske=2026-12-20T17%3A18%3A08Z&sks=b&skv=2018-11-09&sig=m2%2BzuOfYFsFenuG8XF7cckPJmtqdQdTP0NB%2B%2BduFtTs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTQ5OSwibmJmIjoxNzk3NzgzNjk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6jjZIu0Ot6jizd2cLeouS7rkphz8cEQnDpPm2QOCGOk&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 21477960,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:21:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-44-highway-tollgate-plaza-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 40,018 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module.glb",
+            "size": 7952912,
+            "sha256": "5e291870e94d1920b2a4619e2ed9ae59a7d5b787c69f3e8eda56955db610e450",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2676f821-24bc-4be1-90a8-1a1994081c87?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A08%3A01Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A07%3A18Z&ske=2026-12-20T17%3A08%3A01Z&sks=b&skv=2018-11-09&sig=JS33CN5nYlK7YvjxQQAYH%2Fd1keSDOuMaVJ4763Td1U8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4Mzk5NiwibmJmIjoxNzk3NzgzNjk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.31hLi2M8Yl1DQ6wkYLKBy8PsZjEYlzBxkvqQw73n0Co&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7952912,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:21:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-44-highway-tollgate-plaza-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module_gltf.zip",
+            "size": 7194722,
+            "sha256": "57ff16ab873f44ec8cb605b073622dbb57e9782f640f4e0e6d0f019a764b2855",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d8dc0100-6354-4bf4-a888-3877cf985a49?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T16%3A55%3A52Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T15%3A55%3A46Z&ske=2026-12-20T16%3A55%3A52Z&sks=b&skv=2018-11-09&sig=wGCELVRj9pSq7rf8ypOhfiD3dB3sfL4DNA%2FMhXE4OdI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4Mzk5NiwibmJmIjoxNzk3NzgzNjk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.31hLi2M8Yl1DQ6wkYLKBy8PsZjEYlzBxkvqQw73n0Co&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7194722,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:21:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-44-highway-tollgate-plaza-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 40,018 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module.blend",
+            "size": 6949110,
+            "sha256": "d9fc2fbe9599f7a0fefda48aa52cc5ab2d0dfc3302f109a413f3ee9896c64527",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/90c805a1-332f-4fdf-aa8d-28ba588e91a4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T16%3A55%3A13Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T15%3A54%3A31Z&ske=2026-12-20T16%3A55%3A13Z&sks=b&skv=2018-11-09&sig=R24Rqmcj5UQyPFKanH0jxV5d4BBrBvkr6AWmo9aMjuI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4Mzk5NywibmJmIjoxNzk3NzgzNjk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3xDioqcr0STSR-y6HQeuISa8C68rb3WPJEdlpM-ZEak&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6949110,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:21:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-44-highway-tollgate-plaza-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 40,018 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module.fbx",
+            "size": 1804812,
+            "sha256": "02391148ad5de252800d4f537d36b96cb546aefa8e95fd1e2bdf5c21600d18e4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/228fe8b0-708b-40ba-bdca-ca3a127e2c81?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A15%3A24Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A15%3A14Z&ske=2026-12-20T17%3A15%3A24Z&sks=b&skv=2018-11-09&sig=d4OppaT8cx2cTAekWDhhYnbx5EK6%2FbedUSqyNisIe1s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4Mzk5NywibmJmIjoxNzk3NzgzNjk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3xDioqcr0STSR-y6HQeuISa8C68rb3WPJEdlpM-ZEak&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1804812,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:21:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-44-highway-tollgate-plaza-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 40,018 삼각형 · UV/노멀 · mtllib arch-44-highway-tollgate-plaza-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module.obj",
+            "size": 3216752,
+            "sha256": "6211dca5783159e8e2f554740161e8066344c69bb60c33c926a1d8160f2484b3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/64ab3d1c-3aa8-4ae8-a370-03ab06a03b2b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A06%3A09Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A05%3A16Z&ske=2026-12-20T17%3A06%3A09Z&sks=b&skv=2018-11-09&sig=i%2FxTY3o7p7elnyMndSxuQMFKCjeAK2s4rWn0%2FjFS0XA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4Mzk5NywibmJmIjoxNzk3NzgzNjk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3xDioqcr0STSR-y6HQeuISa8C68rb3WPJEdlpM-ZEak&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3216752,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:21:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-44-highway-tollgate-plaza-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module.mtl",
+            "size": 5194,
+            "sha256": "6ad0fa4ea3d4e75ee391b81b7428463ae87fda2a3c11e075fc211cf063a639fe",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/445a9bbe-7ead-4f40-a5ca-fe37f4e5d9f4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T16%3A56%3A25Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T15%3A56%3A21Z&ske=2026-12-20T16%3A56%3A25Z&sks=b&skv=2018-11-09&sig=f6CekH4Q7HYGk2m4%2FpDtW0dSuaZZ8xEqMi4BNfDG2rs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4Mzk5OCwibmJmIjoxNzk3NzgzNjk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.cWl7gmDuuAVZ0mzwLrJGHJsFeoryrL8Y93PZUvACRxQ&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 5194,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:21:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-44-highway-tollgate-plaza-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 40,018 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module.stl",
+            "size": 2000984,
+            "sha256": "442d2ba4614dd3121465048637854f339cd3b8b3741cd7bb3478e6c3f2c3b7e8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/24cee254-5e67-4956-b2d9-f29e5071e1ba?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A08%3A44Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A07%3A54Z&ske=2026-12-20T17%3A08%3A44Z&sks=b&skv=2018-11-09&sig=%2FTMQ5m3pGA10r%2BtkTcp3pp6lHsHAfyGA%2FAw0aJJCFkQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4Mzk5OCwibmJmIjoxNzk3NzgzNjk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.cWl7gmDuuAVZ0mzwLrJGHJsFeoryrL8Y93PZUvACRxQ&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2000984,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:21:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-44-highway-tollgate-plaza-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module_textures_2k.zip",
+            "size": 6977861,
+            "sha256": "fec4e0e5d7c14475816e4bae223f2d7ad15836ca4721f8ab1c22fe8d4dad0726",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ec343195-3f6a-466b-9898-1eb2f9c7577a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A01%3A43Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A01%3A11Z&ske=2026-12-20T17%3A01%3A43Z&sks=b&skv=2018-11-09&sig=uqfBq0tT2MD%2Fe3afjr8QyvQk56fUn0aq2u%2BnWOaWhKw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4Mzk5OCwibmJmIjoxNzk3NzgzNjk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.cWl7gmDuuAVZ0mzwLrJGHJsFeoryrL8Y93PZUvACRxQ&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6977861,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:21:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-44-highway-tollgate-plaza-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-44-highway-tollgate-plaza-module/arch-44-highway-tollgate-plaza-module_complete.zip",
+            "size": 21477960,
+            "sha256": "4c230f33e7f14638d225b6b345d9d7d0b2bd9e1e8723af3dbcc80f135d349363",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5236696e-d391-4890-8b2f-a3641a36f5be?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A18%3A08Z&rscd=attachment%3B+filename%3Darch-44-highway-tollgate-plaza-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A17%3A28Z&ske=2026-12-20T17%3A18%3A08Z&sks=b&skv=2018-11-09&sig=m2%2BzuOfYFsFenuG8XF7cckPJmtqdQdTP0NB%2B%2BduFtTs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTQ5OSwibmJmIjoxNzk3NzgzNjk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6jjZIu0Ot6jizd2cLeouS7rkphz8cEQnDpPm2QOCGOk&response-content-disposition=attachment%3B%20filename%3Darch-44-highway-tollgate-plaza-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 21477960,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:21:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T16:21:39Z"
     },
     {
       "id": "hemodialysis-machine-dialysis-chair",
