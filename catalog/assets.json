@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T14:14:23Z",
+  "updated_at": "2026-12-20T14:15:03Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -48224,6 +48224,447 @@
         ]
       },
       "updated_at": "2026-12-19T22:50:40Z"
+    },
+    {
+      "id": "elevated-road-viaduct-pier-module",
+      "index": 39,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "도시 고가도로 상판 & 교각 모듈",
+        "en": "Elevated Urban Road Viaduct Deck & Pier Module"
+      },
+      "description": "도시 고가도로 상판 & 교각 모듈(Elevated Urban Road Viaduct Deck & Pier Module) — Free 3D Model · Free 3D Asset. 8200 x 8000 x 12292 mm(그리드 2 m) 도시 고가도로 상판 & 교각 모듈입니다. 케이슨 기초·모서리 챔퍼 교각 기둥(안전 스트라이프 밴드·PIER P-07 명판·4.5 m 높이제한·배수관·소화 라이저), 해머헤드 캡빔과 고무 받침, 4본 주형 거더, 상판 슬래브·캔틸레버, 2차선 아스팔트 포장(중앙 점선·백선·황선·진행 화살표·60 속도표기·신축이음), 양측 뉴저지식 방호벽과 강재 난간·차광판·시선유도 표지, LED 가로등 3기, 3DF EXPWY 안내 표지와 노선 표지, 상판 하부 조명·유틸리티 배관·배수 스커퍼가 포함됩니다. Y축 8 m 주기로 상판·교각을 이어 붙일 수 있습니다. 크기 8.200 x 8.000 x 12.292 m · 삼각형 17,502개 · 오브젝트 160개 · 재질 17개 · PBR 텍스처 9세트(formcrete·castcrete·asphalt·granite·steel_brushed·zinc·iron·powder_black·hazardstripe). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-39-elevated-road-viaduct-pier-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 도시 고가도로·교량 인프라 아키비즈, 교통 시뮬레이션, 게임·VR 도시 맵 용도로 사용할 수 있습니다.",
+      "tags": [
+        "고가도로",
+        "교각",
+        "상판",
+        "교량",
+        "방호벽",
+        "가로등",
+        "도로모듈",
+        "고가교",
+        "도시인프라",
+        "아스팔트",
+        "모듈형",
+        "Viaduct",
+        "Elevated Road",
+        "Bridge Pier",
+        "Overpass",
+        "Highway Module",
+        "Modular Road",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/elevated-road-viaduct-pier-module",
+      "previews": [],
+      "specs": {
+        "triangles": 17502,
+        "objects": 160,
+        "materials": 17,
+        "dimensions_mm": [
+          8200,
+          8000,
+          12292
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "formcrete",
+          "castcrete",
+          "asphalt",
+          "granite",
+          "steel_brushed",
+          "zinc",
+          "iron",
+          "powder_black",
+          "hazardstripe"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-39-elevated-road-viaduct-pier-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-39-elevated-road-viaduct-pier-module",
+        "release_id": 490084829,
+        "title": "도시 고가도로 상판 & 교각 모듈 (Elevated Urban Road Viaduct Deck & Pier Module) — 원본 17,502 tris · 2K PBR",
+        "published_at": "2026-12-20T14:14:41Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-39-elevated-road-viaduct-pier-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 17,502 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.glb",
+          "size": 6620752,
+          "sha256": "a7f6bd82463fc47d9e8d9fbe134be32bdce936af5fe02d0c3bf4ae86dbc64a71",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0885a61f-7969-4454-9b85-4d237966b021?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A52%3A45Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A52%3A12Z&ske=2026-12-20T14%3A52%3A45Z&sks=b&skv=2018-11-09&sig=7IAe7azKQeseKA%2BLhSQ6wGT%2FffUJigPb7ZarLXHiQSY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQwMCwibmJmIjoxNzk3Nzc2MTAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MKb93MlB_vAQMbnmGtKV0UZPlEG7AW7DT5zlyf7eBbc&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6620752,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:14:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-39-elevated-road-viaduct-pier-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module_gltf.zip",
+          "size": 6650037,
+          "sha256": "da05edd90cef8a6c6bd1badebf0eff13f7a52a59f0d24a897c1773c4d2b6ed80",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ecf3e07d-ae76-4e9e-a853-bd372b95222a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A11%3A45Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A11%3A42Z&ske=2026-12-20T15%3A11%3A45Z&sks=b&skv=2018-11-09&sig=TQ6mcUJAiHK7bxaIVwzFoyVC0lvijLwCbXvD5VclMh4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQwMCwibmJmIjoxNzk3Nzc2MTAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MKb93MlB_vAQMbnmGtKV0UZPlEG7AW7DT5zlyf7eBbc&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6650037,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:15:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-39-elevated-road-viaduct-pier-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 17,502 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.blend",
+          "size": 6417846,
+          "sha256": "ca4fb8d18efb418757190c42960e8d0cfcb4cd1a723a5605f521946a4cb78f8c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/be33b703-d41c-41a2-9793-fd6581244373?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A05%3A52Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A05%3A21Z&ske=2026-12-20T15%3A05%3A52Z&sks=b&skv=2018-11-09&sig=Urwd9A%2BksuQNGEhhBRVSBamcxu1ql9Fpp%2F86XYkKYQk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQwMSwibmJmIjoxNzk3Nzc2MTAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yM3cgwYo1IYh8ZDK2wBnQ9e0AR4BubzlrzJlN7cffKo&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6417846,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:15:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-39-elevated-road-viaduct-pier-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 17,502 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.fbx",
+          "size": 773372,
+          "sha256": "444698f1166662c51609e98d92cb2f1fa408b27d0ecf1f2758052ee5649d0a65",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ee1dbb66-5f74-4ffb-aa94-01631b9a0dfe?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A13%3A18Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A12%3A19Z&ske=2026-12-20T15%3A13%3A18Z&sks=b&skv=2018-11-09&sig=eSEahVC1VA9pybHPyMAOhqXPw33qy8Ataz0bmB4y4GY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQwMSwibmJmIjoxNzk3Nzc2MTAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yM3cgwYo1IYh8ZDK2wBnQ9e0AR4BubzlrzJlN7cffKo&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 773372,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:15:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-39-elevated-road-viaduct-pier-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 17,502 삼각형 · UV/노멀 · mtllib arch-39-elevated-road-viaduct-pier-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.obj",
+          "size": 1312177,
+          "sha256": "18e829975bd06c40fd056a979f0ad85fb9a9a359e0511054bcc873c530f66f03",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b8aec5fb-70a9-4407-8c66-2b2aceb70b35?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A06%3A26Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A05%3A52Z&ske=2026-12-20T15%3A06%3A26Z&sks=b&skv=2018-11-09&sig=qXoSzDRK5PHcNGnvAygkof1HoC%2F%2F5xT7DtyIs19QjkU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQwMSwibmJmIjoxNzk3Nzc2MTAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yM3cgwYo1IYh8ZDK2wBnQ9e0AR4BubzlrzJlN7cffKo&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 1312177,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:15:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-39-elevated-road-viaduct-pier-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.mtl",
+          "size": 3583,
+          "sha256": "486a19503d55816f22bbad93cb1790940ef97a3f8739e014b48b2caff206b436",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9db39955-c991-4465-a6ef-6720ef6a125f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A59%3A37Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A58%3A58Z&ske=2026-12-20T14%3A59%3A37Z&sks=b&skv=2018-11-09&sig=fl18Rj1Jtl%2FmBl%2Fn8bKiTflggh1Hlu1LmSKaH4Zy%2FfM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQwMiwibmJmIjoxNzk3Nzc2MTAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Gvy3y74NJC5cKKWmq9xVp-VwLVMQDqYrwRCohfrAGmg&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3583,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:15:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-39-elevated-road-viaduct-pier-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 17,502 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.stl",
+          "size": 875184,
+          "sha256": "73fe0c7161c99574796df582855f3ff856e1120106ae75ea2e2514771676dcfd",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dc371873-e9c8-468a-ac0d-886242381bab?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A52%3A45Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A52%3A23Z&ske=2026-12-20T14%3A52%3A45Z&sks=b&skv=2018-11-09&sig=XkdKvPiy91jiwr%2F%2B2c6R%2FjnJZjdW85A%2B24BG7IZnI0Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQwMiwibmJmIjoxNzk3Nzc2MTAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Gvy3y74NJC5cKKWmq9xVp-VwLVMQDqYrwRCohfrAGmg&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 875184,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:15:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-39-elevated-road-viaduct-pier-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module_textures_2k.zip",
+          "size": 6517977,
+          "sha256": "16a68eb306e78415c75858ec7d94b9f1826ef091592219583ebca5265362dab0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/34e5e101-802b-4a5f-83b8-7f15ae872669?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A03%3A05Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A02%3A32Z&ske=2026-12-20T15%3A03%3A05Z&sks=b&skv=2018-11-09&sig=p4oKFnRBSvd5j0GTYoOJujS230imbmGR3Jfr0qpkawc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQwMiwibmJmIjoxNzk3Nzc2MTAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Gvy3y74NJC5cKKWmq9xVp-VwLVMQDqYrwRCohfrAGmg&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6517977,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:15:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-39-elevated-road-viaduct-pier-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module_complete.zip",
+          "size": 19321888,
+          "sha256": "c8b60a449d49823edfbbb175ad52ffb1910b77495e1f523838bcfcf139e0b5a6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2d71cc75-e248-4a9c-b048-560cccb06a63?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A59%3A32Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A59%3A27Z&ske=2026-12-20T14%3A59%3A32Z&sks=b&skv=2018-11-09&sig=UKkWLxh2nWhcu4qOer%2BuqKGbwCFyb9M6r06ljH%2B4FGY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NzkwMywibmJmIjoxNzk3Nzc2MTAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TPPww92GU5hhKYMq0RTZJro4RUnZHA1ZHP96tOFjUdI&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 19321888,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:15:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-39-elevated-road-viaduct-pier-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 17,502 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.glb",
+            "size": 6620752,
+            "sha256": "a7f6bd82463fc47d9e8d9fbe134be32bdce936af5fe02d0c3bf4ae86dbc64a71",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0885a61f-7969-4454-9b85-4d237966b021?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A52%3A45Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A52%3A12Z&ske=2026-12-20T14%3A52%3A45Z&sks=b&skv=2018-11-09&sig=7IAe7azKQeseKA%2BLhSQ6wGT%2FffUJigPb7ZarLXHiQSY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQwMCwibmJmIjoxNzk3Nzc2MTAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MKb93MlB_vAQMbnmGtKV0UZPlEG7AW7DT5zlyf7eBbc&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6620752,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:14:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-39-elevated-road-viaduct-pier-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module_gltf.zip",
+            "size": 6650037,
+            "sha256": "da05edd90cef8a6c6bd1badebf0eff13f7a52a59f0d24a897c1773c4d2b6ed80",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ecf3e07d-ae76-4e9e-a853-bd372b95222a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A11%3A45Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A11%3A42Z&ske=2026-12-20T15%3A11%3A45Z&sks=b&skv=2018-11-09&sig=TQ6mcUJAiHK7bxaIVwzFoyVC0lvijLwCbXvD5VclMh4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQwMCwibmJmIjoxNzk3Nzc2MTAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MKb93MlB_vAQMbnmGtKV0UZPlEG7AW7DT5zlyf7eBbc&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6650037,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:15:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-39-elevated-road-viaduct-pier-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 17,502 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.blend",
+            "size": 6417846,
+            "sha256": "ca4fb8d18efb418757190c42960e8d0cfcb4cd1a723a5605f521946a4cb78f8c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/be33b703-d41c-41a2-9793-fd6581244373?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A05%3A52Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A05%3A21Z&ske=2026-12-20T15%3A05%3A52Z&sks=b&skv=2018-11-09&sig=Urwd9A%2BksuQNGEhhBRVSBamcxu1ql9Fpp%2F86XYkKYQk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQwMSwibmJmIjoxNzk3Nzc2MTAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yM3cgwYo1IYh8ZDK2wBnQ9e0AR4BubzlrzJlN7cffKo&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6417846,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:15:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-39-elevated-road-viaduct-pier-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 17,502 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.fbx",
+            "size": 773372,
+            "sha256": "444698f1166662c51609e98d92cb2f1fa408b27d0ecf1f2758052ee5649d0a65",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ee1dbb66-5f74-4ffb-aa94-01631b9a0dfe?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A13%3A18Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A12%3A19Z&ske=2026-12-20T15%3A13%3A18Z&sks=b&skv=2018-11-09&sig=eSEahVC1VA9pybHPyMAOhqXPw33qy8Ataz0bmB4y4GY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQwMSwibmJmIjoxNzk3Nzc2MTAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yM3cgwYo1IYh8ZDK2wBnQ9e0AR4BubzlrzJlN7cffKo&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 773372,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:15:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-39-elevated-road-viaduct-pier-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 17,502 삼각형 · UV/노멀 · mtllib arch-39-elevated-road-viaduct-pier-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.obj",
+            "size": 1312177,
+            "sha256": "18e829975bd06c40fd056a979f0ad85fb9a9a359e0511054bcc873c530f66f03",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b8aec5fb-70a9-4407-8c66-2b2aceb70b35?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A06%3A26Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A05%3A52Z&ske=2026-12-20T15%3A06%3A26Z&sks=b&skv=2018-11-09&sig=qXoSzDRK5PHcNGnvAygkof1HoC%2F%2F5xT7DtyIs19QjkU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQwMSwibmJmIjoxNzk3Nzc2MTAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yM3cgwYo1IYh8ZDK2wBnQ9e0AR4BubzlrzJlN7cffKo&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 1312177,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:15:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-39-elevated-road-viaduct-pier-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.mtl",
+            "size": 3583,
+            "sha256": "486a19503d55816f22bbad93cb1790940ef97a3f8739e014b48b2caff206b436",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9db39955-c991-4465-a6ef-6720ef6a125f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A59%3A37Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A58%3A58Z&ske=2026-12-20T14%3A59%3A37Z&sks=b&skv=2018-11-09&sig=fl18Rj1Jtl%2FmBl%2Fn8bKiTflggh1Hlu1LmSKaH4Zy%2FfM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQwMiwibmJmIjoxNzk3Nzc2MTAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Gvy3y74NJC5cKKWmq9xVp-VwLVMQDqYrwRCohfrAGmg&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3583,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:15:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-39-elevated-road-viaduct-pier-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 17,502 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.stl",
+            "size": 875184,
+            "sha256": "73fe0c7161c99574796df582855f3ff856e1120106ae75ea2e2514771676dcfd",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dc371873-e9c8-468a-ac0d-886242381bab?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A52%3A45Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A52%3A23Z&ske=2026-12-20T14%3A52%3A45Z&sks=b&skv=2018-11-09&sig=XkdKvPiy91jiwr%2F%2B2c6R%2FjnJZjdW85A%2B24BG7IZnI0Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQwMiwibmJmIjoxNzk3Nzc2MTAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Gvy3y74NJC5cKKWmq9xVp-VwLVMQDqYrwRCohfrAGmg&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 875184,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:15:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-39-elevated-road-viaduct-pier-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module_textures_2k.zip",
+            "size": 6517977,
+            "sha256": "16a68eb306e78415c75858ec7d94b9f1826ef091592219583ebca5265362dab0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/34e5e101-802b-4a5f-83b8-7f15ae872669?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A03%3A05Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A02%3A32Z&ske=2026-12-20T15%3A03%3A05Z&sks=b&skv=2018-11-09&sig=p4oKFnRBSvd5j0GTYoOJujS230imbmGR3Jfr0qpkawc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQwMiwibmJmIjoxNzk3Nzc2MTAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Gvy3y74NJC5cKKWmq9xVp-VwLVMQDqYrwRCohfrAGmg&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6517977,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:15:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-39-elevated-road-viaduct-pier-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module_complete.zip",
+            "size": 19321888,
+            "sha256": "c8b60a449d49823edfbbb175ad52ffb1910b77495e1f523838bcfcf139e0b5a6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2d71cc75-e248-4a9c-b048-560cccb06a63?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A59%3A32Z&rscd=attachment%3B+filename%3Darch-39-elevated-road-viaduct-pier-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A59%3A27Z&ske=2026-12-20T14%3A59%3A32Z&sks=b&skv=2018-11-09&sig=UKkWLxh2nWhcu4qOer%2BuqKGbwCFyb9M6r06ljH%2B4FGY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NzkwMywibmJmIjoxNzk3Nzc2MTAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TPPww92GU5hhKYMq0RTZJro4RUnZHA1ZHP96tOFjUdI&response-content-disposition=attachment%3B%20filename%3Darch-39-elevated-road-viaduct-pier-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 19321888,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:15:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T14:15:03Z"
     },
     {
       "id": "mobile-digital-xray-cart",
