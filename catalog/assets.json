@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T05:49:49Z",
+  "updated_at": "2026-12-20T05:50:28Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -22143,6 +22143,444 @@
         ]
       },
       "updated_at": "2026-12-19T14:15:17Z"
+    },
+    {
+      "id": "studio-cyclorama-truss-lighting",
+      "index": 19,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "스튜디오 호리존 & 조명 트러스 세트",
+        "en": "Photo Studio Cyclorama Cove & Overhead Lighting Truss Set"
+      },
+      "description": "스튜디오 호리존 & 조명 트러스 세트(Photo Studio Cyclorama Cove & Overhead Lighting Truss Set) — Free 3D Model · Free 3D Asset. 6075 x 4196 x 3452 mm 사진 스튜디오 호리존과 조명 트러스 세트입니다. 5.9 m 화이트 사이클로라마 코브(바닥→R950 곡면→3 m 벽)와 3DF STUDIO · SET A 레터링, 알루미늄 박스 트러스 2열과 트러스 타워 4개, 행잉 옥타박스 소프트박스 2개(확산지·LED·리브·드롭로드), 스트립 소프트박스 2개(스탠드·붐), LED 패널, 바른도어 스포트라이트 3개, 반사판 배경등, 카메라와 삼각대, 애플박스 5개, 샌드백 3개, 분전함·전원 케이블·예비 케이블·테이프 롤이 포함됩니다. 크기 6.075 x 4.196 x 3.452 m · 삼각형 34,320개 · 오브젝트 663개 · 재질 18개 · PBR 텍스처 8세트(alu_brushed·castcrete·chrome·plaster·powder_black·rubber·steel_brushed·whiteoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-19-studio-cyclorama-truss-lighting · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 사진 스튜디오·방송·렌더 세트 아키비즈, 조명·장비 시각화, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "스튜디오",
+        "호리존",
+        "사이클로라마",
+        "조명트러스",
+        "소프트박스",
+        "옥타박스",
+        "사진스튜디오",
+        "트러스",
+        "촬영장비",
+        "아키비즈",
+        "Photo Studio",
+        "Cyclorama",
+        "Lighting Truss",
+        "Softbox",
+        "Studio Set",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/studio-cyclorama-truss-lighting",
+      "previews": [],
+      "specs": {
+        "triangles": 34320,
+        "objects": 663,
+        "materials": 18,
+        "dimensions_mm": [
+          6075,
+          4196,
+          3452
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "castcrete",
+          "chrome",
+          "plaster",
+          "powder_black",
+          "rubber",
+          "steel_brushed",
+          "whiteoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-19-studio-cyclorama-truss-lighting",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-19-studio-cyclorama-truss-lighting",
+        "release_id": 489746115,
+        "title": "스튜디오 호리존 & 조명 트러스 세트 (Photo Studio Cyclorama Cove & Overhead Lighting Truss Set) — 원본 34,320 tris · 2K PBR",
+        "published_at": "2026-12-20T05:50:02Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-19-studio-cyclorama-truss-lighting.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 34,320 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting.glb",
+          "size": 4390308,
+          "sha256": "a00c0a774322147b0fb511c61742dfe7826cd3d7ece5f0c7dafb6f9c885a8dc6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f1d3ec76-8bff-448e-a9b8-be41d4e47a03?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A34%3A36Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A34%3A02Z&ske=2026-12-20T06%3A34%3A36Z&sks=b&skv=2018-11-09&sig=dHmmwaqfCxVvgxpwNHmnJ5gxM5OxEj9qmbdxjRZ9pj4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjEyNSwibmJmIjoxNzk3NzQ1ODI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C9igerH0H9F2zN5uD-bJghptgGDaZpYd3eCaBJMHq1A&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 4390308,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:50:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-19-studio-cyclorama-truss-lighting_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting_gltf.zip",
+          "size": 4831013,
+          "sha256": "b5aaf6aecc696c9980917ce73508a500f6ac23244e38169297228bc97f0aacfb",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e8baa277-d333-4692-8d21-47bfab38f39f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A33%3A56Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A33%3A42Z&ske=2026-12-20T06%3A33%3A56Z&sks=b&skv=2018-11-09&sig=YfZIKZWVYEsCpW4b9H%2BOI8rSXOvEtl2zSyJ5GogRCT4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjEyNSwibmJmIjoxNzk3NzQ1ODI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C9igerH0H9F2zN5uD-bJghptgGDaZpYd3eCaBJMHq1A&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4831013,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:50:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-19-studio-cyclorama-truss-lighting.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 34,320 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting.blend",
+          "size": 4399968,
+          "sha256": "17374cf8d8cf2eff8d8d7f869bfcb961f734a039f05bce269b39985a01046bb4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4c6bc2cc-58be-4e39-bc3c-c1693f6b7b5f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A46%3A40Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A46%3A34Z&ske=2026-12-20T06%3A46%3A40Z&sks=b&skv=2018-11-09&sig=WWydgU2aIbVqm6ntmF7ijDBMl2yBKRR1XX5DGQ67vs4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjEyNiwibmJmIjoxNzk3NzQ1ODI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CaflxjHZUY4LWsj6srFOPYUXmHruoScUxKqHYm3nmMc&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4399968,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:50:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-19-studio-cyclorama-truss-lighting.fbx",
+          "format": "FBX",
+          "description": "FBX · 34,320 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting.fbx",
+          "size": 2459004,
+          "sha256": "ceca7dea57a7d450c4a65aabd4ea98dccfcf92bf53309af71d6f12ce1b1f1cfa",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a948c2a2-3bbc-4af3-9537-f311cec4b080?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A45%3A10Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A44%3A14Z&ske=2026-12-20T06%3A45%3A10Z&sks=b&skv=2018-11-09&sig=qNa2cWF8n6sWgzEGmtj%2FJJCP7Dn6aIWjmVVYMbDMGSg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjEyNiwibmJmIjoxNzk3NzQ1ODI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CaflxjHZUY4LWsj6srFOPYUXmHruoScUxKqHYm3nmMc&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2459004,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:50:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-19-studio-cyclorama-truss-lighting.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 34,320 삼각형 · UV/노멀 · mtllib arch-19-studio-cyclorama-truss-lighting.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting.obj",
+          "size": 3040947,
+          "sha256": "0e471e496fea980518f182a1323343d9161fac5b82408722c8d0c924309b4561",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/714fe508-bf30-4379-97e5-f6df4d8b652a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A28%3A11Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A27%3A54Z&ske=2026-12-20T06%3A28%3A11Z&sks=b&skv=2018-11-09&sig=832NCuffeGTF475htvQmW%2BO69hGsfKKw91Cd%2FRQFYFM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjEyNiwibmJmIjoxNzk3NzQ1ODI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CaflxjHZUY4LWsj6srFOPYUXmHruoScUxKqHYm3nmMc&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3040947,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:50:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-19-studio-cyclorama-truss-lighting.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting.mtl",
+          "size": 3113,
+          "sha256": "63c52061f6e5498533f127a357fc3c738e8b25fcbadec50caaeb936ae290e6f1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d772f7d1-120c-40bb-ad6b-65a7fb6be9df?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A37%3A22Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A36%3A29Z&ske=2026-12-20T06%3A37%3A22Z&sks=b&skv=2018-11-09&sig=tQE7AmXFEgkZyzOoxpFeavXqovcw0fVE9V4tRPYZOxs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjEyNywibmJmIjoxNzk3NzQ1ODI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FILZcaHPiNyLhdWcGpssEOEArIi44ZkQA1BD6zw6Lac&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3113,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:50:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-19-studio-cyclorama-truss-lighting.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 34,320 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting.stl",
+          "size": 1716084,
+          "sha256": "3d8f74c2106311fed5b82ede73d6c636e0f625e9aa9a86117f25f9e159a2eb21",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5134271f-17c3-4bd5-8cd5-6943cf53e288?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A36%3A49Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A36%3A30Z&ske=2026-12-20T06%3A36%3A49Z&sks=b&skv=2018-11-09&sig=bRhSVIzxdcvT%2Ff7d3wVQQigxkiyn2HvTBbCnhp1e7%2B4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjEyNywibmJmIjoxNzk3NzQ1ODI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FILZcaHPiNyLhdWcGpssEOEArIi44ZkQA1BD6zw6Lac&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1716084,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:50:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-19-studio-cyclorama-truss-lighting_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting_textures_2k.zip",
+          "size": 4563609,
+          "sha256": "8f32f9b8d46b0c188a037dc316b1e216cc1bdc6132c41fe8c6c777c0e9a13e87",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6efc6969-e394-4139-ac4b-6b891b79bef2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A42%3A21Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A42%3A07Z&ske=2026-12-20T06%3A42%3A21Z&sks=b&skv=2018-11-09&sig=2lYAaHGN%2BseyRVXQthmIWDjpm9fYPhz%2Bd1DWorrlNyU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjEyNywibmJmIjoxNzk3NzQ1ODI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FILZcaHPiNyLhdWcGpssEOEArIi44ZkQA1BD6zw6Lac&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4563609,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:50:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-19-studio-cyclorama-truss-lighting_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting_complete.zip",
+          "size": 13503897,
+          "sha256": "3baa9119e2082ead33215c14c711122ee7c5ee7cd0c071adcb7e56424a1bf40f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8c432778-017b-4141-83d3-498c353e73aa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A29%3A34Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A29%3A01Z&ske=2026-12-20T06%3A29%3A34Z&sks=b&skv=2018-11-09&sig=H4NVAYoH2XbNK2DWa6H%2BU65M11wVq42LhtZdPLVZQ7k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NzYyOCwibmJmIjoxNzk3NzQ1ODI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AomApuenVinNiktkMK1N6pdsv0l9lyXWcBJ9TaiFDAY&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 13503897,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:50:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-19-studio-cyclorama-truss-lighting.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 34,320 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting.glb",
+            "size": 4390308,
+            "sha256": "a00c0a774322147b0fb511c61742dfe7826cd3d7ece5f0c7dafb6f9c885a8dc6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f1d3ec76-8bff-448e-a9b8-be41d4e47a03?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A34%3A36Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A34%3A02Z&ske=2026-12-20T06%3A34%3A36Z&sks=b&skv=2018-11-09&sig=dHmmwaqfCxVvgxpwNHmnJ5gxM5OxEj9qmbdxjRZ9pj4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjEyNSwibmJmIjoxNzk3NzQ1ODI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C9igerH0H9F2zN5uD-bJghptgGDaZpYd3eCaBJMHq1A&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 4390308,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:50:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-19-studio-cyclorama-truss-lighting_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting_gltf.zip",
+            "size": 4831013,
+            "sha256": "b5aaf6aecc696c9980917ce73508a500f6ac23244e38169297228bc97f0aacfb",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e8baa277-d333-4692-8d21-47bfab38f39f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A33%3A56Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A33%3A42Z&ske=2026-12-20T06%3A33%3A56Z&sks=b&skv=2018-11-09&sig=YfZIKZWVYEsCpW4b9H%2BOI8rSXOvEtl2zSyJ5GogRCT4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjEyNSwibmJmIjoxNzk3NzQ1ODI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C9igerH0H9F2zN5uD-bJghptgGDaZpYd3eCaBJMHq1A&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4831013,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:50:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-19-studio-cyclorama-truss-lighting.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 34,320 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting.blend",
+            "size": 4399968,
+            "sha256": "17374cf8d8cf2eff8d8d7f869bfcb961f734a039f05bce269b39985a01046bb4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4c6bc2cc-58be-4e39-bc3c-c1693f6b7b5f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A46%3A40Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A46%3A34Z&ske=2026-12-20T06%3A46%3A40Z&sks=b&skv=2018-11-09&sig=WWydgU2aIbVqm6ntmF7ijDBMl2yBKRR1XX5DGQ67vs4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjEyNiwibmJmIjoxNzk3NzQ1ODI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CaflxjHZUY4LWsj6srFOPYUXmHruoScUxKqHYm3nmMc&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4399968,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:50:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-19-studio-cyclorama-truss-lighting.fbx",
+            "format": "FBX",
+            "description": "FBX · 34,320 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting.fbx",
+            "size": 2459004,
+            "sha256": "ceca7dea57a7d450c4a65aabd4ea98dccfcf92bf53309af71d6f12ce1b1f1cfa",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a948c2a2-3bbc-4af3-9537-f311cec4b080?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A45%3A10Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A44%3A14Z&ske=2026-12-20T06%3A45%3A10Z&sks=b&skv=2018-11-09&sig=qNa2cWF8n6sWgzEGmtj%2FJJCP7Dn6aIWjmVVYMbDMGSg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjEyNiwibmJmIjoxNzk3NzQ1ODI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CaflxjHZUY4LWsj6srFOPYUXmHruoScUxKqHYm3nmMc&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2459004,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:50:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-19-studio-cyclorama-truss-lighting.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 34,320 삼각형 · UV/노멀 · mtllib arch-19-studio-cyclorama-truss-lighting.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting.obj",
+            "size": 3040947,
+            "sha256": "0e471e496fea980518f182a1323343d9161fac5b82408722c8d0c924309b4561",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/714fe508-bf30-4379-97e5-f6df4d8b652a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A28%3A11Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A27%3A54Z&ske=2026-12-20T06%3A28%3A11Z&sks=b&skv=2018-11-09&sig=832NCuffeGTF475htvQmW%2BO69hGsfKKw91Cd%2FRQFYFM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjEyNiwibmJmIjoxNzk3NzQ1ODI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CaflxjHZUY4LWsj6srFOPYUXmHruoScUxKqHYm3nmMc&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3040947,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:50:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-19-studio-cyclorama-truss-lighting.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting.mtl",
+            "size": 3113,
+            "sha256": "63c52061f6e5498533f127a357fc3c738e8b25fcbadec50caaeb936ae290e6f1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d772f7d1-120c-40bb-ad6b-65a7fb6be9df?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A37%3A22Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A36%3A29Z&ske=2026-12-20T06%3A37%3A22Z&sks=b&skv=2018-11-09&sig=tQE7AmXFEgkZyzOoxpFeavXqovcw0fVE9V4tRPYZOxs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjEyNywibmJmIjoxNzk3NzQ1ODI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FILZcaHPiNyLhdWcGpssEOEArIi44ZkQA1BD6zw6Lac&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3113,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:50:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-19-studio-cyclorama-truss-lighting.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 34,320 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting.stl",
+            "size": 1716084,
+            "sha256": "3d8f74c2106311fed5b82ede73d6c636e0f625e9aa9a86117f25f9e159a2eb21",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5134271f-17c3-4bd5-8cd5-6943cf53e288?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A36%3A49Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A36%3A30Z&ske=2026-12-20T06%3A36%3A49Z&sks=b&skv=2018-11-09&sig=bRhSVIzxdcvT%2Ff7d3wVQQigxkiyn2HvTBbCnhp1e7%2B4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjEyNywibmJmIjoxNzk3NzQ1ODI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FILZcaHPiNyLhdWcGpssEOEArIi44ZkQA1BD6zw6Lac&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1716084,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:50:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-19-studio-cyclorama-truss-lighting_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting_textures_2k.zip",
+            "size": 4563609,
+            "sha256": "8f32f9b8d46b0c188a037dc316b1e216cc1bdc6132c41fe8c6c777c0e9a13e87",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6efc6969-e394-4139-ac4b-6b891b79bef2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A42%3A21Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A42%3A07Z&ske=2026-12-20T06%3A42%3A21Z&sks=b&skv=2018-11-09&sig=2lYAaHGN%2BseyRVXQthmIWDjpm9fYPhz%2Bd1DWorrlNyU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjEyNywibmJmIjoxNzk3NzQ1ODI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FILZcaHPiNyLhdWcGpssEOEArIi44ZkQA1BD6zw6Lac&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4563609,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:50:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-19-studio-cyclorama-truss-lighting_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-19-studio-cyclorama-truss-lighting/arch-19-studio-cyclorama-truss-lighting_complete.zip",
+            "size": 13503897,
+            "sha256": "3baa9119e2082ead33215c14c711122ee7c5ee7cd0c071adcb7e56424a1bf40f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8c432778-017b-4141-83d3-498c353e73aa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A29%3A34Z&rscd=attachment%3B+filename%3Darch-19-studio-cyclorama-truss-lighting_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A29%3A01Z&ske=2026-12-20T06%3A29%3A34Z&sks=b&skv=2018-11-09&sig=H4NVAYoH2XbNK2DWa6H%2BU65M11wVq42LhtZdPLVZQ7k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NzYyOCwibmJmIjoxNzk3NzQ1ODI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.AomApuenVinNiktkMK1N6pdsv0l9lyXWcBJ9TaiFDAY&response-content-disposition=attachment%3B%20filename%3Darch-19-studio-cyclorama-truss-lighting_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 13503897,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:50:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T05:50:28Z"
     },
     {
       "id": "portable-power-station-foldable-solar",
