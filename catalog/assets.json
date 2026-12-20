@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T20:57:48Z",
+  "updated_at": "2026-12-20T20:58:32Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -19995,6 +19995,460 @@
         ],
         "schema": "schema/sci-fi-bioculture-pod-corridor-module.json"
       }
+    },
+    {
+      "id": "bamboo-grove-garden-stonewall-path-tile",
+      "index": 5,
+      "category": "nature",
+      "category_ko": "자연",
+      "name": {
+        "ko": "대나무 숲·정원 돌담 산책로 타일",
+        "en": "Bamboo Grove Garden Stone-Wall Path Tile"
+      },
+      "description": "대나무 숲·정원 돌담 산책로 타일(Bamboo Grove Garden Stone-Wall Path Tile) — Free 3D Model · Free 3D Asset. 8494 x 8540 x 7471 mm(그리드 2 m, X·Y 양방향 8 m 타일) 대나무 숲·정원 돌담 산책로 타일입니다. 이끼·흙 지면과 자갈 산책로(경계목·말뚝), 불규칙 디딤돌 16개, 3단 쌓은 돌담(바위 50여 개·갓돌·이끼 두둑·밑돌), 왕대 대숲(줄기 약 70대·마디 껍질 링·가지 잎뭉치·죽순), 고사리와 풀·떨어진 잎, 숲 바위 6개, 석등(화실 불빛·보주), 낮은 나무 목책, 대나무 수반(국자·대나무 관)이 포함되어 X·Y 축 8 m 주기로 이어 붙일 수 있습니다. 크기 8.494 x 8.540 x 7.471 m · 삼각형 81,613개 · 오브젝트 877개 · 재질 18개 · PBR 텍스처 15세트(aqua_water·bamboo·bambooleaf·bamboosheath·leaf·leaf_dark·mossrock·paver·planks·riverstone·rope·searock·soil·turf·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/nature-05-bamboo-grove-garden-stonewall-path-tile · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 일본·동아시아 정원 타일맵, 힐링·탐험 게임 배경, 조경 시각화 용도로 사용할 수 있습니다.",
+      "tags": [
+        "대나무",
+        "대숲",
+        "죽림",
+        "돌담",
+        "산책로",
+        "석등",
+        "정원",
+        "디딤돌",
+        "이끼",
+        "자갈",
+        "고사리",
+        "죽순",
+        "모듈타일",
+        "모듈형",
+        "Bamboo",
+        "Bamboo Grove",
+        "Stone Wall",
+        "Garden Path",
+        "Stepping Stones",
+        "Stone Lantern",
+        "Moss",
+        "Fern",
+        "Japanese Garden",
+        "Tileable",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/bamboo-grove-garden-stonewall-path-tile",
+      "previews": [],
+      "specs": {
+        "triangles": 81613,
+        "objects": 877,
+        "materials": 18,
+        "dimensions_mm": [
+          8494,
+          8540,
+          7471
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "aqua_water",
+          "bamboo",
+          "bambooleaf",
+          "bamboosheath",
+          "leaf",
+          "leaf_dark",
+          "mossrock",
+          "paver",
+          "planks",
+          "riverstone",
+          "rope",
+          "searock",
+          "soil",
+          "turf",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "nature-05-bamboo-grove-garden-stonewall-path-tile",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/nature-05-bamboo-grove-garden-stonewall-path-tile",
+        "release_id": 490400728,
+        "title": "대나무 숲·정원 돌담 산책로 타일 (Bamboo Grove Garden Stone-Wall Path Tile) — 원본 81,613 tris · 2K PBR",
+        "published_at": "2026-12-20T20:58:06Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 81,613 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile.glb",
+          "size": 13325088,
+          "sha256": "949f3cf237247e647a7c3f8218bf2499f8981c1e09a28cc22a2f2a2bd89e3a2b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/24edef6c-d370-4c8e-87a2-2b0b927b473d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A51%3A10Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A50%3A29Z&ske=2026-12-20T21%3A51%3A10Z&sks=b&skv=2018-11-09&sig=bPGeAioSOkxMbv%2Bheb%2Bma5cR%2FzvYM8gLEw%2FEcUOKIdQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMjEwOSwibmJmIjoxNzk3ODAwMzA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lEOM9CLKKcE6L_51nZv4vLXkHU-y7pVqouRnWNioAAY&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 13325088,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:58:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile_gltf.zip",
+          "size": 11953050,
+          "sha256": "e1d70daa6f4308f413924f77b5f2a8ac17f8948431301ef765208a4ee5d374b2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fffb725e-7238-43e3-b401-e6b5e48d54d3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A58%3A29Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A57%3A50Z&ske=2026-12-20T21%3A58%3A29Z&sks=b&skv=2018-11-09&sig=tkAiepK%2BfycJWkzjZe7u8zsRUMdqdxXEBy%2F8XzHrq6Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMjEwOSwibmJmIjoxNzk3ODAwMzA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lEOM9CLKKcE6L_51nZv4vLXkHU-y7pVqouRnWNioAAY&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 11953050,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:58:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 81,613 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile.blend",
+          "size": 11438717,
+          "sha256": "68f09c633371eaa2ec9d8008b175a158a980a8bae2c5e7fa8ffc247f5e62f060",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2899699f-12b0-4ac1-85cf-e32871d9350d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A37%3A41Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A37%3A16Z&ske=2026-12-20T21%3A37%3A41Z&sks=b&skv=2018-11-09&sig=OnT6mPdz%2BqazfyqEixfCvbpoxxHv8HAimK%2BA0YcmRZg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMjEwOSwibmJmIjoxNzk3ODAwMzA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lEOM9CLKKcE6L_51nZv4vLXkHU-y7pVqouRnWNioAAY&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 11438717,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:58:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile.fbx",
+          "format": "FBX",
+          "description": "FBX · 81,613 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile.fbx",
+          "size": 4380652,
+          "sha256": "c79db7d6ee2292fde5889523fa8cfa3ddd8ee1ea4bc754a75a7b91cf4114f149",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/030e1797-bf6b-48ad-9a71-0a1ce3ea34be?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A46%3A53Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A46%3A00Z&ske=2026-12-20T21%3A46%3A53Z&sks=b&skv=2018-11-09&sig=X4EItBAS4QeeWVJCNRBIwiRsf4WMOggunAV0ySseM5Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDYxMCwibmJmIjoxNzk3ODAwMzEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iWZsFMRy1U5MLTyd-1bDpthtbYf6bHrVZJM1CWnDzXs&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 4380652,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:58:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 81,613 삼각형 · UV/노멀 · mtllib nature-05-bamboo-grove-garden-stonewall-path-tile.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile.obj",
+          "size": 8054635,
+          "sha256": "b9268c60bd9903c5c84ed02e891a4328200866ad9776da7be5d02105e3d7a433",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/eada87e3-9ebc-4c02-a3cf-5cfa4462b98c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A39%3A17Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A38%3A44Z&ske=2026-12-20T21%3A39%3A17Z&sks=b&skv=2018-11-09&sig=CQy18LWOv5YrlYhVvKnu%2FwyrNmCPUAsH3GVLpMrkxNE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDYxMCwibmJmIjoxNzk3ODAwMzEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iWZsFMRy1U5MLTyd-1bDpthtbYf6bHrVZJM1CWnDzXs&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 8054635,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:58:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile.mtl",
+          "size": 4034,
+          "sha256": "6223d7201980cd7f97bef03c9531a8c6a06c1bb6972292a7f35a1157297e19a7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/03283c40-f718-47de-89a3-aa07907ab753?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A38%3A25Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A38%3A09Z&ske=2026-12-20T21%3A38%3A25Z&sks=b&skv=2018-11-09&sig=ENuOYB%2FaQQy%2FXSwNOMRwOeIAhTsb2KqY0fQrrHN80Ok%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDYxMCwibmJmIjoxNzk3ODAwMzEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iWZsFMRy1U5MLTyd-1bDpthtbYf6bHrVZJM1CWnDzXs&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4034,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:58:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 81,613 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile.stl",
+          "size": 4080734,
+          "sha256": "9d0f9e7c375a6b07af5f736a82051c6838e9ace23fe70a1b25e39ac2ea164d65",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6c652684-ade7-4024-9202-00f43133b377?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A54%3A10Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A53%3A41Z&ske=2026-12-20T21%3A54%3A10Z&sks=b&skv=2018-11-09&sig=CZzVarC9HQ8iUqEs9IlY5VNo3VjvqCs9fqh0alhwvrQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDYxMSwibmJmIjoxNzk3ODAwMzExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TZRqs6VlOzPtMx-Uvuv_o3X0gsUgqU4uHsCtbWv_BSk&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 4080734,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:58:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile_textures_2k.zip",
+          "size": 10634230,
+          "sha256": "b6e6958bb7a8f71ef4d5047e1492296ec04537a04f2ea68f7c6e2feb17b6a37a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f7a6e029-ea7b-4fde-86e1-d85e07ef933a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A48%3A11Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A48%3A00Z&ske=2026-12-20T21%3A48%3A11Z&sks=b&skv=2018-11-09&sig=J4EYLtc3RleSimnKOb3To0HjV%2FFbkkm05ed6k0WWxbg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMjExMSwibmJmIjoxNzk3ODAwMzExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GTU54aYhGcKSdrJ6Npxx7pOtnaN_0hsyZcrcXIS5oSo&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 10634230,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:58:31Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile_complete.zip",
+          "size": 39410683,
+          "sha256": "4c673f931014b5ff2076cf141bb36cbe9df98dec34f63a5271df93d220a8db9c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/20870a8d-5339-4531-b8bc-3ef63b2ecacf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A36%3A18Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A35%3A42Z&ske=2026-12-20T21%3A36%3A18Z&sks=b&skv=2018-11-09&sig=OY8Sb9yAAGnjo1tY%2Fl2V8gWLocBnEdvQSYg5pxE%2Bcu8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMjExMSwibmJmIjoxNzk3ODAwMzExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GTU54aYhGcKSdrJ6Npxx7pOtnaN_0hsyZcrcXIS5oSo&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 39410683,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:58:31Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 81,613 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile.glb",
+            "size": 13325088,
+            "sha256": "949f3cf237247e647a7c3f8218bf2499f8981c1e09a28cc22a2f2a2bd89e3a2b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/24edef6c-d370-4c8e-87a2-2b0b927b473d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A51%3A10Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A50%3A29Z&ske=2026-12-20T21%3A51%3A10Z&sks=b&skv=2018-11-09&sig=bPGeAioSOkxMbv%2Bheb%2Bma5cR%2FzvYM8gLEw%2FEcUOKIdQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMjEwOSwibmJmIjoxNzk3ODAwMzA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lEOM9CLKKcE6L_51nZv4vLXkHU-y7pVqouRnWNioAAY&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 13325088,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:58:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile_gltf.zip",
+            "size": 11953050,
+            "sha256": "e1d70daa6f4308f413924f77b5f2a8ac17f8948431301ef765208a4ee5d374b2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fffb725e-7238-43e3-b401-e6b5e48d54d3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A58%3A29Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A57%3A50Z&ske=2026-12-20T21%3A58%3A29Z&sks=b&skv=2018-11-09&sig=tkAiepK%2BfycJWkzjZe7u8zsRUMdqdxXEBy%2F8XzHrq6Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMjEwOSwibmJmIjoxNzk3ODAwMzA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lEOM9CLKKcE6L_51nZv4vLXkHU-y7pVqouRnWNioAAY&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 11953050,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:58:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 81,613 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile.blend",
+            "size": 11438717,
+            "sha256": "68f09c633371eaa2ec9d8008b175a158a980a8bae2c5e7fa8ffc247f5e62f060",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2899699f-12b0-4ac1-85cf-e32871d9350d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A37%3A41Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A37%3A16Z&ske=2026-12-20T21%3A37%3A41Z&sks=b&skv=2018-11-09&sig=OnT6mPdz%2BqazfyqEixfCvbpoxxHv8HAimK%2BA0YcmRZg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMjEwOSwibmJmIjoxNzk3ODAwMzA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lEOM9CLKKcE6L_51nZv4vLXkHU-y7pVqouRnWNioAAY&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 11438717,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:58:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile.fbx",
+            "format": "FBX",
+            "description": "FBX · 81,613 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile.fbx",
+            "size": 4380652,
+            "sha256": "c79db7d6ee2292fde5889523fa8cfa3ddd8ee1ea4bc754a75a7b91cf4114f149",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/030e1797-bf6b-48ad-9a71-0a1ce3ea34be?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A46%3A53Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A46%3A00Z&ske=2026-12-20T21%3A46%3A53Z&sks=b&skv=2018-11-09&sig=X4EItBAS4QeeWVJCNRBIwiRsf4WMOggunAV0ySseM5Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDYxMCwibmJmIjoxNzk3ODAwMzEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iWZsFMRy1U5MLTyd-1bDpthtbYf6bHrVZJM1CWnDzXs&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 4380652,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:58:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 81,613 삼각형 · UV/노멀 · mtllib nature-05-bamboo-grove-garden-stonewall-path-tile.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile.obj",
+            "size": 8054635,
+            "sha256": "b9268c60bd9903c5c84ed02e891a4328200866ad9776da7be5d02105e3d7a433",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/eada87e3-9ebc-4c02-a3cf-5cfa4462b98c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A39%3A17Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A38%3A44Z&ske=2026-12-20T21%3A39%3A17Z&sks=b&skv=2018-11-09&sig=CQy18LWOv5YrlYhVvKnu%2FwyrNmCPUAsH3GVLpMrkxNE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDYxMCwibmJmIjoxNzk3ODAwMzEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iWZsFMRy1U5MLTyd-1bDpthtbYf6bHrVZJM1CWnDzXs&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 8054635,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:58:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile.mtl",
+            "size": 4034,
+            "sha256": "6223d7201980cd7f97bef03c9531a8c6a06c1bb6972292a7f35a1157297e19a7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/03283c40-f718-47de-89a3-aa07907ab753?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A38%3A25Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A38%3A09Z&ske=2026-12-20T21%3A38%3A25Z&sks=b&skv=2018-11-09&sig=ENuOYB%2FaQQy%2FXSwNOMRwOeIAhTsb2KqY0fQrrHN80Ok%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDYxMCwibmJmIjoxNzk3ODAwMzEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iWZsFMRy1U5MLTyd-1bDpthtbYf6bHrVZJM1CWnDzXs&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4034,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:58:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 81,613 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile.stl",
+            "size": 4080734,
+            "sha256": "9d0f9e7c375a6b07af5f736a82051c6838e9ace23fe70a1b25e39ac2ea164d65",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6c652684-ade7-4024-9202-00f43133b377?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A54%3A10Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A53%3A41Z&ske=2026-12-20T21%3A54%3A10Z&sks=b&skv=2018-11-09&sig=CZzVarC9HQ8iUqEs9IlY5VNo3VjvqCs9fqh0alhwvrQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDYxMSwibmJmIjoxNzk3ODAwMzExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TZRqs6VlOzPtMx-Uvuv_o3X0gsUgqU4uHsCtbWv_BSk&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 4080734,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:58:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile_textures_2k.zip",
+            "size": 10634230,
+            "sha256": "b6e6958bb7a8f71ef4d5047e1492296ec04537a04f2ea68f7c6e2feb17b6a37a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f7a6e029-ea7b-4fde-86e1-d85e07ef933a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A48%3A11Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A48%3A00Z&ske=2026-12-20T21%3A48%3A11Z&sks=b&skv=2018-11-09&sig=J4EYLtc3RleSimnKOb3To0HjV%2FFbkkm05ed6k0WWxbg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMjExMSwibmJmIjoxNzk3ODAwMzExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GTU54aYhGcKSdrJ6Npxx7pOtnaN_0hsyZcrcXIS5oSo&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 10634230,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:58:31Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "nature-05-bamboo-grove-garden-stonewall-path-tile_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-05-bamboo-grove-garden-stonewall-path-tile/nature-05-bamboo-grove-garden-stonewall-path-tile_complete.zip",
+            "size": 39410683,
+            "sha256": "4c673f931014b5ff2076cf141bb36cbe9df98dec34f63a5271df93d220a8db9c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/20870a8d-5339-4531-b8bc-3ef63b2ecacf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A36%3A18Z&rscd=attachment%3B+filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A35%3A42Z&ske=2026-12-20T21%3A36%3A18Z&sks=b&skv=2018-11-09&sig=OY8Sb9yAAGnjo1tY%2Fl2V8gWLocBnEdvQSYg5pxE%2Bcu8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMjExMSwibmJmIjoxNzk3ODAwMzExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GTU54aYhGcKSdrJ6Npxx7pOtnaN_0hsyZcrcXIS5oSo&response-content-disposition=attachment%3B%20filename%3Dnature-05-bamboo-grove-garden-stonewall-path-tile_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 39410683,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:58:31Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T20:58:32Z"
     },
     {
       "id": "solid-oak-6seat-dining-table",
