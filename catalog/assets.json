@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T04:16:35Z",
+  "updated_at": "2026-12-20T04:17:14Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -19054,6 +19054,448 @@
         ]
       },
       "updated_at": "2026-12-19T12:51:59Z"
+    },
+    {
+      "id": "gas-station-fuel-pump-canopy",
+      "index": 16,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "주유소 셀프 주유기 & 캐노피 세트",
+        "en": "Self-Service Gas Station Fuel Pump Dispensers with Canopy and Price Pylon"
+      },
+      "description": "주유소 셀프 주유기 & 캐노피 세트(Self-Service Gas Station Fuel Pump Dispensers with Canopy and Price Pylon) — Free 3D Model · Free 3D Asset. 7640 x 4840 x 3900 mm 셀프 주유소 세트입니다. 화이트·레드 캐노피(기둥 4개·레드 파사드·3D OIL 로고·LED 튜브등 6개·다운파이프), 콘크리트 아일랜드 2개 위 양면형 셀프 주유기 2대(자체 발광 ui_fuel 화면·키패드·카드리더·SELF 라이트박스 헤드·옐로/레드/그린 노즐 3구와 루핑 호스·홀스터·냉각 루버), 방호 볼라드 8개, 세차 밀대 통·쓰레기통, 공기·물 서비스함(압력계·에어호스 코일), 소화기함, CCTV 돔, 전면 볼라드, 요금·등급 표시 가격탑(3D OIL 헤더·GASOLINE 1,895·DIESEL 1,685·PREMIUM 2,150)이 포함됩니다. 크기 7.640 x 4.840 x 3.900 m · 삼각형 61,792개 · 오브젝트 379개 · 재질 24개 · PBR 텍스처 12세트(anodized·castcrete·chrome·grille·hdpe·powder_black·powderw·rubber·steel_brushed·sticker·ui_fuel·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-16-gas-station-fuel-pump-canopy · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 주유소·에너지·도로 서비스 시설 아키비즈, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "주유소",
+        "주유기",
+        "셀프주유",
+        "가스스테이션",
+        "캐노피",
+        "주유소간판",
+        "가격탑",
+        "노즐",
+        "아키비즈",
+        "주유",
+        "Gas Station",
+        "Fuel Pump",
+        "Gas Pump",
+        "Petrol Station",
+        "Canopy",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/gas-station-fuel-pump-canopy",
+      "previews": [],
+      "specs": {
+        "triangles": 61792,
+        "objects": 379,
+        "materials": 24,
+        "dimensions_mm": [
+          7640,
+          4840,
+          3900
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "anodized",
+          "castcrete",
+          "chrome",
+          "grille",
+          "hdpe",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "ui_fuel",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-16-gas-station-fuel-pump-canopy",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-16-gas-station-fuel-pump-canopy",
+        "release_id": 489698510,
+        "title": "주유소 셀프 주유기 & 캐노피 세트 (Self-Service Gas Station Fuel Pump Dispensers with Canopy and Price Pylon) — 원본 61,792 tris · 2K PBR",
+        "published_at": "2026-12-20T04:16:50Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-16-gas-station-fuel-pump-canopy.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 61,792 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy.glb",
+          "size": 6783360,
+          "sha256": "d088de74eb7c83b501c38816072944431ed80ed74ff637f953e1ee6a9cc49e2c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7ada987f-a262-49dd-b41a-a8076d743325?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A16%3A37Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A16%3A35Z&ske=2026-12-20T05%3A16%3A37Z&sks=b&skv=2018-11-09&sig=SY%2Fc1WF2M%2FBwzafoltjQ632kFCdJ%2B3QQMFgSV4sogo0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDUyOSwibmJmIjoxNzk3NzQwMjI5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.STtF_cf_ohIo29RWVrhcy3FK0GotR3-ZNhFPKbx9jM0&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6783360,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:17:09Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-16-gas-station-fuel-pump-canopy_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy_gltf.zip",
+          "size": 6537830,
+          "sha256": "334ac2a4f49022376eec3e3804d450f6f4c4f9b651ed0f1b0b5d55d9fb9068b7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/014223bb-3ad5-4b93-aaa2-83f2aed5a049?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A09%3A39Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A08%3A40Z&ske=2026-12-20T05%3A09%3A39Z&sks=b&skv=2018-11-09&sig=vtz2EqtiIy2CpuAnCOwz21gLGUwGXjiwfLpVKbIH%2BIQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDUzMCwibmJmIjoxNzk3NzQwMjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uyAVbzL_nr9AnZJgoXl1j4RSTLuc71JKk63dJUFqWRc&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6537830,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:17:10Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-16-gas-station-fuel-pump-canopy.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 61,792 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy.blend",
+          "size": 5207920,
+          "sha256": "a5074ada120f436f006dca60175d314d45d354dfd32c1a53f074f690c76359d2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cb7a27b1-7d85-44cc-9fbb-e62a35908bd5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A12%3A42Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A12%3A09Z&ske=2026-12-20T05%3A12%3A42Z&sks=b&skv=2018-11-09&sig=RTCXXaRAF35CYMdaiuXw8WhS7EuleZ2UgF%2FLvOlNJxw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDUzMCwibmJmIjoxNzk3NzQwMjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uyAVbzL_nr9AnZJgoXl1j4RSTLuc71JKk63dJUFqWRc&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5207920,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:17:10Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-16-gas-station-fuel-pump-canopy.fbx",
+          "format": "FBX",
+          "description": "FBX · 61,792 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy.fbx",
+          "size": 2150716,
+          "sha256": "56047b112140175aafdd302f3e0b1ee640db597ac8cd2509c1342c87dba40cfd",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/10f3f007-6dc0-4b6a-81ba-11c8afa9ca06?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A09%3A40Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A09%3A06Z&ske=2026-12-20T05%3A09%3A40Z&sks=b&skv=2018-11-09&sig=2vmr%2FdLLNjq8UbPs%2B7mzoqWtgtm1fMso%2FGLs5tScpPY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDUzMSwibmJmIjoxNzk3NzQwMjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SGFPnQlD8Hq6tPxj-np0mvDFBCsmS_f6h1yDxm7YAR4&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2150716,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:17:10Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-16-gas-station-fuel-pump-canopy.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 61,792 삼각형 · UV/노멀 · mtllib arch-16-gas-station-fuel-pump-canopy.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy.obj",
+          "size": 5014478,
+          "sha256": "ae8712c430f645aad56ab0531aa4115e8b47aa951cab0957078caaf03ae7c4bc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/aa60b501-2adc-44f5-8a99-8047cc4187a3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A51%3A47Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A51%3A37Z&ske=2026-12-20T04%3A51%3A47Z&sks=b&skv=2018-11-09&sig=E70X%2FsJdKYDC0JjmsW6PrjPSNd%2FDMta2860nScRO82w%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDUzMSwibmJmIjoxNzk3NzQwMjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SGFPnQlD8Hq6tPxj-np0mvDFBCsmS_f6h1yDxm7YAR4&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 5014478,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:17:11Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-16-gas-station-fuel-pump-canopy.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy.mtl",
+          "size": 4129,
+          "sha256": "5f0483803e1a28b208b3f33d6207abc586df5aed755aeb8e0e81ec88b9ffd59e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1155cefe-ecd0-4a60-8026-892a8ab93549?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A17%3A19Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A17%3A12Z&ske=2026-12-20T05%3A17%3A19Z&sks=b&skv=2018-11-09&sig=6b9gtu492dR3RJ99Q6sHTcQEhWQMdVXPh%2BneC9OB9qk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDUzMiwibmJmIjoxNzk3NzQwMjMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.8UOFMw02aulrQBEaLBQ8S33mUTt-CWXpKgrV3GsEBEo&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4129,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:17:12Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-16-gas-station-fuel-pump-canopy.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 61,792 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy.stl",
+          "size": 3089684,
+          "sha256": "db660919acf821c2547253c91c699f335e71b9f3b3d05eaa0ca6121fd8df60a6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a4867b7e-37f1-4fc7-8430-81dda119508b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A54%3A41Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A54%3A36Z&ske=2026-12-20T04%3A54%3A41Z&sks=b&skv=2018-11-09&sig=Jlnf9zSrll0R7Ry7DLehWJTL9Foc4hdDY0PtmMZS3mg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDUzMiwibmJmIjoxNzk3NzQwMjMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.8UOFMw02aulrQBEaLBQ8S33mUTt-CWXpKgrV3GsEBEo&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3089684,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:17:12Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-16-gas-station-fuel-pump-canopy_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy_textures_2k.zip",
+          "size": 6041004,
+          "sha256": "07ae778f16ac645e71612b48dc2454e8329e05ce9cb95316a8c5f943dd107425",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a5d6b164-506c-4692-bee3-a52252a39fac?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A55%3A44Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A54%3A47Z&ske=2026-12-20T04%3A55%3A44Z&sks=b&skv=2018-11-09&sig=KYQDlDHeRIipAyBthrXBx9UpukKtqN5olhYjpf7FrJg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDUzMywibmJmIjoxNzk3NzQwMjMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TUT6lAxlwAZCg4THsPS1FlI-aKyjmbdGxjlf6JJv0XY&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6041004,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:17:13Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-16-gas-station-fuel-pump-canopy_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy_complete.zip",
+          "size": 18624221,
+          "sha256": "c33de89dcfa4bd2a733777db3f28fcb9e0b3ee3cfd135d469260e0618d557b7a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/04ff5445-4903-42dd-a606-6fd3925e275d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A58%3A18Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A58%3A06Z&ske=2026-12-20T04%3A58%3A18Z&sks=b&skv=2018-11-09&sig=0dMOX99eQu9PYs08zVCOEdTTtjumFSE4hA7BcrInX94%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MjAzMywibmJmIjoxNzk3NzQwMjMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HOfF27d1hMCB7NpQoIqpnjTfVlYZmYcY7LyhEBTbraA&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 18624221,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:17:13Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-16-gas-station-fuel-pump-canopy.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 61,792 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy.glb",
+            "size": 6783360,
+            "sha256": "d088de74eb7c83b501c38816072944431ed80ed74ff637f953e1ee6a9cc49e2c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7ada987f-a262-49dd-b41a-a8076d743325?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A16%3A37Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A16%3A35Z&ske=2026-12-20T05%3A16%3A37Z&sks=b&skv=2018-11-09&sig=SY%2Fc1WF2M%2FBwzafoltjQ632kFCdJ%2B3QQMFgSV4sogo0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDUyOSwibmJmIjoxNzk3NzQwMjI5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.STtF_cf_ohIo29RWVrhcy3FK0GotR3-ZNhFPKbx9jM0&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6783360,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:17:09Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-16-gas-station-fuel-pump-canopy_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy_gltf.zip",
+            "size": 6537830,
+            "sha256": "334ac2a4f49022376eec3e3804d450f6f4c4f9b651ed0f1b0b5d55d9fb9068b7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/014223bb-3ad5-4b93-aaa2-83f2aed5a049?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A09%3A39Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A08%3A40Z&ske=2026-12-20T05%3A09%3A39Z&sks=b&skv=2018-11-09&sig=vtz2EqtiIy2CpuAnCOwz21gLGUwGXjiwfLpVKbIH%2BIQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDUzMCwibmJmIjoxNzk3NzQwMjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uyAVbzL_nr9AnZJgoXl1j4RSTLuc71JKk63dJUFqWRc&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6537830,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:17:10Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-16-gas-station-fuel-pump-canopy.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 61,792 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy.blend",
+            "size": 5207920,
+            "sha256": "a5074ada120f436f006dca60175d314d45d354dfd32c1a53f074f690c76359d2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cb7a27b1-7d85-44cc-9fbb-e62a35908bd5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A12%3A42Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A12%3A09Z&ske=2026-12-20T05%3A12%3A42Z&sks=b&skv=2018-11-09&sig=RTCXXaRAF35CYMdaiuXw8WhS7EuleZ2UgF%2FLvOlNJxw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDUzMCwibmJmIjoxNzk3NzQwMjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uyAVbzL_nr9AnZJgoXl1j4RSTLuc71JKk63dJUFqWRc&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5207920,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:17:10Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-16-gas-station-fuel-pump-canopy.fbx",
+            "format": "FBX",
+            "description": "FBX · 61,792 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy.fbx",
+            "size": 2150716,
+            "sha256": "56047b112140175aafdd302f3e0b1ee640db597ac8cd2509c1342c87dba40cfd",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/10f3f007-6dc0-4b6a-81ba-11c8afa9ca06?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A09%3A40Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A09%3A06Z&ske=2026-12-20T05%3A09%3A40Z&sks=b&skv=2018-11-09&sig=2vmr%2FdLLNjq8UbPs%2B7mzoqWtgtm1fMso%2FGLs5tScpPY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDUzMSwibmJmIjoxNzk3NzQwMjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SGFPnQlD8Hq6tPxj-np0mvDFBCsmS_f6h1yDxm7YAR4&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2150716,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:17:10Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-16-gas-station-fuel-pump-canopy.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 61,792 삼각형 · UV/노멀 · mtllib arch-16-gas-station-fuel-pump-canopy.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy.obj",
+            "size": 5014478,
+            "sha256": "ae8712c430f645aad56ab0531aa4115e8b47aa951cab0957078caaf03ae7c4bc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/aa60b501-2adc-44f5-8a99-8047cc4187a3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A51%3A47Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A51%3A37Z&ske=2026-12-20T04%3A51%3A47Z&sks=b&skv=2018-11-09&sig=E70X%2FsJdKYDC0JjmsW6PrjPSNd%2FDMta2860nScRO82w%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDUzMSwibmJmIjoxNzk3NzQwMjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SGFPnQlD8Hq6tPxj-np0mvDFBCsmS_f6h1yDxm7YAR4&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 5014478,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:17:11Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-16-gas-station-fuel-pump-canopy.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy.mtl",
+            "size": 4129,
+            "sha256": "5f0483803e1a28b208b3f33d6207abc586df5aed755aeb8e0e81ec88b9ffd59e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1155cefe-ecd0-4a60-8026-892a8ab93549?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A17%3A19Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A17%3A12Z&ske=2026-12-20T05%3A17%3A19Z&sks=b&skv=2018-11-09&sig=6b9gtu492dR3RJ99Q6sHTcQEhWQMdVXPh%2BneC9OB9qk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDUzMiwibmJmIjoxNzk3NzQwMjMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.8UOFMw02aulrQBEaLBQ8S33mUTt-CWXpKgrV3GsEBEo&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4129,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:17:12Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-16-gas-station-fuel-pump-canopy.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 61,792 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy.stl",
+            "size": 3089684,
+            "sha256": "db660919acf821c2547253c91c699f335e71b9f3b3d05eaa0ca6121fd8df60a6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a4867b7e-37f1-4fc7-8430-81dda119508b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A54%3A41Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A54%3A36Z&ske=2026-12-20T04%3A54%3A41Z&sks=b&skv=2018-11-09&sig=Jlnf9zSrll0R7Ry7DLehWJTL9Foc4hdDY0PtmMZS3mg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDUzMiwibmJmIjoxNzk3NzQwMjMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.8UOFMw02aulrQBEaLBQ8S33mUTt-CWXpKgrV3GsEBEo&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3089684,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:17:12Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-16-gas-station-fuel-pump-canopy_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy_textures_2k.zip",
+            "size": 6041004,
+            "sha256": "07ae778f16ac645e71612b48dc2454e8329e05ce9cb95316a8c5f943dd107425",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a5d6b164-506c-4692-bee3-a52252a39fac?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A55%3A44Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A54%3A47Z&ske=2026-12-20T04%3A55%3A44Z&sks=b&skv=2018-11-09&sig=KYQDlDHeRIipAyBthrXBx9UpukKtqN5olhYjpf7FrJg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDUzMywibmJmIjoxNzk3NzQwMjMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TUT6lAxlwAZCg4THsPS1FlI-aKyjmbdGxjlf6JJv0XY&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6041004,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:17:13Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-16-gas-station-fuel-pump-canopy_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-16-gas-station-fuel-pump-canopy/arch-16-gas-station-fuel-pump-canopy_complete.zip",
+            "size": 18624221,
+            "sha256": "c33de89dcfa4bd2a733777db3f28fcb9e0b3ee3cfd135d469260e0618d557b7a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/04ff5445-4903-42dd-a606-6fd3925e275d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A58%3A18Z&rscd=attachment%3B+filename%3Darch-16-gas-station-fuel-pump-canopy_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A58%3A06Z&ske=2026-12-20T04%3A58%3A18Z&sks=b&skv=2018-11-09&sig=0dMOX99eQu9PYs08zVCOEdTTtjumFSE4hA7BcrInX94%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MjAzMywibmJmIjoxNzk3NzQwMjMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HOfF27d1hMCB7NpQoIqpnjTfVlYZmYcY7LyhEBTbraA&response-content-disposition=attachment%3B%20filename%3Darch-16-gas-station-fuel-pump-canopy_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 18624221,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:17:13Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T04:17:14Z"
     },
     {
       "id": "bakery-cafe-display-counter",
