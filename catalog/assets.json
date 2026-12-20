@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T14:18:34Z",
+  "updated_at": "2026-12-20T14:19:24Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -31694,6 +31694,453 @@
         ]
       },
       "updated_at": "2026-12-20T07:23:44Z"
+    },
+    {
+      "id": "medieval-tavern-interior-module",
+      "index": 21,
+      "category": "furniture",
+      "category_ko": "가구",
+      "name": {
+        "ko": "중세 판타지 선술집 실내 모듈",
+        "en": "Medieval Fantasy Tavern Interior Module"
+      },
+      "description": "중세 판타지 선술집 실내 모듈(Medieval Fantasy Tavern Interior Module) — Free 3D Model · Free 3D Asset. 4000 x 4000 x 3420 mm(그리드 2 m) 중세 판타지 선술집 실내 모듈입니다. 참나무 마루와 융단, 회벽·목재 반목(상부 회벽·하부 판벽·기둥·가새·천장 장대·대들보), 석조 벽난로(화덕·후드·상인방·선반·장작·불씨·불꽃·쇠집게), 긴 참나무 식탁과 벤치 2개(맥주잔·병·접시·빵·치즈), 철제 링 촛대 샹들리에(양초 6개), 오크통 2기와 작은 통 스탠드, 선반의 병·맥주잔, 납유리 창과 덧문·허브 화분, 3DF TAVERN 간판, 칠판 메뉴, 벽 촛대·건조 허브가 포함됩니다. -Y면이 열린 인테리어 모듈입니다. 크기 4.000 x 4.000 x 3.420 m · 삼각형 32,802개 · 오브젝트 232개 · 재질 28개 · PBR 텍스처 15세트(planks·workoak·walnut·plaster·castle_stone·granite·forgediron·iron·rope·straw·leather·twill·ceramic·terracotta·charred). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-21-medieval-tavern-interior-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 중세 판타지 게임·RPG 선술집 인테리어, VR 판타지 환경, 아키비즈 용도로 사용할 수 있습니다.",
+      "tags": [
+        "선술집",
+        "주점",
+        "여관",
+        "중세",
+        "판타지",
+        "벽난로",
+        "식탁",
+        "오크통",
+        "샹들리에",
+        "인테리어모듈",
+        "모듈형",
+        "Tavern",
+        "Medieval",
+        "Fantasy Interior",
+        "Fireplace",
+        "Inn",
+        "RPG Module",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-tavern-interior-module",
+      "previews": [],
+      "specs": {
+        "triangles": 32802,
+        "objects": 232,
+        "materials": 28,
+        "dimensions_mm": [
+          4000,
+          4000,
+          3420
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "planks",
+          "workoak",
+          "walnut",
+          "plaster",
+          "castle_stone",
+          "granite",
+          "forgediron",
+          "iron",
+          "rope",
+          "straw",
+          "leather",
+          "twill",
+          "ceramic",
+          "terracotta",
+          "charred"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "furniture-21-medieval-tavern-interior-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-21-medieval-tavern-interior-module",
+        "release_id": 490088580,
+        "title": "중세 판타지 선술집 실내 모듈 (Medieval Fantasy Tavern Interior Module) — 원본 32,802 tris · 2K PBR",
+        "published_at": "2026-12-20T14:18:59Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "furniture-21-medieval-tavern-interior-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 32,802 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.glb",
+          "size": 9613848,
+          "sha256": "58e65641638c413478d221d4d8832395a3e26d52cd84049e892c8568407434ad",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ff539fe8-b71f-4825-9075-8190e0310a71?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A53%3A49Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A53%3A11Z&ske=2026-12-20T14%3A53%3A49Z&sks=b&skv=2018-11-09&sig=EGuWxNRPI8F3hTzTmLY9ThLAh7hIaG4ArEgbZ1VQ8zg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjY2MSwibmJmIjoxNzk3Nzc2MzYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.khSD0Yw9j-BQ7a041lDnqngkPushLiDH8XKlsnKcePg&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 9613848,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:19:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-21-medieval-tavern-interior-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module_gltf.zip",
+          "size": 9872563,
+          "sha256": "12e90dbdfa3c17943c3512ece1c925887bb7a0656af81e22ffde7de7350ad1a3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7f61637-74ec-46d7-a182-f5c4c5f88dbc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A19%3A30Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A18%3A45Z&ske=2026-12-20T15%3A19%3A30Z&sks=b&skv=2018-11-09&sig=PMGwtSPgbB7qFmRJfIes%2FzbiVmN1ftDX6VYIQiNsnl0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjY2MiwibmJmIjoxNzk3Nzc2MzYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qVTcliPAZdsOeqcWkmx2FQDLzaWu042CIH5GSSZT5C4&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9872563,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:19:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-21-medieval-tavern-interior-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 32,802 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.blend",
+          "size": 8849141,
+          "sha256": "ea23ebe09182e532b0a45b1576f58984216cda0fc0511852351fa011c2155eaf",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d461f0aa-a375-4d29-b391-13fc4a99b3e0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A17%3A31Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A17%3A07Z&ske=2026-12-20T15%3A17%3A31Z&sks=b&skv=2018-11-09&sig=QsLL%2Br1kzXoDZ210DJbDCPNh%2F7h7WFckA3XX%2FWOOiNU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjY2MiwibmJmIjoxNzk3Nzc2MzYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qVTcliPAZdsOeqcWkmx2FQDLzaWu042CIH5GSSZT5C4&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 8849141,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:19:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-21-medieval-tavern-interior-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 32,802 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.fbx",
+          "size": 1286172,
+          "sha256": "f24413174e93063c66124384a0153aede692ddbfe4478ec2c7cb2b5de96dcc76",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3ec5fd9b-b62b-4a35-bbc9-314947f4ea97?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A00%3A42Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A59%3A55Z&ske=2026-12-20T15%3A00%3A42Z&sks=b&skv=2018-11-09&sig=A3YihhcbRgiwoIkJfCx5tmeXBZkQownJGjBi8zuDxXU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjY2MywibmJmIjoxNzk3Nzc2MzYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.e-lYgMG3AikmkL1aKDY93K9RBONFqSG_cGodElD6RjU&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1286172,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:19:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-21-medieval-tavern-interior-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 32,802 삼각형 · UV/노멀 · mtllib furniture-21-medieval-tavern-interior-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.obj",
+          "size": 2687670,
+          "sha256": "cd8d6375e1039a1c8ce1a3932f88cba64b71fd65b99a804ed7e1a808998b58fd",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d1b006a7-d5c6-4fa8-8058-e279aa01175b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A12%3A47Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A12%3A34Z&ske=2026-12-20T15%3A12%3A47Z&sks=b&skv=2018-11-09&sig=I2mX0fvmKJmBfKnVHbDJt7NcFpL5p9LEk8yWyin8fM4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjY2MywibmJmIjoxNzk3Nzc2MzYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.e-lYgMG3AikmkL1aKDY93K9RBONFqSG_cGodElD6RjU&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2687670,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:19:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-21-medieval-tavern-interior-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.mtl",
+          "size": 5205,
+          "sha256": "034df88efa285face25b62264776247ea9c98eb74610c95d600e155f4ed3188a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5616032d-2332-460b-925e-46b757ed8d32?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A09%3A16Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A08%3A32Z&ske=2026-12-20T15%3A09%3A16Z&sks=b&skv=2018-11-09&sig=rafJWroQNSHoPH43ku7k%2FEza5dVmZ4OHjxmH8LPhTuc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjY2MywibmJmIjoxNzk3Nzc2MzYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.e-lYgMG3AikmkL1aKDY93K9RBONFqSG_cGodElD6RjU&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 5205,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:19:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-21-medieval-tavern-interior-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 32,802 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.stl",
+          "size": 1640184,
+          "sha256": "f231784f90a143650c6dacdd0ecbfc1a1706c46f84b6dd99b6dc3ecf33c0e4b0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a304607d-ad3f-4ac3-ab72-380d5e62208b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A54%3A21Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A53%3A55Z&ske=2026-12-20T14%3A54%3A21Z&sks=b&skv=2018-11-09&sig=EVwPK1ca7fIo2rPrZdGBXcvVjsx8daz4ElnZHsocBoU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjY2NCwibmJmIjoxNzk3Nzc2MzY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lKkKHygnJqkpCgWLYfGS-grzQjECpRpJrfSCPWc3LyA&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1640184,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:19:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-21-medieval-tavern-interior-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module_textures_2k.zip",
+          "size": 9596733,
+          "sha256": "539a892bc304361e380a1158b6d15a98ddaf369b1791b29061cd113ca3fe253e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4fa399db-89ca-42bf-a9e4-dc1c7fc6b321?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A00%3A17Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A00%3A02Z&ske=2026-12-20T15%3A00%3A17Z&sks=b&skv=2018-11-09&sig=7XWv7iaIeXBl3dVxyDPJP7zjnnN8Z%2Ftdeg8RjlGtfgw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjY2NCwibmJmIjoxNzk3Nzc2MzY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lKkKHygnJqkpCgWLYfGS-grzQjECpRpJrfSCPWc3LyA&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9596733,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:19:24Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-21-medieval-tavern-interior-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module_complete.zip",
+          "size": 27858323,
+          "sha256": "7c39d3b5efb5ed4c4487a1b8f877d95e4e532e475fa2d668dec2c1ef995f4c14",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/57497179-abc8-4025-a06d-6c4f3f2df23b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A58%3A18Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A57%3A53Z&ske=2026-12-20T14%3A58%3A18Z&sks=b&skv=2018-11-09&sig=QeKgEVUc9QAZv5ZN7QtdP%2B97wbb8MrfgXqRGhCypoLs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3ODE2NCwibmJmIjoxNzk3Nzc2MzY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jFcfopxAjjzmZ6hZa7PTEYSbtyltJR24xjohe9TAbUA&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 27858323,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:19:24Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "furniture-21-medieval-tavern-interior-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 32,802 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.glb",
+            "size": 9613848,
+            "sha256": "58e65641638c413478d221d4d8832395a3e26d52cd84049e892c8568407434ad",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ff539fe8-b71f-4825-9075-8190e0310a71?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A53%3A49Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A53%3A11Z&ske=2026-12-20T14%3A53%3A49Z&sks=b&skv=2018-11-09&sig=EGuWxNRPI8F3hTzTmLY9ThLAh7hIaG4ArEgbZ1VQ8zg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjY2MSwibmJmIjoxNzk3Nzc2MzYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.khSD0Yw9j-BQ7a041lDnqngkPushLiDH8XKlsnKcePg&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 9613848,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:19:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "furniture-21-medieval-tavern-interior-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module_gltf.zip",
+            "size": 9872563,
+            "sha256": "12e90dbdfa3c17943c3512ece1c925887bb7a0656af81e22ffde7de7350ad1a3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7f61637-74ec-46d7-a182-f5c4c5f88dbc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A19%3A30Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A18%3A45Z&ske=2026-12-20T15%3A19%3A30Z&sks=b&skv=2018-11-09&sig=PMGwtSPgbB7qFmRJfIes%2FzbiVmN1ftDX6VYIQiNsnl0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjY2MiwibmJmIjoxNzk3Nzc2MzYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qVTcliPAZdsOeqcWkmx2FQDLzaWu042CIH5GSSZT5C4&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9872563,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:19:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "furniture-21-medieval-tavern-interior-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 32,802 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.blend",
+            "size": 8849141,
+            "sha256": "ea23ebe09182e532b0a45b1576f58984216cda0fc0511852351fa011c2155eaf",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d461f0aa-a375-4d29-b391-13fc4a99b3e0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A17%3A31Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A17%3A07Z&ske=2026-12-20T15%3A17%3A31Z&sks=b&skv=2018-11-09&sig=QsLL%2Br1kzXoDZ210DJbDCPNh%2F7h7WFckA3XX%2FWOOiNU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjY2MiwibmJmIjoxNzk3Nzc2MzYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qVTcliPAZdsOeqcWkmx2FQDLzaWu042CIH5GSSZT5C4&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 8849141,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:19:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "furniture-21-medieval-tavern-interior-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 32,802 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.fbx",
+            "size": 1286172,
+            "sha256": "f24413174e93063c66124384a0153aede692ddbfe4478ec2c7cb2b5de96dcc76",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3ec5fd9b-b62b-4a35-bbc9-314947f4ea97?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A00%3A42Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A59%3A55Z&ske=2026-12-20T15%3A00%3A42Z&sks=b&skv=2018-11-09&sig=A3YihhcbRgiwoIkJfCx5tmeXBZkQownJGjBi8zuDxXU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjY2MywibmJmIjoxNzk3Nzc2MzYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.e-lYgMG3AikmkL1aKDY93K9RBONFqSG_cGodElD6RjU&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1286172,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:19:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "furniture-21-medieval-tavern-interior-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 32,802 삼각형 · UV/노멀 · mtllib furniture-21-medieval-tavern-interior-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.obj",
+            "size": 2687670,
+            "sha256": "cd8d6375e1039a1c8ce1a3932f88cba64b71fd65b99a804ed7e1a808998b58fd",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d1b006a7-d5c6-4fa8-8058-e279aa01175b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A12%3A47Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A12%3A34Z&ske=2026-12-20T15%3A12%3A47Z&sks=b&skv=2018-11-09&sig=I2mX0fvmKJmBfKnVHbDJt7NcFpL5p9LEk8yWyin8fM4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjY2MywibmJmIjoxNzk3Nzc2MzYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.e-lYgMG3AikmkL1aKDY93K9RBONFqSG_cGodElD6RjU&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2687670,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:19:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "furniture-21-medieval-tavern-interior-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.mtl",
+            "size": 5205,
+            "sha256": "034df88efa285face25b62264776247ea9c98eb74610c95d600e155f4ed3188a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5616032d-2332-460b-925e-46b757ed8d32?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A09%3A16Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A08%3A32Z&ske=2026-12-20T15%3A09%3A16Z&sks=b&skv=2018-11-09&sig=rafJWroQNSHoPH43ku7k%2FEza5dVmZ4OHjxmH8LPhTuc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjY2MywibmJmIjoxNzk3Nzc2MzYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.e-lYgMG3AikmkL1aKDY93K9RBONFqSG_cGodElD6RjU&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 5205,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:19:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "furniture-21-medieval-tavern-interior-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 32,802 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.stl",
+            "size": 1640184,
+            "sha256": "f231784f90a143650c6dacdd0ecbfc1a1706c46f84b6dd99b6dc3ecf33c0e4b0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a304607d-ad3f-4ac3-ab72-380d5e62208b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A54%3A21Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A53%3A55Z&ske=2026-12-20T14%3A54%3A21Z&sks=b&skv=2018-11-09&sig=EVwPK1ca7fIo2rPrZdGBXcvVjsx8daz4ElnZHsocBoU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjY2NCwibmJmIjoxNzk3Nzc2MzY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lKkKHygnJqkpCgWLYfGS-grzQjECpRpJrfSCPWc3LyA&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1640184,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:19:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "furniture-21-medieval-tavern-interior-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module_textures_2k.zip",
+            "size": 9596733,
+            "sha256": "539a892bc304361e380a1158b6d15a98ddaf369b1791b29061cd113ca3fe253e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4fa399db-89ca-42bf-a9e4-dc1c7fc6b321?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A00%3A17Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A00%3A02Z&ske=2026-12-20T15%3A00%3A17Z&sks=b&skv=2018-11-09&sig=7XWv7iaIeXBl3dVxyDPJP7zjnnN8Z%2Ftdeg8RjlGtfgw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjY2NCwibmJmIjoxNzk3Nzc2MzY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lKkKHygnJqkpCgWLYfGS-grzQjECpRpJrfSCPWc3LyA&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9596733,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:19:24Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "furniture-21-medieval-tavern-interior-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module_complete.zip",
+            "size": 27858323,
+            "sha256": "7c39d3b5efb5ed4c4487a1b8f877d95e4e532e475fa2d668dec2c1ef995f4c14",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/57497179-abc8-4025-a06d-6c4f3f2df23b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A58%3A18Z&rscd=attachment%3B+filename%3Dfurniture-21-medieval-tavern-interior-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A57%3A53Z&ske=2026-12-20T14%3A58%3A18Z&sks=b&skv=2018-11-09&sig=QeKgEVUc9QAZv5ZN7QtdP%2B97wbb8MrfgXqRGhCypoLs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3ODE2NCwibmJmIjoxNzk3Nzc2MzY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jFcfopxAjjzmZ6hZa7PTEYSbtyltJR24xjohe9TAbUA&response-content-disposition=attachment%3B%20filename%3Dfurniture-21-medieval-tavern-interior-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 27858323,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:19:24Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T14:19:24Z"
     },
     {
       "id": "electronic-drum-kit",
