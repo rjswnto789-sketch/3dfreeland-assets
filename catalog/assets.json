@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T18:04:19Z",
+  "updated_at": "2026-12-20T18:04:59Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -77385,6 +77385,451 @@
         ]
       },
       "updated_at": "2026-12-20T02:37:06Z"
+    },
+    {
+      "id": "smart-greenhouse-vertical-farm-module",
+      "index": 54,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "스마트 온실·수직농장 모듈",
+        "en": "Smart Greenhouse Vertical Farm Module"
+      },
+      "description": "스마트 온실·수직농장 모듈(Smart Greenhouse Vertical Farm Module) — Free 3D Model · Free 3D Asset. 8120 x 8210 x 4900 mm(그리드 2 m) 스마트 온실·수직농장 모듈입니다. 콘크리트 바닥·배수 채널 그레이팅, 알루미늄 박공 유리 온실(처마 3.2 m·용마루 4.8 m·트러스 5개·서까래·킹포스트·퍼린·홈통·지붕·측면·후면 유리), 수직 수경재배대 3대(각 5단·재배 트레이·채소 포기 70개·분홍 LED 식물등·급수·분배·배수관), 재배 작업대 2대(모종 트레이·모종 32개·보조등), 영양액 탱크 2기(밴드·수위계·캡)·펌프·공급관, 환경제어 캐비닛(ui_farm 모니터·버튼), 벽면 환기팬(날개 5개), 천장 식물등 4기, 후벽 관로와 밸브 5개, 수확 상자 3개와 채소, 물뿌리개, 호스가 포함됩니다. -Y면이 열린 실내 모듈이며 X축 8 m 주기로 이어 붙일 수 있습니다. 크기 8.120 x 8.210 x 4.900 m · 삼각형 42,742개 · 오브젝트 625개 · 재질 21개 · PBR 텍스처 13세트(alu_brushed·aqua_water·castcrete·grow_tray·hdpe·leaf·leaf_dark·powder_black·powderw·soil·steel_brushed·tunnel_conc·ui_farm). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-54-smart-greenhouse-vertical-farm-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 스마트팜·수직농장·온실 아키비즈, 도시농업 시뮬레이션, 게임·VR 재배 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "온실",
+        "수직농장",
+        "스마트팜",
+        "수경재배",
+        "재배대",
+        "식물등",
+        "유리온실",
+        "영양액",
+        "채소",
+        "환기팬",
+        "농업모듈",
+        "모듈형",
+        "Greenhouse",
+        "Vertical Farm",
+        "Hydroponic",
+        "Smart Farm",
+        "Glasshouse",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/smart-greenhouse-vertical-farm-module",
+      "previews": [],
+      "specs": {
+        "triangles": 42742,
+        "objects": 625,
+        "materials": 21,
+        "dimensions_mm": [
+          8120,
+          8210,
+          4900
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "aqua_water",
+          "castcrete",
+          "grow_tray",
+          "hdpe",
+          "leaf",
+          "leaf_dark",
+          "powder_black",
+          "powderw",
+          "soil",
+          "steel_brushed",
+          "tunnel_conc",
+          "ui_farm"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-54-smart-greenhouse-vertical-farm-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-54-smart-greenhouse-vertical-farm-module",
+        "release_id": 490270343,
+        "title": "스마트 온실·수직농장 모듈 (Smart Greenhouse Vertical Farm Module) — 원본 42,742 tris · 2K PBR",
+        "published_at": "2026-12-20T18:04:36Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-54-smart-greenhouse-vertical-farm-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 42,742 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.glb",
+          "size": 7441164,
+          "sha256": "5fef68057c7c61d272d95431418c1e147b21c13749940f0d1e7b82e6ae2d8e6a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/edefbe1d-aa8c-4f9b-8b3d-5876d7d1d41d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A41Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A24Z&ske=2026-12-20T18%3A50%3A41Z&sks=b&skv=2018-11-09&sig=gRSlBDUApSeN3tS6QGOf28VpiFajVcXVehpq%2B2zC1UQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE5NiwibmJmIjoxNzk3Nzg5ODk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PMeS3LtAlgQnqqhBgG04AzQKE7fXu1BVub4pr83kPlQ&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7441164,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-54-smart-greenhouse-vertical-farm-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module_gltf.zip",
+          "size": 7337462,
+          "sha256": "60b9daafe22ea2280f878131c47150e254d4cb6012bc2ec26c543a9bb6ff06f6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6ca6e290-ffa2-4328-88ef-d524cd7dd8d2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A54%3A00Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A53%3A40Z&ske=2026-12-20T18%3A54%3A00Z&sks=b&skv=2018-11-09&sig=o4ugfpTxQmt8ULqo%2BII%2FPZ1rsEb6I6WmCVQ7VhSwnv8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE5NiwibmJmIjoxNzk3Nzg5ODk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PMeS3LtAlgQnqqhBgG04AzQKE7fXu1BVub4pr83kPlQ&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7337462,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-54-smart-greenhouse-vertical-farm-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 42,742 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.blend",
+          "size": 6302204,
+          "sha256": "e45abf783686b51891c602b878cf38ed280818f03f9cd8c5f65f98613a5e9a4e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bd947a2f-75db-4c05-b6a8-a4daec81c065?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A41Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A32Z&ske=2026-12-20T18%3A50%3A41Z&sks=b&skv=2018-11-09&sig=cLQCo4wbw9e%2BU%2FF9jAn25el%2BdFqgBAqVoC9kZRyrii8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE5NywibmJmIjoxNzk3Nzg5ODk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ht0uQ_CjxGIhZcDXcXDy9IyiVURKgTIjK_S-BUMiWnE&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6302204,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-54-smart-greenhouse-vertical-farm-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 42,742 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.fbx",
+          "size": 2669724,
+          "sha256": "24fbb7684b30f3a14b5ccd8b81fd768abde950978b109a5da9d460719a9bbc9b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/666f86fa-00be-44f9-9966-36e7cb078042?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A54%3A02Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A53%3A47Z&ske=2026-12-20T18%3A54%3A02Z&sks=b&skv=2018-11-09&sig=hkMMiKSDx9mhCBGz2UGt35Or3Q4OZzniRZuhY83TvSQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE5NywibmJmIjoxNzk3Nzg5ODk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ht0uQ_CjxGIhZcDXcXDy9IyiVURKgTIjK_S-BUMiWnE&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2669724,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-54-smart-greenhouse-vertical-farm-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 42,742 삼각형 · UV/노멀 · mtllib arch-54-smart-greenhouse-vertical-farm-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.obj",
+          "size": 4147145,
+          "sha256": "65014f65724fa0fabe41ecef04e5c57c3ac0ecdf9429965779622a58924151d7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c5dcfe7b-414c-4bba-a38a-75e08734fc8c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A39Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A51%3A02Z&ske=2026-12-20T18%3A51%3A39Z&sks=b&skv=2018-11-09&sig=2SMncpb1l9mYMDZpmJfwDjzf0OjQI7wG26Z9dOOwIhs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE5NywibmJmIjoxNzk3Nzg5ODk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ht0uQ_CjxGIhZcDXcXDy9IyiVURKgTIjK_S-BUMiWnE&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4147145,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-54-smart-greenhouse-vertical-farm-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.mtl",
+          "size": 4325,
+          "sha256": "9ba5b01eefd269841000f86a5b00e8f8e6206c2d7fcd68c721eb6037b1315297",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/905a73fb-844c-47d8-bbca-400bf0ba78eb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A49%3A59Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A49%3A54Z&ske=2026-12-20T18%3A49%3A59Z&sks=b&skv=2018-11-09&sig=5QrO%2BzUN%2BCV14K7Rw6N8inJ0eWyB3tQPy57x1lOXXlg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE5OCwibmJmIjoxNzk3Nzg5ODk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-Sgf-cpHZmgqY9huFydn4iuuEfmjM9Ot2RfFr56sz4A&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4325,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-54-smart-greenhouse-vertical-farm-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 42,742 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.stl",
+          "size": 2137184,
+          "sha256": "a69249b6a048c0cabd53f418fa4cdd4f65087fd8b13a128a75b57b31c621fc05",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a421040e-cb07-4b10-b8ad-648e57e04bc1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A31Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A45Z&ske=2026-12-20T18%3A51%3A31Z&sks=b&skv=2018-11-09&sig=RfCru726q0jvob4t%2F9EvPucAM1hcTViS8I%2FZXE1YgTY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE5OCwibmJmIjoxNzk3Nzg5ODk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-Sgf-cpHZmgqY9huFydn4iuuEfmjM9Ot2RfFr56sz4A&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2137184,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-54-smart-greenhouse-vertical-farm-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module_textures_2k.zip",
+          "size": 7034782,
+          "sha256": "fa7db83bc9eb73814b9f0e74dc6e9c97d7d9e300387ca99b6d85ab008e2a10b1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e08522b5-150b-4166-b3f5-da46d9b69ca3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A56Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A45Z&ske=2026-12-20T18%3A50%3A56Z&sks=b&skv=2018-11-09&sig=IAVIHfqLqrzoc00WLA4HxUJb9oUA0T6S4fEnPDx1oAQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE5OCwibmJmIjoxNzk3Nzg5ODk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-Sgf-cpHZmgqY9huFydn4iuuEfmjM9Ot2RfFr56sz4A&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7034782,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-54-smart-greenhouse-vertical-farm-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module_complete.zip",
+          "size": 20837614,
+          "sha256": "cdd1224697464da80b289b39a6fd834a4b4d9e30da96bdec04ff2e2e2a70624b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ceba44a5-8d20-49ef-a565-3336772c386a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A21Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A51%3A00Z&ske=2026-12-20T18%3A51%3A21Z&sks=b&skv=2018-11-09&sig=Qt4qfBc4QZhLhS4Xd63QXfvMQegJcPwLTKa84dVV9Qs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MTY5OSwibmJmIjoxNzk3Nzg5ODk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.N2FIa--4ID58Zs4JI9kxrBw9qs3XnqmlUOOcvwAsqAA&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 20837614,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-54-smart-greenhouse-vertical-farm-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 42,742 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.glb",
+            "size": 7441164,
+            "sha256": "5fef68057c7c61d272d95431418c1e147b21c13749940f0d1e7b82e6ae2d8e6a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/edefbe1d-aa8c-4f9b-8b3d-5876d7d1d41d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A41Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A24Z&ske=2026-12-20T18%3A50%3A41Z&sks=b&skv=2018-11-09&sig=gRSlBDUApSeN3tS6QGOf28VpiFajVcXVehpq%2B2zC1UQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE5NiwibmJmIjoxNzk3Nzg5ODk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PMeS3LtAlgQnqqhBgG04AzQKE7fXu1BVub4pr83kPlQ&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7441164,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-54-smart-greenhouse-vertical-farm-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module_gltf.zip",
+            "size": 7337462,
+            "sha256": "60b9daafe22ea2280f878131c47150e254d4cb6012bc2ec26c543a9bb6ff06f6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6ca6e290-ffa2-4328-88ef-d524cd7dd8d2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A54%3A00Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A53%3A40Z&ske=2026-12-20T18%3A54%3A00Z&sks=b&skv=2018-11-09&sig=o4ugfpTxQmt8ULqo%2BII%2FPZ1rsEb6I6WmCVQ7VhSwnv8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE5NiwibmJmIjoxNzk3Nzg5ODk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PMeS3LtAlgQnqqhBgG04AzQKE7fXu1BVub4pr83kPlQ&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7337462,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-54-smart-greenhouse-vertical-farm-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 42,742 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.blend",
+            "size": 6302204,
+            "sha256": "e45abf783686b51891c602b878cf38ed280818f03f9cd8c5f65f98613a5e9a4e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bd947a2f-75db-4c05-b6a8-a4daec81c065?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A41Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A32Z&ske=2026-12-20T18%3A50%3A41Z&sks=b&skv=2018-11-09&sig=cLQCo4wbw9e%2BU%2FF9jAn25el%2BdFqgBAqVoC9kZRyrii8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE5NywibmJmIjoxNzk3Nzg5ODk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ht0uQ_CjxGIhZcDXcXDy9IyiVURKgTIjK_S-BUMiWnE&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6302204,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-54-smart-greenhouse-vertical-farm-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 42,742 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.fbx",
+            "size": 2669724,
+            "sha256": "24fbb7684b30f3a14b5ccd8b81fd768abde950978b109a5da9d460719a9bbc9b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/666f86fa-00be-44f9-9966-36e7cb078042?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A54%3A02Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A53%3A47Z&ske=2026-12-20T18%3A54%3A02Z&sks=b&skv=2018-11-09&sig=hkMMiKSDx9mhCBGz2UGt35Or3Q4OZzniRZuhY83TvSQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE5NywibmJmIjoxNzk3Nzg5ODk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ht0uQ_CjxGIhZcDXcXDy9IyiVURKgTIjK_S-BUMiWnE&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2669724,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-54-smart-greenhouse-vertical-farm-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 42,742 삼각형 · UV/노멀 · mtllib arch-54-smart-greenhouse-vertical-farm-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.obj",
+            "size": 4147145,
+            "sha256": "65014f65724fa0fabe41ecef04e5c57c3ac0ecdf9429965779622a58924151d7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c5dcfe7b-414c-4bba-a38a-75e08734fc8c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A39Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A51%3A02Z&ske=2026-12-20T18%3A51%3A39Z&sks=b&skv=2018-11-09&sig=2SMncpb1l9mYMDZpmJfwDjzf0OjQI7wG26Z9dOOwIhs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE5NywibmJmIjoxNzk3Nzg5ODk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ht0uQ_CjxGIhZcDXcXDy9IyiVURKgTIjK_S-BUMiWnE&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4147145,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-54-smart-greenhouse-vertical-farm-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.mtl",
+            "size": 4325,
+            "sha256": "9ba5b01eefd269841000f86a5b00e8f8e6206c2d7fcd68c721eb6037b1315297",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/905a73fb-844c-47d8-bbca-400bf0ba78eb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A49%3A59Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A49%3A54Z&ske=2026-12-20T18%3A49%3A59Z&sks=b&skv=2018-11-09&sig=5QrO%2BzUN%2BCV14K7Rw6N8inJ0eWyB3tQPy57x1lOXXlg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE5OCwibmJmIjoxNzk3Nzg5ODk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-Sgf-cpHZmgqY9huFydn4iuuEfmjM9Ot2RfFr56sz4A&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4325,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-54-smart-greenhouse-vertical-farm-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 42,742 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.stl",
+            "size": 2137184,
+            "sha256": "a69249b6a048c0cabd53f418fa4cdd4f65087fd8b13a128a75b57b31c621fc05",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a421040e-cb07-4b10-b8ad-648e57e04bc1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A31Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A45Z&ske=2026-12-20T18%3A51%3A31Z&sks=b&skv=2018-11-09&sig=RfCru726q0jvob4t%2F9EvPucAM1hcTViS8I%2FZXE1YgTY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE5OCwibmJmIjoxNzk3Nzg5ODk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-Sgf-cpHZmgqY9huFydn4iuuEfmjM9Ot2RfFr56sz4A&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2137184,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-54-smart-greenhouse-vertical-farm-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module_textures_2k.zip",
+            "size": 7034782,
+            "sha256": "fa7db83bc9eb73814b9f0e74dc6e9c97d7d9e300387ca99b6d85ab008e2a10b1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e08522b5-150b-4166-b3f5-da46d9b69ca3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A56Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A45Z&ske=2026-12-20T18%3A50%3A56Z&sks=b&skv=2018-11-09&sig=IAVIHfqLqrzoc00WLA4HxUJb9oUA0T6S4fEnPDx1oAQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE5OCwibmJmIjoxNzk3Nzg5ODk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-Sgf-cpHZmgqY9huFydn4iuuEfmjM9Ot2RfFr56sz4A&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7034782,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-54-smart-greenhouse-vertical-farm-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module_complete.zip",
+            "size": 20837614,
+            "sha256": "cdd1224697464da80b289b39a6fd834a4b4d9e30da96bdec04ff2e2e2a70624b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ceba44a5-8d20-49ef-a565-3336772c386a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A21Z&rscd=attachment%3B+filename%3Darch-54-smart-greenhouse-vertical-farm-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A51%3A00Z&ske=2026-12-20T18%3A51%3A21Z&sks=b&skv=2018-11-09&sig=Qt4qfBc4QZhLhS4Xd63QXfvMQegJcPwLTKa84dVV9Qs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MTY5OSwibmJmIjoxNzk3Nzg5ODk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.N2FIa--4ID58Zs4JI9kxrBw9qs3XnqmlUOOcvwAsqAA&response-content-disposition=attachment%3B%20filename%3Darch-54-smart-greenhouse-vertical-farm-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 20837614,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T18:04:59Z"
     },
     {
       "id": "atm-banking-kiosk",
