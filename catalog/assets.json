@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T18:03:08Z",
+  "updated_at": "2026-12-20T18:03:44Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -76060,6 +76060,447 @@
         ]
       },
       "updated_at": "2026-12-20T02:36:29Z"
+    },
+    {
+      "id": "shipyard-dry-dock-crane-module",
+      "index": 53,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "조선소 건선거·도크 크레인 모듈",
+        "en": "Shipyard Dry Dock & Gantry Crane Module"
+      },
+      "description": "조선소 건선거·도크 크레인 모듈(Shipyard Dry Dock & Gantry Crane Module) — Free 3D Model · Free 3D Asset. 12080 x 12000 x 9240 mm(그리드 4 m) 조선소 건선거·도크 크레인 모듈입니다. 콘크리트 도크 바닥과 3.6 m 부두 측벽·후벽(계단식 알타·안전 스트라이프·크레인 레일·클립 12개·계선주 8기·사다리·작업등·계단), 용골 블록 9기와 빌지 블록 14기, 건조 중인 선체 블록(적색 산화철 저부·외판·측면 판·늑골·필러·격벽), 스캐폴딩 2면(기둥·발판·가새·가로대), 용접기·가스 실린더 3기·케이블·강판 적재, 포털 갠트리 크레인(보기 4기·바퀴 16개·A자 다리·가새·상부 포털·보행로 난간), 이중 박스 주거더(웨브 리브·엔드빔·탑레일), 트롤리·권상기·호이스트 와이어·후크 블록·스프레더 빔·슬링, 운전실 캐빈(유리창·문·경광등)이 포함됩니다. -Y면(도크 게이트)이 열린 모듈입니다. 크기 12.080 x 12.000 x 9.240 m · 삼각형 40,552개 · 오브젝트 397개 · 재질 20개 · PBR 텍스처 8세트(alu_brushed·castcrete·hazardstripe·hull_steel·planks·powder_black·steel_brushed·tunnel_conc). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-53-shipyard-dry-dock-crane-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 조선소·항만 산업 아키비즈, 중공업 시뮬레이션, 게임·VR 항만 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "조선소",
+        "건선거",
+        "드라이독",
+        "도크",
+        "크레인",
+        "갠트리크레인",
+        "선체",
+        "용접",
+        "스캐폴딩",
+        "항만",
+        "중공업",
+        "산업모듈",
+        "모듈형",
+        "Shipyard",
+        "Dry Dock",
+        "Gantry Crane",
+        "Hull",
+        "Heavy Industry",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/shipyard-dry-dock-crane-module",
+      "previews": [],
+      "specs": {
+        "triangles": 40552,
+        "objects": 397,
+        "materials": 20,
+        "dimensions_mm": [
+          12080,
+          12000,
+          9240
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "castcrete",
+          "hazardstripe",
+          "hull_steel",
+          "planks",
+          "powder_black",
+          "steel_brushed",
+          "tunnel_conc"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-53-shipyard-dry-dock-crane-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-53-shipyard-dry-dock-crane-module",
+        "release_id": 490269416,
+        "title": "조선소 건선거·도크 크레인 모듈 (Shipyard Dry Dock & Gantry Crane Module) — 원본 40,552 tris · 2K PBR",
+        "published_at": "2026-12-20T18:03:21Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-53-shipyard-dry-dock-crane-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 40,552 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.glb",
+          "size": 4764972,
+          "sha256": "9c59373090e8975a3d9fa34bef1622ee31d4f865c7b3986b557165a3f542f477",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/88ae6fe0-3baf-4319-a4a6-3d5928a4ddfb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A55%3A04Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A54%3A14Z&ske=2026-12-20T18%3A55%3A04Z&sks=b&skv=2018-11-09&sig=MSciA%2FnlCbT1hdWN6zGcGEQaMR7H7xu4TILwTcapNb0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDEyMSwibmJmIjoxNzk3Nzg5ODIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hhQrZ5jUGBMMfMtZNmjUPjiYW4_PDiBYWZNMfgZiRQ4&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 4764972,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:03:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-53-shipyard-dry-dock-crane-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module_gltf.zip",
+          "size": 4233305,
+          "sha256": "170bfcf9f93597581dc52d1821c52faf751e9900e955a8830da30e1a457bc029",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ceaa12a9-e79e-4445-8b18-c22eca30e67a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A09Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A50Z&ske=2026-12-20T18%3A51%3A09Z&sks=b&skv=2018-11-09&sig=CgodxWOOxQ9BmKSgUE0UYzXCWcoDKN5EGxkmDjyPLKA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDEyMSwibmJmIjoxNzk3Nzg5ODIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hhQrZ5jUGBMMfMtZNmjUPjiYW4_PDiBYWZNMfgZiRQ4&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4233305,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:03:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-53-shipyard-dry-dock-crane-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 40,552 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.blend",
+          "size": 3567555,
+          "sha256": "ae92c6627aa6120519c8eaf0a28181a0accb108ad307ac4e3a7e9e403117d3bf",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e2ed941c-c459-464c-8c3f-010e5eee4821?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A29Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A50Z&ske=2026-12-20T18%3A51%3A29Z&sks=b&skv=2018-11-09&sig=Xs99wqurMK1Snp8LhRpacBPC8sBFfHQLlrTqO9oZpRw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDEyMiwibmJmIjoxNzk3Nzg5ODIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mgboScH3hW_w2w39wXSIniJ8i_i8vwWAv13kA1uXcBM&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 3567555,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:03:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-53-shipyard-dry-dock-crane-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 40,552 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.fbx",
+          "size": 1841948,
+          "sha256": "0856c52f8db73154ff8714d0a913dd11fca1ccd7bcbf65057f6012bc324b5d10",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c79a4a1c-f169-4f0a-b2d1-17a348a0a91d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A53%3A42Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A53%3A40Z&ske=2026-12-20T18%3A53%3A42Z&sks=b&skv=2018-11-09&sig=BDcLAny3C%2BB6mCsKEcwrjylHJXAGv3XxU4fwbxz62tQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDEyMiwibmJmIjoxNzk3Nzg5ODIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mgboScH3hW_w2w39wXSIniJ8i_i8vwWAv13kA1uXcBM&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1841948,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:03:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-53-shipyard-dry-dock-crane-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 40,552 삼각형 · UV/노멀 · mtllib arch-53-shipyard-dry-dock-crane-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.obj",
+          "size": 3632788,
+          "sha256": "ca7ad5a2c9bb3412ea174ff52820f7517fd9e96887082603d7bbfff389a1abd0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7fe1c03-3359-4111-8194-738b23f77480?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A52%3A21Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A51%3A41Z&ske=2026-12-20T18%3A52%3A21Z&sks=b&skv=2018-11-09&sig=0Tqor61ZvFP2Hp7tL5HaEX3eR%2BkJvrtoVbJUhVmELt4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDEyMiwibmJmIjoxNzk3Nzg5ODIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mgboScH3hW_w2w39wXSIniJ8i_i8vwWAv13kA1uXcBM&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3632788,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:03:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-53-shipyard-dry-dock-crane-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.mtl",
+          "size": 3621,
+          "sha256": "25e2c3aa3a31abad4afdda38bc30769a715b9759e28251e093b9d09362bb0e7c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/177e4865-78aa-4f3a-883c-a3db1877d0a4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A38Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A30Z&ske=2026-12-20T18%3A50%3A38Z&sks=b&skv=2018-11-09&sig=wOuOTldWLL0Yg6bapc2qojsuqr%2FUwOYVKeEuXcYaWR4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDEyMywibmJmIjoxNzk3Nzg5ODIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dGf-kEfEM-Tg1aoliiYQQa6WiaSvfc1pIlzAiWblZbU&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3621,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:03:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-53-shipyard-dry-dock-crane-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 40,552 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.stl",
+          "size": 2027684,
+          "sha256": "83702a27bc9f71d9354dbf85458b497b624d0b06b5e6eda9483e848f70d5dc9c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a3ff6596-f6ce-43dd-a54e-372e50cc746c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A33Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A53Z&ske=2026-12-20T18%3A51%3A33Z&sks=b&skv=2018-11-09&sig=kn1lRNuuYgj6kPfLKBt9Jz4v2LMNGLlD%2F8JzRi%2FOcy8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDEyMywibmJmIjoxNzk3Nzg5ODIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dGf-kEfEM-Tg1aoliiYQQa6WiaSvfc1pIlzAiWblZbU&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2027684,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:03:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-53-shipyard-dry-dock-crane-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module_textures_2k.zip",
+          "size": 4100221,
+          "sha256": "1132f228ce51b313c0b3ccb6337c86f917de17d22b8014f2b926b491e5d291ca",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b0518bfe-5cc8-4af5-9023-fe9d727dec87?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A54%3A54Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A54%3A03Z&ske=2026-12-20T18%3A54%3A54Z&sks=b&skv=2018-11-09&sig=B%2BrAk%2F0a2wo2%2BEuRSbcvC0XtdTkSdDtnc%2FsnH7dF8pY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDEyMywibmJmIjoxNzk3Nzg5ODIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dGf-kEfEM-Tg1aoliiYQQa6WiaSvfc1pIlzAiWblZbU&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4100221,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:03:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-53-shipyard-dry-dock-crane-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module_complete.zip",
+          "size": 12058781,
+          "sha256": "60dcf2554724f83d8f8e3c0d3c7b78f8c465ba51591c50c8add651291a9d4967",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/807cc1c3-8ce3-475f-b1de-ba10de1d4739?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A39Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A48Z&ske=2026-12-20T18%3A51%3A39Z&sks=b&skv=2018-11-09&sig=4cK4umeatjH8fObKWJtDVezZkbgn9rclKfNkfKfdSJU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MTYyNCwibmJmIjoxNzk3Nzg5ODI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2ehHtcAWDlV766Fly8AhG2JUcgn6bgyxvvBcb4KFwHc&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 12058781,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:03:44Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-53-shipyard-dry-dock-crane-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 40,552 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.glb",
+            "size": 4764972,
+            "sha256": "9c59373090e8975a3d9fa34bef1622ee31d4f865c7b3986b557165a3f542f477",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/88ae6fe0-3baf-4319-a4a6-3d5928a4ddfb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A55%3A04Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A54%3A14Z&ske=2026-12-20T18%3A55%3A04Z&sks=b&skv=2018-11-09&sig=MSciA%2FnlCbT1hdWN6zGcGEQaMR7H7xu4TILwTcapNb0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDEyMSwibmJmIjoxNzk3Nzg5ODIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hhQrZ5jUGBMMfMtZNmjUPjiYW4_PDiBYWZNMfgZiRQ4&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 4764972,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:03:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-53-shipyard-dry-dock-crane-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module_gltf.zip",
+            "size": 4233305,
+            "sha256": "170bfcf9f93597581dc52d1821c52faf751e9900e955a8830da30e1a457bc029",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ceaa12a9-e79e-4445-8b18-c22eca30e67a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A09Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A50Z&ske=2026-12-20T18%3A51%3A09Z&sks=b&skv=2018-11-09&sig=CgodxWOOxQ9BmKSgUE0UYzXCWcoDKN5EGxkmDjyPLKA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDEyMSwibmJmIjoxNzk3Nzg5ODIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hhQrZ5jUGBMMfMtZNmjUPjiYW4_PDiBYWZNMfgZiRQ4&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4233305,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:03:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-53-shipyard-dry-dock-crane-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 40,552 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.blend",
+            "size": 3567555,
+            "sha256": "ae92c6627aa6120519c8eaf0a28181a0accb108ad307ac4e3a7e9e403117d3bf",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e2ed941c-c459-464c-8c3f-010e5eee4821?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A29Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A50Z&ske=2026-12-20T18%3A51%3A29Z&sks=b&skv=2018-11-09&sig=Xs99wqurMK1Snp8LhRpacBPC8sBFfHQLlrTqO9oZpRw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDEyMiwibmJmIjoxNzk3Nzg5ODIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mgboScH3hW_w2w39wXSIniJ8i_i8vwWAv13kA1uXcBM&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 3567555,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:03:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-53-shipyard-dry-dock-crane-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 40,552 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.fbx",
+            "size": 1841948,
+            "sha256": "0856c52f8db73154ff8714d0a913dd11fca1ccd7bcbf65057f6012bc324b5d10",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c79a4a1c-f169-4f0a-b2d1-17a348a0a91d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A53%3A42Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A53%3A40Z&ske=2026-12-20T18%3A53%3A42Z&sks=b&skv=2018-11-09&sig=BDcLAny3C%2BB6mCsKEcwrjylHJXAGv3XxU4fwbxz62tQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDEyMiwibmJmIjoxNzk3Nzg5ODIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mgboScH3hW_w2w39wXSIniJ8i_i8vwWAv13kA1uXcBM&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1841948,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:03:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-53-shipyard-dry-dock-crane-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 40,552 삼각형 · UV/노멀 · mtllib arch-53-shipyard-dry-dock-crane-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.obj",
+            "size": 3632788,
+            "sha256": "ca7ad5a2c9bb3412ea174ff52820f7517fd9e96887082603d7bbfff389a1abd0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7fe1c03-3359-4111-8194-738b23f77480?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A52%3A21Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A51%3A41Z&ske=2026-12-20T18%3A52%3A21Z&sks=b&skv=2018-11-09&sig=0Tqor61ZvFP2Hp7tL5HaEX3eR%2BkJvrtoVbJUhVmELt4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDEyMiwibmJmIjoxNzk3Nzg5ODIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mgboScH3hW_w2w39wXSIniJ8i_i8vwWAv13kA1uXcBM&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3632788,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:03:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-53-shipyard-dry-dock-crane-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.mtl",
+            "size": 3621,
+            "sha256": "25e2c3aa3a31abad4afdda38bc30769a715b9759e28251e093b9d09362bb0e7c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/177e4865-78aa-4f3a-883c-a3db1877d0a4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A38Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A30Z&ske=2026-12-20T18%3A50%3A38Z&sks=b&skv=2018-11-09&sig=wOuOTldWLL0Yg6bapc2qojsuqr%2FUwOYVKeEuXcYaWR4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDEyMywibmJmIjoxNzk3Nzg5ODIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dGf-kEfEM-Tg1aoliiYQQa6WiaSvfc1pIlzAiWblZbU&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3621,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:03:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-53-shipyard-dry-dock-crane-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 40,552 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.stl",
+            "size": 2027684,
+            "sha256": "83702a27bc9f71d9354dbf85458b497b624d0b06b5e6eda9483e848f70d5dc9c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a3ff6596-f6ce-43dd-a54e-372e50cc746c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A33Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A53Z&ske=2026-12-20T18%3A51%3A33Z&sks=b&skv=2018-11-09&sig=kn1lRNuuYgj6kPfLKBt9Jz4v2LMNGLlD%2F8JzRi%2FOcy8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDEyMywibmJmIjoxNzk3Nzg5ODIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dGf-kEfEM-Tg1aoliiYQQa6WiaSvfc1pIlzAiWblZbU&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2027684,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:03:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-53-shipyard-dry-dock-crane-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module_textures_2k.zip",
+            "size": 4100221,
+            "sha256": "1132f228ce51b313c0b3ccb6337c86f917de17d22b8014f2b926b491e5d291ca",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b0518bfe-5cc8-4af5-9023-fe9d727dec87?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A54%3A54Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A54%3A03Z&ske=2026-12-20T18%3A54%3A54Z&sks=b&skv=2018-11-09&sig=B%2BrAk%2F0a2wo2%2BEuRSbcvC0XtdTkSdDtnc%2FsnH7dF8pY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDEyMywibmJmIjoxNzk3Nzg5ODIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dGf-kEfEM-Tg1aoliiYQQa6WiaSvfc1pIlzAiWblZbU&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4100221,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:03:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-53-shipyard-dry-dock-crane-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module_complete.zip",
+            "size": 12058781,
+            "sha256": "60dcf2554724f83d8f8e3c0d3c7b78f8c465ba51591c50c8add651291a9d4967",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/807cc1c3-8ce3-475f-b1de-ba10de1d4739?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A39Z&rscd=attachment%3B+filename%3Darch-53-shipyard-dry-dock-crane-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A48Z&ske=2026-12-20T18%3A51%3A39Z&sks=b&skv=2018-11-09&sig=4cK4umeatjH8fObKWJtDVezZkbgn9rclKfNkfKfdSJU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MTYyNCwibmJmIjoxNzk3Nzg5ODI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2ehHtcAWDlV766Fly8AhG2JUcgn6bgyxvvBcb4KFwHc&response-content-disposition=attachment%3B%20filename%3Darch-53-shipyard-dry-dock-crane-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 12058781,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:03:44Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T18:03:44Z"
     },
     {
       "id": "barber-chair-mirror-station",
