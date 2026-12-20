@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:52:33Z",
+  "updated_at": "2026-12-20T00:30:32Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -26133,6 +26133,449 @@
         ]
       },
       "updated_at": "2026-12-19T22:52:33Z"
+    },
+    {
+      "id": "electric-forklift-reach-truck",
+      "index": 42,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "전동 지게차 & 리치 트럭",
+        "en": "Electric Forklift & Reach Truck with Pallet Load"
+      },
+      "description": "전동 지게차 & 리치 트럭(Electric Forklift & Reach Truck with Pallet Load) — Free 3D Model · Free 3D Asset. 1020 x 2353 x 2224 mm 전동 지게차입니다. 세이프티 옐로 차체와 카운터웨이트, 2단 강철 마스트·유압 실린더·리프트 체인, 캐리지와 2개의 L자 포크 위에 실린 원목 팔레트와 골판지 화물 상자 2개, 오버헤드 가드·운전석·스티어링 휠과 자체 발광 계기판(ui_forklift), 전후 LED 작업등과 앰버 비컨, 트레드 타이어 4륜, 충전 포트·루버 벤트·위험 스트라이프가 포함됩니다. 크기 1.020 x 2.353 x 2.224 m · 삼각형 31,910개 · 오브젝트 237개 · 재질 22개 · PBR 텍스처 14세트(anodized·cardboard·chrome·grille·hdpe·leather·planks·powder_black·powderw·rubber·steel_brushed·sticker·ui_forklift·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-42-electric-forklift-reach-truck · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 물류·창고·산업 아키비즈, 지게차·장비 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "지게차",
+        "전동지게차",
+        "리치트럭",
+        "포크리프트",
+        "물류장비",
+        "창고",
+        "팔레트",
+        "산업용장비",
+        "아키비즈",
+        "Forklift",
+        "Reach Truck",
+        "Electric Forklift",
+        "Pallet Jack",
+        "Warehouse",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/electric-forklift-reach-truck",
+      "previews": [],
+      "specs": {
+        "triangles": 31910,
+        "objects": 237,
+        "materials": 22,
+        "dimensions_mm": [
+          1020,
+          2353,
+          2224
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "anodized",
+          "cardboard",
+          "chrome",
+          "grille",
+          "hdpe",
+          "leather",
+          "planks",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "ui_forklift",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-42-electric-forklift-reach-truck",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-42-electric-forklift-reach-truck",
+        "release_id": 489577987,
+        "title": "전동 지게차 & 리치 트럭 (Electric Forklift & Reach Truck with Pallet Load) — 원본 31,910 tris · 2K PBR",
+        "published_at": "2026-12-20T00:30:09Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-42-electric-forklift-reach-truck.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 31,910 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck.glb",
+          "size": 7570956,
+          "sha256": "65c8321a764fe861b7f6b9417bf7cd01eee5822ca8b3bdd77df123b25bf3c98e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d16dc09e-5ff5-4c9f-b867-09c6b590df03?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A14%3A22Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A13%3A29Z&ske=2026-12-20T01%3A14%3A22Z&sks=b&skv=2018-11-09&sig=nn0CA1XE6B0IJztIuJfBSRydZVGPy7jEg%2FfSmu7PY6k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNjkyOCwibmJmIjoxNzk3NzI2NjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sRvni4xFErmvVVlPPBtZyZ-bkp-pLAAxrQQQWDIo7ig&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7570956,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:30:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-42-electric-forklift-reach-truck_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck_gltf.zip",
+          "size": 6617020,
+          "sha256": "11e0535f4d1fb877a9aa99472b52e7e90d6dd5e7382d8e084b358a56f7932b49",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2c254339-6e45-4fa8-ab60-d4094277dc5d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A23%3A49Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A23%3A14Z&ske=2026-12-20T01%3A23%3A49Z&sks=b&skv=2018-11-09&sig=rJYR5VnB8oYPHlywYXcLhYayjj0%2ByQmQ9%2F2ipjdIyE0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNjkyOSwibmJmIjoxNzk3NzI2NjI5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0lZnkIV5lLXOuweFMKMVMaT6VjQQf3PuXZ55t3YOKzo&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6617020,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:30:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-42-electric-forklift-reach-truck.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 31,910 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck.blend",
+          "size": 6547672,
+          "sha256": "c22ec2cf664bc5e5c1034b4c1558a5b4b9b598ea02a03e50d156ae9b20a72ffc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b6a03738-ac33-44aa-b54a-7e48997fc53a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A22%3A45Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A22%3A37Z&ske=2026-12-20T01%3A22%3A45Z&sks=b&skv=2018-11-09&sig=XauYZZ4%2B1P%2F817bZqyZqbP8G%2BbNoYWYxLnqeqwKriiU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNjkyOSwibmJmIjoxNzk3NzI2NjI5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0lZnkIV5lLXOuweFMKMVMaT6VjQQf3PuXZ55t3YOKzo&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6547672,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:30:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-42-electric-forklift-reach-truck.fbx",
+          "format": "FBX",
+          "description": "FBX · 31,910 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck.fbx",
+          "size": 1326812,
+          "sha256": "786dbdce40c692c334108923efc6135fd9ee9887fd5ea1686d90265fcb329a90",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a626cc07-ab53-4a96-98d5-5a7a991217d8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A13%3A00Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A12%3A44Z&ske=2026-12-20T01%3A13%3A00Z&sks=b&skv=2018-11-09&sig=yBMMr%2B0X%2Fkd3GHnEqNjaHJx0vQwNzGY30YUpuobHJbU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNjkzMCwibmJmIjoxNzk3NzI2NjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LkkUuV4wAAjWqTfZsp2G3UnGRsfO-VfDZ64HNnylYEA&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1326812,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:30:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-42-electric-forklift-reach-truck.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 31,910 삼각형 · UV/노멀 · mtllib props-42-electric-forklift-reach-truck.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck.obj",
+          "size": 2845610,
+          "sha256": "b61d3ac1b68cb97a8efbc895adc565b05f2116980747c78c321c27ffa82252e1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/779c3953-6179-466a-b3ad-d4ffe7584bbd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A14%3A28Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A14%3A01Z&ske=2026-12-20T01%3A14%3A28Z&sks=b&skv=2018-11-09&sig=HiZd6%2FlpSrfIOntB%2FLdlLtjmsQzUkYk9oo%2FY8Gd6Y0k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNjkzMCwibmJmIjoxNzk3NzI2NjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LkkUuV4wAAjWqTfZsp2G3UnGRsfO-VfDZ64HNnylYEA&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2845610,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:30:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-42-electric-forklift-reach-truck.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck.mtl",
+          "size": 4809,
+          "sha256": "8bb2c2a2b65fccee9b2e164b64d4413e4624643a885258501081c38886a2c840",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5fcb6cf2-8381-4ebf-a502-962d7d3ad4be?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A15%3A27Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A15%3A01Z&ske=2026-12-20T01%3A15%3A27Z&sks=b&skv=2018-11-09&sig=B7oyupr%2BIn8nsZpY6pBydjQPDyZydh1uTLFQqjI%2BZiY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNjkzMCwibmJmIjoxNzk3NzI2NjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LkkUuV4wAAjWqTfZsp2G3UnGRsfO-VfDZ64HNnylYEA&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4809,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:30:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-42-electric-forklift-reach-truck.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 31,910 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck.stl",
+          "size": 1595584,
+          "sha256": "800a1bdcf6d42fa11857078e670ea66ae406744c5e0eeea7459de8acc85de5e0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/29c46f50-9a85-4468-9db6-898987b53820?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A14%3A51Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A14%3A33Z&ske=2026-12-20T01%3A14%3A51Z&sks=b&skv=2018-11-09&sig=n8nG%2FQndYEl1xPhvBZNlf9TkRLOF9Lju6MtdRixeEFw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNjkzMSwibmJmIjoxNzk3NzI2NjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qXNwxT7-AG_lZh4nCquI0O52x9ps91NkIBoaMRrX8Sk&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1595584,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:30:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-42-electric-forklift-reach-truck_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck_textures_2k.zip",
+          "size": 6378470,
+          "sha256": "5db23e117af19550438cfc5f3a42e43b0aa1e24eca28373e311e39621b2bac70",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7bd6eca-41e3-4736-8142-c8888ec90c34?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A15%3A12Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A14%3A35Z&ske=2026-12-20T01%3A15%3A12Z&sks=b&skv=2018-11-09&sig=wO45ZGuXV5TlZec6ZMfme%2BVAKzoVvEsQyaVbx7T6F70%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNjkzMSwibmJmIjoxNzk3NzI2NjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qXNwxT7-AG_lZh4nCquI0O52x9ps91NkIBoaMRrX8Sk&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6378470,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:30:31Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-42-electric-forklift-reach-truck_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck_complete.zip",
+          "size": 19911580,
+          "sha256": "22af76e40997fd78180ae777ef6b8f87ae2e4ba08cf02dfc486d7a5046d4860e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7b6cf42d-fd47-484e-aef7-677034c3ea5f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A13%3A06Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A12%3A10Z&ske=2026-12-20T01%3A13%3A06Z&sks=b&skv=2018-11-09&sig=hPBy2r7hn3tCeCTurP0wM9r8eHtEQHj6umll0nMeAUI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyODQzMSwibmJmIjoxNzk3NzI2NjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.9ZynhZ4v6_WvDU2mpB_zjusz7UGM6Q3bIzN3GGYw3oo&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 19911580,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:30:31Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-42-electric-forklift-reach-truck.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 31,910 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck.glb",
+            "size": 7570956,
+            "sha256": "65c8321a764fe861b7f6b9417bf7cd01eee5822ca8b3bdd77df123b25bf3c98e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d16dc09e-5ff5-4c9f-b867-09c6b590df03?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A14%3A22Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A13%3A29Z&ske=2026-12-20T01%3A14%3A22Z&sks=b&skv=2018-11-09&sig=nn0CA1XE6B0IJztIuJfBSRydZVGPy7jEg%2FfSmu7PY6k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNjkyOCwibmJmIjoxNzk3NzI2NjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sRvni4xFErmvVVlPPBtZyZ-bkp-pLAAxrQQQWDIo7ig&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7570956,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:30:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-42-electric-forklift-reach-truck_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck_gltf.zip",
+            "size": 6617020,
+            "sha256": "11e0535f4d1fb877a9aa99472b52e7e90d6dd5e7382d8e084b358a56f7932b49",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2c254339-6e45-4fa8-ab60-d4094277dc5d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A23%3A49Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A23%3A14Z&ske=2026-12-20T01%3A23%3A49Z&sks=b&skv=2018-11-09&sig=rJYR5VnB8oYPHlywYXcLhYayjj0%2ByQmQ9%2F2ipjdIyE0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNjkyOSwibmJmIjoxNzk3NzI2NjI5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0lZnkIV5lLXOuweFMKMVMaT6VjQQf3PuXZ55t3YOKzo&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6617020,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:30:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-42-electric-forklift-reach-truck.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 31,910 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck.blend",
+            "size": 6547672,
+            "sha256": "c22ec2cf664bc5e5c1034b4c1558a5b4b9b598ea02a03e50d156ae9b20a72ffc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b6a03738-ac33-44aa-b54a-7e48997fc53a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A22%3A45Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A22%3A37Z&ske=2026-12-20T01%3A22%3A45Z&sks=b&skv=2018-11-09&sig=XauYZZ4%2B1P%2F817bZqyZqbP8G%2BbNoYWYxLnqeqwKriiU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNjkyOSwibmJmIjoxNzk3NzI2NjI5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0lZnkIV5lLXOuweFMKMVMaT6VjQQf3PuXZ55t3YOKzo&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6547672,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:30:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-42-electric-forklift-reach-truck.fbx",
+            "format": "FBX",
+            "description": "FBX · 31,910 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck.fbx",
+            "size": 1326812,
+            "sha256": "786dbdce40c692c334108923efc6135fd9ee9887fd5ea1686d90265fcb329a90",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a626cc07-ab53-4a96-98d5-5a7a991217d8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A13%3A00Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A12%3A44Z&ske=2026-12-20T01%3A13%3A00Z&sks=b&skv=2018-11-09&sig=yBMMr%2B0X%2Fkd3GHnEqNjaHJx0vQwNzGY30YUpuobHJbU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNjkzMCwibmJmIjoxNzk3NzI2NjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LkkUuV4wAAjWqTfZsp2G3UnGRsfO-VfDZ64HNnylYEA&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1326812,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:30:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-42-electric-forklift-reach-truck.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 31,910 삼각형 · UV/노멀 · mtllib props-42-electric-forklift-reach-truck.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck.obj",
+            "size": 2845610,
+            "sha256": "b61d3ac1b68cb97a8efbc895adc565b05f2116980747c78c321c27ffa82252e1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/779c3953-6179-466a-b3ad-d4ffe7584bbd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A14%3A28Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A14%3A01Z&ske=2026-12-20T01%3A14%3A28Z&sks=b&skv=2018-11-09&sig=HiZd6%2FlpSrfIOntB%2FLdlLtjmsQzUkYk9oo%2FY8Gd6Y0k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNjkzMCwibmJmIjoxNzk3NzI2NjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LkkUuV4wAAjWqTfZsp2G3UnGRsfO-VfDZ64HNnylYEA&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2845610,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:30:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-42-electric-forklift-reach-truck.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck.mtl",
+            "size": 4809,
+            "sha256": "8bb2c2a2b65fccee9b2e164b64d4413e4624643a885258501081c38886a2c840",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5fcb6cf2-8381-4ebf-a502-962d7d3ad4be?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A15%3A27Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A15%3A01Z&ske=2026-12-20T01%3A15%3A27Z&sks=b&skv=2018-11-09&sig=B7oyupr%2BIn8nsZpY6pBydjQPDyZydh1uTLFQqjI%2BZiY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNjkzMCwibmJmIjoxNzk3NzI2NjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LkkUuV4wAAjWqTfZsp2G3UnGRsfO-VfDZ64HNnylYEA&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4809,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:30:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-42-electric-forklift-reach-truck.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 31,910 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck.stl",
+            "size": 1595584,
+            "sha256": "800a1bdcf6d42fa11857078e670ea66ae406744c5e0eeea7459de8acc85de5e0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/29c46f50-9a85-4468-9db6-898987b53820?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A14%3A51Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A14%3A33Z&ske=2026-12-20T01%3A14%3A51Z&sks=b&skv=2018-11-09&sig=n8nG%2FQndYEl1xPhvBZNlf9TkRLOF9Lju6MtdRixeEFw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNjkzMSwibmJmIjoxNzk3NzI2NjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qXNwxT7-AG_lZh4nCquI0O52x9ps91NkIBoaMRrX8Sk&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1595584,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:30:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-42-electric-forklift-reach-truck_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck_textures_2k.zip",
+            "size": 6378470,
+            "sha256": "5db23e117af19550438cfc5f3a42e43b0aa1e24eca28373e311e39621b2bac70",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7bd6eca-41e3-4736-8142-c8888ec90c34?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A15%3A12Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A14%3A35Z&ske=2026-12-20T01%3A15%3A12Z&sks=b&skv=2018-11-09&sig=wO45ZGuXV5TlZec6ZMfme%2BVAKzoVvEsQyaVbx7T6F70%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNjkzMSwibmJmIjoxNzk3NzI2NjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qXNwxT7-AG_lZh4nCquI0O52x9ps91NkIBoaMRrX8Sk&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6378470,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:30:31Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-42-electric-forklift-reach-truck_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-42-electric-forklift-reach-truck/props-42-electric-forklift-reach-truck_complete.zip",
+            "size": 19911580,
+            "sha256": "22af76e40997fd78180ae777ef6b8f87ae2e4ba08cf02dfc486d7a5046d4860e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7b6cf42d-fd47-484e-aef7-677034c3ea5f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A13%3A06Z&rscd=attachment%3B+filename%3Dprops-42-electric-forklift-reach-truck_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A12%3A10Z&ske=2026-12-20T01%3A13%3A06Z&sks=b&skv=2018-11-09&sig=hPBy2r7hn3tCeCTurP0wM9r8eHtEQHj6umll0nMeAUI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyODQzMSwibmJmIjoxNzk3NzI2NjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.9ZynhZ4v6_WvDU2mpB_zjusz7UGM6Q3bIzN3GGYw3oo&response-content-disposition=attachment%3B%20filename%3Dprops-42-electric-forklift-reach-truck_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 19911580,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:30:31Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T00:30:32Z"
     }
   ]
 }
