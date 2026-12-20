@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T07:23:01Z",
+  "updated_at": "2026-12-20T07:23:44Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -23906,6 +23906,455 @@
         ]
       },
       "updated_at": "2026-12-19T14:16:29Z"
+    },
+    {
+      "id": "aquarium-tunnel-module",
+      "index": 21,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "대형 수족관 아쿠아리움 터널 모듈",
+        "en": "Public Aquarium Walk-Through Tunnel Module with Reef Tank"
+      },
+      "description": "대형 수족관 아쿠아리움 터널 모듈(Public Aquarium Walk-Through Tunnel Module with Reef Tank) — Free 3D Model · Free 3D Asset. 7300 x 4800 x 3220 mm 수족관 터널 모듈입니다. 6.4 m 수조(콘크리트 벽·트래버틴 코핑·심해 물결 배경판), 스테인리스 아치 리브 5개와 아크릴 유리 터널, 내부 LED 조명, 모래바닥·암석·뇌산호·가지산호·관산호·켈프, 열대어 40여 마리(은빛·옐로탱·흰동가리·블루탱·레드·리프상어 2·바다거북), 포털 사인(3DF AQUARIUM · OCEAN TUNNEL), 안내 키오스크(ui_aqua 화면)와 전면 커프 브랜딩이 포함됩니다. 크기 7.300 x 4.800 x 3.220 m · 삼각형 47,798개 · 오브젝트 561개 · 재질 34개 · PBR 텍스처 14세트(alu_brushed·aqua_water·castcrete·chrome·coral·grille·kelp·powder_black·sand·searock·slate·steel_brushed·travertine·ui_aqua). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-21-aquarium-tunnel-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 수족관·테마파크·공공 전시 시설 아키비즈, 해양 시각화, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "수족관",
+        "아쿠아리움",
+        "터널",
+        "아크릴터널",
+        "수조",
+        "산호",
+        "열대어",
+        "상어",
+        "바다거북",
+        "전시시설",
+        "아키비즈",
+        "Aquarium",
+        "Ocean Tunnel",
+        "Walk-Through Tunnel",
+        "Reef Tank",
+        "Coral",
+        "Tropical Fish",
+        "Shark",
+        "Sea Turtle",
+        "Public Aquarium",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/aquarium-tunnel-module",
+      "previews": [],
+      "specs": {
+        "triangles": 47798,
+        "objects": 561,
+        "materials": 34,
+        "dimensions_mm": [
+          7300,
+          4800,
+          3220
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "aqua_water",
+          "castcrete",
+          "chrome",
+          "coral",
+          "grille",
+          "kelp",
+          "powder_black",
+          "sand",
+          "searock",
+          "slate",
+          "steel_brushed",
+          "travertine",
+          "ui_aqua"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-21-aquarium-tunnel-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-21-aquarium-tunnel-module",
+        "release_id": 489795937,
+        "title": "대형 수족관 아쿠아리움 터널 모듈 (Public Aquarium Walk-Through Tunnel Module with Reef Tank) — 원본 47,798 tris · 2K PBR",
+        "published_at": "2026-12-20T07:23:21Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-21-aquarium-tunnel-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 47,798 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module.glb",
+          "size": 8378980,
+          "sha256": "3c934ef5de595b925b5d57b173adb0b8e612ca5a78d7851e043f2e4445d484d7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/12805520-8c3e-4b30-b494-ed897181f91b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A08%3A02Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A07%3A22Z&ske=2026-12-20T08%3A08%3A02Z&sks=b&skv=2018-11-09&sig=kQQr%2F%2FxFrNseEE%2FPH9Uo4%2Bs1mcoVh7vTGsHjol881YU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTcyMSwibmJmIjoxNzk3NzUxNDIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5qJt6QEuCLEtHmkBBL2fM7ebcOiWchl_N7mmGfQZdP4&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 8378980,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:23:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-21-aquarium-tunnel-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module_gltf.zip",
+          "size": 8627436,
+          "sha256": "aca3cb3dc39bb8d9e7ac9ea738647ff5b7dd34e5988de8af51be83a7a4b0357d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8ee12e22-49b7-4085-b9fc-4df54e2cedc4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A16%3A05Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A15%3A59Z&ske=2026-12-20T08%3A16%3A05Z&sks=b&skv=2018-11-09&sig=wOQ2oNAIGoTvdw0Afpchf%2BpporRQqw%2BBd3IaNRF2yBA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTcyMSwibmJmIjoxNzk3NzUxNDIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5qJt6QEuCLEtHmkBBL2fM7ebcOiWchl_N7mmGfQZdP4&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 8627436,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:23:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-21-aquarium-tunnel-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 47,798 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module.blend",
+          "size": 7201532,
+          "sha256": "2041aad54de2e2aa3dc86e92186018e16803529e3a23465b049a14faf47ffc56",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9544da98-2a15-4862-9a61-20f589178270?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A16%3A59Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A16%3A22Z&ske=2026-12-20T08%3A16%3A59Z&sks=b&skv=2018-11-09&sig=uwAIYoPYRFzERpLCDMps6mKwos%2FJ9IAOpdjLNTkRr9o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTcyMSwibmJmIjoxNzk3NzUxNDIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5qJt6QEuCLEtHmkBBL2fM7ebcOiWchl_N7mmGfQZdP4&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 7201532,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:23:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-21-aquarium-tunnel-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 47,798 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module.fbx",
+          "size": 2431244,
+          "sha256": "97676f5312b2d6c4c0da2247181c93949aa4e9ea604317d00e31934003899a1f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/052ee477-71a8-4d26-8f31-d1c8c9956056?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A14%3A22Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A14%3A11Z&ske=2026-12-20T08%3A14%3A22Z&sks=b&skv=2018-11-09&sig=QpkXwDE7qGXeZxrusKDl0oSnJjajA%2FEPjbM2Uyujo4g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTcyMiwibmJmIjoxNzk3NzUxNDIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.X0rV71nUgJSJ4cYgYRL2I9SWgD0UkVrepLgEdO0441A&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2431244,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:23:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-21-aquarium-tunnel-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 47,798 삼각형 · UV/노멀 · mtllib arch-21-aquarium-tunnel-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module.obj",
+          "size": 3824920,
+          "sha256": "33acf58a5201c8447cb8b52daecc406a0eadc034fb2c145054843b52e1db6635",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/38b146ea-870e-4ec5-9750-14a7f752587d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A07%3A02Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A06%3A28Z&ske=2026-12-20T08%3A07%3A02Z&sks=b&skv=2018-11-09&sig=Fq%2BxIG0SPqSRzp%2Bx1If6gNUB65vKDhWgPcQ1zGa6MFM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTcyMiwibmJmIjoxNzk3NzUxNDIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.X0rV71nUgJSJ4cYgYRL2I9SWgD0UkVrepLgEdO0441A&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3824920,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:23:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-21-aquarium-tunnel-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module.mtl",
+          "size": 6280,
+          "sha256": "cb9bb76be8b7fca8f7acc1ccd05de2021104dc9dfe4d9a471c7b6d74a71d2620",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f07ce93d-171a-4125-a86a-0d95c5e838c5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A21%3A59Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A21%3A27Z&ske=2026-12-20T08%3A21%3A59Z&sks=b&skv=2018-11-09&sig=JheSLVeA0rwsPvPi9hWALValHSHCW8ZL1RptqwxjV7c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTcyMiwibmJmIjoxNzk3NzUxNDIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.X0rV71nUgJSJ4cYgYRL2I9SWgD0UkVrepLgEdO0441A&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6280,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:23:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-21-aquarium-tunnel-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 47,798 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module.stl",
+          "size": 2389984,
+          "sha256": "b8824fd098b85231470cb8955d7d6b24f471d0d977ba5023622821ee43507876",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/722210e2-740f-43cd-ad77-0ea614dca0d8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A16%3A46Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A16%3A18Z&ske=2026-12-20T08%3A16%3A46Z&sks=b&skv=2018-11-09&sig=XrQwKPsEO8jEv2QtIFn0kuJYmoHLmXhFsTgpIgLpsbo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTcyMywibmJmIjoxNzk3NzUxNDIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.An47QJ4BlkbAGC11nQWT_6jgsnauj5ZTUQHVt5p8qUU&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2389984,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:23:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-21-aquarium-tunnel-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module_textures_2k.zip",
+          "size": 8164313,
+          "sha256": "d1320cca27a9fb3f82ab7d6c782227518aaba938897b76a9b0651b3cd38b275b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c63c8339-5f61-44b4-9b78-777a394c4691?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A03%3A46Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A03%3A33Z&ske=2026-12-20T08%3A03%3A46Z&sks=b&skv=2018-11-09&sig=mZx6ys8cdGS4pLr8DU51rVFnFrvCi7DBMysDJNMewmw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTcyMywibmJmIjoxNzk3NzUxNDIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.An47QJ4BlkbAGC11nQWT_6jgsnauj5ZTUQHVt5p8qUU&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 8164313,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:23:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-21-aquarium-tunnel-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module_complete.zip",
+          "size": 24675528,
+          "sha256": "d8a38bc6eeb1a175b87dad648f359d9cd21e315176d3d364277cd21409182c0d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3e847edf-627f-467f-b888-97e364eb9cb0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A04%3A10Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A03%3A32Z&ske=2026-12-20T08%3A04%3A10Z&sks=b&skv=2018-11-09&sig=L02WK9n1%2BcRR1nSugTTyS4QPhcZzO6DFODmnB3APDxc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MzIyNCwibmJmIjoxNzk3NzUxNDI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.R-fPP-VF-YXTo9CWZVpLYklu_kAWbZqt1rQYd6Kmi8Q&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 24675528,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:23:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-21-aquarium-tunnel-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 47,798 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module.glb",
+            "size": 8378980,
+            "sha256": "3c934ef5de595b925b5d57b173adb0b8e612ca5a78d7851e043f2e4445d484d7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/12805520-8c3e-4b30-b494-ed897181f91b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A08%3A02Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A07%3A22Z&ske=2026-12-20T08%3A08%3A02Z&sks=b&skv=2018-11-09&sig=kQQr%2F%2FxFrNseEE%2FPH9Uo4%2Bs1mcoVh7vTGsHjol881YU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTcyMSwibmJmIjoxNzk3NzUxNDIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5qJt6QEuCLEtHmkBBL2fM7ebcOiWchl_N7mmGfQZdP4&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 8378980,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:23:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-21-aquarium-tunnel-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module_gltf.zip",
+            "size": 8627436,
+            "sha256": "aca3cb3dc39bb8d9e7ac9ea738647ff5b7dd34e5988de8af51be83a7a4b0357d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8ee12e22-49b7-4085-b9fc-4df54e2cedc4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A16%3A05Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A15%3A59Z&ske=2026-12-20T08%3A16%3A05Z&sks=b&skv=2018-11-09&sig=wOQ2oNAIGoTvdw0Afpchf%2BpporRQqw%2BBd3IaNRF2yBA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTcyMSwibmJmIjoxNzk3NzUxNDIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5qJt6QEuCLEtHmkBBL2fM7ebcOiWchl_N7mmGfQZdP4&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 8627436,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:23:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-21-aquarium-tunnel-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 47,798 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module.blend",
+            "size": 7201532,
+            "sha256": "2041aad54de2e2aa3dc86e92186018e16803529e3a23465b049a14faf47ffc56",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9544da98-2a15-4862-9a61-20f589178270?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A16%3A59Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A16%3A22Z&ske=2026-12-20T08%3A16%3A59Z&sks=b&skv=2018-11-09&sig=uwAIYoPYRFzERpLCDMps6mKwos%2FJ9IAOpdjLNTkRr9o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTcyMSwibmJmIjoxNzk3NzUxNDIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5qJt6QEuCLEtHmkBBL2fM7ebcOiWchl_N7mmGfQZdP4&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 7201532,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:23:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-21-aquarium-tunnel-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 47,798 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module.fbx",
+            "size": 2431244,
+            "sha256": "97676f5312b2d6c4c0da2247181c93949aa4e9ea604317d00e31934003899a1f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/052ee477-71a8-4d26-8f31-d1c8c9956056?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A14%3A22Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A14%3A11Z&ske=2026-12-20T08%3A14%3A22Z&sks=b&skv=2018-11-09&sig=QpkXwDE7qGXeZxrusKDl0oSnJjajA%2FEPjbM2Uyujo4g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTcyMiwibmJmIjoxNzk3NzUxNDIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.X0rV71nUgJSJ4cYgYRL2I9SWgD0UkVrepLgEdO0441A&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2431244,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:23:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-21-aquarium-tunnel-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 47,798 삼각형 · UV/노멀 · mtllib arch-21-aquarium-tunnel-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module.obj",
+            "size": 3824920,
+            "sha256": "33acf58a5201c8447cb8b52daecc406a0eadc034fb2c145054843b52e1db6635",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/38b146ea-870e-4ec5-9750-14a7f752587d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A07%3A02Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A06%3A28Z&ske=2026-12-20T08%3A07%3A02Z&sks=b&skv=2018-11-09&sig=Fq%2BxIG0SPqSRzp%2Bx1If6gNUB65vKDhWgPcQ1zGa6MFM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTcyMiwibmJmIjoxNzk3NzUxNDIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.X0rV71nUgJSJ4cYgYRL2I9SWgD0UkVrepLgEdO0441A&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3824920,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:23:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-21-aquarium-tunnel-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module.mtl",
+            "size": 6280,
+            "sha256": "cb9bb76be8b7fca8f7acc1ccd05de2021104dc9dfe4d9a471c7b6d74a71d2620",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f07ce93d-171a-4125-a86a-0d95c5e838c5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A21%3A59Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A21%3A27Z&ske=2026-12-20T08%3A21%3A59Z&sks=b&skv=2018-11-09&sig=JheSLVeA0rwsPvPi9hWALValHSHCW8ZL1RptqwxjV7c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTcyMiwibmJmIjoxNzk3NzUxNDIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.X0rV71nUgJSJ4cYgYRL2I9SWgD0UkVrepLgEdO0441A&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6280,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:23:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-21-aquarium-tunnel-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 47,798 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module.stl",
+            "size": 2389984,
+            "sha256": "b8824fd098b85231470cb8955d7d6b24f471d0d977ba5023622821ee43507876",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/722210e2-740f-43cd-ad77-0ea614dca0d8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A16%3A46Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A16%3A18Z&ske=2026-12-20T08%3A16%3A46Z&sks=b&skv=2018-11-09&sig=XrQwKPsEO8jEv2QtIFn0kuJYmoHLmXhFsTgpIgLpsbo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTcyMywibmJmIjoxNzk3NzUxNDIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.An47QJ4BlkbAGC11nQWT_6jgsnauj5ZTUQHVt5p8qUU&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2389984,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:23:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-21-aquarium-tunnel-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module_textures_2k.zip",
+            "size": 8164313,
+            "sha256": "d1320cca27a9fb3f82ab7d6c782227518aaba938897b76a9b0651b3cd38b275b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c63c8339-5f61-44b4-9b78-777a394c4691?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A03%3A46Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A03%3A33Z&ske=2026-12-20T08%3A03%3A46Z&sks=b&skv=2018-11-09&sig=mZx6ys8cdGS4pLr8DU51rVFnFrvCi7DBMysDJNMewmw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTcyMywibmJmIjoxNzk3NzUxNDIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.An47QJ4BlkbAGC11nQWT_6jgsnauj5ZTUQHVt5p8qUU&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 8164313,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:23:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-21-aquarium-tunnel-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-21-aquarium-tunnel-module/arch-21-aquarium-tunnel-module_complete.zip",
+            "size": 24675528,
+            "sha256": "d8a38bc6eeb1a175b87dad648f359d9cd21e315176d3d364277cd21409182c0d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3e847edf-627f-467f-b888-97e364eb9cb0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A04%3A10Z&rscd=attachment%3B+filename%3Darch-21-aquarium-tunnel-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A03%3A32Z&ske=2026-12-20T08%3A04%3A10Z&sks=b&skv=2018-11-09&sig=L02WK9n1%2BcRR1nSugTTyS4QPhcZzO6DFODmnB3APDxc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MzIyNCwibmJmIjoxNzk3NzUxNDI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.R-fPP-VF-YXTo9CWZVpLYklu_kAWbZqt1rQYd6Kmi8Q&response-content-disposition=attachment%3B%20filename%3Darch-21-aquarium-tunnel-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 24675528,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:23:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T07:23:44Z"
     },
     {
       "id": "electronic-drum-kit",
