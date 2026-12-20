@@ -1,0 +1,624 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "shipyard-dry-dock-crane-module",
+ "name": {
+  "ko": "조선소 건선거·도크 크레인 모듈",
+  "en": "Shipyard Dry Dock & Gantry Crane Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "조선소 건선거·도크 크레인 모듈(Shipyard Dry Dock & Gantry Crane Module) — Free 3D Model · Free 3D Asset. 12080 x 12000 x 9240 mm(그리드 4 m) 조선소 건선거·도크 크레인 모듈입니다. 콘크리트 도크 바닥과 3.6 m 부두 측벽·후벽(계단식 알타·안전 스트라이프·크레인 레일·클립 12개·계선주 8기·사다리·작업등·계단), 용골 블록 9기와 빌지 블록 14기, 건조 중인 선체 블록(적색 산화철 저부·외판·측면 판·늑골·필러·격벽), 스캐폴딩 2면(기둥·발판·가새·가로대), 용접기·가스 실린더 3기·케이블·강판 적재, 포털 갠트리 크레인(보기 4기·바퀴 16개·A자 다리·가새·상부 포털·보행로 난간), 이중 박스 주거더(웨브 리브·엔드빔·탑레일), 트롤리·권상기·호이스트 와이어·후크 블록·스프레더 빔·슬링, 운전실 캐빈(유리창·문·경광등)이 포함됩니다. -Y면(도크 게이트)이 열린 모듈입니다. 크기 12.080 x 12.000 x 9.240 m · 삼각형 40,552개 · 오브젝트 397개 · 재질 20개 · PBR 텍스처 8세트(alu_brushed·castcrete·hazardstripe·hull_steel·planks·powder_black·steel_brushed·tunnel_conc). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-53-shipyard-dry-dock-crane-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 조선소·항만 산업 아키비즈, 중공업 시뮬레이션, 게임·VR 항만 환경 용도로 사용할 수 있습니다.",
+  "en": "Shipyard Dry Dock & Gantry Crane Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 12.080 × 12.000 × 9.240 m (X width × Y depth × Z height). Triangles: 40,552, 397 meshes. Materials: 17. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/shipyard-dry-dock-crane-module"
+ },
+ "tags": [
+  "조선소",
+  "건선거",
+  "드라이독",
+  "도크",
+  "크레인",
+  "갠트리크레인",
+  "선체",
+  "용접",
+  "스캐폴딩",
+  "항만",
+  "중공업",
+  "산업모듈",
+  "모듈형",
+  "Shipyard",
+  "Dry Dock",
+  "Gantry Crane",
+  "Hull",
+  "Heavy Industry",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"조선소 건선거·도크 크레인 모듈 (Shipyard Dry Dock & Gantry Crane Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/shipyard-dry-dock-crane-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 12.08,
+   "y": 12.0,
+   "z": 9.24
+  },
+  "dimensions_mm": [
+   12080,
+   12000,
+   9240
+  ],
+  "polygons": {
+   "triangles": 40552,
+   "vertices": null,
+   "meshes": 397,
+   "materials": 20
+  },
+  "materials": {
+   "count": 20,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "castcrete",
+    "hazardstripe",
+    "hull_steel",
+    "planks",
+    "powder_black",
+    "steel_brushed",
+    "tunnel_conc"
+   ],
+   "texture_sets_count": 8,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 4.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    9.24
+   ],
+   "position_mm": [
+    0,
+    0,
+    9240
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -6.0,
+    4.62
+   ],
+   "position_mm": [
+    0,
+    -6000,
+    4620
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    6.0,
+    4.62
+   ],
+   "position_mm": [
+    0,
+    6000,
+    4620
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -6.04,
+    0.0,
+    4.62
+   ],
+   "position_mm": [
+    -6040,
+    0,
+    4620
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    6.04,
+    0.0,
+    4.62
+   ],
+   "position_mm": [
+    6040,
+    0,
+    4620
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "dock_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    -0.5,
+    0.22
+   ],
+   "position_mm": [
+    0,
+    -500,
+    220
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "dock_floor",
+   "compatible": [
+    "hull_block",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "keel_block_line",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.88
+   ],
+   "position_mm": [
+    0,
+    0,
+    880
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "keel_support",
+   "compatible": [
+    "keel_block",
+    "hull_block"
+   ]
+  },
+  {
+   "name": "wharf_top_west",
+   "role": "base",
+   "position_m": [
+    -5.65,
+    0.0,
+    3.6
+   ],
+   "position_mm": [
+    -5650,
+    0,
+    3600
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "wharf_floor",
+   "compatible": [
+    "prop_floor",
+    "crane_rail"
+   ]
+  },
+  {
+   "name": "wharf_top_east",
+   "role": "base",
+   "position_m": [
+    5.65,
+    0.0,
+    3.6
+   ],
+   "position_mm": [
+    5650,
+    0,
+    3600
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "wharf_floor",
+   "compatible": [
+    "prop_floor",
+    "crane_rail"
+   ]
+  },
+  {
+   "name": "crane_rail_west",
+   "role": "connector",
+   "position_m": [
+    -5.57,
+    0.0,
+    3.69
+   ],
+   "position_mm": [
+    -5570,
+    0,
+    3690
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "crane_rail",
+   "compatible": [
+    "gantry_crane",
+    "rail"
+   ]
+  },
+  {
+   "name": "crane_rail_east",
+   "role": "connector",
+   "position_m": [
+    5.57,
+    0.0,
+    3.69
+   ],
+   "position_mm": [
+    5570,
+    0,
+    3690
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "crane_rail",
+   "compatible": [
+    "gantry_crane",
+    "rail"
+   ]
+  },
+  {
+   "name": "hook_half_point",
+   "role": "mount",
+   "position_m": [
+    0.7,
+    0.0,
+    2.66
+   ],
+   "position_mm": [
+    700,
+    0,
+    2660
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "hoist_hook",
+   "compatible": [
+    "slings",
+    "lift_load"
+   ]
+  },
+  {
+   "name": "dock_gate_south",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    -6.0,
+    0.5
+   ],
+   "position_mm": [
+    0,
+    -6000,
+    500
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "dock_gate",
+   "compatible": [
+    "dock_gate",
+    "water_basin"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 4.0,
+  "footprint_m": [
+   12.08,
+   12.0
+  ],
+  "height_m": 9.24,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "dock_floor_center",
+   "keel_block_line",
+   "wharf_top_west",
+   "wharf_top_east",
+   "crane_rail_west",
+   "crane_rail_east",
+   "hook_half_point",
+   "dock_gate_south"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "dock"
+  ],
+  "tile_period_m": [
+   12.0,
+   12.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "4 m 그리드. 12 m x 12 m 조선소 건선거 모듈(-Y 도크 게이트 개방): 도크 바닥 z=0.22, 도크 내폭 10.6 m(x ±5.3), 부두 상면 z=3.60, 크레인 레일 x=±5.57, 주거더 하면 z≈7.15, 크레인 상단 z=9.24.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 12.08,
+   "y": 12.0,
+   "z": 9.24
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   4.62
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 4.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-53-shipyard-dry-dock-crane-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.glb",
+   "bytes": 4764972,
+   "sha256": "9c59373090e8975a3d9fa34bef1622ee31d4f865c7b3986b557165a3f542f477"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/shipyard-dry-dock-crane-module/f-04f7ae84d8c5e9d0125712c0ed66b6aa7869375cfb032786f9a649adef4dba1c",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/shipyard-dry-dock-crane-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/shipyard-dry-dock-crane-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-53-shipyard-dry-dock-crane-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-53-shipyard-dry-dock-crane-module",
+  "release_title": "조선소 건선거·도크 크레인 모듈 (Shipyard Dry Dock & Gantry Crane Module) — 원본 40,552 tris · 2K PBR",
+  "published_at": "2026-12-20T18:03:21Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-53-shipyard-dry-dock-crane-module.glb",
+    "format": "GLB",
+    "bytes": 4764972,
+    "sha256": "9c59373090e8975a3d9fa34bef1622ee31d4f865c7b3986b557165a3f542f477",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.glb",
+    "description": "GLB 단일 파일 · 40,552 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-53-shipyard-dry-dock-crane-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 4233305,
+    "sha256": "170bfcf9f93597581dc52d1821c52faf751e9900e955a8830da30e1a457bc029",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-53-shipyard-dry-dock-crane-module.blend",
+    "format": "BLEND",
+    "bytes": 3567555,
+    "sha256": "ae92c6627aa6120519c8eaf0a28181a0accb108ad307ac4e3a7e9e403117d3bf",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.blend",
+    "description": "Blender 5.0 · 40,552 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-53-shipyard-dry-dock-crane-module.fbx",
+    "format": "FBX",
+    "bytes": 1841948,
+    "sha256": "0856c52f8db73154ff8714d0a913dd11fca1ccd7bcbf65057f6012bc324b5d10",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.fbx",
+    "description": "FBX · 40,552 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-53-shipyard-dry-dock-crane-module.obj",
+    "format": "OBJ",
+    "bytes": 3632788,
+    "sha256": "ca7ad5a2c9bb3412ea174ff52820f7517fd9e96887082603d7bbfff389a1abd0",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.obj",
+    "description": "Wavefront OBJ · 40,552 삼각형 · UV/노멀 · mtllib arch-53-shipyard-dry-dock-crane-module.mtl"
+   },
+   {
+    "filename": "arch-53-shipyard-dry-dock-crane-module.mtl",
+    "format": "MTL",
+    "bytes": 3621,
+    "sha256": "25e2c3aa3a31abad4afdda38bc30769a715b9759e28251e093b9d09362bb0e7c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-53-shipyard-dry-dock-crane-module.stl",
+    "format": "STL",
+    "bytes": 2027684,
+    "sha256": "83702a27bc9f71d9354dbf85458b497b624d0b06b5e6eda9483e848f70d5dc9c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module.stl",
+    "description": "STL 바이너리 · 40,552 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-53-shipyard-dry-dock-crane-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 4100221,
+    "sha256": "1132f228ce51b313c0b3ccb6337c86f917de17d22b8014f2b926b491e5d291ca",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-53-shipyard-dry-dock-crane-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 12058781,
+    "sha256": "60dcf2554724f83d8f8e3c0d3c7b78f8c465ba51591c50c8add651291a9d4967",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-53-shipyard-dry-dock-crane-module/arch-53-shipyard-dry-dock-crane-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 90,
+ "updated_at": "2026-12-20T18:24:10Z"
+}

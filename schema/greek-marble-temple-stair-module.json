@@ -1,0 +1,625 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "greek-marble-temple-stair-module",
+ "name": {
+  "ko": "고대 그리스 대리석 신전 계단 모듈",
+  "en": "Ancient Greek Marble Temple Stair Module"
+ },
+ "category": {
+  "id": "game-props",
+  "ko": "게임 소품",
+  "en": "Game Props"
+ },
+ "description": {
+  "ko": "고대 그리스 대리석 신전 계단 모듈(Ancient Greek Marble Temple Stair Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 6838 mm(그리드 2 m) 고대 그리스 대리석 신전 계단 모듈입니다. 대리석 광장 포장(뫼안다 테두리·암석 패널), 3단 크레피도마 기단과 스틸로바테 뫼안다 띠, 중앙 6단 대계단(노징·측벽·뫼안다 부조·끝돌·구슬), 도리스 석주 2본(주좌·기단·홈 18개 주신·목링·에키누스·아바쿠스), 엔타블라튜어(아키트레이브·테니아·뫼안다 프리즈·트리글리프 5개·파손 프리즈·코니스·박공 스텁·낙하 블록), 대리석 난간벽 2기, 청동 삼각대 화로 2기(불꽃·불씨), 제단(기단·몸체·상판·붉은 천·제물 그릇 3개), 월계수 화병 2기, 쓰러진 기둥 드럼·파손 블록·석재 벤치가 포함됩니다. 정면은 -Y 방향입니다. 크기 8.000 x 8.000 x 6.838 m · 삼각형 15,108개 · 오브젝트 154개 · 재질 15개 · PBR 텍스처 9세트(brass_brushed·greek_marble·leaf·leaf_dark·linen·marble_white·meander·patina·terracotta). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-04-greek-marble-temple-stair-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 고대 그리스·신전 게임 레벨 모듈, 판타지 유적 아키비즈, VR 역사 환경 용도로 사용할 수 있습니다.",
+  "en": "Ancient Greek Marble Temple Stair Module — free 3D model from 3DFreeland. Category: Game Props. Dimensions: 8.000 × 8.000 × 6.838 m (X width × Y depth × Z height). Triangles: 15,108, 154 meshes. Materials: 13. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/greek-marble-temple-stair-module"
+ },
+ "tags": [
+  "그리스",
+  "신전",
+  "대리석",
+  "계단",
+  "도리스",
+  "석주",
+  "기둥",
+  "뫼안다",
+  "화로",
+  "제단",
+  "유적",
+  "게임모듈",
+  "모듈형",
+  "Greek Temple",
+  "Marble",
+  "Doric Column",
+  "Meander",
+  "Ancient Ruins",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"고대 그리스 대리석 신전 계단 모듈 (Ancient Greek Marble Temple Stair Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/greek-marble-temple-stair-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 6.838
+  },
+  "dimensions_mm": [
+   8000,
+   8000,
+   6838
+  ],
+  "polygons": {
+   "triangles": 15108,
+   "vertices": null,
+   "meshes": 154,
+   "materials": 15
+  },
+  "materials": {
+   "count": 15,
+   "pbr": true,
+   "texture_sets": [
+    "brass_brushed",
+    "greek_marble",
+    "leaf",
+    "leaf_dark",
+    "linen",
+    "marble_white",
+    "meander",
+    "patina",
+    "terracotta"
+   ],
+   "texture_sets_count": 9,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    6.838
+   ],
+   "position_mm": [
+    0,
+    0,
+    6838
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    3.419
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    3419
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    3.419
+   ],
+   "position_mm": [
+    0,
+    4000,
+    3419
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    3.419
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    3419
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    3.419
+   ],
+   "position_mm": [
+    4000,
+    0,
+    3419
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "terrace_edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.14
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    140
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "terrace_tile",
+   "compatible": [
+    "terrace_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "terrace_edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.14
+   ],
+   "position_mm": [
+    4000,
+    0,
+    140
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "terrace_tile",
+   "compatible": [
+    "terrace_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "stair_foot",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -0.75,
+    0.14
+   ],
+   "position_mm": [
+    0,
+    -750,
+    140
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "stair_entry",
+   "compatible": [
+    "stairs",
+    "temple_portal"
+   ]
+  },
+  {
+   "name": "stylobate_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    1.0,
+    0.62
+   ],
+   "position_mm": [
+    0,
+    1000,
+    620
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "temple_floor",
+   "compatible": [
+    "altar",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "column_left_base",
+   "role": "base",
+   "position_m": [
+    -2.0,
+    0.6,
+    0.66
+   ],
+   "position_mm": [
+    -2000,
+    600,
+    660
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "column_slot",
+   "compatible": [
+    "column",
+    "statue"
+   ]
+  },
+  {
+   "name": "column_right_base",
+   "role": "base",
+   "position_m": [
+    2.0,
+    0.6,
+    0.66
+   ],
+   "position_mm": [
+    2000,
+    600,
+    660
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "column_slot",
+   "compatible": [
+    "column",
+    "statue"
+   ]
+  },
+  {
+   "name": "altar_slot",
+   "role": "base",
+   "position_m": [
+    2.5,
+    2.7,
+    0.62
+   ],
+   "position_mm": [
+    2500,
+    2700,
+    620
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "altar_slot",
+   "compatible": [
+    "altar",
+    "offering"
+   ]
+  },
+  {
+   "name": "brazier_slot_left",
+   "role": "base",
+   "position_m": [
+    -3.05,
+    -1.65,
+    0.14
+   ],
+   "position_mm": [
+    -3050,
+    -1650,
+    140
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "brazier_slot",
+   "compatible": [
+    "brazier",
+    "light"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.0
+  ],
+  "height_m": 6.838,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "terrace_edge_west",
+   "terrace_edge_east",
+   "stair_foot",
+   "stylobate_center",
+   "column_left_base",
+   "column_right_base",
+   "altar_slot",
+   "brazier_slot_left"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "terrace"
+  ],
+  "tile_period_m": [
+   8.0,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 대리석 신전 계단 모듈(정면 -Y): 광장 z=0.14, 스틸로바테 상면 z=0.62, 석주 2본(±2.0, 0.6) 주좌 z=0.66, 엔타블라튜어 상단 z=6.84.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 6.838
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   3.419
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "game-props-04-greek-marble-temple-stair-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.glb",
+   "bytes": 4853328,
+   "sha256": "5b3afe3abafb90fe06a52ee254bba5f623ef6fd3820e5e2b1b7404b4b21685aa"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/greek-marble-temple-stair-module/f-ceb5f98b9d8d557b8dafb9809905f6f69247f5c8920c2c6fa8a1e2e9aae9c11b",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/greek-marble-temple-stair-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/greek-marble-temple-stair-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "game-props-04-greek-marble-temple-stair-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-04-greek-marble-temple-stair-module",
+  "release_title": "고대 그리스 대리석 신전 계단 모듈 (Ancient Greek Marble Temple Stair Module) — 원본 15,108 tris · 2K PBR",
+  "published_at": "2026-12-20T18:03:57Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "game-props-04-greek-marble-temple-stair-module.glb",
+    "format": "GLB",
+    "bytes": 4853328,
+    "sha256": "5b3afe3abafb90fe06a52ee254bba5f623ef6fd3820e5e2b1b7404b4b21685aa",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.glb",
+    "description": "GLB 단일 파일 · 15,108 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "game-props-04-greek-marble-temple-stair-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 4372368,
+    "sha256": "a31005d67cff32621171a925175fbfe8ef993875eca17614d9a4373d599f4939",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "game-props-04-greek-marble-temple-stair-module.blend",
+    "format": "BLEND",
+    "bytes": 4380392,
+    "sha256": "d43c1d8c855e46e4b71cc63db53b320011ca3aee967f5da23007a40f3fdfc2b0",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.blend",
+    "description": "Blender 5.0 · 15,108 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "game-props-04-greek-marble-temple-stair-module.fbx",
+    "format": "FBX",
+    "bytes": 776732,
+    "sha256": "5ef96ac6be2236a7d23662478756d8eeeda51aad26d22ed389354a09a30aef3c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.fbx",
+    "description": "FBX · 15,108 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "game-props-04-greek-marble-temple-stair-module.obj",
+    "format": "OBJ",
+    "bytes": 1345007,
+    "sha256": "78cab419c8c34ba7ae905a90852235c0127abe734324e117a43ef1424d604d27",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.obj",
+    "description": "Wavefront OBJ · 15,108 삼각형 · UV/노멀 · mtllib game-props-04-greek-marble-temple-stair-module.mtl"
+   },
+   {
+    "filename": "game-props-04-greek-marble-temple-stair-module.mtl",
+    "format": "MTL",
+    "bytes": 2966,
+    "sha256": "bd9b4232abc6a81de828957e301f63b1ee0fdaf9752a5dca473a67e397825abc",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "game-props-04-greek-marble-temple-stair-module.stl",
+    "format": "STL",
+    "bytes": 755484,
+    "sha256": "a7a587cd3a049a69e0742f6a6d8c54c05e25726d85000a583421a49f140afcb7",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.stl",
+    "description": "STL 바이너리 · 15,108 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "game-props-04-greek-marble-temple-stair-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 4238432,
+    "sha256": "38673607f230f4f4dcfffd2c862669b8b1b2c348a84a6f1a7de0e04b698d82ad",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "game-props-04-greek-marble-temple-stair-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 13151548,
+    "sha256": "188e01d2f93df2154ef6e9b87188080554cd40433351220bc3c265eb1eb1c658",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 86,
+ "updated_at": "2026-12-20T18:24:10Z"
+}

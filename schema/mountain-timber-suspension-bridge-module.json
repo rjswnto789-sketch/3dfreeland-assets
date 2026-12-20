@@ -1,0 +1,628 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "mountain-timber-suspension-bridge-module",
+ "name": {
+  "ko": "산악 목조 현수교 모듈",
+  "en": "Mountain Timber Suspension Bridge Module"
+ },
+ "category": {
+  "id": "nature",
+  "ko": "자연",
+  "en": "Nature"
+ },
+ "description": {
+  "ko": "산악 목조 현수교 모듈(Mountain Timber Suspension Bridge Module) — Free 3D Model · Free 3D Asset. 12020 x 12000 x 4549 mm(그리드 4 m) 산악 목조 현수교 모듈입니다. 계곡 자갈 바닥과 얕은 산천(수면·바위 16개), 좌우 산악 고원(암반·흙·잔디·계곡 절벽 바위·풀더미), 타이어·목재 현수교: 석재·목재 교각, 도리스풍 목조 탑 2기(주각·X 가새·상부보·철제 새들), 포물선 메인 케이블 2줄과 백스테이, 석재 앵커 블록 2기(철제 링), 처짐 곡선을 따르는 발판 48장·종빔 2열, 현수 행어 24줄, 난간 기둥·상부·중간 로프, 진입 계단, 소나무 4그루, 고사리가 포함됩니다. X축 12 m 주기로 산악 지형과 교각부를 이어 붙일 수 있습니다. 크기 12.020 x 12.000 x 4.549 m · 삼각형 87,268개 · 오브젝트 368개 · 재질 14개 · PBR 텍스처 12세트(aqua_water·bridge_timber·cliff_strata·forgediron·gravel·leaf·mossrock·pinebark·pineneedle·rope·soil·turf). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/nature-04-mountain-timber-suspension-bridge-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 산악·협곡 게임 레벨 모듈, 국립공원·트레킹 배경, VR 자연 환경 용도로 사용할 수 있습니다.",
+  "en": "Mountain Timber Suspension Bridge Module — free 3D model from 3DFreeland. Category: Nature. Dimensions: 12.020 × 12.000 × 4.549 m (X width × Y depth × Z height). Triangles: 87,268, 368 meshes. Materials: 13. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/mountain-timber-suspension-bridge-module"
+ },
+ "tags": [
+  "현수교",
+  "목교",
+  "산악",
+  "계곡",
+  "다리",
+  "소나무",
+  "계곡물",
+  "바위",
+  "고원",
+  "로프",
+  "산길",
+  "자연모듈",
+  "모듈형",
+  "Suspension Bridge",
+  "Mountain",
+  "Timber Bridge",
+  "Ravine",
+  "Pine Forest",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"산악 목조 현수교 모듈 (Mountain Timber Suspension Bridge Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/mountain-timber-suspension-bridge-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 12.02,
+   "y": 12.0,
+   "z": 4.549
+  },
+  "dimensions_mm": [
+   12020,
+   12000,
+   4549
+  ],
+  "polygons": {
+   "triangles": 87268,
+   "vertices": null,
+   "meshes": 368,
+   "materials": 14
+  },
+  "materials": {
+   "count": 14,
+   "pbr": true,
+   "texture_sets": [
+    "aqua_water",
+    "bridge_timber",
+    "cliff_strata",
+    "forgediron",
+    "gravel",
+    "leaf",
+    "mossrock",
+    "pinebark",
+    "pineneedle",
+    "rope",
+    "soil",
+    "turf"
+   ],
+   "texture_sets_count": 12,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 4.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    4.549
+   ],
+   "position_mm": [
+    0,
+    0,
+    4549
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -6.0,
+    2.2745
+   ],
+   "position_mm": [
+    0,
+    -6000,
+    2274
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    6.0,
+    2.2745
+   ],
+   "position_mm": [
+    0,
+    6000,
+    2274
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -6.01,
+    0.0,
+    2.2745
+   ],
+   "position_mm": [
+    -6010,
+    0,
+    2274
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    6.01,
+    0.0,
+    2.2745
+   ],
+   "position_mm": [
+    6010,
+    0,
+    2274
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "tile_edge_west",
+   "role": "connector",
+   "position_m": [
+    -6.0,
+    0.0,
+    0.7
+   ],
+   "position_mm": [
+    -6000,
+    0,
+    700
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "mountain_path",
+   "compatible": [
+    "mountain_path",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "tile_edge_east",
+   "role": "connector",
+   "position_m": [
+    6.0,
+    0.0,
+    0.7
+   ],
+   "position_mm": [
+    6000,
+    0,
+    700
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "mountain_path",
+   "compatible": [
+    "mountain_path",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "plateau_edge_sw",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    -6.0,
+    0.7
+   ],
+   "position_mm": [
+    -4000,
+    -6000,
+    700
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "terrain_edge",
+   "compatible": [
+    "terrain_edge",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "plateau_edge_nw",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    6.0,
+    0.7
+   ],
+   "position_mm": [
+    -4000,
+    6000,
+    700
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "terrain_edge",
+   "compatible": [
+    "terrain_edge",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "plateau_edge_se",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    -6.0,
+    0.7
+   ],
+   "position_mm": [
+    4000,
+    -6000,
+    700
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "terrain_edge",
+   "compatible": [
+    "terrain_edge",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "plateau_edge_ne",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    6.0,
+    0.7
+   ],
+   "position_mm": [
+    4000,
+    6000,
+    700
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "terrain_edge",
+   "compatible": [
+    "terrain_edge",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "bridge_deck_mid",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    0.0,
+    0.74
+   ],
+   "position_mm": [
+    0,
+    0,
+    740
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "bridge_deck",
+   "compatible": [
+    "bridge_deck",
+    "character_path"
+   ]
+  },
+  {
+   "name": "stream_surface",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "position_mm": [
+    0,
+    0,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "water",
+   "compatible": [
+    "water",
+    "fx_water"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 4.0,
+  "footprint_m": [
+   12.02,
+   12.0
+  ],
+  "height_m": 4.549,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "tile_edge_west",
+   "tile_edge_east",
+   "plateau_edge_sw",
+   "plateau_edge_nw",
+   "plateau_edge_se",
+   "plateau_edge_ne",
+   "bridge_deck_mid",
+   "stream_surface"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   12.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "4 m 그리드. 12 m x 12 m 산악 현수교 모듈: tile_edge_west/east에서 X축 12 m 주기로 산길(고원 상면 z=0.70)을 이어 붙입니다. 계곡(폭 3.8 m)은 Y축을 따라 흐르고 수면 z≈0.10, 교량 발판 중앙 z≈0.74, 탑 상단 z=4.55.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 12.02,
+   "y": 12.0,
+   "z": 4.549
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   2.2745
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 4.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "nature-04-mountain-timber-suspension-bridge-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-04-mountain-timber-suspension-bridge-module/nature-04-mountain-timber-suspension-bridge-module.glb",
+   "bytes": 12264448,
+   "sha256": "48ac24cfee77a6e3582be298f9ad65776f8becfa10d33e007811810218eb33d7"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/mountain-timber-suspension-bridge-module/f-211ad20e3d5fcceef6ddb123525032ba18e81033d86a87660c94da88ce4ac9e1",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/mountain-timber-suspension-bridge-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/mountain-timber-suspension-bridge-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "nature-04-mountain-timber-suspension-bridge-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/nature-04-mountain-timber-suspension-bridge-module",
+  "release_title": "산악 목조 현수교 모듈 (Mountain Timber Suspension Bridge Module) — 원본 87,268 tris · 2K PBR",
+  "published_at": "2026-12-20T18:02:04Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "nature-04-mountain-timber-suspension-bridge-module.glb",
+    "format": "GLB",
+    "bytes": 12264448,
+    "sha256": "48ac24cfee77a6e3582be298f9ad65776f8becfa10d33e007811810218eb33d7",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-04-mountain-timber-suspension-bridge-module/nature-04-mountain-timber-suspension-bridge-module.glb",
+    "description": "GLB 단일 파일 · 87,268 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "nature-04-mountain-timber-suspension-bridge-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 12176187,
+    "sha256": "a0c82164053f30db385beef373b612a5a4d69a2aead406256f3fbb95f75e4b26",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-04-mountain-timber-suspension-bridge-module/nature-04-mountain-timber-suspension-bridge-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "nature-04-mountain-timber-suspension-bridge-module.blend",
+    "format": "BLEND",
+    "bytes": 10533353,
+    "sha256": "ae5211d1013f68cd901e09af7284188df7e5e33e256aa8c79d31065f4499163a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-04-mountain-timber-suspension-bridge-module/nature-04-mountain-timber-suspension-bridge-module.blend",
+    "description": "Blender 5.0 · 87,268 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "nature-04-mountain-timber-suspension-bridge-module.fbx",
+    "format": "FBX",
+    "bytes": 3981884,
+    "sha256": "590d4e24f5436979a030908876224d95e5083756d4143e92042999c3daf32b90",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-04-mountain-timber-suspension-bridge-module/nature-04-mountain-timber-suspension-bridge-module.fbx",
+    "description": "FBX · 87,268 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "nature-04-mountain-timber-suspension-bridge-module.obj",
+    "format": "OBJ",
+    "bytes": 10213968,
+    "sha256": "4c171d36c448d9c13f33657384e22fa20825f7ddb822a14f46f9eacfbc714a90",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-04-mountain-timber-suspension-bridge-module/nature-04-mountain-timber-suspension-bridge-module.obj",
+    "description": "Wavefront OBJ · 87,268 삼각형 · UV/노멀 · mtllib nature-04-mountain-timber-suspension-bridge-module.mtl"
+   },
+   {
+    "filename": "nature-04-mountain-timber-suspension-bridge-module.mtl",
+    "format": "MTL",
+    "bytes": 2988,
+    "sha256": "7cdaf4a84199fc476e3c2dc6e254096773acf58cd7022274554ea8b140268066",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-04-mountain-timber-suspension-bridge-module/nature-04-mountain-timber-suspension-bridge-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "nature-04-mountain-timber-suspension-bridge-module.stl",
+    "format": "STL",
+    "bytes": 4363484,
+    "sha256": "2d0d058b8d326d36abe4d62e349dd1815a1a6674d36e75564391932334a08f94",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-04-mountain-timber-suspension-bridge-module/nature-04-mountain-timber-suspension-bridge-module.stl",
+    "description": "STL 바이너리 · 87,268 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "nature-04-mountain-timber-suspension-bridge-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 10462835,
+    "sha256": "38713f1d9387482e61a544a6fe18af584a2c1c387929211627fa21241ee23f52",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-04-mountain-timber-suspension-bridge-module/nature-04-mountain-timber-suspension-bridge-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "nature-04-mountain-timber-suspension-bridge-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 39324496,
+    "sha256": "4ca1c1b1d180e33264505002443bcbcf53901330bb390c669310f86ae402fee9",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-04-mountain-timber-suspension-bridge-module/nature-04-mountain-timber-suspension-bridge-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 97,
+ "updated_at": "2026-12-20T18:24:10Z"
+}

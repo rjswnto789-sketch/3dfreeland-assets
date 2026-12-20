@@ -1,0 +1,602 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "supermarket-aisle-shelving-module",
+ "name": {
+  "ko": "대형 마트 진열대 통로 모듈",
+  "en": "Supermarket Aisle Shelving Module"
+ },
+ "category": {
+  "id": "furniture",
+  "ko": "가구",
+  "en": "Furniture"
+ },
+ "description": {
+  "ko": "대형 마트 진열대 통로 모듈(Supermarket Aisle Shelving Module) — Free 3D Model · Free 3D Asset. 4000 x 8015 x 2930 mm(그리드 2 m) 대형 마트 진열대 통로 모듈입니다. 광택 비닐 바닥(황색 경계선·청색 유도선), 천장 LED 트로퍼 5기·환기 그릴·스프링클러·안내 게시판, 좌우 양면 곤돌라 진열대 2열(6베이·5단 선반·상품 페이싱·가격표 레일·헤더 보드·스틸 기둥), 쇼핑 카트 1대(크롬 바스켓·손잡이·바퀴), 바스켓 4단, 프로모션 팔레트와 지관박스 18개·가격표, SALE 입간판(3D 글자), 분리수거함, 천장 현수 AISLE 3 사인이 포함됩니다. Y축 8 m 주기로 통로와 진열대를 이어 붙일 수 있습니다. 크기 4.000 x 8.015 x 2.930 m · 삼각형 28,836개 · 오브젝트 385개 · 재질 19개 · PBR 텍스처 11세트(alu_brushed·cardboard·chrome·lab_panel·plaster·powder_black·powderw·products·retail_floor·shelf_strip·steel_brushed). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-24-supermarket-aisle-shelving-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 마트·편의점·슈퍼마켓 인테리어 모듈, 게임·VR 상점 배경, 리테일 시뮬레이션 용도로 사용할 수 있습니다.",
+  "en": "Supermarket Aisle Shelving Module — free 3D model from 3DFreeland. Category: Furniture. Dimensions: 4.000 × 8.015 × 2.930 m (X width × Y depth × Z height). Triangles: 28,836, 385 meshes. Materials: 19. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/supermarket-aisle-shelving-module"
+ },
+ "tags": [
+  "마트",
+  "슈퍼마켓",
+  "진열대",
+  "곤돌라",
+  "통로",
+  "상품",
+  "가격표",
+  "쇼핑카트",
+  "바스켓",
+  "프로모션",
+  "입간판",
+  "매장모듈",
+  "모듈형",
+  "Supermarket",
+  "Aisle",
+  "Shelving",
+  "Gondola",
+  "Shopping Cart",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"대형 마트 진열대 통로 모듈 (Supermarket Aisle Shelving Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/supermarket-aisle-shelving-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 4.0,
+   "y": 8.015,
+   "z": 2.93
+  },
+  "dimensions_mm": [
+   4000,
+   8015,
+   2930
+  ],
+  "polygons": {
+   "triangles": 28836,
+   "vertices": null,
+   "meshes": 385,
+   "materials": 19
+  },
+  "materials": {
+   "count": 19,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "cardboard",
+    "chrome",
+    "lab_panel",
+    "plaster",
+    "powder_black",
+    "powderw",
+    "products",
+    "retail_floor",
+    "shelf_strip",
+    "steel_brushed"
+   ],
+   "texture_sets_count": 11,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    2.93
+   ],
+   "position_mm": [
+    0,
+    0,
+    2930
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0075,
+    1.465
+   ],
+   "position_mm": [
+    0,
+    -4008,
+    1465
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0075,
+    1.465
+   ],
+   "position_mm": [
+    0,
+    4008,
+    1465
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -2.0,
+    0.0,
+    1.465
+   ],
+   "position_mm": [
+    -2000,
+    0,
+    1465
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    2.0,
+    0.0,
+    1.465
+   ],
+   "position_mm": [
+    2000,
+    0,
+    1465
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "aisle_end_south",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.1
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "aisle_end",
+   "compatible": [
+    "aisle_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "aisle_end_north",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    4.0,
+    0.1
+   ],
+   "position_mm": [
+    0,
+    4000,
+    100
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "aisle_end",
+   "compatible": [
+    "aisle_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "gondola_slot_west",
+   "role": "connector",
+   "position_m": [
+    -1.4,
+    0.0,
+    0.1
+   ],
+   "position_mm": [
+    -1400,
+    0,
+    100
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "shelf_run",
+   "compatible": [
+    "gondola",
+    "shelf_run"
+   ]
+  },
+  {
+   "name": "gondola_slot_east",
+   "role": "connector",
+   "position_m": [
+    1.4,
+    0.0,
+    0.1
+   ],
+   "position_mm": [
+    1400,
+    0,
+    100
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "shelf_run",
+   "compatible": [
+    "gondola",
+    "shelf_run"
+   ]
+  },
+  {
+   "name": "promo_display_slot",
+   "role": "base",
+   "position_m": [
+    0.76,
+    0.3,
+    0.1
+   ],
+   "position_mm": [
+    760,
+    300,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "promo_slot",
+   "compatible": [
+    "promo",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "cart_park_slot",
+   "role": "base",
+   "position_m": [
+    -0.72,
+    -2.3,
+    0.1
+   ],
+   "position_mm": [
+    -720,
+    -2300,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop_floor",
+   "compatible": [
+    "shopping_cart",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "aisle_sign_mount",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    2.76
+   ],
+   "position_mm": [
+    0,
+    0,
+    2760
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "ceiling_mount",
+   "compatible": [
+    "signage",
+    "light"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   4.0,
+   8.015
+  ],
+  "height_m": 2.93,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "aisle_end_south",
+   "aisle_end_north",
+   "gondola_slot_west",
+   "gondola_slot_east",
+   "promo_display_slot",
+   "cart_park_slot",
+   "aisle_sign_mount"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "y"
+  ],
+  "tile_period_m": [
+   null,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 4 m x 8 m 마트 진열대 통로 모듈: aisle_end_south/north에서 Y축 8 m 주기로 통로를 이어 붙입니다. 바닥 z=0.10, 통로 폭 2.0 m(경계선 x=±0.98), 천장 하면 z=2.85.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 4.0,
+   "y": 8.015,
+   "z": 2.93
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.465
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "furniture-24-supermarket-aisle-shelving-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-24-supermarket-aisle-shelving-module/furniture-24-supermarket-aisle-shelving-module.glb",
+   "bytes": 5660196,
+   "sha256": "c752ca13bfd2bf8125f9beb18d07e106045765e1cabd5a09cd7ecdc08b8688af"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/supermarket-aisle-shelving-module/f-56aadd3938a82dda2d10a1b3bd1f37105bb398e29e9ed3360198221c06e7b7db",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/supermarket-aisle-shelving-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/supermarket-aisle-shelving-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "furniture-24-supermarket-aisle-shelving-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-24-supermarket-aisle-shelving-module",
+  "release_title": "대형 마트 진열대 통로 모듈 (Supermarket Aisle Shelving Module) — 원본 28,836 tris · 2K PBR",
+  "published_at": "2026-12-20T18:01:20Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "furniture-24-supermarket-aisle-shelving-module.glb",
+    "format": "GLB",
+    "bytes": 5660196,
+    "sha256": "c752ca13bfd2bf8125f9beb18d07e106045765e1cabd5a09cd7ecdc08b8688af",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-24-supermarket-aisle-shelving-module/furniture-24-supermarket-aisle-shelving-module.glb",
+    "description": "GLB 단일 파일 · 28,836 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "furniture-24-supermarket-aisle-shelving-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 4618068,
+    "sha256": "e96379992bd2f78aff24eef82d72feba99b716178cd4ffa0907e11d8687122db",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-24-supermarket-aisle-shelving-module/furniture-24-supermarket-aisle-shelving-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "furniture-24-supermarket-aisle-shelving-module.blend",
+    "format": "BLEND",
+    "bytes": 4577259,
+    "sha256": "287bf943a346ef1816dda92f396bce30f96daa9ddf17b6f0bf372b313bd62c75",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-24-supermarket-aisle-shelving-module/furniture-24-supermarket-aisle-shelving-module.blend",
+    "description": "Blender 5.0 · 28,836 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "furniture-24-supermarket-aisle-shelving-module.fbx",
+    "format": "FBX",
+    "bytes": 1651676,
+    "sha256": "62c698a7ed18cbd3d4177e6dee7d781bc8958ab1ef8035e03d56f62e687a426f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-24-supermarket-aisle-shelving-module/furniture-24-supermarket-aisle-shelving-module.fbx",
+    "description": "FBX · 28,836 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "furniture-24-supermarket-aisle-shelving-module.obj",
+    "format": "OBJ",
+    "bytes": 2675206,
+    "sha256": "0124b5633e0d849bbe25f11e176c7e381226f1ca0fdb65ffbfb8da5e868c3d7b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-24-supermarket-aisle-shelving-module/furniture-24-supermarket-aisle-shelving-module.obj",
+    "description": "Wavefront OBJ · 28,836 삼각형 · UV/노멀 · mtllib furniture-24-supermarket-aisle-shelving-module.mtl"
+   },
+   {
+    "filename": "furniture-24-supermarket-aisle-shelving-module.mtl",
+    "format": "MTL",
+    "bytes": 4049,
+    "sha256": "885aaad8527fcd6e701eabdf82fd46397df9498e2c22f47af81174c3f2dcee91",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-24-supermarket-aisle-shelving-module/furniture-24-supermarket-aisle-shelving-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "furniture-24-supermarket-aisle-shelving-module.stl",
+    "format": "STL",
+    "bytes": 1441884,
+    "sha256": "7573a98a182c0176d7168b392251795a7e4f3e5e8766e460229c1c3b349c0e8b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-24-supermarket-aisle-shelving-module/furniture-24-supermarket-aisle-shelving-module.stl",
+    "description": "STL 바이너리 · 28,836 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "furniture-24-supermarket-aisle-shelving-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 4517889,
+    "sha256": "f1d563b075caf9e1a26f9ddda09e66ee313004548ecd8df976d6514288e68f05",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-24-supermarket-aisle-shelving-module/furniture-24-supermarket-aisle-shelving-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "furniture-24-supermarket-aisle-shelving-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 13870841,
+    "sha256": "f3752ae525d2b7a985417099f2f2548575b5a4bd6842c418af5dbbf9eab43173",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-24-supermarket-aisle-shelving-module/furniture-24-supermarket-aisle-shelving-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 90,
+ "updated_at": "2026-12-20T18:24:10Z"
+}

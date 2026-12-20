@@ -1,0 +1,629 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "european-cobblestone-plaza-fountain-module",
+ "name": {
+  "ko": "유럽풍 코블스톤 광장 분수대 모듈",
+  "en": "European Cobblestone Plaza Fountain Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "유럽풍 코블스톤 광장 분수대 모듈(European Cobblestone Plaza Fountain Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 4810 mm(그리드 2 m) 유럽풍 코블스톤 광장 분수대 모듈입니다. 부챗살 코블스톤 포장 광장과 화강암 십자·사각 경계석, 배수구 그레이트 4기, 팔각 기단 위 3단 석재 분수대(원형 수반·부조 띠·브래킷 12개·수면·중심 받침·기둥·하단·상단 수반·정상 장식·물줄기 6가닥과 중앙 분수기둥), 주철 가로등 4기(랜턴 유리·창살·뚜껑), 원목 슬랫 벤치 4개, 화강암 화단 2기(꽃·잎), 카페 테이블 세트 3조(의자·파라솔), 석제 화병 4기와 차단 볼라드 4기가 포함됩니다. X·Y축 8 m 주기로 광장을 이어 붙일 수 있습니다. 크기 8.000 x 8.000 x 4.810 m · 삼각형 29,728개 · 오브젝트 293개 · 재질 18개 · PBR 텍스처 12세트(aqua_water·canvas_white·castcrete·cobble·granite·greek_marble·iron·leaf·marble_white·powder_black·terracotta·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-50-european-cobblestone-plaza-fountain-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 유럽 광장·도심 공원 아키비즈, 게임·VR 마을 광장 모듈, 조경 시뮬레이션 용도로 사용할 수 있습니다.",
+  "en": "European Cobblestone Plaza Fountain Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.000 × 8.000 × 4.810 m (X width × Y depth × Z height). Triangles: 29,728, 293 meshes. Materials: 16. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/european-cobblestone-plaza-fountain-module"
+ },
+ "tags": [
+  "광장",
+  "분수대",
+  "코블스톤",
+  "포석",
+  "광장모듈",
+  "가로등",
+  "벤치",
+  "파라솔",
+  "카페테라스",
+  "화단",
+  "화병",
+  "볼라드",
+  "물줄기",
+  "수반",
+  "모듈형",
+  "Plaza",
+  "Fountain",
+  "Cobblestone",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"유럽풍 코블스톤 광장 분수대 모듈 (European Cobblestone Plaza Fountain Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/european-cobblestone-plaza-fountain-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 4.81
+  },
+  "dimensions_mm": [
+   8000,
+   8000,
+   4810
+  ],
+  "polygons": {
+   "triangles": 29728,
+   "vertices": null,
+   "meshes": 293,
+   "materials": 18
+  },
+  "materials": {
+   "count": 18,
+   "pbr": true,
+   "texture_sets": [
+    "aqua_water",
+    "canvas_white",
+    "castcrete",
+    "cobble",
+    "granite",
+    "greek_marble",
+    "iron",
+    "leaf",
+    "marble_white",
+    "powder_black",
+    "terracotta",
+    "workoak"
+   ],
+   "texture_sets_count": 12,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    4.81
+   ],
+   "position_mm": [
+    0,
+    0,
+    4810
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    2.405
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    2405
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    2.405
+   ],
+   "position_mm": [
+    0,
+    4000,
+    2405
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    2.405
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    2405
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    2.405
+   ],
+   "position_mm": [
+    4000,
+    0,
+    2405
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_south",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.18
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    180
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "plaza_tile",
+   "compatible": [
+    "plaza_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_north",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    4.0,
+    0.18
+   ],
+   "position_mm": [
+    0,
+    4000,
+    180
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "plaza_tile",
+   "compatible": [
+    "plaza_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.18
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    180
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "plaza_tile",
+   "compatible": [
+    "plaza_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.18
+   ],
+   "position_mm": [
+    4000,
+    0,
+    180
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "plaza_tile",
+   "compatible": [
+    "plaza_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "fountain_basin_rim",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.82
+   ],
+   "position_mm": [
+    0,
+    0,
+    820
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "water_feature",
+   "compatible": [
+    "fountain",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "bench_slot_south",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -2.62,
+    0.18
+   ],
+   "position_mm": [
+    0,
+    -2620,
+    180
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "bench_slot",
+   "compatible": [
+    "bench",
+    "seating"
+   ]
+  },
+  {
+   "name": "cafe_set_slot_se",
+   "role": "base",
+   "position_m": [
+    2.6,
+    2.6,
+    0.18
+   ],
+   "position_mm": [
+    2600,
+    2600,
+    180
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop_floor",
+   "compatible": [
+    "cafe_table",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "planter_slot_north",
+   "role": "base",
+   "position_m": [
+    0.0,
+    3.06,
+    0.18
+   ],
+   "position_mm": [
+    0,
+    3060,
+    180
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "planter_slot",
+   "compatible": [
+    "planter",
+    "foliage"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.0
+  ],
+  "height_m": 4.81,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_south",
+   "edge_north",
+   "edge_west",
+   "edge_east",
+   "fountain_basin_rim",
+   "bench_slot_south",
+   "cafe_set_slot_se",
+   "planter_slot_north"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x",
+   "y"
+  ],
+  "tile_period_m": [
+   8.0,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 유럽풍 포석 광장 모듈: edge_south/north/west/east에서 사방 8 m 주기로 포석면과 경계석을 이어 붙입니다. 포장면 z=0.18, 분수대 중심 (0,0)·수반 상단 z≈0.82, 가로등 상단 z=4.81.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 4.81
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   2.405
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-50-european-cobblestone-plaza-fountain-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-50-european-cobblestone-plaza-fountain-module/arch-50-european-cobblestone-plaza-fountain-module.glb",
+   "bytes": 7679328,
+   "sha256": "4f9cdb58a184ccd86cc011c17ccb04502ab91f589342c8f543d3c8e8b86f318c"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/european-cobblestone-plaza-fountain-module/f-a3f4046f90002a46ffa08ba5a4b6f101bbb57fcb76108f2d1d20c2f3aac68162",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/european-cobblestone-plaza-fountain-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/european-cobblestone-plaza-fountain-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-50-european-cobblestone-plaza-fountain-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-50-european-cobblestone-plaza-fountain-module",
+  "release_title": "유럽풍 코블스톤 광장 분수대 모듈 (European Cobblestone Plaza Fountain Module) — 원본 29,728 tris · 2K PBR",
+  "published_at": "2026-12-20T17:58:43Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-50-european-cobblestone-plaza-fountain-module.glb",
+    "format": "GLB",
+    "bytes": 7679328,
+    "sha256": "4f9cdb58a184ccd86cc011c17ccb04502ab91f589342c8f543d3c8e8b86f318c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-50-european-cobblestone-plaza-fountain-module/arch-50-european-cobblestone-plaza-fountain-module.glb",
+    "description": "GLB 단일 파일 · 29,728 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-50-european-cobblestone-plaza-fountain-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 7686581,
+    "sha256": "d5ca72114bbeb825dda7b928e26bb0cf595a7336f72e2d526ec5d204a4a268a0",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-50-european-cobblestone-plaza-fountain-module/arch-50-european-cobblestone-plaza-fountain-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-50-european-cobblestone-plaza-fountain-module.blend",
+    "format": "BLEND",
+    "bytes": 7212362,
+    "sha256": "f3d0a3d38e809442dab0c1244849b8b3edbcdf94c10a6dcbc52a61764ac06008",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-50-european-cobblestone-plaza-fountain-module/arch-50-european-cobblestone-plaza-fountain-module.blend",
+    "description": "Blender 5.0 · 29,728 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-50-european-cobblestone-plaza-fountain-module.fbx",
+    "format": "FBX",
+    "bytes": 1467356,
+    "sha256": "5b7804d98fbedbc44f193e3ff3e6ac3a05652a3a0e41bcbad9c66d6d46b1dedd",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-50-european-cobblestone-plaza-fountain-module/arch-50-european-cobblestone-plaza-fountain-module.fbx",
+    "description": "FBX · 29,728 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-50-european-cobblestone-plaza-fountain-module.obj",
+    "format": "OBJ",
+    "bytes": 2783953,
+    "sha256": "09d2d6b6b01055bc58ac9932766ee2f49abc84978e5f3444330ee1b759908c49",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-50-european-cobblestone-plaza-fountain-module/arch-50-european-cobblestone-plaza-fountain-module.obj",
+    "description": "Wavefront OBJ · 29,728 삼각형 · UV/노멀 · mtllib arch-50-european-cobblestone-plaza-fountain-module.mtl"
+   },
+   {
+    "filename": "arch-50-european-cobblestone-plaza-fountain-module.mtl",
+    "format": "MTL",
+    "bytes": 3544,
+    "sha256": "3985974b4c2facd56b4ab91c61d4a841819abd33602152a2637f70fcd49e3763",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-50-european-cobblestone-plaza-fountain-module/arch-50-european-cobblestone-plaza-fountain-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-50-european-cobblestone-plaza-fountain-module.stl",
+    "format": "STL",
+    "bytes": 1486484,
+    "sha256": "7ce753a01597f9d04f2996db7a54be8a05f19931fcaa90f194596da582d1f4f3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-50-european-cobblestone-plaza-fountain-module/arch-50-european-cobblestone-plaza-fountain-module.stl",
+    "description": "STL 바이너리 · 29,728 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-50-european-cobblestone-plaza-fountain-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 7467370,
+    "sha256": "eb699287c3166402de2bf7a4765636ad0c4af8066189bc237001a1209ea3d223",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-50-european-cobblestone-plaza-fountain-module/arch-50-european-cobblestone-plaza-fountain-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-50-european-cobblestone-plaza-fountain-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 22384936,
+    "sha256": "4ba5b7aac7604fb6c4dfe3a6a26440acb933fd20805b1c7589bbeaed4513d258",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-50-european-cobblestone-plaza-fountain-module/arch-50-european-cobblestone-plaza-fountain-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 93,
+ "updated_at": "2026-12-20T18:24:10Z"
+}

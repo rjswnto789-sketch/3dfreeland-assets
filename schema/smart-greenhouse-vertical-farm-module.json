@@ -1,0 +1,628 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "smart-greenhouse-vertical-farm-module",
+ "name": {
+  "ko": "스마트 온실·수직농장 모듈",
+  "en": "Smart Greenhouse Vertical Farm Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "스마트 온실·수직농장 모듈(Smart Greenhouse Vertical Farm Module) — Free 3D Model · Free 3D Asset. 8120 x 8210 x 4900 mm(그리드 2 m) 스마트 온실·수직농장 모듈입니다. 콘크리트 바닥·배수 채널 그레이팅, 알루미늄 박공 유리 온실(처마 3.2 m·용마루 4.8 m·트러스 5개·서까래·킹포스트·퍼린·홈통·지붕·측면·후면 유리), 수직 수경재배대 3대(각 5단·재배 트레이·채소 포기 70개·분홍 LED 식물등·급수·분배·배수관), 재배 작업대 2대(모종 트레이·모종 32개·보조등), 영양액 탱크 2기(밴드·수위계·캡)·펌프·공급관, 환경제어 캐비닛(ui_farm 모니터·버튼), 벽면 환기팬(날개 5개), 천장 식물등 4기, 후벽 관로와 밸브 5개, 수확 상자 3개와 채소, 물뿌리개, 호스가 포함됩니다. -Y면이 열린 실내 모듈이며 X축 8 m 주기로 이어 붙일 수 있습니다. 크기 8.120 x 8.210 x 4.900 m · 삼각형 42,742개 · 오브젝트 625개 · 재질 21개 · PBR 텍스처 13세트(alu_brushed·aqua_water·castcrete·grow_tray·hdpe·leaf·leaf_dark·powder_black·powderw·soil·steel_brushed·tunnel_conc·ui_farm). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-54-smart-greenhouse-vertical-farm-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 스마트팜·수직농장·온실 아키비즈, 도시농업 시뮬레이션, 게임·VR 재배 환경 용도로 사용할 수 있습니다.",
+  "en": "Smart Greenhouse Vertical Farm Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.120 × 8.210 × 4.900 m (X width × Y depth × Z height). Triangles: 42,742, 625 meshes. Materials: 20. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/smart-greenhouse-vertical-farm-module"
+ },
+ "tags": [
+  "온실",
+  "수직농장",
+  "스마트팜",
+  "수경재배",
+  "재배대",
+  "식물등",
+  "유리온실",
+  "영양액",
+  "채소",
+  "환기팬",
+  "농업모듈",
+  "모듈형",
+  "Greenhouse",
+  "Vertical Farm",
+  "Hydroponic",
+  "Smart Farm",
+  "Glasshouse",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"스마트 온실·수직농장 모듈 (Smart Greenhouse Vertical Farm Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/smart-greenhouse-vertical-farm-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.12,
+   "y": 8.21,
+   "z": 4.9
+  },
+  "dimensions_mm": [
+   8120,
+   8210,
+   4900
+  ],
+  "polygons": {
+   "triangles": 42742,
+   "vertices": null,
+   "meshes": 625,
+   "materials": 21
+  },
+  "materials": {
+   "count": 21,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "aqua_water",
+    "castcrete",
+    "grow_tray",
+    "hdpe",
+    "leaf",
+    "leaf_dark",
+    "powder_black",
+    "powderw",
+    "soil",
+    "steel_brushed",
+    "tunnel_conc",
+    "ui_farm"
+   ],
+   "texture_sets_count": 13,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    4.9
+   ],
+   "position_mm": [
+    0,
+    0,
+    4900
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.105,
+    2.45
+   ],
+   "position_mm": [
+    0,
+    -4105,
+    2450
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.105,
+    2.45
+   ],
+   "position_mm": [
+    0,
+    4105,
+    2450
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.06,
+    0.0,
+    2.45
+   ],
+   "position_mm": [
+    -4060,
+    0,
+    2450
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.06,
+    0.0,
+    2.45
+   ],
+   "position_mm": [
+    4060,
+    0,
+    2450
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "greenhouse_end_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.12
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    120
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "greenhouse_tile",
+   "compatible": [
+    "greenhouse_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "greenhouse_end_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.12
+   ],
+   "position_mm": [
+    4000,
+    0,
+    120
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "greenhouse_tile",
+   "compatible": [
+    "greenhouse_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "entry_front",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -3.9,
+    0.12
+   ],
+   "position_mm": [
+    0,
+    -3900,
+    120
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "room_entry",
+   "compatible": [
+    "room_entry",
+    "visitor_flow"
+   ]
+  },
+  {
+   "name": "tower_rack_slot_west",
+   "role": "base",
+   "position_m": [
+    -2.45,
+    0.65,
+    0.12
+   ],
+   "position_mm": [
+    -2450,
+    650,
+    120
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "grow_rack_slot",
+   "compatible": [
+    "grow_rack",
+    "planter"
+   ]
+  },
+  {
+   "name": "tower_rack_slot_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.65,
+    0.12
+   ],
+   "position_mm": [
+    0,
+    650,
+    120
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "grow_rack_slot",
+   "compatible": [
+    "grow_rack",
+    "planter"
+   ]
+  },
+  {
+   "name": "tower_rack_slot_east",
+   "role": "base",
+   "position_m": [
+    2.45,
+    0.65,
+    0.12
+   ],
+   "position_mm": [
+    2450,
+    650,
+    120
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "grow_rack_slot",
+   "compatible": [
+    "grow_rack",
+    "planter"
+   ]
+  },
+  {
+   "name": "bench_slot_west",
+   "role": "base",
+   "position_m": [
+    -1.9,
+    -1.25,
+    0.12
+   ],
+   "position_mm": [
+    -1900,
+    -1250,
+    120
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "bench_slot",
+   "compatible": [
+    "planting_bench",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "ridge_mount",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    0.0,
+    4.8
+   ],
+   "position_mm": [
+    0,
+    0,
+    4800
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "roof_mount",
+   "compatible": [
+    "solar_panel",
+    "vent"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.12,
+   8.21
+  ],
+  "height_m": 4.9,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "greenhouse_end_west",
+   "greenhouse_end_east",
+   "entry_front",
+   "tower_rack_slot_west",
+   "tower_rack_slot_center",
+   "tower_rack_slot_east",
+   "bench_slot_west",
+   "ridge_mount"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 스마트 온실 모듈(-Y 개방): greenhouse_end_west/east에서 X축 8 m 주기로 온실 골조를 이어 붙입니다. 바닥 z=0.12, 처마 z=3.2, 용마루 z=4.9, 수직재배대 3대(x=-2.45/0/2.45, y=0.65).",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.12,
+   "y": 8.21,
+   "z": 4.9
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   2.45
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-54-smart-greenhouse-vertical-farm-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.glb",
+   "bytes": 7441164,
+   "sha256": "5fef68057c7c61d272d95431418c1e147b21c13749940f0d1e7b82e6ae2d8e6a"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/smart-greenhouse-vertical-farm-module/f-fe59633218ae9d740342e605c90d32ab728bf1e2328a71c50643fbaf8d4637e7",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/smart-greenhouse-vertical-farm-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/smart-greenhouse-vertical-farm-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-54-smart-greenhouse-vertical-farm-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-54-smart-greenhouse-vertical-farm-module",
+  "release_title": "스마트 온실·수직농장 모듈 (Smart Greenhouse Vertical Farm Module) — 원본 42,742 tris · 2K PBR",
+  "published_at": "2026-12-20T18:04:36Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-54-smart-greenhouse-vertical-farm-module.glb",
+    "format": "GLB",
+    "bytes": 7441164,
+    "sha256": "5fef68057c7c61d272d95431418c1e147b21c13749940f0d1e7b82e6ae2d8e6a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.glb",
+    "description": "GLB 단일 파일 · 42,742 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-54-smart-greenhouse-vertical-farm-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 7337462,
+    "sha256": "60b9daafe22ea2280f878131c47150e254d4cb6012bc2ec26c543a9bb6ff06f6",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-54-smart-greenhouse-vertical-farm-module.blend",
+    "format": "BLEND",
+    "bytes": 6302204,
+    "sha256": "e45abf783686b51891c602b878cf38ed280818f03f9cd8c5f65f98613a5e9a4e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.blend",
+    "description": "Blender 5.0 · 42,742 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-54-smart-greenhouse-vertical-farm-module.fbx",
+    "format": "FBX",
+    "bytes": 2669724,
+    "sha256": "24fbb7684b30f3a14b5ccd8b81fd768abde950978b109a5da9d460719a9bbc9b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.fbx",
+    "description": "FBX · 42,742 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-54-smart-greenhouse-vertical-farm-module.obj",
+    "format": "OBJ",
+    "bytes": 4147145,
+    "sha256": "65014f65724fa0fabe41ecef04e5c57c3ac0ecdf9429965779622a58924151d7",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.obj",
+    "description": "Wavefront OBJ · 42,742 삼각형 · UV/노멀 · mtllib arch-54-smart-greenhouse-vertical-farm-module.mtl"
+   },
+   {
+    "filename": "arch-54-smart-greenhouse-vertical-farm-module.mtl",
+    "format": "MTL",
+    "bytes": 4325,
+    "sha256": "9ba5b01eefd269841000f86a5b00e8f8e6206c2d7fcd68c721eb6037b1315297",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-54-smart-greenhouse-vertical-farm-module.stl",
+    "format": "STL",
+    "bytes": 2137184,
+    "sha256": "a69249b6a048c0cabd53f418fa4cdd4f65087fd8b13a128a75b57b31c621fc05",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module.stl",
+    "description": "STL 바이너리 · 42,742 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-54-smart-greenhouse-vertical-farm-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 7034782,
+    "sha256": "fa7db83bc9eb73814b9f0e74dc6e9c97d7d9e300387ca99b6d85ab008e2a10b1",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-54-smart-greenhouse-vertical-farm-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 20837614,
+    "sha256": "cdd1224697464da80b289b39a6fd834a4b4d9e30da96bdec04ff2e2e2a70624b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-54-smart-greenhouse-vertical-farm-module/arch-54-smart-greenhouse-vertical-farm-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 93,
+ "updated_at": "2026-12-20T18:24:10Z"
+}

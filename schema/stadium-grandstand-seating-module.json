@@ -1,0 +1,626 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "stadium-grandstand-seating-module",
+ "name": {
+  "ko": "현대식 스포츠 스타디움 관중석 모듈",
+  "en": "Modern Sports Stadium Grandstand Seating Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "현대식 스포츠 스타디움 관중석 모듈(Modern Sports Stadium Grandstand Seating Module) — Free 3D Model · Free 3D Asset. 12000 x 12000 x 9750 mm(그리드 4 m) 현대식 스포츠 스타디움 관중석 모듈입니다. 콘크리트 기초와 전면 파라펫(코핑·크래시 레일·LED 광고판 ad_poster), 12단 계단식 콘크리트 관람석(안전 황색 노징·좌우 통로 계단), 머리받침·사이드윙이 있는 몰드 플라스틱 버킷 시트 240석(스틸 스탠드), 통로 난간 2열, 후면 벽(터널 출입구 2곳·황색 포털·코니스), 캔틸레버 강철 지붕(트러스 기둥 4본·경사 스트럿·타이빔·박스 거더·서브빔 12개·루프 패널·하부 판·LED 파스카·투광등 4기), 전광판(ui_score)과 측면 종벽이 포함됩니다. X축 12 m 주기로 관중석을 이어 붙일 수 있습니다. 크기 12.000 x 12.000 x 9.750 m · 삼각형 45,078개 · 오브젝트 243개 · 재질 18개 · PBR 텍스처 10세트(ad_poster·alu_brushed·castcrete·corrug·hazardstripe·powder_black·scifi_panel·steel_brushed·tunnel_conc·ui_score). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-52-stadium-grandstand-seating-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 경기장·스타디움 아키비즈, 스포츠 시뮬레이션, 게임·VR 경기장 환경 용도로 사용할 수 있습니다.",
+  "en": "Modern Sports Stadium Grandstand Seating Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 12.000 × 12.000 × 9.750 m (X width × Y depth × Z height). Triangles: 45,078, 243 meshes. Materials: 15. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/stadium-grandstand-seating-module"
+ },
+ "tags": [
+  "스타디움",
+  "경기장",
+  "관중석",
+  "그랜드스탠드",
+  "좌석",
+  "캐노피",
+  "트러스",
+  "투광등",
+  "전광판",
+  "광고판",
+  "계단",
+  "난간",
+  "경기장모듈",
+  "모듈형",
+  "Stadium",
+  "Grandstand",
+  "Seating",
+  "Bleachers",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"현대식 스포츠 스타디움 관중석 모듈 (Modern Sports Stadium Grandstand Seating Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/stadium-grandstand-seating-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 12.0,
+   "y": 12.0,
+   "z": 9.75
+  },
+  "dimensions_mm": [
+   12000,
+   12000,
+   9750
+  ],
+  "polygons": {
+   "triangles": 45078,
+   "vertices": null,
+   "meshes": 243,
+   "materials": 18
+  },
+  "materials": {
+   "count": 18,
+   "pbr": true,
+   "texture_sets": [
+    "ad_poster",
+    "alu_brushed",
+    "castcrete",
+    "corrug",
+    "hazardstripe",
+    "powder_black",
+    "scifi_panel",
+    "steel_brushed",
+    "tunnel_conc",
+    "ui_score"
+   ],
+   "texture_sets_count": 10,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 4.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    9.75
+   ],
+   "position_mm": [
+    0,
+    0,
+    9750
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -6.0,
+    4.875
+   ],
+   "position_mm": [
+    0,
+    -6000,
+    4875
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    6.0,
+    4.875
+   ],
+   "position_mm": [
+    0,
+    6000,
+    4875
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -6.0,
+    0.0,
+    4.875
+   ],
+   "position_mm": [
+    -6000,
+    0,
+    4875
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    6.0,
+    0.0,
+    4.875
+   ],
+   "position_mm": [
+    6000,
+    0,
+    4875
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "stand_end_west",
+   "role": "connector",
+   "position_m": [
+    -6.0,
+    0.0,
+    0.4
+   ],
+   "position_mm": [
+    -6000,
+    0,
+    400
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "grandstand_tile",
+   "compatible": [
+    "grandstand_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "stand_end_east",
+   "role": "connector",
+   "position_m": [
+    6.0,
+    0.0,
+    0.4
+   ],
+   "position_mm": [
+    6000,
+    0,
+    400
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "grandstand_tile",
+   "compatible": [
+    "grandstand_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "pitch_side_front",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -5.8,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    -5800,
+    0
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "pitch_edge",
+   "compatible": [
+    "pitch",
+    "playing_field"
+   ]
+  },
+  {
+   "name": "seat_block_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    -0.9,
+    2.1
+   ],
+   "position_mm": [
+    0,
+    -900,
+    2100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seat_block",
+   "compatible": [
+    "spectator",
+    "seat_block"
+   ]
+  },
+  {
+   "name": "aisle_center_left",
+   "role": "connector",
+   "position_m": [
+    -3.0,
+    0.0,
+    2.0
+   ],
+   "position_mm": [
+    -3000,
+    0,
+    2000
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "aisle",
+   "compatible": [
+    "aisle",
+    "pedestrian_flow"
+   ]
+  },
+  {
+   "name": "tunnel_portal_west",
+   "role": "connector",
+   "position_m": [
+    -3.6,
+    3.67,
+    4.1
+   ],
+   "position_mm": [
+    -3600,
+    3670,
+    4100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "vomitory",
+   "compatible": [
+    "tunnel",
+    "pedestrian_flow"
+   ]
+  },
+  {
+   "name": "tunnel_portal_east",
+   "role": "connector",
+   "position_m": [
+    3.6,
+    3.67,
+    4.1
+   ],
+   "position_mm": [
+    3600,
+    3670,
+    4100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "vomitory",
+   "compatible": [
+    "tunnel",
+    "pedestrian_flow"
+   ]
+  },
+  {
+   "name": "roof_top_mount",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    0.35,
+    9.75
+   ],
+   "position_mm": [
+    0,
+    350,
+    9750
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "roof_mount",
+   "compatible": [
+    "roof_equipment",
+    "floodlight"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 4.0,
+  "footprint_m": [
+   12.0,
+   12.0
+  ],
+  "height_m": 9.75,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "stand_end_west",
+   "stand_end_east",
+   "pitch_side_front",
+   "seat_block_center",
+   "aisle_center_left",
+   "tunnel_portal_west",
+   "tunnel_portal_east",
+   "roof_top_mount"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   12.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "4 m 그리드. 12 m x 12 m 스타디움 관중석 모듈: stand_end_west/east에서 X축 12 m 주기로 관중석을 이어 붙입니다. 경기장 측 = -Y, 12단 관람석(최고 대지 z≈6.4), 지붕 상면 z=9.75.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 12.0,
+   "y": 12.0,
+   "z": 9.75
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   4.875
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 4.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-52-stadium-grandstand-seating-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.glb",
+   "bytes": 6691704,
+   "sha256": "f7e199f1fee478d4ba5207ee79883f72c62c802549738855e6ff9ba191e7ef12"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/stadium-grandstand-seating-module/f-3b03b2a39b3cb6369a0207bfc8e26c2e9b26aca67e397e8f47a01a416293c26c",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/stadium-grandstand-seating-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/stadium-grandstand-seating-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-52-stadium-grandstand-seating-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-52-stadium-grandstand-seating-module",
+  "release_title": "현대식 스포츠 스타디움 관중석 모듈 (Modern Sports Stadium Grandstand Seating Module) — 원본 45,078 tris · 2K PBR",
+  "published_at": "2026-12-20T18:00:42Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-52-stadium-grandstand-seating-module.glb",
+    "format": "GLB",
+    "bytes": 6691704,
+    "sha256": "f7e199f1fee478d4ba5207ee79883f72c62c802549738855e6ff9ba191e7ef12",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.glb",
+    "description": "GLB 단일 파일 · 45,078 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-52-stadium-grandstand-seating-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 4904319,
+    "sha256": "9b0d31bfcf3c2f1228f90627b054dccb5a3e6d11644a66385430e0cc9d7a1e45",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-52-stadium-grandstand-seating-module.blend",
+    "format": "BLEND",
+    "bytes": 4701835,
+    "sha256": "1713e9e6a566f0c1fbdf967cf0a7befd96ceff96a5784cb58c6f2663c7e0b8a8",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.blend",
+    "description": "Blender 5.0 · 45,078 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-52-stadium-grandstand-seating-module.fbx",
+    "format": "FBX",
+    "bytes": 1383820,
+    "sha256": "aa7d0bf6d74492a416f17a7deef5950507e6cbe7b839c01e4233c8f22fbc1a29",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.fbx",
+    "description": "FBX · 45,078 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-52-stadium-grandstand-seating-module.obj",
+    "format": "OBJ",
+    "bytes": 3737413,
+    "sha256": "95669c910e68b5e908a6593c39d5e5688861d0c4156e93136b3b2f371844b62d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.obj",
+    "description": "Wavefront OBJ · 45,078 삼각형 · UV/노멀 · mtllib arch-52-stadium-grandstand-seating-module.mtl"
+   },
+   {
+    "filename": "arch-52-stadium-grandstand-seating-module.mtl",
+    "format": "MTL",
+    "bytes": 3197,
+    "sha256": "92f733f859f9eaf8d7b17317c6f03c19499eb1b00109d547fb78e812decb280a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-52-stadium-grandstand-seating-module.stl",
+    "format": "STL",
+    "bytes": 2253984,
+    "sha256": "5b14e6d5e6b9e6a4b2656356460de4f0c51434e261fbbffd1bc8a920beba35a4",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.stl",
+    "description": "STL 바이너리 · 45,078 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-52-stadium-grandstand-seating-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 4646814,
+    "sha256": "b6e3a43a8b2b8a023ed0df01b91ea4d9bbca8b7cb9aac261b196d36259838fed",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-52-stadium-grandstand-seating-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 14879225,
+    "sha256": "8329e5a892d9dc3c33039cf83a76ab629e5d2481f7a5a7e7007645c986fca01f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 90,
+ "updated_at": "2026-12-20T18:24:10Z"
+}

@@ -1,16 +1,16 @@
 # 3DFreeland AI Agent Asset Network
 
-> 3DFreeland(3D 프리랜드)가 공개하는 무료 3D 에셋 314종을 AI 에이전트가 자연어로 검색·조회·추천받아 로그인 없이 다운로드받을 수 있게 정리한 공개 정적 JSON API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 출처 표시(3DFreeland · 최건주) 시 상업 이용·개작이 가능합니다. 사람이 쓰는 페이지: https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html
+> 3DFreeland(3D 프리랜드)가 공개하는 무료 3D 에셋 324종을 AI 에이전트가 자연어로 검색·조회·추천받아 로그인 없이 다운로드받을 수 있게 정리한 공개 정적 JSON API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 출처 표시(3DFreeland · 최건주) 시 상업 이용·개작이 가능합니다. 사람이 쓰는 페이지: https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html
 
 ## API 엔드포인트
-- [assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json): 에셋 314종 전체 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100), 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game, pc-game, web, vr-ar, archviz, render, 3d-printing), 비로그인 직링크 다운로드 URL (HTTP 200, CORS `*`) · 모듈형 에셋은 `modular_schema`(그리드·attachment_points·collision) 포함
+- [assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json): 에셋 324종 전체 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100), 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game, pc-game, web, vr-ar, archviz, render, 3d-printing), 비로그인 직링크 다운로드 URL (HTTP 200, CORS `*`) · 모듈형 에셋은 `modular_schema`(그리드·attachment_points·collision) 포함
 - [mcp-manifest.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/mcp-manifest.json): MCP 도구 정의 9종 — `search_3d_assets`, `get_3d_asset`, `get_ready_to_use_asset`, `batch_get_3d_assets`, `convert_3d_model`, `optimize_3d_model`, `repair_3d_model`, `check_3d_license`, `generate_3d_scene` + 전송(stdio·Streamable HTTP·SSE)·설치 안내
 - [3dfreeland_mcp_server.py](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/3dfreeland_mcp_server.py): 위 9개 도구를 구현한 MCP 서버 v2.1.0 (Python 3.9+ 표준 라이브러리만, stdio + `--http` Streamable HTTP/SSE/REST)
 - [AI 장면 생성기](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/scene_generator): 자연어 → 카탈로그 에셋 자동 배치 + 절차적 환경 → 실제 .glb 엔진(Python·JS) · 브라우저 페이지 https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html
 - [openapi.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/openapi/openapi.json): OpenAPI 3.1.0 명세 (ChatGPT Custom GPT Actions·REST 클라이언트용)
 - [SDK] Python `sdk/python` (`from dfreeland import Client`) · JavaScript/TypeScript `sdk/js` (`import { Client } from "3dfreeland"`) — 검색·바로쓰기·다운로드·변환·최적화·복구 내장
 - [AI 연결 설정](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/ai-configs): Claude Desktop/Code, Cursor, VS Code Copilot, Windsurf, Cline, Roo Code, Codex, Gemini, ChatGPT 설정 파일
-- [catalog/assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/catalog/assets.json): GitHub Releases 원본 7종 포맷 패키지 카탈로그 (160종, SHA-256·직링크)
+- [catalog/assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/catalog/assets.json): GitHub Releases 원본 7종 포맷 패키지 카탈로그 (170종, SHA-256·직링크)
 - [Live 3DFreeland 사이트](https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site): 사람이 보는 에셋 페이지 · 각 에셋 페이지 `https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/{id}`
 
 ## 빠른 사용법
@@ -49,22 +49,22 @@ MCP 서버 (도구 9종, 의존성 0):
 - 다른 AI 설정 파일: `https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/ai-configs` · OpenAPI 3.1: `https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/openapi/openapi.json` · 설치 문서: `https://rjswnto789-sketch.github.io/3dfreeland-assets/`
 
 ## 에셋 데이터 요약
-- 전체 314종 · GitHub Releases 원본 7종 포맷 패키지 160종 · 치수 공개 314종
-- 카테고리: 가구 42, 소품 112, 건축 69, 자연 23, 게임 소품 23, 건축·도시 21, SF 23, 캐릭터·동물 1
-- 용도별 태그: mobile-game 155, pc-game 304, web 268, vr-ar 303, archviz 268, render 285, 3d-printing 160
+- 전체 324종 · GitHub Releases 원본 7종 포맷 패키지 170종 · 치수 공개 324종
+- 카테고리: 가구 44, 소품 112, 건축 74, 자연 24, 게임 소품 24, 건축·도시 21, SF 24, 캐릭터·동물 1
+- 용도별 태그: mobile-game 164, pc-game 314, web 278, vr-ar 313, archviz 276, render 295, 3d-printing 170
 - 품질 점수: PBR 텍스처(30) + 메시 밀도(25) + 텍스처 해상도(20) + 완성도(25) = 0~100점
-- 실제 치수: GLB POSITION bounds 실측 267종, 릴리스 스펙 40종, 설명 표기 4종, 라이브 스펙 3종
-- 모듈형 표준 스키마(modular_schema): 그리드 2/4 m · 원점 floor_center · Z-up/-Y · attachment_points · collision · license — 30종 포함
+- 실제 치수: GLB POSITION bounds 실측 267종, 릴리스 스펙 50종, 설명 표기 4종, 라이브 스펙 3종
+- 모듈형 표준 스키마(modular_schema): 그리드 2/4 m · 원점 floor_center · Z-up/-Y · attachment_points · collision · license — 40종 포함
 
 ## 대표 에셋 (품질 점수 상위)
 - `wine-cellar-cabinet-oak` — 대형 원목 와인 셀러 & 진열장 / Large Oak Wine Cellar Cabinet & Glass-Door Wine Display · 가구 · 116,974 tris · 품질 97 · 2.50×0.81×2.73 m · CC BY 4.0
 - `charcoal-bbq-grill-cart` — 숯불 바비큐 그릴 / Charcoal BBQ Grill Cart · 소품 · 115,710 tris · 품질 97 · 1.40×0.70×1.24 m · CC BY 4.0
 - `outdoor-concert-stage-led-wall` — 대형 야외 콘서트 레이허 스테이지 & LED 월 / Outdoor Festival Concert Stage with Truss Roof & LED Video Wall · 건축 · 109,862 tris · 품질 97 · 17.43×14.40×9.29 m · CC BY 4.0
 - `greenhouse-hydroponic-rack` — 스마트 온실 하우스 & 수경재배 랙 / Smart Greenhouse with Hydroponic Growing Racks & Nutrient Tank · 건축 · 99,282 tris · 품질 97 · 5.20×3.61×2.85 m · CC BY 4.0
+- `mountain-timber-suspension-bridge-module` — 산악 목조 현수교 모듈 / Mountain Timber Suspension Bridge Module · 자연 · 87,268 tris · 품질 97 · 12.02×12.00×4.55 m · CC BY 4.0
 - `airport-jet-bridge-gate-module` — 공항 탑승교(제트브리지) & 게이트 라운지 모듈 / Airport Jet Bridge & Boarding Gate Lounge Module · 건축 · 80,966 tris · 품질 97 · 12.22×12.10×5.81 m · CC BY 4.0
 - `dome-glamping-tent-deck` — 야외 돔 글램핑 텐트 & 원목 데크 / Outdoor Dome Glamping Tent & Timber Deck · 건축 · 76,028 tris · 품질 97 · 5.20×5.18×2.15 m · CC BY 4.0
 - `cliff-rock-terrain-tile` — 절벽 암반 지형 타일 / Stratified Cliff Rock Terrain Tile with Pines & Climbing Rope · 자연 · 75,178 tris · 품질 97 · 12.16×12.57×12.27 m · CC BY 4.0
-- `camper-caravan-trailer-compact` — 캠핑용 소형 카라반 트레일러 & 어닝 / Compact Camper Caravan Trailer with Canvas Awning · 소품 · 69,392 tris · 품질 97 · 6.17×4.88×2.73 m · CC BY 4.0
 
 ## 라이선스 · 출처 표시
 - CC BY 4.0: 출처 표시(3DFreeland · 최건주, https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html) 시 상업 이용·재배포·개작 가능

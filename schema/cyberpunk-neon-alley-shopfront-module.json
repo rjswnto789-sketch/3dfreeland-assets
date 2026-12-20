@@ -1,0 +1,628 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "cyberpunk-neon-alley-shopfront-module",
+ "name": {
+  "ko": "사이버펑크 네온 골목 상가 모듈",
+  "en": "Cyberpunk Neon Alley Shopfront Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "사이버펑크 네온 골목 상가 모듈(Cyberpunk Neon Alley Shopfront Module) — Free 3D Model · Free 3D Asset. 8140 x 8220 x 10010 mm(그리드 2 m) 사이버펑크 네온 골목 상가 모듈입니다. 젖은 아스팔트 골목(차선 표시·중앙 배수 그레이트·물웅덩이 4개), 좌우 3층 상가 블록(오염된 패널 외벽·필라스터·층간 밴드·롤셔터 상점 4곳·진열창 화면·간판 박스·발광 네온관), 2·3층 창(불빛·유리·멀리언·선반)과 에어컨 실외기·배관·덕트, 수직 네온 간판 3기(양면), 골목을 가로지르는 홀로그램 광고판(ui_cyber), 가공 케이블 5조와 홍등 줄 6조, 비상계단 캣워크·계단·난간, 자판기 2기, 포장마차(카운터·스툴 4개·지붕·처마·메뉴판·냄비 3개·네온), 적재물·안전콘·스팀 벤트가 포함됩니다. Y축 8 m 주기로 골목을 이어 붙일 수 있습니다. 크기 8.140 x 8.220 x 10.010 m · 삼각형 25,816개 · 오브젝트 334개 · 재질 27개 · PBR 텍스처 12세트(asphalt·canvas_white·corrug·cyber_sign·cyber_wall·grate·hazardstripe·powder_black·scifi_floor·steel_brushed·ui_cyber·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-51-cyberpunk-neon-alley-shopfront-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 사이버펑크 도시·근미래 골목 게임 레벨 모듈, SF 영화풍 배경, VR 환경 용도로 사용할 수 있습니다.",
+  "en": "Cyberpunk Neon Alley Shopfront Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.140 × 8.220 × 10.010 m (X width × Y depth × Z height). Triangles: 25,816, 334 meshes. Materials: 26. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/cyberpunk-neon-alley-shopfront-module"
+ },
+ "tags": [
+  "사이버펑크",
+  "네온",
+  "골목",
+  "상가",
+  "홍등",
+  "포장마차",
+  "자판기",
+  "홀로그램",
+  "롤셔터",
+  "간판",
+  "비상계단",
+  "야경",
+  "도시모듈",
+  "모듈형",
+  "Cyberpunk",
+  "Neon Alley",
+  "Shopfront",
+  "Hologram",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"사이버펑크 네온 골목 상가 모듈 (Cyberpunk Neon Alley Shopfront Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/cyberpunk-neon-alley-shopfront-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.14,
+   "y": 8.22,
+   "z": 10.01
+  },
+  "dimensions_mm": [
+   8140,
+   8220,
+   10010
+  ],
+  "polygons": {
+   "triangles": 25816,
+   "vertices": null,
+   "meshes": 334,
+   "materials": 27
+  },
+  "materials": {
+   "count": 27,
+   "pbr": true,
+   "texture_sets": [
+    "asphalt",
+    "canvas_white",
+    "corrug",
+    "cyber_sign",
+    "cyber_wall",
+    "grate",
+    "hazardstripe",
+    "powder_black",
+    "scifi_floor",
+    "steel_brushed",
+    "ui_cyber",
+    "workoak"
+   ],
+   "texture_sets_count": 12,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    10.01
+   ],
+   "position_mm": [
+    0,
+    0,
+    10010
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.11,
+    5.005
+   ],
+   "position_mm": [
+    0,
+    -4110,
+    5005
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.11,
+    5.005
+   ],
+   "position_mm": [
+    0,
+    4110,
+    5005
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.07,
+    0.0,
+    5.005
+   ],
+   "position_mm": [
+    -4070,
+    0,
+    5005
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.07,
+    0.0,
+    5.005
+   ],
+   "position_mm": [
+    4070,
+    0,
+    5005
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "alley_end_south",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.16
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    160
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "alley_lane",
+   "compatible": [
+    "alley_lane",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "alley_end_north",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    4.0,
+    0.16
+   ],
+   "position_mm": [
+    0,
+    4000,
+    160
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "alley_lane",
+   "compatible": [
+    "alley_lane",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "vending_slot_west",
+   "role": "base",
+   "position_m": [
+    -1.23,
+    -3.3,
+    0.2
+   ],
+   "position_mm": [
+    -1230,
+    -3300,
+    200
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop_floor",
+   "compatible": [
+    "vending_machine",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "stall_counter",
+   "role": "front",
+   "position_m": [
+    0.95,
+    -1.2,
+    1.27
+   ],
+   "position_mm": [
+    950,
+    -1200,
+    1270
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "stall_counter",
+   "compatible": [
+    "stall",
+    "vendor"
+   ]
+  },
+  {
+   "name": "billboard_mount",
+   "role": "mount",
+   "position_m": [
+    -0.98,
+    -1.5,
+    6.9
+   ],
+   "position_mm": [
+    -980,
+    -1500,
+    6900
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "billboard_mount",
+   "compatible": [
+    "hologram",
+    "signage"
+   ]
+  },
+  {
+   "name": "roof_mount_west",
+   "role": "mount",
+   "position_m": [
+    -2.75,
+    0.0,
+    8.6
+   ],
+   "position_mm": [
+    -2750,
+    0,
+    8600
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "roof_mount",
+   "compatible": [
+    "roof_equipment",
+    "antenna"
+   ]
+  },
+  {
+   "name": "roof_mount_east",
+   "role": "mount",
+   "position_m": [
+    2.75,
+    0.0,
+    8.6
+   ],
+   "position_mm": [
+    2750,
+    0,
+    8600
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "roof_mount",
+   "compatible": [
+    "roof_equipment",
+    "antenna"
+   ]
+  },
+  {
+   "name": "steam_vent",
+   "role": "base",
+   "position_m": [
+    0.0,
+    2.4,
+    0.16
+   ],
+   "position_mm": [
+    0,
+    2400,
+    160
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "steam_vent",
+   "compatible": [
+    "fx_vent",
+    "prop_floor"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.14,
+   8.22
+  ],
+  "height_m": 10.01,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "alley_end_south",
+   "alley_end_north",
+   "vending_slot_west",
+   "stall_counter",
+   "billboard_mount",
+   "roof_mount_west",
+   "roof_mount_east",
+   "steam_vent"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "y"
+  ],
+  "tile_period_m": [
+   null,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 네온 골목 모듈: alley_end_south/north에서 Y축 8 m 주기로 골목(폭 3.3 m, 노면 z=0.16)을 이어 붙입니다. 좌우 상가 블록 높이 약 8.6 m, 옥상 난간 상단 z=10.01.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.14,
+   "y": 8.22,
+   "z": 10.01
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   5.005
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.glb",
+   "bytes": 6780868,
+   "sha256": "4ea683b4d751b174fc61030047042ee7baeefca9ddc747ef2ed60dc61b165110"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/cyberpunk-neon-alley-shopfront-module/f-d6f13b2b5f8128483a293bf6b7d6ac5c64e8d0e2f54fd3d6786faf1dbb14cf55",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/cyberpunk-neon-alley-shopfront-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/cyberpunk-neon-alley-shopfront-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-51-cyberpunk-neon-alley-shopfront-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-51-cyberpunk-neon-alley-shopfront-module",
+  "release_title": "사이버펑크 네온 골목 상가 모듈 (Cyberpunk Neon Alley Shopfront Module) — 원본 25,816 tris · 2K PBR",
+  "published_at": "2026-12-20T18:00:04Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.glb",
+    "format": "GLB",
+    "bytes": 6780868,
+    "sha256": "4ea683b4d751b174fc61030047042ee7baeefca9ddc747ef2ed60dc61b165110",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.glb",
+    "description": "GLB 단일 파일 · 25,816 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-51-cyberpunk-neon-alley-shopfront-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 6309606,
+    "sha256": "22ccc080489c233a15481e05cc292ec82300d4dd5e058decf1bd41d2109ab32f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.blend",
+    "format": "BLEND",
+    "bytes": 5893150,
+    "sha256": "2d5a5c5bb1827755efbf1ecaf8cd220bfc47737c00715c412aacfcb45d04749b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.blend",
+    "description": "Blender 5.0 · 25,816 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.fbx",
+    "format": "FBX",
+    "bytes": 1453020,
+    "sha256": "726d85cdfc02802b12efc9e2efb12fbfb7ae3e08a37dc67d1f6f21a54e993094",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.fbx",
+    "description": "FBX · 25,816 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.obj",
+    "format": "OBJ",
+    "bytes": 2300586,
+    "sha256": "5fd8313049a76b6ea35c86c0bb1e8030a4d6f361b4dc6c8db3011330716ab441",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.obj",
+    "description": "Wavefront OBJ · 25,816 삼각형 · UV/노멀 · mtllib arch-51-cyberpunk-neon-alley-shopfront-module.mtl"
+   },
+   {
+    "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.mtl",
+    "format": "MTL",
+    "bytes": 5317,
+    "sha256": "192e5b91136177df2870203825e9648dbfc42d8a8e853b20f4d345e9f303fdb1",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.stl",
+    "format": "STL",
+    "bytes": 1290884,
+    "sha256": "b3272c5be66c0b5b923dfd76e3ab561f5b7e7514e3028a4d0e5eda3685b35e3a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.stl",
+    "description": "STL 바이너리 · 25,816 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-51-cyberpunk-neon-alley-shopfront-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 6170276,
+    "sha256": "d6d36a8365a6650e12253eed99bea026f8d9a8eeac3fb4e81a89107e89180716",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-51-cyberpunk-neon-alley-shopfront-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 18168065,
+    "sha256": "78f6c7527e88c98abd38ab38727634b32290ce4d8cdb8eeaf7ce34ac12148963",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 93,
+ "updated_at": "2026-12-20T18:24:10Z"
+}
