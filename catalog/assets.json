@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T08:46:56Z",
+  "updated_at": "2026-12-20T08:47:31Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -51342,6 +51342,452 @@
         ]
       },
       "updated_at": "2026-12-20T08:46:56Z"
+    },
+    {
+      "id": "industrial-cnc-milling-machine",
+      "index": 75,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "산업용 CNC 수직 밀링 머신",
+        "en": "Industrial CNC Vertical Machining Centre (VMC-850)"
+      },
+      "description": "산업용 CNC 수직 밀링 머신(Industrial CNC Vertical Machining Centre (VMC-850)) — Free 3D Model · Free 3D Asset. 4400 x 4200 x 2798 mm 산업용 CNC 수직 머시닝 센터입니다. 주철 베드와 레벨링 풋, 칩 드로어, 화이트 인클로저와 블루 밴드·전면 브랜드, 알루미늄 프레임 슬라이딩 유리 도어, 내부 LED, 컬럼과 세들·T슬롯 워크테이블, 바이스와 알루미늄 공작물·가공 홀, 주축대·주축 헤드·툴홀더·엔드밀, 쿨런트 호스 2기, 12툴 ATC 드럼, 우측 칩 컨베이어·칩통, 좌측 쿨런트 탱크·펌프, 스윙암 조작반(ui_mill 화면·키패드·MPG 핸들·비상정지), 3색 신호등과 명판이 포함됩니다. 크기 4.400 x 4.200 x 2.798 m · 삼각형 23,048개 · 오브젝트 137개 · 재질 21개 · PBR 텍스처 13세트(alu_brushed·anodized·chrome·formcrete·grille·iron·powder_black·powderw·rubber·slotted·steel_brushed·sticker·ui_mill). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-75-industrial-cnc-milling-machine · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 가공 공장·제조 설비 아키비즈, 산업 시뮬레이션, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "CNC",
+        "밀링머신",
+        "머시닝센터",
+        "수직밀링",
+        "가공기계",
+        "금속가공",
+        "산업기계",
+        "공작기계",
+        "공장",
+        "제조설비",
+        "아키비즈",
+        "CNC Machine",
+        "Milling Machine",
+        "Vertical Milling",
+        "Machining Centre",
+        "VMC",
+        "Industrial Machinery",
+        "Factory Equipment",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/industrial-cnc-milling-machine",
+      "previews": [],
+      "specs": {
+        "triangles": 23048,
+        "objects": 137,
+        "materials": 21,
+        "dimensions_mm": [
+          4400,
+          4200,
+          2798
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "chrome",
+          "formcrete",
+          "grille",
+          "iron",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "slotted",
+          "steel_brushed",
+          "sticker",
+          "ui_mill"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-75-industrial-cnc-milling-machine",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-75-industrial-cnc-milling-machine",
+        "release_id": 489846677,
+        "title": "산업용 CNC 수직 밀링 머신 (Industrial CNC Vertical Machining Centre (VMC-850)) — 원본 23,048 tris · 2K PBR",
+        "published_at": "2026-12-20T08:47:09Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-75-industrial-cnc-milling-machine.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 23,048 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine.glb",
+          "size": 6212368,
+          "sha256": "eb2b3da4bcb6dfa9fc2aec4d090502672e2fa487b94bfe59fdcc339bcb462810",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b6f3ac34-9cf2-4435-83e0-fc00cb560a2a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A44Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A23%3A06Z&ske=2026-12-20T09%3A23%3A44Z&sks=b&skv=2018-11-09&sig=na%2Bw198fFc37B4hR07mvFx5ATrXPm3godjbgfbUb9DI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Njc0OCwibmJmIjoxNzk3NzU2NDQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.9YYpFa-q6_SFp58Qgd_yi59Lowy6TlFfkCzdfyjUFWs&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6212368,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:47:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-75-industrial-cnc-milling-machine_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine_gltf.zip",
+          "size": 6353147,
+          "sha256": "823c5135205c6acecfa0c328d37857c0491172c4fd0396d438580b936a9bb3e0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/811b0b2b-3b8c-47d6-9d9d-0fc4a8b8a529?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A20Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A23%3A04Z&ske=2026-12-20T09%3A23%3A20Z&sks=b&skv=2018-11-09&sig=YSfK%2FIfvOBwIriIDd7kbFdkxHVmRopg0LM%2B%2FUXqp31c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Njc0OCwibmJmIjoxNzk3NzU2NDQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.9YYpFa-q6_SFp58Qgd_yi59Lowy6TlFfkCzdfyjUFWs&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6353147,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:47:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-75-industrial-cnc-milling-machine.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 23,048 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine.blend",
+          "size": 5728192,
+          "sha256": "9aab424b4dd9f6cab2020e5c1cfcaba04f1352eeb79c22780484e1c70d750209",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b892f4d8-c2ac-43c1-a4bc-c775f237d3d7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A03Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A51Z&ske=2026-12-20T09%3A23%3A03Z&sks=b&skv=2018-11-09&sig=3O0EXA%2B0l%2BcmlgSn8gAHgGKWq5qx0YJKpm6Kf8r8ZvQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Njc0OCwibmJmIjoxNzk3NzU2NDQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.9YYpFa-q6_SFp58Qgd_yi59Lowy6TlFfkCzdfyjUFWs&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5728192,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:47:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-75-industrial-cnc-milling-machine.fbx",
+          "format": "FBX",
+          "description": "FBX · 23,048 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine.fbx",
+          "size": 873468,
+          "sha256": "e72b60001946cbccfd980b22c63cb245624a55eb246572ed7fa35cac71d0a9ee",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c157591e-99d0-4eb2-acdf-53467cd0341c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A24%3A10Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A24%3A04Z&ske=2026-12-20T09%3A24%3A10Z&sks=b&skv=2018-11-09&sig=MEAGYT2ZKyTWc1vs%2BL8ru6Wkd65dD6CbgZUXUwZNFxw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Njc0OSwibmJmIjoxNzk3NzU2NDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kDWaVvLwVaf_8CJ6guHLUzYvjfweiW2iahC26cIzqbg&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 873468,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:47:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-75-industrial-cnc-milling-machine.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 23,048 삼각형 · UV/노멀 · mtllib props-75-industrial-cnc-milling-machine.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine.obj",
+          "size": 1955037,
+          "sha256": "27da4867fe1d7e21885f81d9e36d55523fc7639effa5a7ad1e727f0ea2108ef2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8bf9ef45-c668-4be7-bfc2-2e510a22e2a4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A22%3A30Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A21%3A49Z&ske=2026-12-20T09%3A22%3A30Z&sks=b&skv=2018-11-09&sig=T7LUe09yTiQ6hTsRJwPOK8Yyf%2F5SpSal7cnh%2BAnJHxk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Njc0OSwibmJmIjoxNzk3NzU2NDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kDWaVvLwVaf_8CJ6guHLUzYvjfweiW2iahC26cIzqbg&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 1955037,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:47:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-75-industrial-cnc-milling-machine.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine.mtl",
+          "size": 4232,
+          "sha256": "a23374139762844081dd9f810bae8350b0996c696b00fd0d81c89067928aed95",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c0f8e1a9-b250-4206-a341-bf8bc3350082?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A22%3A50Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A21%3A55Z&ske=2026-12-20T09%3A22%3A50Z&sks=b&skv=2018-11-09&sig=rQ1C6nhHvC5WLF%2BG1oDLB0uU7FIdQxQglvV236JUEtg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Njc0OSwibmJmIjoxNzk3NzU2NDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kDWaVvLwVaf_8CJ6guHLUzYvjfweiW2iahC26cIzqbg&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4232,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:47:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-75-industrial-cnc-milling-machine.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 23,048 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine.stl",
+          "size": 1152484,
+          "sha256": "de79ab4099655a37cfc4ab713a1cd6c100c970b63342c149a5ec5b1d79e09b6a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f4ecbe80-488e-4117-9618-5e14202f3d5f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A25%3A58Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A45Z&ske=2026-12-20T09%3A25%3A58Z&sks=b&skv=2018-11-09&sig=UD9nHiBMD9cbn1nex9%2BFIcJ2nBx4162rBuJwIHyNxNA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Njc1MCwibmJmIjoxNzk3NzU2NDUwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.V39ntdCKLlQoUugmq9PBBbiEdKMGp6d9-kcA6ytgbWE&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1152484,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:47:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-75-industrial-cnc-milling-machine_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine_textures_2k.zip",
+          "size": 6136123,
+          "sha256": "21f5825b92e22d72c49ae0aa37281ba8c17c99806ca0d64069575a6c01c7328b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/78f0ad46-a359-496e-8d44-b90fe8279098?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A25%3A56Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A56Z&ske=2026-12-20T09%3A25%3A56Z&sks=b&skv=2018-11-09&sig=ttQdBdvK5UsxwNlvmRGbgLQJDE8J3oqadARSq5djGAc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Njc1MCwibmJmIjoxNzk3NzU2NDUwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.V39ntdCKLlQoUugmq9PBBbiEdKMGp6d9-kcA6ytgbWE&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6136123,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:47:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-75-industrial-cnc-milling-machine_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine_complete.zip",
+          "size": 17829091,
+          "sha256": "e13aeb243f06fb345d4b7d93e876c93b2550b112708b8e3f92394017318fd191",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5a60fb4d-fc6f-42f0-8a51-fefc649e1e06?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A22%3A45Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A38Z&ske=2026-12-20T09%3A22%3A45Z&sks=b&skv=2018-11-09&sig=7P%2BOiW5c9mbAghNDXhtn9132Gc4aYFzVxHx4c4FSJ7o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1ODI1MCwibmJmIjoxNzk3NzU2NDUwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0SzH0mJPVF34B_4jxN9XR2avf7y-Cb7iIQ8J0bGwrUY&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 17829091,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:47:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-75-industrial-cnc-milling-machine.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 23,048 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine.glb",
+            "size": 6212368,
+            "sha256": "eb2b3da4bcb6dfa9fc2aec4d090502672e2fa487b94bfe59fdcc339bcb462810",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b6f3ac34-9cf2-4435-83e0-fc00cb560a2a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A44Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A23%3A06Z&ske=2026-12-20T09%3A23%3A44Z&sks=b&skv=2018-11-09&sig=na%2Bw198fFc37B4hR07mvFx5ATrXPm3godjbgfbUb9DI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Njc0OCwibmJmIjoxNzk3NzU2NDQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.9YYpFa-q6_SFp58Qgd_yi59Lowy6TlFfkCzdfyjUFWs&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6212368,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:47:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-75-industrial-cnc-milling-machine_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine_gltf.zip",
+            "size": 6353147,
+            "sha256": "823c5135205c6acecfa0c328d37857c0491172c4fd0396d438580b936a9bb3e0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/811b0b2b-3b8c-47d6-9d9d-0fc4a8b8a529?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A20Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A23%3A04Z&ske=2026-12-20T09%3A23%3A20Z&sks=b&skv=2018-11-09&sig=YSfK%2FIfvOBwIriIDd7kbFdkxHVmRopg0LM%2B%2FUXqp31c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Njc0OCwibmJmIjoxNzk3NzU2NDQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.9YYpFa-q6_SFp58Qgd_yi59Lowy6TlFfkCzdfyjUFWs&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6353147,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:47:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-75-industrial-cnc-milling-machine.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 23,048 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine.blend",
+            "size": 5728192,
+            "sha256": "9aab424b4dd9f6cab2020e5c1cfcaba04f1352eeb79c22780484e1c70d750209",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b892f4d8-c2ac-43c1-a4bc-c775f237d3d7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A03Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A51Z&ske=2026-12-20T09%3A23%3A03Z&sks=b&skv=2018-11-09&sig=3O0EXA%2B0l%2BcmlgSn8gAHgGKWq5qx0YJKpm6Kf8r8ZvQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Njc0OCwibmJmIjoxNzk3NzU2NDQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.9YYpFa-q6_SFp58Qgd_yi59Lowy6TlFfkCzdfyjUFWs&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5728192,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:47:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-75-industrial-cnc-milling-machine.fbx",
+            "format": "FBX",
+            "description": "FBX · 23,048 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine.fbx",
+            "size": 873468,
+            "sha256": "e72b60001946cbccfd980b22c63cb245624a55eb246572ed7fa35cac71d0a9ee",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c157591e-99d0-4eb2-acdf-53467cd0341c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A24%3A10Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A24%3A04Z&ske=2026-12-20T09%3A24%3A10Z&sks=b&skv=2018-11-09&sig=MEAGYT2ZKyTWc1vs%2BL8ru6Wkd65dD6CbgZUXUwZNFxw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Njc0OSwibmJmIjoxNzk3NzU2NDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kDWaVvLwVaf_8CJ6guHLUzYvjfweiW2iahC26cIzqbg&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 873468,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:47:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-75-industrial-cnc-milling-machine.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 23,048 삼각형 · UV/노멀 · mtllib props-75-industrial-cnc-milling-machine.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine.obj",
+            "size": 1955037,
+            "sha256": "27da4867fe1d7e21885f81d9e36d55523fc7639effa5a7ad1e727f0ea2108ef2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8bf9ef45-c668-4be7-bfc2-2e510a22e2a4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A22%3A30Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A21%3A49Z&ske=2026-12-20T09%3A22%3A30Z&sks=b&skv=2018-11-09&sig=T7LUe09yTiQ6hTsRJwPOK8Yyf%2F5SpSal7cnh%2BAnJHxk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Njc0OSwibmJmIjoxNzk3NzU2NDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kDWaVvLwVaf_8CJ6guHLUzYvjfweiW2iahC26cIzqbg&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 1955037,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:47:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-75-industrial-cnc-milling-machine.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine.mtl",
+            "size": 4232,
+            "sha256": "a23374139762844081dd9f810bae8350b0996c696b00fd0d81c89067928aed95",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c0f8e1a9-b250-4206-a341-bf8bc3350082?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A22%3A50Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A21%3A55Z&ske=2026-12-20T09%3A22%3A50Z&sks=b&skv=2018-11-09&sig=rQ1C6nhHvC5WLF%2BG1oDLB0uU7FIdQxQglvV236JUEtg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Njc0OSwibmJmIjoxNzk3NzU2NDQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kDWaVvLwVaf_8CJ6guHLUzYvjfweiW2iahC26cIzqbg&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4232,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:47:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-75-industrial-cnc-milling-machine.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 23,048 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine.stl",
+            "size": 1152484,
+            "sha256": "de79ab4099655a37cfc4ab713a1cd6c100c970b63342c149a5ec5b1d79e09b6a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f4ecbe80-488e-4117-9618-5e14202f3d5f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A25%3A58Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A45Z&ske=2026-12-20T09%3A25%3A58Z&sks=b&skv=2018-11-09&sig=UD9nHiBMD9cbn1nex9%2BFIcJ2nBx4162rBuJwIHyNxNA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Njc1MCwibmJmIjoxNzk3NzU2NDUwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.V39ntdCKLlQoUugmq9PBBbiEdKMGp6d9-kcA6ytgbWE&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1152484,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:47:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-75-industrial-cnc-milling-machine_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine_textures_2k.zip",
+            "size": 6136123,
+            "sha256": "21f5825b92e22d72c49ae0aa37281ba8c17c99806ca0d64069575a6c01c7328b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/78f0ad46-a359-496e-8d44-b90fe8279098?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A25%3A56Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A56Z&ske=2026-12-20T09%3A25%3A56Z&sks=b&skv=2018-11-09&sig=ttQdBdvK5UsxwNlvmRGbgLQJDE8J3oqadARSq5djGAc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Njc1MCwibmJmIjoxNzk3NzU2NDUwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.V39ntdCKLlQoUugmq9PBBbiEdKMGp6d9-kcA6ytgbWE&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6136123,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:47:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-75-industrial-cnc-milling-machine_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-75-industrial-cnc-milling-machine/props-75-industrial-cnc-milling-machine_complete.zip",
+            "size": 17829091,
+            "sha256": "e13aeb243f06fb345d4b7d93e876c93b2550b112708b8e3f92394017318fd191",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5a60fb4d-fc6f-42f0-8a51-fefc649e1e06?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A22%3A45Z&rscd=attachment%3B+filename%3Dprops-75-industrial-cnc-milling-machine_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A38Z&ske=2026-12-20T09%3A22%3A45Z&sks=b&skv=2018-11-09&sig=7P%2BOiW5c9mbAghNDXhtn9132Gc4aYFzVxHx4c4FSJ7o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1ODI1MCwibmJmIjoxNzk3NzU2NDUwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0SzH0mJPVF34B_4jxN9XR2avf7y-Cb7iIQ8J0bGwrUY&response-content-disposition=attachment%3B%20filename%3Dprops-75-industrial-cnc-milling-machine_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 17829091,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:47:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T08:47:31Z"
     }
   ]
 }
