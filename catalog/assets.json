@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T02:37:40Z",
+  "updated_at": "2026-12-20T02:38:23Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -13802,6 +13802,446 @@
         ]
       },
       "updated_at": "2026-12-19T12:52:34Z"
+    },
+    {
+      "id": "bus-stop-shelter-ad-panel",
+      "index": 11,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "버스 정류장 쉼터 & 광고 패널",
+        "en": "Modern Bus Stop Shelter with Backlit Ad Panel & LED Display"
+      },
+      "description": "버스 정류장 쉼터 & 광고 패널(Modern Bus Stop Shelter with Backlit Ad Panel & LED Display) — Free 3D Model · Free 3D Asset. 4700 x 2000 x 2980 mm 현대식 버스 정류장 쉼터입니다. 콘크리트 승강장 패드와 노란 점자 블록·스터드, 블랙 스틸 기둥 6개와 아치형 폴리카보네이트 지붕·스틸 리브·LED 스트립·루프 태양광 패널, 후면·측면 유리 윈드브레이크와 스테인리스 클램프, 광고 라이트박스(자체 발광 ad_poster·LED·광고판 다리), 스테인리스 슬랫 벤치 3인용(팔걸이·등판·노란 엣지), 자체 발광 버스 도착 전광판(ui_busstop), 노선도 보드, 쓰레기통, BUS STOP 깃발 표지판·버스 엠블럼·시간표 보드가 포함됩니다. 크기 4.700 x 2.000 x 2.980 m · 삼각형 78,434개 · 오브젝트 222개 · 재질 20개 · PBR 텍스처 11세트(ad_poster·anodized·castcrete·chrome·hdpe·powder_black·rubber·steel_brushed·sticker·ui_busstop·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-11-bus-stop-shelter-ad-panel · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 버스·대중교통·도시 가로시설 아키비즈, 스마트시티 시각화, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "버스정류장",
+        "쉼터",
+        "버스스톱",
+        "광고판",
+        "라이트박스",
+        "정류장",
+        "대중교통",
+        "아키비즈",
+        "Bus Stop",
+        "Bus Shelter",
+        "Ad Panel",
+        "Lightbox",
+        "Transit",
+        "Station",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/bus-stop-shelter-ad-panel",
+      "previews": [],
+      "specs": {
+        "triangles": 78434,
+        "objects": 222,
+        "materials": 20,
+        "dimensions_mm": [
+          4700,
+          2000,
+          2980
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "ad_poster",
+          "anodized",
+          "castcrete",
+          "chrome",
+          "hdpe",
+          "powder_black",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "ui_busstop",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-11-bus-stop-shelter-ad-panel",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-11-bus-stop-shelter-ad-panel",
+        "release_id": 489645339,
+        "title": "버스 정류장 쉼터 & 광고 패널 (Modern Bus Stop Shelter with Backlit Ad Panel & LED Display) — 원본 78,434 tris · 2K PBR",
+        "published_at": "2026-12-20T02:37:58Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-11-bus-stop-shelter-ad-panel.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 78,434 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel.glb",
+          "size": 6304140,
+          "sha256": "7cd58331abc6d2ebe9195a8674963bb691cbe58ef3fec77ada8267a6e5b76642",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/64ebfa05-7eb1-43bd-8d98-b75f9722f318?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A22%3A03Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A11Z&ske=2026-12-20T03%3A22%3A03Z&sks=b&skv=2018-11-09&sig=iMTOweCUxayQB1nf3kQsJld7YLMl0IX6McOOoBt0Hvw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU5OSwibmJmIjoxNzk3NzM0Mjk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PTF-owedNDGXF6ZPp3nXWJ2w8FpNi-DSpoUVIVjWE94&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6304140,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:38:19Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-11-bus-stop-shelter-ad-panel_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel_gltf.zip",
+          "size": 5931357,
+          "sha256": "2de722d4d326229992dedd65fd31cdfba29695c680707742cea1fc3d4257a627",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c29905f6-8eb3-43de-8627-fc1770829fd8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A54Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A06Z&ske=2026-12-20T03%3A21%3A54Z&sks=b&skv=2018-11-09&sig=2lgUf8IJXr34P1xEN7veJ%2BIx2d0Eim1u3StHx%2B3GNwM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDYwMCwibmJmIjoxNzk3NzM0MzAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gCP9J2Dkz3zTkwFOxinDH16mLXyeE7DYFbAlEFJod0Y&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5931357,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:38:20Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-11-bus-stop-shelter-ad-panel.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 78,434 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel.blend",
+          "size": 4850651,
+          "sha256": "7f95d6ffe47c604d25be1af9de1fe816331fc2e7bc24026ed2436d0e4679e3b4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d653f57c-05f9-44aa-97a5-9b53f5be9921?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A18%3A24Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A17%3A33Z&ske=2026-12-20T03%3A18%3A24Z&sks=b&skv=2018-11-09&sig=bGWEvEgOCeNOM1az1TpvQrYSJOeGR%2B975IWE9b3TtRU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDYwMCwibmJmIjoxNzk3NzM0MzAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gCP9J2Dkz3zTkwFOxinDH16mLXyeE7DYFbAlEFJod0Y&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4850651,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:38:20Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-11-bus-stop-shelter-ad-panel.fbx",
+          "format": "FBX",
+          "description": "FBX · 78,434 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel.fbx",
+          "size": 2059260,
+          "sha256": "32c9043ba1b328733f558a85861d55954b70ef07d7ab9bc09b4c27d939264f4b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/da1e4167-4656-43b6-b8fd-61f7398f2d25?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A20%3A36Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A20%3A07Z&ske=2026-12-20T03%3A20%3A36Z&sks=b&skv=2018-11-09&sig=26pT7K%2FdX8MCEElYCJYC6R953TkFTqnsD%2Fy7zBXlJ6A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDYwMSwibmJmIjoxNzk3NzM0MzAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.39_HX9Hf01e8zA6vHX6M7zDGLSQDQ9A20HG5bPjUk2Y&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2059260,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:38:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-11-bus-stop-shelter-ad-panel.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 78,434 삼각형 · UV/노멀 · mtllib arch-11-bus-stop-shelter-ad-panel.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel.obj",
+          "size": 6157818,
+          "sha256": "eb9ca201a28d8ca809c636e8c67f19c02b56cdde5657ebca237b87aaa641525d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/23ad68b3-7d1d-4825-b96b-ae66c84c324e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A15%3A57Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A15%3A14Z&ske=2026-12-20T03%3A15%3A57Z&sks=b&skv=2018-11-09&sig=1Mv0EU%2F%2FPj3JeeQFVE%2FFgY9tsh4Sc8oHsZmw3%2B0Dg9o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDYwMSwibmJmIjoxNzk3NzM0MzAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.39_HX9Hf01e8zA6vHX6M7zDGLSQDQ9A20HG5bPjUk2Y&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 6157818,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:38:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-11-bus-stop-shelter-ad-panel.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel.mtl",
+          "size": 3880,
+          "sha256": "559722692847c4a1d5a6e06adadcea072c1eec82c3bbf0894ea3ca463f25a0ef",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3e9b2fec-77c5-4ed8-a33c-4429c704ff92?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A12%3A59Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A12%3A08Z&ske=2026-12-20T03%3A12%3A59Z&sks=b&skv=2018-11-09&sig=7%2F3mkQI2dmO%2BI9pMX6js0N5lfza1U2ufQD3MY3pcyCI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDYwMiwibmJmIjoxNzk3NzM0MzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.w0lnWuAgLnvDvpx5f1pBcdjxfcg2uiF8J6RBY6dxwzQ&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3880,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:38:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-11-bus-stop-shelter-ad-panel.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 78,434 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel.stl",
+          "size": 3921784,
+          "sha256": "7e57473e8ad88c853380c5e3e0c5763f28764bf033f0c4e93efcb2de28ae121b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d9028ed5-f53e-4e13-928f-01478f469c70?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A20%3A16Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A19%3A58Z&ske=2026-12-20T03%3A20%3A16Z&sks=b&skv=2018-11-09&sig=qKbFWwgTLhHOf73UcFK0WKleO047MAfifOW9sKPPilU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDYwMiwibmJmIjoxNzk3NzM0MzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.w0lnWuAgLnvDvpx5f1pBcdjxfcg2uiF8J6RBY6dxwzQ&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3921784,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:38:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-11-bus-stop-shelter-ad-panel_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel_textures_2k.zip",
+          "size": 5206262,
+          "sha256": "5d1b61f70a0b7ff6037362fe8c3ce60fc455b23db87ff25db90d24e4a62ce669",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/43008091-0bf9-4b9a-9bb4-3b03fd306931?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A44Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A07Z&ske=2026-12-20T03%3A21%3A44Z&sks=b&skv=2018-11-09&sig=rmaeir3rSDo0NFxrHh8EkxvECmdvxnrp5XT48yygkIA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDYwMiwibmJmIjoxNzk3NzM0MzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.w0lnWuAgLnvDvpx5f1pBcdjxfcg2uiF8J6RBY6dxwzQ&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5206262,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:38:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-11-bus-stop-shelter-ad-panel_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel_complete.zip",
+          "size": 18048708,
+          "sha256": "269422115071a974d5ae694ff6410f85bc6abd9a105873a1eb1c1763bb38bf5d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fd0f95e9-efc9-4c1d-b4ce-93711b65dd00?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A18%3A35Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A17%3A47Z&ske=2026-12-20T03%3A18%3A35Z&sks=b&skv=2018-11-09&sig=WxvffN3eBuB6slqaqfpn3TrkmcnoFRlCqv811kaEoeE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNjEwMywibmJmIjoxNzk3NzM0MzAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5EtR4Xz4UR1dz1z9E3kDn7qYViTF-oUxnBYktDTOmkE&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 18048708,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:38:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-11-bus-stop-shelter-ad-panel.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 78,434 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel.glb",
+            "size": 6304140,
+            "sha256": "7cd58331abc6d2ebe9195a8674963bb691cbe58ef3fec77ada8267a6e5b76642",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/64ebfa05-7eb1-43bd-8d98-b75f9722f318?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A22%3A03Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A11Z&ske=2026-12-20T03%3A22%3A03Z&sks=b&skv=2018-11-09&sig=iMTOweCUxayQB1nf3kQsJld7YLMl0IX6McOOoBt0Hvw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU5OSwibmJmIjoxNzk3NzM0Mjk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PTF-owedNDGXF6ZPp3nXWJ2w8FpNi-DSpoUVIVjWE94&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6304140,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:38:19Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-11-bus-stop-shelter-ad-panel_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel_gltf.zip",
+            "size": 5931357,
+            "sha256": "2de722d4d326229992dedd65fd31cdfba29695c680707742cea1fc3d4257a627",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c29905f6-8eb3-43de-8627-fc1770829fd8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A54Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A06Z&ske=2026-12-20T03%3A21%3A54Z&sks=b&skv=2018-11-09&sig=2lgUf8IJXr34P1xEN7veJ%2BIx2d0Eim1u3StHx%2B3GNwM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDYwMCwibmJmIjoxNzk3NzM0MzAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gCP9J2Dkz3zTkwFOxinDH16mLXyeE7DYFbAlEFJod0Y&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5931357,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:38:20Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-11-bus-stop-shelter-ad-panel.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 78,434 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel.blend",
+            "size": 4850651,
+            "sha256": "7f95d6ffe47c604d25be1af9de1fe816331fc2e7bc24026ed2436d0e4679e3b4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d653f57c-05f9-44aa-97a5-9b53f5be9921?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A18%3A24Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A17%3A33Z&ske=2026-12-20T03%3A18%3A24Z&sks=b&skv=2018-11-09&sig=bGWEvEgOCeNOM1az1TpvQrYSJOeGR%2B975IWE9b3TtRU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDYwMCwibmJmIjoxNzk3NzM0MzAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gCP9J2Dkz3zTkwFOxinDH16mLXyeE7DYFbAlEFJod0Y&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4850651,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:38:20Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-11-bus-stop-shelter-ad-panel.fbx",
+            "format": "FBX",
+            "description": "FBX · 78,434 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel.fbx",
+            "size": 2059260,
+            "sha256": "32c9043ba1b328733f558a85861d55954b70ef07d7ab9bc09b4c27d939264f4b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/da1e4167-4656-43b6-b8fd-61f7398f2d25?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A20%3A36Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A20%3A07Z&ske=2026-12-20T03%3A20%3A36Z&sks=b&skv=2018-11-09&sig=26pT7K%2FdX8MCEElYCJYC6R953TkFTqnsD%2Fy7zBXlJ6A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDYwMSwibmJmIjoxNzk3NzM0MzAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.39_HX9Hf01e8zA6vHX6M7zDGLSQDQ9A20HG5bPjUk2Y&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2059260,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:38:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-11-bus-stop-shelter-ad-panel.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 78,434 삼각형 · UV/노멀 · mtllib arch-11-bus-stop-shelter-ad-panel.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel.obj",
+            "size": 6157818,
+            "sha256": "eb9ca201a28d8ca809c636e8c67f19c02b56cdde5657ebca237b87aaa641525d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/23ad68b3-7d1d-4825-b96b-ae66c84c324e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A15%3A57Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A15%3A14Z&ske=2026-12-20T03%3A15%3A57Z&sks=b&skv=2018-11-09&sig=1Mv0EU%2F%2FPj3JeeQFVE%2FFgY9tsh4Sc8oHsZmw3%2B0Dg9o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDYwMSwibmJmIjoxNzk3NzM0MzAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.39_HX9Hf01e8zA6vHX6M7zDGLSQDQ9A20HG5bPjUk2Y&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 6157818,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:38:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-11-bus-stop-shelter-ad-panel.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel.mtl",
+            "size": 3880,
+            "sha256": "559722692847c4a1d5a6e06adadcea072c1eec82c3bbf0894ea3ca463f25a0ef",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3e9b2fec-77c5-4ed8-a33c-4429c704ff92?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A12%3A59Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A12%3A08Z&ske=2026-12-20T03%3A12%3A59Z&sks=b&skv=2018-11-09&sig=7%2F3mkQI2dmO%2BI9pMX6js0N5lfza1U2ufQD3MY3pcyCI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDYwMiwibmJmIjoxNzk3NzM0MzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.w0lnWuAgLnvDvpx5f1pBcdjxfcg2uiF8J6RBY6dxwzQ&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3880,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:38:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-11-bus-stop-shelter-ad-panel.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 78,434 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel.stl",
+            "size": 3921784,
+            "sha256": "7e57473e8ad88c853380c5e3e0c5763f28764bf033f0c4e93efcb2de28ae121b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d9028ed5-f53e-4e13-928f-01478f469c70?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A20%3A16Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A19%3A58Z&ske=2026-12-20T03%3A20%3A16Z&sks=b&skv=2018-11-09&sig=qKbFWwgTLhHOf73UcFK0WKleO047MAfifOW9sKPPilU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDYwMiwibmJmIjoxNzk3NzM0MzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.w0lnWuAgLnvDvpx5f1pBcdjxfcg2uiF8J6RBY6dxwzQ&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3921784,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:38:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-11-bus-stop-shelter-ad-panel_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel_textures_2k.zip",
+            "size": 5206262,
+            "sha256": "5d1b61f70a0b7ff6037362fe8c3ce60fc455b23db87ff25db90d24e4a62ce669",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/43008091-0bf9-4b9a-9bb4-3b03fd306931?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A44Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A07Z&ske=2026-12-20T03%3A21%3A44Z&sks=b&skv=2018-11-09&sig=rmaeir3rSDo0NFxrHh8EkxvECmdvxnrp5XT48yygkIA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDYwMiwibmJmIjoxNzk3NzM0MzAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.w0lnWuAgLnvDvpx5f1pBcdjxfcg2uiF8J6RBY6dxwzQ&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5206262,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:38:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-11-bus-stop-shelter-ad-panel_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-11-bus-stop-shelter-ad-panel/arch-11-bus-stop-shelter-ad-panel_complete.zip",
+            "size": 18048708,
+            "sha256": "269422115071a974d5ae694ff6410f85bc6abd9a105873a1eb1c1763bb38bf5d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fd0f95e9-efc9-4c1d-b4ce-93711b65dd00?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A18%3A35Z&rscd=attachment%3B+filename%3Darch-11-bus-stop-shelter-ad-panel_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A17%3A47Z&ske=2026-12-20T03%3A18%3A35Z&sks=b&skv=2018-11-09&sig=WxvffN3eBuB6slqaqfpn3TrkmcnoFRlCqv811kaEoeE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNjEwMywibmJmIjoxNzk3NzM0MzAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5EtR4Xz4UR1dz1z9E3kDn7qYViTF-oUxnBYktDTOmkE&response-content-disposition=attachment%3B%20filename%3Darch-11-bus-stop-shelter-ad-panel_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 18048708,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:38:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T02:38:23Z"
     },
     {
       "id": "tower-air-purifier-humidifier",
