@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T04:15:58Z",
+  "updated_at": "2026-12-20T04:16:35Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -18177,6 +18177,445 @@
         ]
       },
       "updated_at": "2026-12-19T12:51:25Z"
+    },
+    {
+      "id": "hanok-pavilion-tile-roof",
+      "index": 15,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "전통 한옥 정자 & 기와 지붕 모듈",
+        "en": "Traditional Korean Hanok Pavilion with Curved Giwa Tile Roof"
+      },
+      "description": "전통 한옥 정자 & 기와 지붕 모듈(Traditional Korean Hanok Pavilion with Curved Giwa Tile Roof) — Free 3D Model · Free 3D Asset. 6630 x 5604 x 5190 mm 전통 한옥 정자 모듈입니다. 화강암 기단과 계단·소맷돌, 마루 판재 바닥과 장귀틀, 주춧돌 위 원목 기둥 6개, 창방·단청 평방·공포 브래킷(주두·익공·소로), 곡면 팔작 지붕(코너 처마 들림·기와 골·용마루와 치미·내림마루 4개·끝 망와·막새 42개·서까래 34개·추녀), 흑칠 금자 현판 'HANOK PAVILION', 목재 계자난간, 소반과 다관·찻잔·방석 3개, 레드·블루 청사초롱 등롱과 내부 조명이 포함됩니다. 크기 6.629 x 5.604 x 5.190 m · 삼각형 50,144개 · 오브젝트 270개 · 재질 21개 · PBR 텍스처 9세트(dancheong·giwa·granite·planks·porcelain·rope·sticker·twill·whiteoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-15-hanok-pavilion-tile-roof · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 한옥·전통 건축·정원·문화 공간 아키비즈, 관광·역사 시각화, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "한옥",
+        "정자",
+        "기와",
+        "팔작지붕",
+        "단청",
+        "전통건축",
+        "현판",
+        "청사초롱",
+        "아키비즈",
+        "한국전통",
+        "Hanok",
+        "Korean Pavilion",
+        "Giwa Roof",
+        "Tile Roof",
+        "Traditional Architecture",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/hanok-pavilion-tile-roof",
+      "previews": [],
+      "specs": {
+        "triangles": 50144,
+        "objects": 270,
+        "materials": 21,
+        "dimensions_mm": [
+          6629,
+          5604,
+          5190
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "dancheong",
+          "giwa",
+          "granite",
+          "planks",
+          "porcelain",
+          "rope",
+          "sticker",
+          "twill",
+          "whiteoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-15-hanok-pavilion-tile-roof",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-15-hanok-pavilion-tile-roof",
+        "release_id": 489698174,
+        "title": "전통 한옥 정자 & 기와 지붕 모듈 (Traditional Korean Hanok Pavilion with Curved Giwa Tile Roof) — 원본 50,144 tris · 2K PBR",
+        "published_at": "2026-12-20T04:16:12Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-15-hanok-pavilion-tile-roof.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 50,144 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof.glb",
+          "size": 6903924,
+          "sha256": "1b79d3eb2003570fe206b7571a41cea7cf03dfd61682aa2fe32626cd18ddb447",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7c3bff9b-cc27-4c01-81ae-f58059cbd76c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A09%3A32Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A08%3A52Z&ske=2026-12-20T05%3A09%3A32Z&sks=b&skv=2018-11-09&sig=%2BuXMERs40B0e0ao7mlqM3vxXLsvdF%2FYlWXHhXLuY9oQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ5MiwibmJmIjoxNzk3NzQwMTkyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NTRbFbHRHVwX7AeD-91tuA4uqnOf0YISUbMNblTG_Fg&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6903924,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:16:32Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-15-hanok-pavilion-tile-roof_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof_gltf.zip",
+          "size": 5844315,
+          "sha256": "97a56eaf248d0b8039aaa04db1b36405a52f3aa7b56d5706cbbfce4da7204aed",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b7e07c6e-9871-4670-b54c-5f4374306ea9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A13%3A09Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A12%3A35Z&ske=2026-12-20T05%3A13%3A09Z&sks=b&skv=2018-11-09&sig=ZgRmefoN00HtJ2WwjXy2kogD3EkazdjRcOyCVTdbmZM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ5MiwibmJmIjoxNzk3NzQwMTkyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NTRbFbHRHVwX7AeD-91tuA4uqnOf0YISUbMNblTG_Fg&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5844315,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:16:32Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-15-hanok-pavilion-tile-roof.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 50,144 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof.blend",
+          "size": 5507757,
+          "sha256": "3a01a5a5ad44fffb0ef29e46426372e79cb44aad2a4c5a26cd58afcb50522385",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b53f8bbd-3649-4b94-ae61-c71c6fb76f0e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A16%3A30Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A15%3A55Z&ske=2026-12-20T05%3A16%3A30Z&sks=b&skv=2018-11-09&sig=MQdDqgADHUH7lkbzE8ZDXrULY2Um0SA8QIu4wGFxrFI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ5MywibmJmIjoxNzk3NzQwMTkzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.eOyl9yXdnWIbJZdQnld7C7uqXdvcrGGiOdJvr2n1AWU&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5507757,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:16:33Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-15-hanok-pavilion-tile-roof.fbx",
+          "format": "FBX",
+          "description": "FBX · 50,144 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof.fbx",
+          "size": 1686284,
+          "sha256": "850efe16c53728cc1d54083d2b3600f91792e4c3427a7264ff1c3ceabe5c1127",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1bc298b6-0466-487b-bf88-cb463a47a516?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A50%3A08Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A49%3A58Z&ske=2026-12-20T04%3A50%3A08Z&sks=b&skv=2018-11-09&sig=bsgxaJIsfCDo3uYikDmOaULNY%2BiSOo2htiM%2BWjJyVtc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ5MywibmJmIjoxNzk3NzQwMTkzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.eOyl9yXdnWIbJZdQnld7C7uqXdvcrGGiOdJvr2n1AWU&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1686284,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:16:33Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-15-hanok-pavilion-tile-roof.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 50,144 삼각형 · UV/노멀 · mtllib arch-15-hanok-pavilion-tile-roof.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof.obj",
+          "size": 4316366,
+          "sha256": "a1371a4b916a7b0e253c1fe3cab9e22479771ed11fbad7494022ddd44ab162cc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bcbae985-8699-4af6-925c-09e376129f18?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A50%3A07Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A49%3A54Z&ske=2026-12-20T04%3A50%3A07Z&sks=b&skv=2018-11-09&sig=hjDEzcIUC7Invt7IuR37xqsd5kkYdKH5o4XtikHBW%2BQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ5NCwibmJmIjoxNzk3NzQwMTk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LpPxXVX9lN__uitMf9itPHUJuFY_YQtigmnrkTDl6vc&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4316366,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:16:33Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-15-hanok-pavilion-tile-roof.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof.mtl",
+          "size": 3835,
+          "sha256": "8b60d0ca3526769ca88862d4d315e8a0d293f0b8a3302bffa68d9bb90b6e8cd9",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/741b40d4-4eb9-4e37-8d82-8ca49edfd303?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A09%3A49Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A09%3A19Z&ske=2026-12-20T05%3A09%3A49Z&sks=b&skv=2018-11-09&sig=Hpl5Aogu943e8zkzOoqgstPjo8T0eR5r7IKhX3YY2VY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ5NCwibmJmIjoxNzk3NzQwMTk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LpPxXVX9lN__uitMf9itPHUJuFY_YQtigmnrkTDl6vc&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3835,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:16:34Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-15-hanok-pavilion-tile-roof.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 50,144 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof.stl",
+          "size": 2507284,
+          "sha256": "15335cde91cc034cc0ce2cfa50d5fbaf03bf05bba19eb42cfade1a77ff9d0be5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/140b90d4-9e20-4901-96d1-87075e73a55c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A59%3A00Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A58%3A26Z&ske=2026-12-20T04%3A59%3A00Z&sks=b&skv=2018-11-09&sig=gjKDIOO%2BZpY8L8xxEaZq0Zlzc2LVBIhCuhyFkgPCaFc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ5NCwibmJmIjoxNzk3NzQwMTk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LpPxXVX9lN__uitMf9itPHUJuFY_YQtigmnrkTDl6vc&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2507284,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:16:34Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-15-hanok-pavilion-tile-roof_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof_textures_2k.zip",
+          "size": 5494084,
+          "sha256": "15a4790b1651d83d855798bfaf9be22a96aed32dbf8d0d0c724ac0aec64d9ad4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6834da10-b5c9-408c-849e-cb1b2114f968?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A15%3A04Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A14%3A13Z&ske=2026-12-20T05%3A15%3A04Z&sks=b&skv=2018-11-09&sig=FUc%2BMrrouizyCuIO7PvERrLOiUnkKM8PtXHZHEzEbQ0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ5NCwibmJmIjoxNzk3NzQwMTk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LpPxXVX9lN__uitMf9itPHUJuFY_YQtigmnrkTDl6vc&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5494084,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:16:34Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-15-hanok-pavilion-tile-roof_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof_complete.zip",
+          "size": 18016376,
+          "sha256": "1440931158687ec6a94542658505881ee5fc6ecbd919c81714e605d1e4d6d636",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/85ae2320-f3dc-44ac-9ee5-fadeb380cd2c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A09%3A42Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A09%3A19Z&ske=2026-12-20T05%3A09%3A42Z&sks=b&skv=2018-11-09&sig=nSCZzve4vSUiV4hVBjEs0pZGSnSp0koQDNw9ph7OIWY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MTk5NSwibmJmIjoxNzk3NzQwMTk1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.W4HmZUk9yaZ4dL8NIryvjVLfUJzj0Rgdy-P_Q9ae6ZY&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 18016376,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:16:35Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-15-hanok-pavilion-tile-roof.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 50,144 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof.glb",
+            "size": 6903924,
+            "sha256": "1b79d3eb2003570fe206b7571a41cea7cf03dfd61682aa2fe32626cd18ddb447",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7c3bff9b-cc27-4c01-81ae-f58059cbd76c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A09%3A32Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A08%3A52Z&ske=2026-12-20T05%3A09%3A32Z&sks=b&skv=2018-11-09&sig=%2BuXMERs40B0e0ao7mlqM3vxXLsvdF%2FYlWXHhXLuY9oQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ5MiwibmJmIjoxNzk3NzQwMTkyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NTRbFbHRHVwX7AeD-91tuA4uqnOf0YISUbMNblTG_Fg&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6903924,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:16:32Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-15-hanok-pavilion-tile-roof_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof_gltf.zip",
+            "size": 5844315,
+            "sha256": "97a56eaf248d0b8039aaa04db1b36405a52f3aa7b56d5706cbbfce4da7204aed",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b7e07c6e-9871-4670-b54c-5f4374306ea9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A13%3A09Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A12%3A35Z&ske=2026-12-20T05%3A13%3A09Z&sks=b&skv=2018-11-09&sig=ZgRmefoN00HtJ2WwjXy2kogD3EkazdjRcOyCVTdbmZM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ5MiwibmJmIjoxNzk3NzQwMTkyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NTRbFbHRHVwX7AeD-91tuA4uqnOf0YISUbMNblTG_Fg&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5844315,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:16:32Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-15-hanok-pavilion-tile-roof.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 50,144 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof.blend",
+            "size": 5507757,
+            "sha256": "3a01a5a5ad44fffb0ef29e46426372e79cb44aad2a4c5a26cd58afcb50522385",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b53f8bbd-3649-4b94-ae61-c71c6fb76f0e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A16%3A30Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A15%3A55Z&ske=2026-12-20T05%3A16%3A30Z&sks=b&skv=2018-11-09&sig=MQdDqgADHUH7lkbzE8ZDXrULY2Um0SA8QIu4wGFxrFI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ5MywibmJmIjoxNzk3NzQwMTkzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.eOyl9yXdnWIbJZdQnld7C7uqXdvcrGGiOdJvr2n1AWU&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5507757,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:16:33Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-15-hanok-pavilion-tile-roof.fbx",
+            "format": "FBX",
+            "description": "FBX · 50,144 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof.fbx",
+            "size": 1686284,
+            "sha256": "850efe16c53728cc1d54083d2b3600f91792e4c3427a7264ff1c3ceabe5c1127",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1bc298b6-0466-487b-bf88-cb463a47a516?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A50%3A08Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A49%3A58Z&ske=2026-12-20T04%3A50%3A08Z&sks=b&skv=2018-11-09&sig=bsgxaJIsfCDo3uYikDmOaULNY%2BiSOo2htiM%2BWjJyVtc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ5MywibmJmIjoxNzk3NzQwMTkzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.eOyl9yXdnWIbJZdQnld7C7uqXdvcrGGiOdJvr2n1AWU&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1686284,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:16:33Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-15-hanok-pavilion-tile-roof.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 50,144 삼각형 · UV/노멀 · mtllib arch-15-hanok-pavilion-tile-roof.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof.obj",
+            "size": 4316366,
+            "sha256": "a1371a4b916a7b0e253c1fe3cab9e22479771ed11fbad7494022ddd44ab162cc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bcbae985-8699-4af6-925c-09e376129f18?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A50%3A07Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A49%3A54Z&ske=2026-12-20T04%3A50%3A07Z&sks=b&skv=2018-11-09&sig=hjDEzcIUC7Invt7IuR37xqsd5kkYdKH5o4XtikHBW%2BQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ5NCwibmJmIjoxNzk3NzQwMTk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LpPxXVX9lN__uitMf9itPHUJuFY_YQtigmnrkTDl6vc&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4316366,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:16:33Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-15-hanok-pavilion-tile-roof.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof.mtl",
+            "size": 3835,
+            "sha256": "8b60d0ca3526769ca88862d4d315e8a0d293f0b8a3302bffa68d9bb90b6e8cd9",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/741b40d4-4eb9-4e37-8d82-8ca49edfd303?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A09%3A49Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A09%3A19Z&ske=2026-12-20T05%3A09%3A49Z&sks=b&skv=2018-11-09&sig=Hpl5Aogu943e8zkzOoqgstPjo8T0eR5r7IKhX3YY2VY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ5NCwibmJmIjoxNzk3NzQwMTk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LpPxXVX9lN__uitMf9itPHUJuFY_YQtigmnrkTDl6vc&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3835,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:16:34Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-15-hanok-pavilion-tile-roof.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 50,144 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof.stl",
+            "size": 2507284,
+            "sha256": "15335cde91cc034cc0ce2cfa50d5fbaf03bf05bba19eb42cfade1a77ff9d0be5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/140b90d4-9e20-4901-96d1-87075e73a55c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A59%3A00Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A58%3A26Z&ske=2026-12-20T04%3A59%3A00Z&sks=b&skv=2018-11-09&sig=gjKDIOO%2BZpY8L8xxEaZq0Zlzc2LVBIhCuhyFkgPCaFc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ5NCwibmJmIjoxNzk3NzQwMTk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LpPxXVX9lN__uitMf9itPHUJuFY_YQtigmnrkTDl6vc&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2507284,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:16:34Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-15-hanok-pavilion-tile-roof_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof_textures_2k.zip",
+            "size": 5494084,
+            "sha256": "15a4790b1651d83d855798bfaf9be22a96aed32dbf8d0d0c724ac0aec64d9ad4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6834da10-b5c9-408c-849e-cb1b2114f968?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A15%3A04Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A14%3A13Z&ske=2026-12-20T05%3A15%3A04Z&sks=b&skv=2018-11-09&sig=FUc%2BMrrouizyCuIO7PvERrLOiUnkKM8PtXHZHEzEbQ0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ5NCwibmJmIjoxNzk3NzQwMTk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LpPxXVX9lN__uitMf9itPHUJuFY_YQtigmnrkTDl6vc&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5494084,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:16:34Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-15-hanok-pavilion-tile-roof_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-15-hanok-pavilion-tile-roof/arch-15-hanok-pavilion-tile-roof_complete.zip",
+            "size": 18016376,
+            "sha256": "1440931158687ec6a94542658505881ee5fc6ecbd919c81714e605d1e4d6d636",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/85ae2320-f3dc-44ac-9ee5-fadeb380cd2c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A09%3A42Z&rscd=attachment%3B+filename%3Darch-15-hanok-pavilion-tile-roof_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A09%3A19Z&ske=2026-12-20T05%3A09%3A42Z&sks=b&skv=2018-11-09&sig=nSCZzve4vSUiV4hVBjEs0pZGSnSp0koQDNw9ph7OIWY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MTk5NSwibmJmIjoxNzk3NzQwMTk1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.W4HmZUk9yaZ4dL8NIryvjVLfUJzj0Rgdy-P_Q9ae6ZY&response-content-disposition=attachment%3B%20filename%3Darch-15-hanok-pavilion-tile-roof_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 18016376,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:16:35Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T04:16:35Z"
     },
     {
       "id": "rooftop-solar-panel-inverter",
