@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T07:27:05Z",
+  "updated_at": "2026-12-20T07:27:45Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -26584,6 +26584,446 @@
         ]
       },
       "updated_at": "2026-12-19T14:17:42Z"
+    },
+    {
+      "id": "ev-battery-swap-station",
+      "index": 23,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "전기차 배터리 교체 스테이션",
+        "en": "EV Battery Swap Station with Scissor Lift Bay & Battery Rack"
+      },
+      "description": "전기차 배터리 교체 스테이션(EV Battery Swap Station with Scissor Lift Bay & Battery Rack) — Free 3D Model · Free 3D Asset. 9000 x 6850 x 3790 mm 전기차 배터리 교체 스테이션입니다. 스틸 캐노피(그린 파시아·LED 조명 6구·3DF SWAP · BATTERY STATION 간판), 스키소어 리프트 교체 베이(논슬립 강판 플랫폼·가위암·유압실린더·정지턱), 화이트 EV 패스트백(로프트 바디·틴트 유리·LED 전조등·후미등·번호판·휠 4개·구동배터리·HV 오렌지 케이블), 배터리 보관 랙(5단·팩 5개·충전 LED·상태 디스플레이 ui_battery), 롤러 돌리 위 교체 배터리 팩(3DF POWER 75 kWh), 키오스크(ui_battery 화면·카드리더), 볼라드 5개와 코트 마킹이 포함됩니다. 크기 9.000 x 6.850 x 3.790 m · 삼각형 57,816개 · 오브젝트 339개 · 재질 24개 · PBR 텍스처 9세트(alu_brushed·castcrete·chrome·powder_black·powderw·rubber·steel_brushed·tread·ui_battery). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-23-ev-battery-swap-station · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 전기차 충전·교체 인프라 아키비즈, 모빌리티 시각화, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "전기차",
+        "배터리교체",
+        "스왑스테이션",
+        "EV충전",
+        "배터리팩",
+        "리프트",
+        "캐노피",
+        "모빌리티",
+        "아키비즈",
+        "EV Battery Swap",
+        "Battery Station",
+        "Electric Vehicle",
+        "Swap Station",
+        "Battery Pack",
+        "Scissor Lift",
+        "Charging Infrastructure",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/ev-battery-swap-station",
+      "previews": [],
+      "specs": {
+        "triangles": 57816,
+        "objects": 339,
+        "materials": 24,
+        "dimensions_mm": [
+          9000,
+          6850,
+          3790
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "castcrete",
+          "chrome",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "steel_brushed",
+          "tread",
+          "ui_battery"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-23-ev-battery-swap-station",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-23-ev-battery-swap-station",
+        "release_id": 489798241,
+        "title": "전기차 배터리 교체 스테이션 (EV Battery Swap Station with Scissor Lift Bay & Battery Rack) — 원본 57,816 tris · 2K PBR",
+        "published_at": "2026-12-20T07:27:23Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-23-ev-battery-swap-station.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 57,816 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station.glb",
+          "size": 6599720,
+          "sha256": "9ae6fd88bedfd4f791eecc3146b946e5ec7d5a35284b42492063f3650ef0c0ae",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7f061739-0c9a-410f-b5ac-ab95820c4a56?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A25%3A37Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A25%3A05Z&ske=2026-12-20T08%3A25%3A37Z&sks=b&skv=2018-11-09&sig=TR56fMTq6qgmOAQddvZynJ4o5O1IDzCAqYLQ7L6Ywlo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTk2MiwibmJmIjoxNzk3NzUxNjYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.zVo2vmMNjOjDpOwwQa8Zx21hXToESxIIqyXZz9F0nJg&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6599720,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:27:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-23-ev-battery-swap-station_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station_gltf.zip",
+          "size": 5348356,
+          "sha256": "9173a8128086bc47d406b7c4507d48877e28d9ffa32a12c9697f87534664202e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9bf55548-8ecc-4ddc-98d9-cf36498fc5e9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A06%3A35Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A05%3A45Z&ske=2026-12-20T08%3A06%3A35Z&sks=b&skv=2018-11-09&sig=0Ko3EM4ItgG7rg2zCVgl4uL5rg8GvaepXUMngsPz808%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTk2MywibmJmIjoxNzk3NzUxNjYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7nigrREHfjQz2VPzmewyTgCSIkRPX-TsyV6BSQDCTR8&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5348356,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:27:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-23-ev-battery-swap-station.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 57,816 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station.blend",
+          "size": 5079823,
+          "sha256": "6e44a5f192f497be079e9e19fbe8512a321fbe56decc48d0c1b4da161d7e598a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/616c5d89-9c56-4344-84c3-065191d97a1a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A18%3A14Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A17%3A45Z&ske=2026-12-20T08%3A18%3A14Z&sks=b&skv=2018-11-09&sig=FXeyIxM205butJdPKyQYBuR%2F3wbxgKepuxar91M9abY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTk2MywibmJmIjoxNzk3NzUxNjYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7nigrREHfjQz2VPzmewyTgCSIkRPX-TsyV6BSQDCTR8&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5079823,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:27:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-23-ev-battery-swap-station.fbx",
+          "format": "FBX",
+          "description": "FBX · 57,816 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station.fbx",
+          "size": 2065948,
+          "sha256": "ab45a60b261f9d391ee36e1c630bc86e74179ca81574e49a0eff081db1c0edc5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f56e652b-5c05-46ca-8eee-10997c6233fe?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A18%3A31Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A18%3A30Z&ske=2026-12-20T08%3A18%3A31Z&sks=b&skv=2018-11-09&sig=l7QqNN4btXo5R%2F490lEeoW5t1MauCvt5bPrii5z8MTo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTk2MywibmJmIjoxNzk3NzUxNjYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7nigrREHfjQz2VPzmewyTgCSIkRPX-TsyV6BSQDCTR8&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2065948,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:27:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-23-ev-battery-swap-station.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 57,816 삼각형 · UV/노멀 · mtllib arch-23-ev-battery-swap-station.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station.obj",
+          "size": 5016771,
+          "sha256": "d998df5030f8111d0989b9926c328d587faecc3e2884c9a0a9637aa2619c4399",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/df1237ea-ec9c-4468-8af8-931675abef51?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A19%3A33Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A18%3A40Z&ske=2026-12-20T08%3A19%3A33Z&sks=b&skv=2018-11-09&sig=1Ige5mapXmzTJ%2Bixk2ijLb5zIVaq48QMT%2Fh4CQCAgIU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTk2NCwibmJmIjoxNzk3NzUxNjY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NoZsHje5QrDPIEre9mq-QZIseuwytTGkRnkXAZF5WGk&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 5016771,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:27:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-23-ev-battery-swap-station.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station.mtl",
+          "size": 4886,
+          "sha256": "a6b00666f47776f2e7700b68085ecb9242446dedcd2da14db9ab5515f63fbcdf",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/edf36f03-3cfd-4edb-be94-96ae94dabf5d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A04%3A55Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A04%3A22Z&ske=2026-12-20T08%3A04%3A55Z&sks=b&skv=2018-11-09&sig=czdID6Q4WKRZFzQv3OAPTdKJQ5RjDp2qD%2BLaL2X2WxM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTk2NCwibmJmIjoxNzk3NzUxNjY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NoZsHje5QrDPIEre9mq-QZIseuwytTGkRnkXAZF5WGk&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4886,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:27:44Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-23-ev-battery-swap-station.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 57,816 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station.stl",
+          "size": 2890884,
+          "sha256": "3756f44ca31bb96b1552082b0c9f2a1c0ee35c8ea00ecb5f0e17666495b96aea",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c9fc379f-b470-4aae-aa01-b15c6c1be036?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A11%3A20Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A10%3A24Z&ske=2026-12-20T08%3A11%3A20Z&sks=b&skv=2018-11-09&sig=Ke9ItXhZdnTU8Ryc%2FhwW%2B6h5yNYECTeSnRFQIvCnz3U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTk2NCwibmJmIjoxNzk3NzUxNjY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NoZsHje5QrDPIEre9mq-QZIseuwytTGkRnkXAZF5WGk&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2890884,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:27:44Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-23-ev-battery-swap-station_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station_textures_2k.zip",
+          "size": 4826266,
+          "sha256": "5be0d242ed37844e7ba41f2fc7001b7431431605d279f729bdb772e1c2438bda",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6874123a-1dba-4d42-a656-598bfe9d548f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A24%3A57Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A24%3A30Z&ske=2026-12-20T08%3A24%3A57Z&sks=b&skv=2018-11-09&sig=MH3JuT%2F9%2BTsLM4%2Fm2RRA9k%2FMUTCasgjQTtA6qPjyO3M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTk2NSwibmJmIjoxNzk3NzUxNjY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ju6kBszynht3HK9pdUz1xUahw5bTnKZwndeQYqtPAtE&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4826266,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:27:44Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-23-ev-battery-swap-station_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station_complete.zip",
+          "size": 17353449,
+          "sha256": "055495c8fd4b0a44cf225d37173eaa478ae2e7589c913177761f26f628cdab03",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ebc09e12-91d8-4c2d-91dd-01369e8b934a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A23%3A07Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A22%3A41Z&ske=2026-12-20T08%3A23%3A07Z&sks=b&skv=2018-11-09&sig=ZuxsvmXHbMze3Oc%2FwuVV5AcVyNm2oNW4i3oR%2BzqfilY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MzQ2NSwibmJmIjoxNzk3NzUxNjY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dASfl_j-orAz68zcyka5c8KUYtN_RyAMHuAwKcb2-l4&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 17353449,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:27:45Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-23-ev-battery-swap-station.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 57,816 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station.glb",
+            "size": 6599720,
+            "sha256": "9ae6fd88bedfd4f791eecc3146b946e5ec7d5a35284b42492063f3650ef0c0ae",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7f061739-0c9a-410f-b5ac-ab95820c4a56?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A25%3A37Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A25%3A05Z&ske=2026-12-20T08%3A25%3A37Z&sks=b&skv=2018-11-09&sig=TR56fMTq6qgmOAQddvZynJ4o5O1IDzCAqYLQ7L6Ywlo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTk2MiwibmJmIjoxNzk3NzUxNjYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.zVo2vmMNjOjDpOwwQa8Zx21hXToESxIIqyXZz9F0nJg&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6599720,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:27:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-23-ev-battery-swap-station_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station_gltf.zip",
+            "size": 5348356,
+            "sha256": "9173a8128086bc47d406b7c4507d48877e28d9ffa32a12c9697f87534664202e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9bf55548-8ecc-4ddc-98d9-cf36498fc5e9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A06%3A35Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A05%3A45Z&ske=2026-12-20T08%3A06%3A35Z&sks=b&skv=2018-11-09&sig=0Ko3EM4ItgG7rg2zCVgl4uL5rg8GvaepXUMngsPz808%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTk2MywibmJmIjoxNzk3NzUxNjYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7nigrREHfjQz2VPzmewyTgCSIkRPX-TsyV6BSQDCTR8&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5348356,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:27:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-23-ev-battery-swap-station.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 57,816 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station.blend",
+            "size": 5079823,
+            "sha256": "6e44a5f192f497be079e9e19fbe8512a321fbe56decc48d0c1b4da161d7e598a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/616c5d89-9c56-4344-84c3-065191d97a1a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A18%3A14Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A17%3A45Z&ske=2026-12-20T08%3A18%3A14Z&sks=b&skv=2018-11-09&sig=FXeyIxM205butJdPKyQYBuR%2F3wbxgKepuxar91M9abY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTk2MywibmJmIjoxNzk3NzUxNjYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7nigrREHfjQz2VPzmewyTgCSIkRPX-TsyV6BSQDCTR8&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5079823,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:27:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-23-ev-battery-swap-station.fbx",
+            "format": "FBX",
+            "description": "FBX · 57,816 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station.fbx",
+            "size": 2065948,
+            "sha256": "ab45a60b261f9d391ee36e1c630bc86e74179ca81574e49a0eff081db1c0edc5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f56e652b-5c05-46ca-8eee-10997c6233fe?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A18%3A31Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A18%3A30Z&ske=2026-12-20T08%3A18%3A31Z&sks=b&skv=2018-11-09&sig=l7QqNN4btXo5R%2F490lEeoW5t1MauCvt5bPrii5z8MTo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTk2MywibmJmIjoxNzk3NzUxNjYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7nigrREHfjQz2VPzmewyTgCSIkRPX-TsyV6BSQDCTR8&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2065948,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:27:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-23-ev-battery-swap-station.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 57,816 삼각형 · UV/노멀 · mtllib arch-23-ev-battery-swap-station.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station.obj",
+            "size": 5016771,
+            "sha256": "d998df5030f8111d0989b9926c328d587faecc3e2884c9a0a9637aa2619c4399",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/df1237ea-ec9c-4468-8af8-931675abef51?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A19%3A33Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A18%3A40Z&ske=2026-12-20T08%3A19%3A33Z&sks=b&skv=2018-11-09&sig=1Ige5mapXmzTJ%2Bixk2ijLb5zIVaq48QMT%2Fh4CQCAgIU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTk2NCwibmJmIjoxNzk3NzUxNjY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NoZsHje5QrDPIEre9mq-QZIseuwytTGkRnkXAZF5WGk&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 5016771,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:27:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-23-ev-battery-swap-station.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station.mtl",
+            "size": 4886,
+            "sha256": "a6b00666f47776f2e7700b68085ecb9242446dedcd2da14db9ab5515f63fbcdf",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/edf36f03-3cfd-4edb-be94-96ae94dabf5d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A04%3A55Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A04%3A22Z&ske=2026-12-20T08%3A04%3A55Z&sks=b&skv=2018-11-09&sig=czdID6Q4WKRZFzQv3OAPTdKJQ5RjDp2qD%2BLaL2X2WxM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTk2NCwibmJmIjoxNzk3NzUxNjY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NoZsHje5QrDPIEre9mq-QZIseuwytTGkRnkXAZF5WGk&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4886,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:27:44Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-23-ev-battery-swap-station.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 57,816 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station.stl",
+            "size": 2890884,
+            "sha256": "3756f44ca31bb96b1552082b0c9f2a1c0ee35c8ea00ecb5f0e17666495b96aea",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c9fc379f-b470-4aae-aa01-b15c6c1be036?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A11%3A20Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A10%3A24Z&ske=2026-12-20T08%3A11%3A20Z&sks=b&skv=2018-11-09&sig=Ke9ItXhZdnTU8Ryc%2FhwW%2B6h5yNYECTeSnRFQIvCnz3U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTk2NCwibmJmIjoxNzk3NzUxNjY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NoZsHje5QrDPIEre9mq-QZIseuwytTGkRnkXAZF5WGk&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2890884,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:27:44Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-23-ev-battery-swap-station_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station_textures_2k.zip",
+            "size": 4826266,
+            "sha256": "5be0d242ed37844e7ba41f2fc7001b7431431605d279f729bdb772e1c2438bda",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6874123a-1dba-4d42-a656-598bfe9d548f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A24%3A57Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A24%3A30Z&ske=2026-12-20T08%3A24%3A57Z&sks=b&skv=2018-11-09&sig=MH3JuT%2F9%2BTsLM4%2Fm2RRA9k%2FMUTCasgjQTtA6qPjyO3M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTk2NSwibmJmIjoxNzk3NzUxNjY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ju6kBszynht3HK9pdUz1xUahw5bTnKZwndeQYqtPAtE&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4826266,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:27:44Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-23-ev-battery-swap-station_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-23-ev-battery-swap-station/arch-23-ev-battery-swap-station_complete.zip",
+            "size": 17353449,
+            "sha256": "055495c8fd4b0a44cf225d37173eaa478ae2e7589c913177761f26f628cdab03",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ebc09e12-91d8-4c2d-91dd-01369e8b934a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A23%3A07Z&rscd=attachment%3B+filename%3Darch-23-ev-battery-swap-station_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A22%3A41Z&ske=2026-12-20T08%3A23%3A07Z&sks=b&skv=2018-11-09&sig=ZuxsvmXHbMze3Oc%2FwuVV5AcVyNm2oNW4i3oR%2BzqfilY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MzQ2NSwibmJmIjoxNzk3NzUxNjY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dASfl_j-orAz68zcyka5c8KUYtN_RyAMHuAwKcb2-l4&response-content-disposition=attachment%3B%20filename%3Darch-23-ev-battery-swap-station_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 17353449,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:27:45Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T07:27:45Z"
     },
     {
       "id": "dental-chair-delivery-unit",
