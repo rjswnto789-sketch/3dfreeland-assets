@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T16:25:26Z",
+  "updated_at": "2026-12-20T16:26:09Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -64646,6 +64646,452 @@
         ]
       },
       "updated_at": "2026-12-20T00:36:03Z"
+    },
+    {
+      "id": "forest-cabin-deck-module",
+      "index": 49,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "산림 오두막 & 데크 모듈",
+        "en": "Forest Log Cabin & Raised Deck Module"
+      },
+      "description": "산림 오두막 & 데크 모듈(Forest Log Cabin & Raised Deck Module) — Free 3D Model · Free 3D Asset. 8456 x 8404 x 5310 mm(그리드 2 m) 산림 오두막 & 데크 모듈입니다. 잔디 지면과 흙길·디딤돌·바위·고사리·풀숲, 통나무 오두막(모서리 교차 통나무 끝·석조 기초·박공벽·널 지붕·용마루·서까래·처마널), 원목 현관문(창·손잡이·경첩·3DF CABIN 문패)과 전면 창(따뜻한 불빛·격자·셔터·창턱)·측면 창·포치 랜턴, 돌 굴뚝(기단·몸체·숄더·상단·플루), 덮인 포치 지붕과 기둥·브레이스, 널판 데크(지지 기둥·석재 기초·난간·발루스터·3단 계단·스트링거), 야외 테이블·의자 2개·머그·물병, 데크 벤치, 장작 더미, 도어 매트, 허브 상자 화분, 소나무 3그루가 포함됩니다. 크기 8.456 x 8.404 x 5.310 m · 삼각형 49,345개 · 오브젝트 398개 · 재질 21개 · PBR 텍스처 14세트(cabin_shingle·castle_stone·forgediron·leaf·log_siding·mossrock·pinebark·pineneedle·planks·slate·soil·terracotta·turf·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-49-forest-cabin-deck-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 산림 오두막·캠프장 아키비즈, 게임·VR 숲속 거점 모듈, 글램핑 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "산림",
+        "오두막",
+        "통나무집",
+        "데크",
+        "로그캐빈",
+        "포치",
+        "굴뚝",
+        "소나무",
+        "숲",
+        "캠프",
+        "모듈형",
+        "Forest Cabin",
+        "Log Cabin",
+        "Wooden Deck",
+        "Rustic Cabin",
+        "Porch",
+        "Pine Forest",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/forest-cabin-deck-module",
+      "previews": [],
+      "specs": {
+        "triangles": 49345,
+        "objects": 398,
+        "materials": 21,
+        "dimensions_mm": [
+          8456,
+          8404,
+          5310
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "cabin_shingle",
+          "castle_stone",
+          "forgediron",
+          "leaf",
+          "log_siding",
+          "mossrock",
+          "pinebark",
+          "pineneedle",
+          "planks",
+          "slate",
+          "soil",
+          "terracotta",
+          "turf",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-49-forest-cabin-deck-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-49-forest-cabin-deck-module",
+        "release_id": 490192422,
+        "title": "산림 오두막 & 데크 모듈 (Forest Log Cabin & Raised Deck Module) — 원본 49,345 tris · 2K PBR",
+        "published_at": "2026-12-20T16:25:45Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-49-forest-cabin-deck-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 49,345 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module.glb",
+          "size": 11887532,
+          "sha256": "ca104656dbdc6eaf233ace54afaab169baad0e9cb5f3601c6f151b132dcd104e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cacd6112-d26f-4771-951d-dc5872de2dfd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A13%3A21Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A12%3A51Z&ske=2026-12-20T17%3A13%3A21Z&sks=b&skv=2018-11-09&sig=jwJCT4NfX9lhZRdwin5Y8xdKQWXTI%2BDRmzif6QSJ4Hg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTc2NiwibmJmIjoxNzk3NzgzOTY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6rvxaIibc2hhMPn6Ye0IS0Qrkz5XmTpYNujrPDJk-YY&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 11887532,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:26:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-49-forest-cabin-deck-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module_gltf.zip",
+          "size": 11057799,
+          "sha256": "babb492a0a14fc732f0c16fae5f14b9c243869b90be5811a1f300328fb311ec0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a4bf4ff8-9afd-4cc2-bb51-bd4e20bce51d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A09%3A18Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A08%3A58Z&ske=2026-12-20T17%3A09%3A18Z&sks=b&skv=2018-11-09&sig=ZrWMLuAPrSdpHnhbZY6BVxR83u0%2Br8Ln7Mh14M%2B39to%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTc2NywibmJmIjoxNzk3NzgzOTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gPcmGGEQxbZG_TIzemdMlCkeljpaxHSEZvStGXErD9w&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 11057799,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:26:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-49-forest-cabin-deck-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 49,345 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module.blend",
+          "size": 10647869,
+          "sha256": "892b1d606a236722c2bde2740dabf7ca3e309c941fd6908b5baa793b97bc9647",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5f28127d-bd36-4164-97e8-952383231621?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A05%3A29Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A04%3A47Z&ske=2026-12-20T17%3A05%3A29Z&sks=b&skv=2018-11-09&sig=SiTw217bQcEODcqrhRbQP7iglM81GgMIk5amHBP%2BZow%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTc2NywibmJmIjoxNzk3NzgzOTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gPcmGGEQxbZG_TIzemdMlCkeljpaxHSEZvStGXErD9w&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 10647869,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:26:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-49-forest-cabin-deck-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 49,345 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module.fbx",
+          "size": 2730636,
+          "sha256": "ce10c4a3d4d6b69c2d09369d6870fc76dacc3dc9450027de21737f680f3fa24c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/30904498-c526-4fef-9946-0ddd111bec6c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A01%3A05Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A00%3A24Z&ske=2026-12-20T17%3A01%3A05Z&sks=b&skv=2018-11-09&sig=iWh%2BcA2Uc9v0aC9FZAgkgtYvnjcS7mQ3GNAs%2BfTmWBw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDI2NywibmJmIjoxNzk3NzgzOTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3eemn7R72Pne7vG0N01h_L_posQuXY61RKKx1uGo40Y&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2730636,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:26:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-49-forest-cabin-deck-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 49,345 삼각형 · UV/노멀 · mtllib arch-49-forest-cabin-deck-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module.obj",
+          "size": 5662272,
+          "sha256": "e497a76b4a9c3a7855bab59f7a7fc22da743856a047e86a0dd43fd4669276c50",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7edf16d6-c0a0-4f4a-be09-e2767696198c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A09%3A12Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A08%3A28Z&ske=2026-12-20T17%3A09%3A12Z&sks=b&skv=2018-11-09&sig=mnu%2FDeJUpS7RTcCb6AEDCc53NlQng0Sgk7x3Y3xTAfs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDI2OCwibmJmIjoxNzk3NzgzOTY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yGp7ynv43tKKdr6GiG-NXkkqX01lGF9ayx1kW-kipSQ&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 5662272,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:26:08Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-49-forest-cabin-deck-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module.mtl",
+          "size": 4124,
+          "sha256": "5a1586862b950c855812525bab679aa38d514785f60d7e807cfa1e100ff46e66",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5dd346fb-f0b2-452b-9c14-703af59c99cf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A14%3A21Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A13%3A42Z&ske=2026-12-20T17%3A14%3A21Z&sks=b&skv=2018-11-09&sig=M4Qp%2FYesv3XeqgjzcBbp7mXb%2BCN8%2FutcMLgJ0ogFdYM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDI2OCwibmJmIjoxNzk3NzgzOTY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yGp7ynv43tKKdr6GiG-NXkkqX01lGF9ayx1kW-kipSQ&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4124,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:26:08Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-49-forest-cabin-deck-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 49,345 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module.stl",
+          "size": 2467334,
+          "sha256": "aa74570bcf514ff285f0ac122358b7e31fb4d90ee69a03071938d7afcd7fc82c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cba5a590-0d01-4b0c-b475-259e4b30c005?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A18%3A12Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A17%3A44Z&ske=2026-12-20T17%3A18%3A12Z&sks=b&skv=2018-11-09&sig=hjF6Hal5MPqSDl1KEFXJo38oq8hcldmSwjdEy6kWu1o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDI2OCwibmJmIjoxNzk3NzgzOTY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yGp7ynv43tKKdr6GiG-NXkkqX01lGF9ayx1kW-kipSQ&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2467334,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:26:08Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-49-forest-cabin-deck-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module_textures_2k.zip",
+          "size": 10205392,
+          "sha256": "bdb74728c80e150ee92d0b241af4c121c45ddd119e85d57c9fdf0b38ddce1a38",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fb753837-df91-493c-9c2a-00888e1dd548?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A16%3A10Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A15%3A52Z&ske=2026-12-20T17%3A16%3A10Z&sks=b&skv=2018-11-09&sig=XFwR8R%2FynR2XjwruDx2m8rjTCdArJUXYjXHH4%2FXFOsQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDI2OSwibmJmIjoxNzk3NzgzOTY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qA2kTM1G3HFtwbKqOMKD-mf2ySC_fWlATuQeI_W8omQ&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 10205392,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:26:09Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-49-forest-cabin-deck-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module_complete.zip",
+          "size": 34844840,
+          "sha256": "c9f75a795f3e3454a2a1e1af3764cfa13f32b755e9ac1b0794cdc949dcc12c45",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cd8c4853-dabb-4214-9a15-4ad4f4c8abd3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A02%3A29Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A01%3A55Z&ske=2026-12-20T17%3A02%3A29Z&sks=b&skv=2018-11-09&sig=dpCic6Xzdbv7KxCCId2GSHZwU3vkCYwbtq%2BI7bm%2BRuM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTc2OSwibmJmIjoxNzk3NzgzOTY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pg3JX1zeStjWs6oaaN9INTi0sLBTvJkQB52nZO9J0L0&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 34844840,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:26:09Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-49-forest-cabin-deck-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 49,345 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module.glb",
+            "size": 11887532,
+            "sha256": "ca104656dbdc6eaf233ace54afaab169baad0e9cb5f3601c6f151b132dcd104e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cacd6112-d26f-4771-951d-dc5872de2dfd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A13%3A21Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A12%3A51Z&ske=2026-12-20T17%3A13%3A21Z&sks=b&skv=2018-11-09&sig=jwJCT4NfX9lhZRdwin5Y8xdKQWXTI%2BDRmzif6QSJ4Hg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTc2NiwibmJmIjoxNzk3NzgzOTY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6rvxaIibc2hhMPn6Ye0IS0Qrkz5XmTpYNujrPDJk-YY&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 11887532,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:26:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-49-forest-cabin-deck-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module_gltf.zip",
+            "size": 11057799,
+            "sha256": "babb492a0a14fc732f0c16fae5f14b9c243869b90be5811a1f300328fb311ec0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a4bf4ff8-9afd-4cc2-bb51-bd4e20bce51d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A09%3A18Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A08%3A58Z&ske=2026-12-20T17%3A09%3A18Z&sks=b&skv=2018-11-09&sig=ZrWMLuAPrSdpHnhbZY6BVxR83u0%2Br8Ln7Mh14M%2B39to%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTc2NywibmJmIjoxNzk3NzgzOTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gPcmGGEQxbZG_TIzemdMlCkeljpaxHSEZvStGXErD9w&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 11057799,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:26:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-49-forest-cabin-deck-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 49,345 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module.blend",
+            "size": 10647869,
+            "sha256": "892b1d606a236722c2bde2740dabf7ca3e309c941fd6908b5baa793b97bc9647",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5f28127d-bd36-4164-97e8-952383231621?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A05%3A29Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A04%3A47Z&ske=2026-12-20T17%3A05%3A29Z&sks=b&skv=2018-11-09&sig=SiTw217bQcEODcqrhRbQP7iglM81GgMIk5amHBP%2BZow%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTc2NywibmJmIjoxNzk3NzgzOTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gPcmGGEQxbZG_TIzemdMlCkeljpaxHSEZvStGXErD9w&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 10647869,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:26:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-49-forest-cabin-deck-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 49,345 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module.fbx",
+            "size": 2730636,
+            "sha256": "ce10c4a3d4d6b69c2d09369d6870fc76dacc3dc9450027de21737f680f3fa24c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/30904498-c526-4fef-9946-0ddd111bec6c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A01%3A05Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A00%3A24Z&ske=2026-12-20T17%3A01%3A05Z&sks=b&skv=2018-11-09&sig=iWh%2BcA2Uc9v0aC9FZAgkgtYvnjcS7mQ3GNAs%2BfTmWBw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDI2NywibmJmIjoxNzk3NzgzOTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3eemn7R72Pne7vG0N01h_L_posQuXY61RKKx1uGo40Y&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2730636,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:26:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-49-forest-cabin-deck-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 49,345 삼각형 · UV/노멀 · mtllib arch-49-forest-cabin-deck-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module.obj",
+            "size": 5662272,
+            "sha256": "e497a76b4a9c3a7855bab59f7a7fc22da743856a047e86a0dd43fd4669276c50",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7edf16d6-c0a0-4f4a-be09-e2767696198c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A09%3A12Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A08%3A28Z&ske=2026-12-20T17%3A09%3A12Z&sks=b&skv=2018-11-09&sig=mnu%2FDeJUpS7RTcCb6AEDCc53NlQng0Sgk7x3Y3xTAfs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDI2OCwibmJmIjoxNzk3NzgzOTY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yGp7ynv43tKKdr6GiG-NXkkqX01lGF9ayx1kW-kipSQ&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 5662272,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:26:08Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-49-forest-cabin-deck-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module.mtl",
+            "size": 4124,
+            "sha256": "5a1586862b950c855812525bab679aa38d514785f60d7e807cfa1e100ff46e66",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5dd346fb-f0b2-452b-9c14-703af59c99cf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A14%3A21Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A13%3A42Z&ske=2026-12-20T17%3A14%3A21Z&sks=b&skv=2018-11-09&sig=M4Qp%2FYesv3XeqgjzcBbp7mXb%2BCN8%2FutcMLgJ0ogFdYM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDI2OCwibmJmIjoxNzk3NzgzOTY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yGp7ynv43tKKdr6GiG-NXkkqX01lGF9ayx1kW-kipSQ&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4124,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:26:08Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-49-forest-cabin-deck-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 49,345 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module.stl",
+            "size": 2467334,
+            "sha256": "aa74570bcf514ff285f0ac122358b7e31fb4d90ee69a03071938d7afcd7fc82c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cba5a590-0d01-4b0c-b475-259e4b30c005?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A18%3A12Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A17%3A44Z&ske=2026-12-20T17%3A18%3A12Z&sks=b&skv=2018-11-09&sig=hjF6Hal5MPqSDl1KEFXJo38oq8hcldmSwjdEy6kWu1o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDI2OCwibmJmIjoxNzk3NzgzOTY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yGp7ynv43tKKdr6GiG-NXkkqX01lGF9ayx1kW-kipSQ&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2467334,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:26:08Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-49-forest-cabin-deck-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module_textures_2k.zip",
+            "size": 10205392,
+            "sha256": "bdb74728c80e150ee92d0b241af4c121c45ddd119e85d57c9fdf0b38ddce1a38",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fb753837-df91-493c-9c2a-00888e1dd548?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A16%3A10Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A15%3A52Z&ske=2026-12-20T17%3A16%3A10Z&sks=b&skv=2018-11-09&sig=XFwR8R%2FynR2XjwruDx2m8rjTCdArJUXYjXHH4%2FXFOsQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDI2OSwibmJmIjoxNzk3NzgzOTY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qA2kTM1G3HFtwbKqOMKD-mf2ySC_fWlATuQeI_W8omQ&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 10205392,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:26:09Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-49-forest-cabin-deck-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-49-forest-cabin-deck-module/arch-49-forest-cabin-deck-module_complete.zip",
+            "size": 34844840,
+            "sha256": "c9f75a795f3e3454a2a1e1af3764cfa13f32b755e9ac1b0794cdc949dcc12c45",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cd8c4853-dabb-4214-9a15-4ad4f4c8abd3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A02%3A29Z&rscd=attachment%3B+filename%3Darch-49-forest-cabin-deck-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A01%3A55Z&ske=2026-12-20T17%3A02%3A29Z&sks=b&skv=2018-11-09&sig=dpCic6Xzdbv7KxCCId2GSHZwU3vkCYwbtq%2BI7bm%2BRuM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTc2OSwibmJmIjoxNzk3NzgzOTY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pg3JX1zeStjWs6oaaN9INTi0sLBTvJkQB52nZO9J0L0&response-content-disposition=attachment%3B%20filename%3Darch-49-forest-cabin-deck-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 34844840,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:26:09Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T16:26:09Z"
     },
     {
       "id": "hospital-icu-bed-patient-monitor",
