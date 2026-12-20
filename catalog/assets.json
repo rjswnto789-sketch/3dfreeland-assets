@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T16:24:46Z",
+  "updated_at": "2026-12-20T16:25:26Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -63763,6 +63763,448 @@
         ]
       },
       "updated_at": "2026-12-20T00:35:26Z"
+    },
+    {
+      "id": "data-center-server-rack-aisle-module",
+      "index": 48,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "데이터센터 서버 랙 통로 모듈",
+        "en": "Data Center Server Rack Aisle Module"
+      },
+      "description": "데이터센터 서버 랙 통로 모듈(Data Center Server Rack Aisle Module) — Free 3D Model · Free 3D Asset. 4000 x 8000 x 3190 mm(그리드 2 m) 데이터센터 서버 랙 통로 모듈입니다. 이중 바닥(부동 바닥 타일 줄눈·타공 냉복도 타일·출입구 안전띠), 서버 랙 10대(타공 전면 도어·서버 유닛·상태 LED·토르 스위치·PDU·번호판 R-A01~R-B05), 항온항습기 CRAC-1·CRAC-2(루버 그릴·표시기·상태등), 냉복도 격벽(유리 천장·프레임·LED 배튼 4기·억제 노즐·양단 유리 자동문·출입 리더기·COLD AISLE A 표지), 강철 포털 프레임 3기, 사다리 케이블 트레이 2선과 청·황·청록·백 케이블 번들, 버스웨이, 관제 모니터(ui_dc), EPO 비상 정지반이 포함됩니다. Y축 8 m 주기로 냉복도와 랙 열을 이어 붙일 수 있습니다. 크기 4.000 x 8.000 x 3.190 m · 삼각형 51,974개 · 오브젝트 797개 · 재질 22개 · PBR 텍스처 10세트(alu_brushed·dc_floor·dc_rack·grate·hazardstripe·mesh·powder_black·scifi_panel·steel_brushed·ui_dc). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-48-data-center-server-rack-aisle-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 데이터센터·전산실 아키비즈, IT 인프라 시뮬레이션, 게임·VR 서버룸 모듈 용도로 사용할 수 있습니다.",
+      "tags": [
+        "데이터센터",
+        "서버랙",
+        "전산실",
+        "냉복도",
+        "랙모듈",
+        "CRAC",
+        "케이블트레이",
+        "이중바닥",
+        "격벽",
+        "관제모니터",
+        "모듈형",
+        "Data Center",
+        "Server Rack",
+        "Cold Aisle",
+        "Rack Module",
+        "CRAC Unit",
+        "IT Infrastructure",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/data-center-server-rack-aisle-module",
+      "previews": [],
+      "specs": {
+        "triangles": 51974,
+        "objects": 797,
+        "materials": 22,
+        "dimensions_mm": [
+          4000,
+          8000,
+          3190
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "dc_floor",
+          "dc_rack",
+          "grate",
+          "hazardstripe",
+          "mesh",
+          "powder_black",
+          "scifi_panel",
+          "steel_brushed",
+          "ui_dc"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-48-data-center-server-rack-aisle-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-48-data-center-server-rack-aisle-module",
+        "release_id": 490191869,
+        "title": "데이터센터 서버 랙 통로 모듈 (Data Center Server Rack Aisle Module) — 원본 51,974 tris · 2K PBR",
+        "published_at": "2026-12-20T16:25:02Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-48-data-center-server-rack-aisle-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 51,974 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.glb",
+          "size": 7692340,
+          "sha256": "8f0811d7e36ca90ca8d9af07ecebf2e92b7a64875ba3a75df9ed525b626c8640",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a02d82f1-aa0d-4ffd-94bf-9a1284efce74?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A13%3A54Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A13%3A13Z&ske=2026-12-20T17%3A13%3A54Z&sks=b&skv=2018-11-09&sig=MUFA8HT3LK5T5tEAW3YA%2BU%2BdMbFGtqdid7eOe1W5J%2BI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDIyMiwibmJmIjoxNzk3NzgzOTIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZJhKl1v4WmEvwUpMEUSkxlbc6yP4RRySqndosA8NYuA&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7692340,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:25:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-48-data-center-server-rack-aisle-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module_gltf.zip",
+          "size": 5461985,
+          "sha256": "ba2dd1facc847f2409103a322b8b072c709fa8002e5b605f82d80e15c2925964",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f0414fa4-bd9f-442c-bb81-e58ea5a713b6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A02%3A16Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A01%3A25Z&ske=2026-12-20T17%3A02%3A16Z&sks=b&skv=2018-11-09&sig=Rh5dDcLwMxNiAfd6WsG3QVZXsfHDzkTwJo2fVBClpG0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDIyMywibmJmIjoxNzk3NzgzOTIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1JX_JbJ4eH7DrxZtI1FrjPW_MrxX5tPg7z_iBlBeSl4&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5461985,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:25:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-48-data-center-server-rack-aisle-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 51,974 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.blend",
+          "size": 5452222,
+          "sha256": "fb8a7482a5c73f8ae35fcb79ed053c2042ccacc57bbefe6b686e9509ec49b9d8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/518ebbbe-9b93-422c-b23b-6eeb0709da86?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A20%3A15Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A20%3A12Z&ske=2026-12-20T17%3A20%3A15Z&sks=b&skv=2018-11-09&sig=MJmjY4IStKNlr1sauvQ0bVjGayQ9%2B9V%2BRkQjPN1OAnc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDIyMywibmJmIjoxNzk3NzgzOTIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1JX_JbJ4eH7DrxZtI1FrjPW_MrxX5tPg7z_iBlBeSl4&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5452222,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:25:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-48-data-center-server-rack-aisle-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 51,974 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.fbx",
+          "size": 2960636,
+          "sha256": "4032d20b771bf7c13b8d3a50177fafefec76bc608351d3d337c172af8fbfd1f3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/35d1359c-6f80-4c3b-8ecc-6562f92db732?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A19%3A28Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A19%3A20Z&ske=2026-12-20T17%3A19%3A28Z&sks=b&skv=2018-11-09&sig=lsunUlPHGvXtw0EcQCmyxFdy6eeuY2mbLFuenypJH3A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDIyMywibmJmIjoxNzk3NzgzOTIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1JX_JbJ4eH7DrxZtI1FrjPW_MrxX5tPg7z_iBlBeSl4&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2960636,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:25:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-48-data-center-server-rack-aisle-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 51,974 삼각형 · UV/노멀 · mtllib arch-48-data-center-server-rack-aisle-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.obj",
+          "size": 4287110,
+          "sha256": "8f1b3edb0fb5b66f390fdcb2603c58f334fe0abbcb6777770d100d2e46d37c35",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5c9c6880-5bc6-46ba-bae4-f31d87beed97?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A06%3A27Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A05%3A39Z&ske=2026-12-20T17%3A06%3A27Z&sks=b&skv=2018-11-09&sig=NEa7z8giDNXizZCTczH1Qo0DETL1Cj0xXwH%2Fq%2F1oRGY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDIyNCwibmJmIjoxNzk3NzgzOTI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.L0jtH3hIR0DjaLZbEVbRfKJnt60KeLc-4D-GSNrreNA&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4287110,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:25:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-48-data-center-server-rack-aisle-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.mtl",
+          "size": 4385,
+          "sha256": "edd4ba314469189e3caab36fcfdfedda198177a6ae98d5a6faa33f75fb7f90bf",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c45af10a-8fd5-41f6-851b-ba608f3cdafa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A25%3A39Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A25%3A24Z&ske=2026-12-20T17%3A25%3A39Z&sks=b&skv=2018-11-09&sig=UvOP3koqhccKbohnKrU5FqeEyK3tkbJ0usJZhGvRyRE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDIyNCwibmJmIjoxNzk3NzgzOTI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.L0jtH3hIR0DjaLZbEVbRfKJnt60KeLc-4D-GSNrreNA&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4385,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:25:24Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-48-data-center-server-rack-aisle-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 51,974 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.stl",
+          "size": 2598784,
+          "sha256": "7fdd7dcf7dd33b5d32b01d7912dd3673f0058a3d6794466ae96b37055f6803f5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9e323168-c377-49b8-b362-39f27524fbd0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A16%3A32Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A16%3A16Z&ske=2026-12-20T17%3A16%3A32Z&sks=b&skv=2018-11-09&sig=fhYwJyp2DNeei0JPL%2F9vTyYmsFAfBsJLXEWfbBKlYoQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDIyNSwibmJmIjoxNzk3NzgzOTI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sxM8tHJBWwcD2lrGeKAAZxcTeFCO9tVoIZsPqbmWHVE&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2598784,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:25:24Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-48-data-center-server-rack-aisle-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module_textures_2k.zip",
+          "size": 5215886,
+          "sha256": "6efa2eba9825d131fd7b337e8e5e47cabd9c4ce833352cb5e8854a9b0433b05b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/69d1156e-ecd2-43cf-972e-1ee11a78184a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A05%3A57Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A05%3A21Z&ske=2026-12-20T17%3A05%3A57Z&sks=b&skv=2018-11-09&sig=qZbD%2FDUyxeVE4eJ9Fs4we6ST08OcfcihGJnZq1Yb7vE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDIyNSwibmJmIjoxNzk3NzgzOTI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sxM8tHJBWwcD2lrGeKAAZxcTeFCO9tVoIZsPqbmWHVE&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5215886,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:25:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-48-data-center-server-rack-aisle-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module_complete.zip",
+          "size": 17057990,
+          "sha256": "e0634c73f7f64ca755b85544714f22ecf31a5e35bff4b6e7fa5056306fef8f57",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/73f6401c-2939-4c3c-a261-9e44c2c928b9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A08%3A04Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A07%3A32Z&ske=2026-12-20T17%3A08%3A04Z&sks=b&skv=2018-11-09&sig=R3inSZiUQse4PfmCAxowfOox%2BAKCtlsBImjhyoK1ZIw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTcyNSwibmJmIjoxNzk3NzgzOTI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GeGHHtZNPnOCrqR8alMuzEZY_Cj_pP6ZaYlp6M2nDtA&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 17057990,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:25:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-48-data-center-server-rack-aisle-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 51,974 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.glb",
+            "size": 7692340,
+            "sha256": "8f0811d7e36ca90ca8d9af07ecebf2e92b7a64875ba3a75df9ed525b626c8640",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a02d82f1-aa0d-4ffd-94bf-9a1284efce74?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A13%3A54Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A13%3A13Z&ske=2026-12-20T17%3A13%3A54Z&sks=b&skv=2018-11-09&sig=MUFA8HT3LK5T5tEAW3YA%2BU%2BdMbFGtqdid7eOe1W5J%2BI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDIyMiwibmJmIjoxNzk3NzgzOTIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZJhKl1v4WmEvwUpMEUSkxlbc6yP4RRySqndosA8NYuA&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7692340,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:25:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-48-data-center-server-rack-aisle-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module_gltf.zip",
+            "size": 5461985,
+            "sha256": "ba2dd1facc847f2409103a322b8b072c709fa8002e5b605f82d80e15c2925964",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f0414fa4-bd9f-442c-bb81-e58ea5a713b6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A02%3A16Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A01%3A25Z&ske=2026-12-20T17%3A02%3A16Z&sks=b&skv=2018-11-09&sig=Rh5dDcLwMxNiAfd6WsG3QVZXsfHDzkTwJo2fVBClpG0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDIyMywibmJmIjoxNzk3NzgzOTIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1JX_JbJ4eH7DrxZtI1FrjPW_MrxX5tPg7z_iBlBeSl4&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5461985,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:25:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-48-data-center-server-rack-aisle-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 51,974 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.blend",
+            "size": 5452222,
+            "sha256": "fb8a7482a5c73f8ae35fcb79ed053c2042ccacc57bbefe6b686e9509ec49b9d8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/518ebbbe-9b93-422c-b23b-6eeb0709da86?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A20%3A15Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A20%3A12Z&ske=2026-12-20T17%3A20%3A15Z&sks=b&skv=2018-11-09&sig=MJmjY4IStKNlr1sauvQ0bVjGayQ9%2B9V%2BRkQjPN1OAnc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDIyMywibmJmIjoxNzk3NzgzOTIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1JX_JbJ4eH7DrxZtI1FrjPW_MrxX5tPg7z_iBlBeSl4&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5452222,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:25:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-48-data-center-server-rack-aisle-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 51,974 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.fbx",
+            "size": 2960636,
+            "sha256": "4032d20b771bf7c13b8d3a50177fafefec76bc608351d3d337c172af8fbfd1f3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/35d1359c-6f80-4c3b-8ecc-6562f92db732?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A19%3A28Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A19%3A20Z&ske=2026-12-20T17%3A19%3A28Z&sks=b&skv=2018-11-09&sig=lsunUlPHGvXtw0EcQCmyxFdy6eeuY2mbLFuenypJH3A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDIyMywibmJmIjoxNzk3NzgzOTIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1JX_JbJ4eH7DrxZtI1FrjPW_MrxX5tPg7z_iBlBeSl4&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2960636,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:25:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-48-data-center-server-rack-aisle-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 51,974 삼각형 · UV/노멀 · mtllib arch-48-data-center-server-rack-aisle-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.obj",
+            "size": 4287110,
+            "sha256": "8f1b3edb0fb5b66f390fdcb2603c58f334fe0abbcb6777770d100d2e46d37c35",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5c9c6880-5bc6-46ba-bae4-f31d87beed97?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A06%3A27Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A05%3A39Z&ske=2026-12-20T17%3A06%3A27Z&sks=b&skv=2018-11-09&sig=NEa7z8giDNXizZCTczH1Qo0DETL1Cj0xXwH%2Fq%2F1oRGY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDIyNCwibmJmIjoxNzk3NzgzOTI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.L0jtH3hIR0DjaLZbEVbRfKJnt60KeLc-4D-GSNrreNA&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4287110,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:25:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-48-data-center-server-rack-aisle-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.mtl",
+            "size": 4385,
+            "sha256": "edd4ba314469189e3caab36fcfdfedda198177a6ae98d5a6faa33f75fb7f90bf",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c45af10a-8fd5-41f6-851b-ba608f3cdafa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A25%3A39Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A25%3A24Z&ske=2026-12-20T17%3A25%3A39Z&sks=b&skv=2018-11-09&sig=UvOP3koqhccKbohnKrU5FqeEyK3tkbJ0usJZhGvRyRE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDIyNCwibmJmIjoxNzk3NzgzOTI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.L0jtH3hIR0DjaLZbEVbRfKJnt60KeLc-4D-GSNrreNA&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4385,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:25:24Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-48-data-center-server-rack-aisle-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 51,974 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.stl",
+            "size": 2598784,
+            "sha256": "7fdd7dcf7dd33b5d32b01d7912dd3673f0058a3d6794466ae96b37055f6803f5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9e323168-c377-49b8-b362-39f27524fbd0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A16%3A32Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A16%3A16Z&ske=2026-12-20T17%3A16%3A32Z&sks=b&skv=2018-11-09&sig=fhYwJyp2DNeei0JPL%2F9vTyYmsFAfBsJLXEWfbBKlYoQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDIyNSwibmJmIjoxNzk3NzgzOTI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sxM8tHJBWwcD2lrGeKAAZxcTeFCO9tVoIZsPqbmWHVE&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2598784,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:25:24Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-48-data-center-server-rack-aisle-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module_textures_2k.zip",
+            "size": 5215886,
+            "sha256": "6efa2eba9825d131fd7b337e8e5e47cabd9c4ce833352cb5e8854a9b0433b05b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/69d1156e-ecd2-43cf-972e-1ee11a78184a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A05%3A57Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A05%3A21Z&ske=2026-12-20T17%3A05%3A57Z&sks=b&skv=2018-11-09&sig=qZbD%2FDUyxeVE4eJ9Fs4we6ST08OcfcihGJnZq1Yb7vE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDIyNSwibmJmIjoxNzk3NzgzOTI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sxM8tHJBWwcD2lrGeKAAZxcTeFCO9tVoIZsPqbmWHVE&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5215886,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:25:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-48-data-center-server-rack-aisle-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module_complete.zip",
+            "size": 17057990,
+            "sha256": "e0634c73f7f64ca755b85544714f22ecf31a5e35bff4b6e7fa5056306fef8f57",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/73f6401c-2939-4c3c-a261-9e44c2c928b9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A08%3A04Z&rscd=attachment%3B+filename%3Darch-48-data-center-server-rack-aisle-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A07%3A32Z&ske=2026-12-20T17%3A08%3A04Z&sks=b&skv=2018-11-09&sig=R3inSZiUQse4PfmCAxowfOox%2BAKCtlsBImjhyoK1ZIw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTcyNSwibmJmIjoxNzk3NzgzOTI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GeGHHtZNPnOCrqR8alMuzEZY_Cj_pP6ZaYlp6M2nDtA&response-content-disposition=attachment%3B%20filename%3Darch-48-data-center-server-rack-aisle-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 17057990,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:25:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T16:25:26Z"
     },
     {
       "id": "rooftop-tent-camping-module",
