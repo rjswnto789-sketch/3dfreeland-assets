@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T08:46:19Z",
+  "updated_at": "2026-12-20T08:46:56Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -50898,6 +50898,450 @@
         ]
       },
       "updated_at": "2026-12-20T08:46:19Z"
+    },
+    {
+      "id": "airport-self-service-baggage-drop-kiosk",
+      "index": 74,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "공항 셀프 수하물 위탁 키오스크",
+        "en": "Airport Self-Service Bag Drop Kiosk & Baggage Conveyor"
+      },
+      "description": "공항 셀프 수하물 위탁 키오스크(Airport Self-Service Bag Drop Kiosk & Baggage Conveyor) — Free 3D Model · Free 3D Asset. 5600 x 4200 x 2580 mm 공항 셀프 수하물 위탁(Bag Drop) 키오스크 세트입니다. 테라조 터미널 바닥과 유도선·대기선, 3DF AIR 백월 패널과 운항정보 보드, 체크인 카운터(대리석 상판·블루 밴드·모니터 ui_bagdrop·키보드·택 프린터·수하물 택), 수하물 컨베이어(벨트·롤러·가드레일·계량 플레이트), BAG SCAN 스캔 터널과 LED, 출구 터널과 커튼, 캐리어 2개(바퀴·핸들·수하물택), 셀프 키오스크(ui_bagdrop 화면·여권 리더·탑승권 스캐너·택 출력구·카드리더), 천장행잉 사인 게이트, 스탠션과 대기 벨트가 포함됩니다. 크기 5.600 x 4.200 x 2.580 m · 삼각형 39,522개 · 오브젝트 155개 · 재질 25개 · PBR 텍스처 11세트(alu_brushed·chrome·marble_white·powder_black·powderw·rubber·steel_brushed·sticker·terrazzo·tread·ui_bagdrop). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-74-airport-self-service-baggage-drop-kiosk · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 공항 터미널·여객 시설 아키비즈, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "공항",
+        "수하물위탁",
+        "셀프백드롭",
+        "배가지드롭",
+        "키오스크",
+        "체크인",
+        "컨베이어",
+        "캐리어",
+        "여행가방",
+        "터미널",
+        "아키비즈",
+        "Airport",
+        "Bag Drop",
+        "Self Baggage Drop",
+        "Kiosk",
+        "Check-in Counter",
+        "Baggage Conveyor",
+        "Suitcase",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/airport-self-service-baggage-drop-kiosk",
+      "previews": [],
+      "specs": {
+        "triangles": 39522,
+        "objects": 155,
+        "materials": 25,
+        "dimensions_mm": [
+          5600,
+          4200,
+          2580
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "chrome",
+          "marble_white",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "terrazzo",
+          "tread",
+          "ui_bagdrop"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-74-airport-self-service-baggage-drop-kiosk",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-74-airport-self-service-baggage-drop-kiosk",
+        "release_id": 489846260,
+        "title": "공항 셀프 수하물 위탁 키오스크 (Airport Self-Service Bag Drop Kiosk & Baggage Conveyor) — 원본 39,522 tris · 2K PBR",
+        "published_at": "2026-12-20T08:46:34Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-74-airport-self-service-baggage-drop-kiosk.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 39,522 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk.glb",
+          "size": 5910852,
+          "sha256": "3bcb5c03f87f212bae317e4d869d4c5a5b5196a6c4abd3ac558b83aab773cc30",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/49cf1b7c-216e-4545-b58b-624094d8ba5b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A16Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A26%3A11Z&ske=2026-12-20T09%3A26%3A16Z&sks=b&skv=2018-11-09&sig=vQXrPxF3s5cNyHPzMrnXrQ2fKd4N7tKOkU41gXXxRsA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjcxMiwibmJmIjoxNzk3NzU2NDEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TY88EAupx1IPwXQX2d2Dh7l1hnDS3vHmn2_O9zoSt-s&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 5910852,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:46:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-74-airport-self-service-baggage-drop-kiosk_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk_gltf.zip",
+          "size": 5472360,
+          "sha256": "639f6ca17c6c94f72178bef7d7092bfdbd574b0b22b9f21abe43330eb7db0afd",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2c8574d8-a106-4084-a392-27421fd8deb7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A27Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A45Z&ske=2026-12-20T09%3A26%3A27Z&sks=b&skv=2018-11-09&sig=CDiGqO46I08IpyUqZM0m40d%2FjFEgevrwUfk%2FI68OPuo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjcxMywibmJmIjoxNzk3NzU2NDEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.no3u9fjNmPHMVhMrjoVpyxGmp05mD4IhFwS8q5FFY0g&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5472360,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:46:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-74-airport-self-service-baggage-drop-kiosk.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 39,522 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk.blend",
+          "size": 5076329,
+          "sha256": "2332bfcf4ac5bbd5a56277705dfebcbda356f70b81ca55d2c0eff46bc4f4161f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/92d74ec0-2dd4-442a-8481-5a46be7d7a85?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A06Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A32Z&ske=2026-12-20T09%3A23%3A06Z&sks=b&skv=2018-11-09&sig=9X30A6gWHioGMImjLsYY9Z%2FgGgWngxNDfG83Zq6BYSA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjcxMywibmJmIjoxNzk3NzU2NDEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.no3u9fjNmPHMVhMrjoVpyxGmp05mD4IhFwS8q5FFY0g&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5076329,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:46:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-74-airport-self-service-baggage-drop-kiosk.fbx",
+          "format": "FBX",
+          "description": "FBX · 39,522 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk.fbx",
+          "size": 1197212,
+          "sha256": "a8ae8a658ef88afdd58fb2aafb2648b16d17d68df040d10219737702edc060d2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8650c41d-3648-4b03-b445-3facae8e888a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A22%3A52Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A31Z&ske=2026-12-20T09%3A22%3A52Z&sks=b&skv=2018-11-09&sig=3%2FiLOgFz4ITxxqO5mWkL3gPk91MIWakxKY8g5mQKhlg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjcxNCwibmJmIjoxNzk3NzU2NDE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.L8fuprA25MrgsAayPXkvBRSe0P0bCmshbyC89-GOC14&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1197212,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:46:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-74-airport-self-service-baggage-drop-kiosk.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 39,522 삼각형 · UV/노멀 · mtllib props-74-airport-self-service-baggage-drop-kiosk.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk.obj",
+          "size": 3063413,
+          "sha256": "514da8c9abf8f322d2e329668635c3cfef6f0c302ee11db580b390a6d4b4640b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/14f4a308-cb35-4fc1-abb0-52bb016c9c77?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A22%3A17Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A21%3A50Z&ske=2026-12-20T09%3A22%3A17Z&sks=b&skv=2018-11-09&sig=%2BbLcjD2APG9o%2FFiriSi0OVH5C%2FzcLLe1Jd9vY7SSAEw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjcxNCwibmJmIjoxNzk3NzU2NDE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.L8fuprA25MrgsAayPXkvBRSe0P0bCmshbyC89-GOC14&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3063413,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:46:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-74-airport-self-service-baggage-drop-kiosk.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk.mtl",
+          "size": 4780,
+          "sha256": "7c10e418df9e9d7a778c911d91d2c0dcd607d223538406c5ebe8c2b6d42f453a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ebc34026-cc8a-4975-a15d-0ab48f511d02?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A15Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A28Z&ske=2026-12-20T09%3A23%3A15Z&sks=b&skv=2018-11-09&sig=wxQ4sev0bPjTQIVr4FstMmrEViNqqUnSlCZGvO05BGQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjcxNCwibmJmIjoxNzk3NzU2NDE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.L8fuprA25MrgsAayPXkvBRSe0P0bCmshbyC89-GOC14&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4780,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:46:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-74-airport-self-service-baggage-drop-kiosk.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 39,522 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk.stl",
+          "size": 1976184,
+          "sha256": "da654f7d296bc87cc566802e0602a5a248c8c79d5b9d37ed8ffa2411f68a0c64",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8262ab14-9480-4389-a628-21e222490c7d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A22%3A59Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A53Z&ske=2026-12-20T09%3A22%3A59Z&sks=b&skv=2018-11-09&sig=hJUhq9ps7%2FUUfjhOx4%2FTF8uFf0eWJq%2FsqQdDFqw%2F0Hw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjcxNSwibmJmIjoxNzk3NzU2NDE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RQ_mKoDSIin2ero8XOtaB2tsGC3HQYolO7BP7q5apKs&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1976184,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:46:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-74-airport-self-service-baggage-drop-kiosk_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk_textures_2k.zip",
+          "size": 5103426,
+          "sha256": "f1334b5dcc923973199cb5ec1b0854fd0e732148dbdc2e8422e1f5c4580da74e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/45fdbe91-447a-4122-ad1a-d8d43aa91c28?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A22%3A36Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A34Z&ske=2026-12-20T09%3A22%3A36Z&sks=b&skv=2018-11-09&sig=ZxPPOB5OwaLrYsMeh3x1LHHasHi3IqaD1ZQhd9eDwNs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjcxNSwibmJmIjoxNzk3NzU2NDE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RQ_mKoDSIin2ero8XOtaB2tsGC3HQYolO7BP7q5apKs&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5103426,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:46:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-74-airport-self-service-baggage-drop-kiosk_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk_complete.zip",
+          "size": 16422975,
+          "sha256": "0207ec135a766b13e9408a7f4d6a3342160808bf7b88b702125ffd8caa6200f0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e6cd9790-7505-4b00-aa1b-58deefe200d1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A18Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A55Z&ske=2026-12-20T09%3A26%3A18Z&sks=b&skv=2018-11-09&sig=exTGAJPysuCr66IdHZali34LK%2Fe8yo8xFVVvnluYXz8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1ODIxNSwibmJmIjoxNzk3NzU2NDE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GycTRkfZgtEfYTZoVIm3lVgUQ8UYsBKEFwlCchAhxOg&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 16422975,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:46:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-74-airport-self-service-baggage-drop-kiosk.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 39,522 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk.glb",
+            "size": 5910852,
+            "sha256": "3bcb5c03f87f212bae317e4d869d4c5a5b5196a6c4abd3ac558b83aab773cc30",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/49cf1b7c-216e-4545-b58b-624094d8ba5b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A16Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A26%3A11Z&ske=2026-12-20T09%3A26%3A16Z&sks=b&skv=2018-11-09&sig=vQXrPxF3s5cNyHPzMrnXrQ2fKd4N7tKOkU41gXXxRsA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjcxMiwibmJmIjoxNzk3NzU2NDEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TY88EAupx1IPwXQX2d2Dh7l1hnDS3vHmn2_O9zoSt-s&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 5910852,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:46:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-74-airport-self-service-baggage-drop-kiosk_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk_gltf.zip",
+            "size": 5472360,
+            "sha256": "639f6ca17c6c94f72178bef7d7092bfdbd574b0b22b9f21abe43330eb7db0afd",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2c8574d8-a106-4084-a392-27421fd8deb7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A27Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A45Z&ske=2026-12-20T09%3A26%3A27Z&sks=b&skv=2018-11-09&sig=CDiGqO46I08IpyUqZM0m40d%2FjFEgevrwUfk%2FI68OPuo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjcxMywibmJmIjoxNzk3NzU2NDEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.no3u9fjNmPHMVhMrjoVpyxGmp05mD4IhFwS8q5FFY0g&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5472360,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:46:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-74-airport-self-service-baggage-drop-kiosk.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 39,522 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk.blend",
+            "size": 5076329,
+            "sha256": "2332bfcf4ac5bbd5a56277705dfebcbda356f70b81ca55d2c0eff46bc4f4161f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/92d74ec0-2dd4-442a-8481-5a46be7d7a85?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A06Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A32Z&ske=2026-12-20T09%3A23%3A06Z&sks=b&skv=2018-11-09&sig=9X30A6gWHioGMImjLsYY9Z%2FgGgWngxNDfG83Zq6BYSA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjcxMywibmJmIjoxNzk3NzU2NDEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.no3u9fjNmPHMVhMrjoVpyxGmp05mD4IhFwS8q5FFY0g&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5076329,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:46:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-74-airport-self-service-baggage-drop-kiosk.fbx",
+            "format": "FBX",
+            "description": "FBX · 39,522 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk.fbx",
+            "size": 1197212,
+            "sha256": "a8ae8a658ef88afdd58fb2aafb2648b16d17d68df040d10219737702edc060d2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8650c41d-3648-4b03-b445-3facae8e888a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A22%3A52Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A31Z&ske=2026-12-20T09%3A22%3A52Z&sks=b&skv=2018-11-09&sig=3%2FiLOgFz4ITxxqO5mWkL3gPk91MIWakxKY8g5mQKhlg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjcxNCwibmJmIjoxNzk3NzU2NDE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.L8fuprA25MrgsAayPXkvBRSe0P0bCmshbyC89-GOC14&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1197212,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:46:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-74-airport-self-service-baggage-drop-kiosk.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 39,522 삼각형 · UV/노멀 · mtllib props-74-airport-self-service-baggage-drop-kiosk.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk.obj",
+            "size": 3063413,
+            "sha256": "514da8c9abf8f322d2e329668635c3cfef6f0c302ee11db580b390a6d4b4640b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/14f4a308-cb35-4fc1-abb0-52bb016c9c77?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A22%3A17Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A21%3A50Z&ske=2026-12-20T09%3A22%3A17Z&sks=b&skv=2018-11-09&sig=%2BbLcjD2APG9o%2FFiriSi0OVH5C%2FzcLLe1Jd9vY7SSAEw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjcxNCwibmJmIjoxNzk3NzU2NDE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.L8fuprA25MrgsAayPXkvBRSe0P0bCmshbyC89-GOC14&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3063413,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:46:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-74-airport-self-service-baggage-drop-kiosk.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk.mtl",
+            "size": 4780,
+            "sha256": "7c10e418df9e9d7a778c911d91d2c0dcd607d223538406c5ebe8c2b6d42f453a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ebc34026-cc8a-4975-a15d-0ab48f511d02?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A15Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A28Z&ske=2026-12-20T09%3A23%3A15Z&sks=b&skv=2018-11-09&sig=wxQ4sev0bPjTQIVr4FstMmrEViNqqUnSlCZGvO05BGQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjcxNCwibmJmIjoxNzk3NzU2NDE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.L8fuprA25MrgsAayPXkvBRSe0P0bCmshbyC89-GOC14&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4780,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:46:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-74-airport-self-service-baggage-drop-kiosk.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 39,522 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk.stl",
+            "size": 1976184,
+            "sha256": "da654f7d296bc87cc566802e0602a5a248c8c79d5b9d37ed8ffa2411f68a0c64",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8262ab14-9480-4389-a628-21e222490c7d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A22%3A59Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A53Z&ske=2026-12-20T09%3A22%3A59Z&sks=b&skv=2018-11-09&sig=hJUhq9ps7%2FUUfjhOx4%2FTF8uFf0eWJq%2FsqQdDFqw%2F0Hw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjcxNSwibmJmIjoxNzk3NzU2NDE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RQ_mKoDSIin2ero8XOtaB2tsGC3HQYolO7BP7q5apKs&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1976184,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:46:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-74-airport-self-service-baggage-drop-kiosk_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk_textures_2k.zip",
+            "size": 5103426,
+            "sha256": "f1334b5dcc923973199cb5ec1b0854fd0e732148dbdc2e8422e1f5c4580da74e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/45fdbe91-447a-4122-ad1a-d8d43aa91c28?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A22%3A36Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A34Z&ske=2026-12-20T09%3A22%3A36Z&sks=b&skv=2018-11-09&sig=ZxPPOB5OwaLrYsMeh3x1LHHasHi3IqaD1ZQhd9eDwNs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjcxNSwibmJmIjoxNzk3NzU2NDE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RQ_mKoDSIin2ero8XOtaB2tsGC3HQYolO7BP7q5apKs&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5103426,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:46:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-74-airport-self-service-baggage-drop-kiosk_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-74-airport-self-service-baggage-drop-kiosk/props-74-airport-self-service-baggage-drop-kiosk_complete.zip",
+            "size": 16422975,
+            "sha256": "0207ec135a766b13e9408a7f4d6a3342160808bf7b88b702125ffd8caa6200f0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e6cd9790-7505-4b00-aa1b-58deefe200d1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A18Z&rscd=attachment%3B+filename%3Dprops-74-airport-self-service-baggage-drop-kiosk_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A55Z&ske=2026-12-20T09%3A26%3A18Z&sks=b&skv=2018-11-09&sig=exTGAJPysuCr66IdHZali34LK%2Fe8yo8xFVVvnluYXz8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1ODIxNSwibmJmIjoxNzk3NzU2NDE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GycTRkfZgtEfYTZoVIm3lVgUQ8UYsBKEFwlCchAhxOg&response-content-disposition=attachment%3B%20filename%3Dprops-74-airport-self-service-baggage-drop-kiosk_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 16422975,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:46:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T08:46:56Z"
     }
   ]
 }
