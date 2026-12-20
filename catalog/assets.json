@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T18:00:28Z",
+  "updated_at": "2026-12-20T18:01:06Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -73849,6 +73849,449 @@
         ]
       },
       "updated_at": "2026-12-20T02:35:55Z"
+    },
+    {
+      "id": "stadium-grandstand-seating-module",
+      "index": 52,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "현대식 스포츠 스타디움 관중석 모듈",
+        "en": "Modern Sports Stadium Grandstand Seating Module"
+      },
+      "description": "현대식 스포츠 스타디움 관중석 모듈(Modern Sports Stadium Grandstand Seating Module) — Free 3D Model · Free 3D Asset. 12000 x 12000 x 9750 mm(그리드 4 m) 현대식 스포츠 스타디움 관중석 모듈입니다. 콘크리트 기초와 전면 파라펫(코핑·크래시 레일·LED 광고판 ad_poster), 12단 계단식 콘크리트 관람석(안전 황색 노징·좌우 통로 계단), 머리받침·사이드윙이 있는 몰드 플라스틱 버킷 시트 240석(스틸 스탠드), 통로 난간 2열, 후면 벽(터널 출입구 2곳·황색 포털·코니스), 캔틸레버 강철 지붕(트러스 기둥 4본·경사 스트럿·타이빔·박스 거더·서브빔 12개·루프 패널·하부 판·LED 파스카·투광등 4기), 전광판(ui_score)과 측면 종벽이 포함됩니다. X축 12 m 주기로 관중석을 이어 붙일 수 있습니다. 크기 12.000 x 12.000 x 9.750 m · 삼각형 45,078개 · 오브젝트 243개 · 재질 18개 · PBR 텍스처 10세트(ad_poster·alu_brushed·castcrete·corrug·hazardstripe·powder_black·scifi_panel·steel_brushed·tunnel_conc·ui_score). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-52-stadium-grandstand-seating-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 경기장·스타디움 아키비즈, 스포츠 시뮬레이션, 게임·VR 경기장 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "스타디움",
+        "경기장",
+        "관중석",
+        "그랜드스탠드",
+        "좌석",
+        "캐노피",
+        "트러스",
+        "투광등",
+        "전광판",
+        "광고판",
+        "계단",
+        "난간",
+        "경기장모듈",
+        "모듈형",
+        "Stadium",
+        "Grandstand",
+        "Seating",
+        "Bleachers",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/stadium-grandstand-seating-module",
+      "previews": [],
+      "specs": {
+        "triangles": 45078,
+        "objects": 243,
+        "materials": 18,
+        "dimensions_mm": [
+          12000,
+          12000,
+          9750
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "ad_poster",
+          "alu_brushed",
+          "castcrete",
+          "corrug",
+          "hazardstripe",
+          "powder_black",
+          "scifi_panel",
+          "steel_brushed",
+          "tunnel_conc",
+          "ui_score"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-52-stadium-grandstand-seating-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-52-stadium-grandstand-seating-module",
+        "release_id": 490267240,
+        "title": "현대식 스포츠 스타디움 관중석 모듈 (Modern Sports Stadium Grandstand Seating Module) — 원본 45,078 tris · 2K PBR",
+        "published_at": "2026-12-20T18:00:42Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-52-stadium-grandstand-seating-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 45,078 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.glb",
+          "size": 6691704,
+          "sha256": "f7e199f1fee478d4ba5207ee79883f72c62c802549738855e6ff9ba191e7ef12",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2b6ca4b2-908c-4ea6-98d5-7a76a2015c80?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A07Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A34Z&ske=2026-12-20T18%3A51%3A07Z&sks=b&skv=2018-11-09&sig=%2Bfd9MnSMI5VL21OKhbcNxM7GkZJ%2FKUFtrbGOWnzVL4I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTk2MiwibmJmIjoxNzk3Nzg5NjYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.flY4YhYd__PxXg1rbnb5DqgX5jtsEZnDKM1qCJ5DRKE&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6691704,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:01:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-52-stadium-grandstand-seating-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module_gltf.zip",
+          "size": 4904319,
+          "sha256": "9b0d31bfcf3c2f1228f90627b054dccb5a3e6d11644a66385430e0cc9d7a1e45",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e1d7d738-c86c-44d2-ae1e-27b4fe4c0fe3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A11Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A30Z&ske=2026-12-20T18%3A51%3A11Z&sks=b&skv=2018-11-09&sig=fdzp8zGMRf5UtX%2BhP%2Bj2QMmfhhE14Vpnt4JWpYys5Lo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTk2MywibmJmIjoxNzk3Nzg5NjYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jUijtIPMPuUQskxiQH1zgHQQCqw9vTKjHBF_tnhEoVU&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4904319,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:01:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-52-stadium-grandstand-seating-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 45,078 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.blend",
+          "size": 4701835,
+          "sha256": "1713e9e6a566f0c1fbdf967cf0a7befd96ceff96a5784cb58c6f2663c7e0b8a8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6f93768b-2d86-4222-8832-3141b5b00847?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A54%3A33Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A53%3A44Z&ske=2026-12-20T18%3A54%3A33Z&sks=b&skv=2018-11-09&sig=h4vRGZuB1TJtUH4UklGHrMOqANr3c5yClf3%2FNdwZQYg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTk2NCwibmJmIjoxNzk3Nzg5NjY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dc-s5okntYXTdOrp1KqLIP-G_rP9kpq8SWC7v_hUw_w&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4701835,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:01:03Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-52-stadium-grandstand-seating-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 45,078 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.fbx",
+          "size": 1383820,
+          "sha256": "aa7d0bf6d74492a416f17a7deef5950507e6cbe7b839c01e4233c8f22fbc1a29",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7ddefccc-d54e-43cf-9e7c-59c4e70fe0af?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A00Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A57Z&ske=2026-12-20T18%3A51%3A00Z&sks=b&skv=2018-11-09&sig=S5r6ua%2F7tLO3zIfYjxiZSksTjJl2u%2Bq7yFIGhQEcMzs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTk2NCwibmJmIjoxNzk3Nzg5NjY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dc-s5okntYXTdOrp1KqLIP-G_rP9kpq8SWC7v_hUw_w&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1383820,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:01:04Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-52-stadium-grandstand-seating-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 45,078 삼각형 · UV/노멀 · mtllib arch-52-stadium-grandstand-seating-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.obj",
+          "size": 3737413,
+          "sha256": "95669c910e68b5e908a6593c39d5e5688861d0c4156e93136b3b2f371844b62d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c83f36c4-a5ea-4eb8-865c-61e045cd29f5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A53%3A03Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A52%3A32Z&ske=2026-12-20T18%3A53%3A03Z&sks=b&skv=2018-11-09&sig=1dmWSJ4uRVt0mZPx%2F25P%2BkG9QFU0KMeJswaORX3u6LE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTk2NSwibmJmIjoxNzk3Nzg5NjY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RSOY4GPlZkZm8AS35sqMIlZLHalxbUE9all7flBHFGU&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3737413,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:01:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-52-stadium-grandstand-seating-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.mtl",
+          "size": 3197,
+          "sha256": "92f733f859f9eaf8d7b17317c6f03c19499eb1b00109d547fb78e812decb280a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/260f8d77-b408-4f15-8f8a-7f85034d7cb0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A59Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A43Z&ske=2026-12-20T18%3A50%3A59Z&sks=b&skv=2018-11-09&sig=7HwZ7dkjhp8m3YijYjbyZB5ku7VUdM7AhzR1cv1UjSU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTk2NSwibmJmIjoxNzk3Nzg5NjY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RSOY4GPlZkZm8AS35sqMIlZLHalxbUE9all7flBHFGU&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3197,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:01:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-52-stadium-grandstand-seating-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 45,078 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.stl",
+          "size": 2253984,
+          "sha256": "5b14e6d5e6b9e6a4b2656356460de4f0c51434e261fbbffd1bc8a920beba35a4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d6b0bd88-3d86-47ab-b24c-ccb4e04e8649?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A16Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A38Z&ske=2026-12-20T18%3A51%3A16Z&sks=b&skv=2018-11-09&sig=VfH7bUzaFU7tWDSw60wFT%2BhtumTSp94IilHv7gQsnB0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTk2NSwibmJmIjoxNzk3Nzg5NjY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RSOY4GPlZkZm8AS35sqMIlZLHalxbUE9all7flBHFGU&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2253984,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:01:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-52-stadium-grandstand-seating-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module_textures_2k.zip",
+          "size": 4646814,
+          "sha256": "b6e3a43a8b2b8a023ed0df01b91ea4d9bbca8b7cb9aac261b196d36259838fed",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/05f6ca26-da45-4933-ac05-a86984ba85b4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A54%3A05Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A53%3A33Z&ske=2026-12-20T18%3A54%3A05Z&sks=b&skv=2018-11-09&sig=vzkWYriHAXBx8AaET%2B0ErhWixOI2%2FrI7TNlDdV8fNBs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTk2NiwibmJmIjoxNzk3Nzg5NjY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vXLeN3W8Ygf5HXJSCGKKI2-eboVUaZSixL6QAmfSLGI&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4646814,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:01:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-52-stadium-grandstand-seating-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module_complete.zip",
+          "size": 14879225,
+          "sha256": "8329e5a892d9dc3c33039cf83a76ab629e5d2481f7a5a7e7007645c986fca01f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/77679339-4772-4038-a6d7-f4162f92c393?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A54%3A15Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A53%3A41Z&ske=2026-12-20T18%3A54%3A15Z&sks=b&skv=2018-11-09&sig=P02LTNX2UpOURl3HTJf%2BEP8R7cgba%2F%2FF%2Fu5J8qiEMpg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MTQ2NiwibmJmIjoxNzk3Nzg5NjY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Qz8wZN2Gu_xzGqy03XcVm7oS5u2ENVu8U2L0Ax1ws0g&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 14879225,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:01:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-52-stadium-grandstand-seating-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 45,078 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.glb",
+            "size": 6691704,
+            "sha256": "f7e199f1fee478d4ba5207ee79883f72c62c802549738855e6ff9ba191e7ef12",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2b6ca4b2-908c-4ea6-98d5-7a76a2015c80?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A07Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A34Z&ske=2026-12-20T18%3A51%3A07Z&sks=b&skv=2018-11-09&sig=%2Bfd9MnSMI5VL21OKhbcNxM7GkZJ%2FKUFtrbGOWnzVL4I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTk2MiwibmJmIjoxNzk3Nzg5NjYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.flY4YhYd__PxXg1rbnb5DqgX5jtsEZnDKM1qCJ5DRKE&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6691704,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:01:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-52-stadium-grandstand-seating-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module_gltf.zip",
+            "size": 4904319,
+            "sha256": "9b0d31bfcf3c2f1228f90627b054dccb5a3e6d11644a66385430e0cc9d7a1e45",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e1d7d738-c86c-44d2-ae1e-27b4fe4c0fe3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A11Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A30Z&ske=2026-12-20T18%3A51%3A11Z&sks=b&skv=2018-11-09&sig=fdzp8zGMRf5UtX%2BhP%2Bj2QMmfhhE14Vpnt4JWpYys5Lo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTk2MywibmJmIjoxNzk3Nzg5NjYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jUijtIPMPuUQskxiQH1zgHQQCqw9vTKjHBF_tnhEoVU&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4904319,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:01:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-52-stadium-grandstand-seating-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 45,078 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.blend",
+            "size": 4701835,
+            "sha256": "1713e9e6a566f0c1fbdf967cf0a7befd96ceff96a5784cb58c6f2663c7e0b8a8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6f93768b-2d86-4222-8832-3141b5b00847?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A54%3A33Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A53%3A44Z&ske=2026-12-20T18%3A54%3A33Z&sks=b&skv=2018-11-09&sig=h4vRGZuB1TJtUH4UklGHrMOqANr3c5yClf3%2FNdwZQYg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTk2NCwibmJmIjoxNzk3Nzg5NjY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dc-s5okntYXTdOrp1KqLIP-G_rP9kpq8SWC7v_hUw_w&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4701835,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:01:03Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-52-stadium-grandstand-seating-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 45,078 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.fbx",
+            "size": 1383820,
+            "sha256": "aa7d0bf6d74492a416f17a7deef5950507e6cbe7b839c01e4233c8f22fbc1a29",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7ddefccc-d54e-43cf-9e7c-59c4e70fe0af?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A00Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A57Z&ske=2026-12-20T18%3A51%3A00Z&sks=b&skv=2018-11-09&sig=S5r6ua%2F7tLO3zIfYjxiZSksTjJl2u%2Bq7yFIGhQEcMzs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTk2NCwibmJmIjoxNzk3Nzg5NjY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dc-s5okntYXTdOrp1KqLIP-G_rP9kpq8SWC7v_hUw_w&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1383820,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:01:04Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-52-stadium-grandstand-seating-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 45,078 삼각형 · UV/노멀 · mtllib arch-52-stadium-grandstand-seating-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.obj",
+            "size": 3737413,
+            "sha256": "95669c910e68b5e908a6593c39d5e5688861d0c4156e93136b3b2f371844b62d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c83f36c4-a5ea-4eb8-865c-61e045cd29f5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A53%3A03Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A52%3A32Z&ske=2026-12-20T18%3A53%3A03Z&sks=b&skv=2018-11-09&sig=1dmWSJ4uRVt0mZPx%2F25P%2BkG9QFU0KMeJswaORX3u6LE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTk2NSwibmJmIjoxNzk3Nzg5NjY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RSOY4GPlZkZm8AS35sqMIlZLHalxbUE9all7flBHFGU&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3737413,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:01:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-52-stadium-grandstand-seating-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.mtl",
+            "size": 3197,
+            "sha256": "92f733f859f9eaf8d7b17317c6f03c19499eb1b00109d547fb78e812decb280a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/260f8d77-b408-4f15-8f8a-7f85034d7cb0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A59Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A43Z&ske=2026-12-20T18%3A50%3A59Z&sks=b&skv=2018-11-09&sig=7HwZ7dkjhp8m3YijYjbyZB5ku7VUdM7AhzR1cv1UjSU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTk2NSwibmJmIjoxNzk3Nzg5NjY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RSOY4GPlZkZm8AS35sqMIlZLHalxbUE9all7flBHFGU&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3197,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:01:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-52-stadium-grandstand-seating-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 45,078 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module.stl",
+            "size": 2253984,
+            "sha256": "5b14e6d5e6b9e6a4b2656356460de4f0c51434e261fbbffd1bc8a920beba35a4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d6b0bd88-3d86-47ab-b24c-ccb4e04e8649?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A16Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A38Z&ske=2026-12-20T18%3A51%3A16Z&sks=b&skv=2018-11-09&sig=VfH7bUzaFU7tWDSw60wFT%2BhtumTSp94IilHv7gQsnB0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTk2NSwibmJmIjoxNzk3Nzg5NjY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RSOY4GPlZkZm8AS35sqMIlZLHalxbUE9all7flBHFGU&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2253984,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:01:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-52-stadium-grandstand-seating-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module_textures_2k.zip",
+            "size": 4646814,
+            "sha256": "b6e3a43a8b2b8a023ed0df01b91ea4d9bbca8b7cb9aac261b196d36259838fed",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/05f6ca26-da45-4933-ac05-a86984ba85b4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A54%3A05Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A53%3A33Z&ske=2026-12-20T18%3A54%3A05Z&sks=b&skv=2018-11-09&sig=vzkWYriHAXBx8AaET%2B0ErhWixOI2%2FrI7TNlDdV8fNBs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTk2NiwibmJmIjoxNzk3Nzg5NjY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vXLeN3W8Ygf5HXJSCGKKI2-eboVUaZSixL6QAmfSLGI&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4646814,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:01:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-52-stadium-grandstand-seating-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-52-stadium-grandstand-seating-module/arch-52-stadium-grandstand-seating-module_complete.zip",
+            "size": 14879225,
+            "sha256": "8329e5a892d9dc3c33039cf83a76ab629e5d2481f7a5a7e7007645c986fca01f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/77679339-4772-4038-a6d7-f4162f92c393?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A54%3A15Z&rscd=attachment%3B+filename%3Darch-52-stadium-grandstand-seating-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A53%3A41Z&ske=2026-12-20T18%3A54%3A15Z&sks=b&skv=2018-11-09&sig=P02LTNX2UpOURl3HTJf%2BEP8R7cgba%2F%2FF%2Fu5J8qiEMpg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MTQ2NiwibmJmIjoxNzk3Nzg5NjY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Qz8wZN2Gu_xzGqy03XcVm7oS5u2ENVu8U2L0Ax1ws0g&response-content-disposition=attachment%3B%20filename%3Darch-52-stadium-grandstand-seating-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 14879225,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:01:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T18:01:06Z"
     },
     {
       "id": "interactive-flat-panel-mobile-stand",
