@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T20:52:24Z",
+  "updated_at": "2026-12-20T20:53:17Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -98089,6 +98089,461 @@
         ]
       },
       "updated_at": "2026-12-20T05:48:33Z"
+    },
+    {
+      "id": "auto-repair-shop-lift-bay-module",
+      "index": 63,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "자동차 정비소 리프트 베이 모듈",
+        "en": "Auto Repair Shop Lift Bay Module"
+      },
+      "description": "자동차 정비소 리프트 베이 모듈(Auto Repair Shop Lift Bay Module) — Free 3D Model · Free 3D Asset. 8060 x 8220 x 6500 mm(그리드 2 m, X축 8 m 타일) 자동차 정비소 리프트 베이 모듈입니다. 부분 개방 알루미늄 롤업 셔터(권상함·가이드·슬랫·하단바), AUTO REPAIR 간판과 자동차 정비 한글 입체 글씨, 번호 엠블럼, 외부등, 사무실 창, 정비 유도선·안전선·바닥 번호, 2주식 유압 카리프트(청색 기둥·베이스·앵커 볼트·캐리지·암 4개와 러버 패드·실린더·상부 차단바·유압 유닛), 오일팬과 깔때기, 작업대·바이스·공구 보드(렌치·망치·드라이버)·공구함, 적색 5단 이동식 공구함, 타이어 랙과 타이어 8개, 오일 드럼 3개, 부품 선반과 상자·캔, 벨트식 공기압축기, 엔진 호이스트, 호스 릴, 하이베이 LED 조명, 소화기, 배전반, 벽시계, 옥상 냉난방기와 환기관이 포함됩니다. 크기 8.060 x 8.220 x 6.500 m · 삼각형 54,104개 · 오브젝트 367개 · 재질 31개 · PBR 텍스처 16세트(alu_brushed·apt_concrete·cardboard·castcrete·chrome·clay_brick·copper·epoxy_floor·granite·grate·hazardstripe·powder_black·rubber·steel_brushed·treadplate·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-63-auto-repair-shop-lift-bay-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 자동차 정비소·차고 아키비즈, 도시·산업 게임 배경, 정비 공간 시각화 용도로 사용할 수 있습니다.",
+      "tags": [
+        "정비소",
+        "카센터",
+        "리프트",
+        "자동차",
+        "셔터",
+        "공구함",
+        "타이어",
+        "작업대",
+        "공기압축기",
+        "호이스트",
+        "오일드럼",
+        "간판",
+        "차고",
+        "모듈형",
+        "Auto Repair",
+        "Garage",
+        "Car Lift",
+        "Workshop",
+        "Mechanic",
+        "Tool Chest",
+        "Tire Rack",
+        "Roll-up Door",
+        "Industrial",
+        "Service Bay",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/auto-repair-shop-lift-bay-module",
+      "previews": [],
+      "specs": {
+        "triangles": 54104,
+        "objects": 367,
+        "materials": 31,
+        "dimensions_mm": [
+          8060,
+          8220,
+          6500
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "apt_concrete",
+          "cardboard",
+          "castcrete",
+          "chrome",
+          "clay_brick",
+          "copper",
+          "epoxy_floor",
+          "granite",
+          "grate",
+          "hazardstripe",
+          "powder_black",
+          "rubber",
+          "steel_brushed",
+          "treadplate",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-63-auto-repair-shop-lift-bay-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-63-auto-repair-shop-lift-bay-module",
+        "release_id": 490397008,
+        "title": "자동차 정비소 리프트 베이 모듈 (Auto Repair Shop Lift Bay Module) — 원본 54,104 tris · 2K PBR",
+        "published_at": "2026-12-20T20:52:54Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-63-auto-repair-shop-lift-bay-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 54,104 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module.glb",
+          "size": 9585620,
+          "sha256": "9d5293a37727bb1f751adafa801027687f73be97165bd0b7f2eb518115df161a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/acc75b4e-c7d9-4b62-b8cf-97b4c5b3f454?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A35%3A59Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A35%3A19Z&ske=2026-12-20T21%3A35%3A59Z&sks=b&skv=2018-11-09&sig=Tz%2BgnJag4sskPRgPAd0n5%2F498a6Ol4JJH%2FQw6SOUwJA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDI5NCwibmJmIjoxNzk3Nzk5OTk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1XA1llvgI56eSJO7WlWa95Wxp0Phn0IxCVry48Kbad4&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 9585620,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:53:13Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-63-auto-repair-shop-lift-bay-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module_gltf.zip",
+          "size": 9513298,
+          "sha256": "0ac6e733446548149e2bc6a1d3b0b6192178369e22795397c46af32ea51ff502",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/91506d57-9977-4633-968c-d5cb4fa91ebd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A37%3A05Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A36%3A31Z&ske=2026-12-20T21%3A37%3A05Z&sks=b&skv=2018-11-09&sig=ZnctN%2B7PoFlIBDuDUlxC11DC12r5Omoss6cTzR0KDKs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDI5NCwibmJmIjoxNzk3Nzk5OTk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1XA1llvgI56eSJO7WlWa95Wxp0Phn0IxCVry48Kbad4&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9513298,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:53:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-63-auto-repair-shop-lift-bay-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 54,104 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module.blend",
+          "size": 8154881,
+          "sha256": "e53b0299d025cf3573e51e738844ffb0fa20ce83c0102c36557eeed27ddc188b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/edb63631-6d7e-4988-b185-37fa0d8eb91d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A37%3A43Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A37%3A24Z&ske=2026-12-20T21%3A37%3A43Z&sks=b&skv=2018-11-09&sig=XGO4HKyd06nEW3%2BFVDY03YxNkdvCmYrpVYI59DtkyqY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDI5NCwibmJmIjoxNzk3Nzk5OTk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1XA1llvgI56eSJO7WlWa95Wxp0Phn0IxCVry48Kbad4&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 8154881,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:53:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-63-auto-repair-shop-lift-bay-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 54,104 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module.fbx",
+          "size": 2038588,
+          "sha256": "e04938f616b986de7cc612c36c7da6a838b56c831cc0d3a59820c3a206af905e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1cb4fa19-c277-4188-9f33-56a1bef482b6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A48%3A43Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A48%3A16Z&ske=2026-12-20T21%3A48%3A43Z&sks=b&skv=2018-11-09&sig=oMAqgOF8F7uRcrUUY5xKbkgi2Pm124Enn65sT8ROKSc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDI5NSwibmJmIjoxNzk3Nzk5OTk1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HKy529tCFdvXxEjOh94MoCcR7KK4I_60wIFpcmJExGY&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2038588,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:53:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-63-auto-repair-shop-lift-bay-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 54,104 삼각형 · UV/노멀 · mtllib arch-63-auto-repair-shop-lift-bay-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module.obj",
+          "size": 4631787,
+          "sha256": "ca83091771d36786749ed15da75ce8b3303840c9e71650236b552cedbde50793",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/525567ed-6329-4ebd-8d78-62518c7162c2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A43%3A40Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A43%3A15Z&ske=2026-12-20T21%3A43%3A40Z&sks=b&skv=2018-11-09&sig=plpQ1S8%2BphUqC5vqowTE7U12%2BNOhnVu%2F8k%2Bnvhhsy5o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDI5NSwibmJmIjoxNzk3Nzk5OTk1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HKy529tCFdvXxEjOh94MoCcR7KK4I_60wIFpcmJExGY&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4631787,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:53:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-63-auto-repair-shop-lift-bay-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module.mtl",
+          "size": 6130,
+          "sha256": "12b7986e5e9dbb8fc20ceba54a5b52d23bf6f476ec834a7a4edcccc825df7fb6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/87d08390-a560-4fd7-b969-761c2e589c84?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A28%3A39Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A28%3A30Z&ske=2026-12-20T21%3A28%3A39Z&sks=b&skv=2018-11-09&sig=oGGiggzvh5KQdfM9d%2BIw4%2BoNYgsd4h%2BV5gump1t3qf4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDI5NSwibmJmIjoxNzk3Nzk5OTk1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HKy529tCFdvXxEjOh94MoCcR7KK4I_60wIFpcmJExGY&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6130,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:53:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-63-auto-repair-shop-lift-bay-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 54,104 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module.stl",
+          "size": 2705284,
+          "sha256": "8520cddd56b8bb2f7c3862a382d5b4b1708ca9dfd88522e4110ed98799a4a120",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7c853768-9636-4371-ad80-3132e2ddf256?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A35%3A44Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A35%3A23Z&ske=2026-12-20T21%3A35%3A44Z&sks=b&skv=2018-11-09&sig=7BNdynMVRWVPIF%2FBm7de3eBnTf9oPJIBfRaLjYR85WU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDI5NiwibmJmIjoxNzk3Nzk5OTk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MaewBBi9_AK2eX0nFfnh1jmAd9nnV29wYMBOlz5wNtc&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2705284,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:53:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-63-auto-repair-shop-lift-bay-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module_textures_2k.zip",
+          "size": 9117795,
+          "sha256": "f21945ba0b284535c5985fe2fedda49059130624b39073f4f4754ff45e1bf92b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9417ba22-9814-42e0-a2c0-5c960e0143b6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A32%3A55Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A31%3A57Z&ske=2026-12-20T21%3A32%3A55Z&sks=b&skv=2018-11-09&sig=hlWeKuAxY8dKm8Nup%2B0V86WD067hdLe%2FYNVVUG%2FiHTA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDI5NiwibmJmIjoxNzk3Nzk5OTk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MaewBBi9_AK2eX0nFfnh1jmAd9nnV29wYMBOlz5wNtc&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9117795,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:53:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-63-auto-repair-shop-lift-bay-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module_complete.zip",
+          "size": 26857349,
+          "sha256": "b2a60a24e8a434dcdb43d3b30e50bd4ef6421804af8c18b7d68546f72fc1304d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c977ec9e-88f8-41a5-bfa5-b1a4fe43f8cc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A44%3A27Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A43%3A41Z&ske=2026-12-20T21%3A44%3A27Z&sks=b&skv=2018-11-09&sig=QdbNJ%2Ff%2Fyk49CP%2BJN3%2B%2Bz42kPL3YoRaJqkkGihIaIQ4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMTc5NiwibmJmIjoxNzk3Nzk5OTk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.M7yvhohuSOozPEgKmfQ6Cxz_7iBKW6EN5liluoUPWp0&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 26857349,
+            "size_matches": true,
+            "checked_at": "2026-12-20T20:53:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-63-auto-repair-shop-lift-bay-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 54,104 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module.glb",
+            "size": 9585620,
+            "sha256": "9d5293a37727bb1f751adafa801027687f73be97165bd0b7f2eb518115df161a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/acc75b4e-c7d9-4b62-b8cf-97b4c5b3f454?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A35%3A59Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A35%3A19Z&ske=2026-12-20T21%3A35%3A59Z&sks=b&skv=2018-11-09&sig=Tz%2BgnJag4sskPRgPAd0n5%2F498a6Ol4JJH%2FQw6SOUwJA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDI5NCwibmJmIjoxNzk3Nzk5OTk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1XA1llvgI56eSJO7WlWa95Wxp0Phn0IxCVry48Kbad4&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 9585620,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:53:13Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-63-auto-repair-shop-lift-bay-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module_gltf.zip",
+            "size": 9513298,
+            "sha256": "0ac6e733446548149e2bc6a1d3b0b6192178369e22795397c46af32ea51ff502",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/91506d57-9977-4633-968c-d5cb4fa91ebd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A37%3A05Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A36%3A31Z&ske=2026-12-20T21%3A37%3A05Z&sks=b&skv=2018-11-09&sig=ZnctN%2B7PoFlIBDuDUlxC11DC12r5Omoss6cTzR0KDKs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDI5NCwibmJmIjoxNzk3Nzk5OTk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1XA1llvgI56eSJO7WlWa95Wxp0Phn0IxCVry48Kbad4&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9513298,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:53:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-63-auto-repair-shop-lift-bay-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 54,104 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module.blend",
+            "size": 8154881,
+            "sha256": "e53b0299d025cf3573e51e738844ffb0fa20ce83c0102c36557eeed27ddc188b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/edb63631-6d7e-4988-b185-37fa0d8eb91d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A37%3A43Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A37%3A24Z&ske=2026-12-20T21%3A37%3A43Z&sks=b&skv=2018-11-09&sig=XGO4HKyd06nEW3%2BFVDY03YxNkdvCmYrpVYI59DtkyqY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDI5NCwibmJmIjoxNzk3Nzk5OTk0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1XA1llvgI56eSJO7WlWa95Wxp0Phn0IxCVry48Kbad4&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 8154881,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:53:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-63-auto-repair-shop-lift-bay-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 54,104 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module.fbx",
+            "size": 2038588,
+            "sha256": "e04938f616b986de7cc612c36c7da6a838b56c831cc0d3a59820c3a206af905e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1cb4fa19-c277-4188-9f33-56a1bef482b6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A48%3A43Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A48%3A16Z&ske=2026-12-20T21%3A48%3A43Z&sks=b&skv=2018-11-09&sig=oMAqgOF8F7uRcrUUY5xKbkgi2Pm124Enn65sT8ROKSc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDI5NSwibmJmIjoxNzk3Nzk5OTk1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HKy529tCFdvXxEjOh94MoCcR7KK4I_60wIFpcmJExGY&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2038588,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:53:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-63-auto-repair-shop-lift-bay-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 54,104 삼각형 · UV/노멀 · mtllib arch-63-auto-repair-shop-lift-bay-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module.obj",
+            "size": 4631787,
+            "sha256": "ca83091771d36786749ed15da75ce8b3303840c9e71650236b552cedbde50793",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/525567ed-6329-4ebd-8d78-62518c7162c2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A43%3A40Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A43%3A15Z&ske=2026-12-20T21%3A43%3A40Z&sks=b&skv=2018-11-09&sig=plpQ1S8%2BphUqC5vqowTE7U12%2BNOhnVu%2F8k%2Bnvhhsy5o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDI5NSwibmJmIjoxNzk3Nzk5OTk1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HKy529tCFdvXxEjOh94MoCcR7KK4I_60wIFpcmJExGY&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4631787,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:53:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-63-auto-repair-shop-lift-bay-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module.mtl",
+            "size": 6130,
+            "sha256": "12b7986e5e9dbb8fc20ceba54a5b52d23bf6f476ec834a7a4edcccc825df7fb6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/87d08390-a560-4fd7-b969-761c2e589c84?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A28%3A39Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A28%3A30Z&ske=2026-12-20T21%3A28%3A39Z&sks=b&skv=2018-11-09&sig=oGGiggzvh5KQdfM9d%2BIw4%2BoNYgsd4h%2BV5gump1t3qf4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDI5NSwibmJmIjoxNzk3Nzk5OTk1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HKy529tCFdvXxEjOh94MoCcR7KK4I_60wIFpcmJExGY&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6130,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:53:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-63-auto-repair-shop-lift-bay-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 54,104 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module.stl",
+            "size": 2705284,
+            "sha256": "8520cddd56b8bb2f7c3862a382d5b4b1708ca9dfd88522e4110ed98799a4a120",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7c853768-9636-4371-ad80-3132e2ddf256?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A35%3A44Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A35%3A23Z&ske=2026-12-20T21%3A35%3A44Z&sks=b&skv=2018-11-09&sig=7BNdynMVRWVPIF%2FBm7de3eBnTf9oPJIBfRaLjYR85WU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDI5NiwibmJmIjoxNzk3Nzk5OTk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MaewBBi9_AK2eX0nFfnh1jmAd9nnV29wYMBOlz5wNtc&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2705284,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:53:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-63-auto-repair-shop-lift-bay-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module_textures_2k.zip",
+            "size": 9117795,
+            "sha256": "f21945ba0b284535c5985fe2fedda49059130624b39073f4f4754ff45e1bf92b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9417ba22-9814-42e0-a2c0-5c960e0143b6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A32%3A55Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A31%3A57Z&ske=2026-12-20T21%3A32%3A55Z&sks=b&skv=2018-11-09&sig=hlWeKuAxY8dKm8Nup%2B0V86WD067hdLe%2FYNVVUG%2FiHTA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMDI5NiwibmJmIjoxNzk3Nzk5OTk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MaewBBi9_AK2eX0nFfnh1jmAd9nnV29wYMBOlz5wNtc&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9117795,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:53:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-63-auto-repair-shop-lift-bay-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-63-auto-repair-shop-lift-bay-module/arch-63-auto-repair-shop-lift-bay-module_complete.zip",
+            "size": 26857349,
+            "sha256": "b2a60a24e8a434dcdb43d3b30e50bd4ef6421804af8c18b7d68546f72fc1304d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c977ec9e-88f8-41a5-bfa5-b1a4fe43f8cc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T21%3A44%3A27Z&rscd=attachment%3B+filename%3Darch-63-auto-repair-shop-lift-bay-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T20%3A43%3A41Z&ske=2026-12-20T21%3A44%3A27Z&sks=b&skv=2018-11-09&sig=QdbNJ%2Ff%2Fyk49CP%2BJN3%2B%2Bz42kPL3YoRaJqkkGihIaIQ4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwMTc5NiwibmJmIjoxNzk3Nzk5OTk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.M7yvhohuSOozPEgKmfQ6Cxz_7iBKW6EN5liluoUPWp0&response-content-disposition=attachment%3B%20filename%3Darch-63-auto-repair-shop-lift-bay-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 26857349,
+              "size_matches": true,
+              "checked_at": "2026-12-20T20:53:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T20:53:17Z"
     },
     {
       "id": "subway-fare-gate-turnstile",
