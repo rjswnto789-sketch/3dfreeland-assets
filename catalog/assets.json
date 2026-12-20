@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T16:21:39Z",
+  "updated_at": "2026-12-20T16:22:25Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -60660,6 +60660,455 @@
         ]
       },
       "updated_at": "2026-12-20T00:32:23Z"
+    },
+    {
+      "id": "airport-jet-bridge-gate-module",
+      "index": 45,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "공항 탑승교(제트브리지) & 게이트 라운지 모듈",
+        "en": "Airport Jet Bridge & Boarding Gate Lounge Module"
+      },
+      "description": "공항 탑승교(제트브리지) & 게이트 라운지 모듈(Airport Jet Bridge & Boarding Gate Lounge Module) — Free 3D Model · Free 3D Asset. 12225 x 12095 x 5810 mm(그리드 4 m) 공항 탑승교 & 게이트 라운지 모듈입니다. 테라조 라운지 바닥과 카펫, 전고 커튼월 유리 외벽(멀리언·트랜섬·출입문), 터미널 지붕 캐노피(골판 밑판·차양빔·청색띠)와 GATE 12 · 3DF AIRPORT 표지, 항공사 좌석 3열(6석·헤드레스트·팔걸이), 플랜터 관목, 항공편 안내 토템(ui_boarding), 탑승 데스크(2모니터·키보드·스캐너·의자·스탠션 벨트), 셀프 탑승 게이트, 수하물 카트와 캐리어, 분리수거함, 천장 LED등, 배면 벽 GATE 12 표기·벽면 모니터·직원문, 에이프런(주기장 번호 12·유도선·안전구역·지상전원함·라바콘), 로툰다와 고정·슬라이드 탑승교 통로(리브·창문·에어컨), 카브(벨로즈 캐노피·경광등·J-12 표지·바퀴 바기·유압 램·서비스 계단)가 포함됩니다. 크기 12.225 x 12.095 x 5.810 m · 삼각형 80,966개 · 오브젝트 518개 · 재질 31개 · PBR 텍스처 16세트(alu_brushed·chrome·cinema_carpet·corrug·formcrete·hazardstripe·jetbridge_panel·leaf·officewall·powder_black·steel_brushed·terrazzo·twill·ui_boarding·workoak·zinc). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-45-airport-jet-bridge-gate-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 공항 여객터미널 아키비즈, 항공 교통 시뮬레이션, 게임·VR 공항 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "공항",
+        "탑승교",
+        "제트브리지",
+        "게이트",
+        "탑승구",
+        "라운지",
+        "탑승데스크",
+        "셀프탑승",
+        "에이프런",
+        "카브",
+        "공항모듈",
+        "모듈형",
+        "Airport",
+        "Jet Bridge",
+        "Boarding Gate",
+        "Terminal",
+        "Gate Lounge",
+        "Aircraft Stand",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/airport-jet-bridge-gate-module",
+      "previews": [],
+      "specs": {
+        "triangles": 80966,
+        "objects": 518,
+        "materials": 31,
+        "dimensions_mm": [
+          12225,
+          12095,
+          5810
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "chrome",
+          "cinema_carpet",
+          "corrug",
+          "formcrete",
+          "hazardstripe",
+          "jetbridge_panel",
+          "leaf",
+          "officewall",
+          "powder_black",
+          "steel_brushed",
+          "terrazzo",
+          "twill",
+          "ui_boarding",
+          "workoak",
+          "zinc"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-45-airport-jet-bridge-gate-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-45-airport-jet-bridge-gate-module",
+        "release_id": 490189405,
+        "title": "공항 탑승교(제트브리지) & 게이트 라운지 모듈 (Airport Jet Bridge & Boarding Gate Lounge Module) — 원본 80,966 tris · 2K PBR",
+        "published_at": "2026-12-20T16:21:59Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-45-airport-jet-bridge-gate-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 80,966 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.glb",
+          "size": 11035308,
+          "sha256": "e6990127a296ad3bd35fa1c14c28f880a2900da73859055c82d58e96cd7747fd",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/82408f2c-b46c-4f30-a6d1-234d63706465?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A23%3A07Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A22%3A08Z&ske=2026-12-20T17%3A23%3A07Z&sks=b&skv=2018-11-09&sig=PlR3O8JMBm3EwzITDLP4KqJcSzeXHIN4375EUoC6AHw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTU0MiwibmJmIjoxNzk3NzgzNzQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-P5FU8pTbh1xqakrSyRDkntEFjbxyo8gnwESx65ozUM&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 11035308,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:22:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-45-airport-jet-bridge-gate-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module_gltf.zip",
+          "size": 9128633,
+          "sha256": "96ad336ff4039a7ad742817de79d77017f44ed9c68b8d40f71f82f5fb2d142ce",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0f33f220-4623-4866-834f-5e7ecd87214d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A13%3A20Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A12%3A57Z&ske=2026-12-20T17%3A13%3A20Z&sks=b&skv=2018-11-09&sig=3fJLA3LjouDpR8xm9nVHKz1T0mVCaljvFpq2QSZfyJs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA0MywibmJmIjoxNzk3NzgzNzQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sOa3Jfnu8JwxLMdu5AwQJzg-qSh4_YoDc0Gh_HLwaBw&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9128633,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:22:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-45-airport-jet-bridge-gate-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 80,966 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.blend",
+          "size": 8852579,
+          "sha256": "0e1628b3a12c6ecb1524ae5fe18e5060543719825555ff4b865cf57ea744f3c7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6c40287a-92ba-44e0-b05a-1172300f7c28?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A20%3A49Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A20%3A39Z&ske=2026-12-20T17%3A20%3A49Z&sks=b&skv=2018-11-09&sig=0h3UkfOe6yo7wuBHVkpAT5sdSYhd8lrjpyj8GdEXGag%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA0MywibmJmIjoxNzk3NzgzNzQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sOa3Jfnu8JwxLMdu5AwQJzg-qSh4_YoDc0Gh_HLwaBw&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 8852579,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:22:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-45-airport-jet-bridge-gate-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 80,966 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.fbx",
+          "size": 2846460,
+          "sha256": "d7fcfcefa52293c8f5f0dfb9b4b06b57759ade0e246327dd8b576de093b5f3c3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/17bb3327-e728-4cfb-8657-cdeddf445c44?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A15%3A38Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A14%3A57Z&ske=2026-12-20T17%3A15%3A38Z&sks=b&skv=2018-11-09&sig=n5Tbp0jwLZLSGVE6TKOf4A4lgJtewM7h6imhdsHK8ks%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA0MywibmJmIjoxNzk3NzgzNzQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sOa3Jfnu8JwxLMdu5AwQJzg-qSh4_YoDc0Gh_HLwaBw&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2846460,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:22:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-45-airport-jet-bridge-gate-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 80,966 삼각형 · UV/노멀 · mtllib arch-45-airport-jet-bridge-gate-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.obj",
+          "size": 6769999,
+          "sha256": "0fee53c6a9fb375ed4dfa5a6cdb431034a820b9098fdda86f7ecec6cee5ce3e4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a21425cf-f83a-4352-b7a5-74be1efc1a58?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A14%3A18Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A13%3A49Z&ske=2026-12-20T17%3A14%3A18Z&sks=b&skv=2018-11-09&sig=za7cWoOLJCcj%2BvB0We1tMsbGHK%2B%2FYIe4sMvojOFe790%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA0NCwibmJmIjoxNzk3NzgzNzQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hDAXY6lBD3_-EPe0quU-CEzdx8uwI3OO3D_kYIvZMDs&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 6769999,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:22:24Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-45-airport-jet-bridge-gate-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.mtl",
+          "size": 6374,
+          "sha256": "ec12dbf7a42f147b812b8ec56e6cc1aa623b69c2e7bbfe94c6418aadacaf9b37",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/76506a96-0b76-4827-bb9b-fe6fd9b88ba4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A04%3A53Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A04%3A12Z&ske=2026-12-20T17%3A04%3A53Z&sks=b&skv=2018-11-09&sig=h4F05028Fa9Me9UOQjXzJyZqmeN0lQtQgZzNgq06QVc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA0NCwibmJmIjoxNzk3NzgzNzQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hDAXY6lBD3_-EPe0quU-CEzdx8uwI3OO3D_kYIvZMDs&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6374,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:22:24Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-45-airport-jet-bridge-gate-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 80,966 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.stl",
+          "size": 4048384,
+          "sha256": "d0d7fcb9a8a8ecf4c6f75614e9e8c0ca938d18be4355f559c01f4c9badea7230",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/70e7ec07-8dd6-4eeb-99b5-e39562c20b19?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A18%3A14Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A17%3A49Z&ske=2026-12-20T17%3A18%3A14Z&sks=b&skv=2018-11-09&sig=gCJflTCVcRo4eagDxpgVLvcZdn2MQQyvJUoTLMslr0A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA0NCwibmJmIjoxNzk3NzgzNzQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hDAXY6lBD3_-EPe0quU-CEzdx8uwI3OO3D_kYIvZMDs&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 4048384,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:22:24Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-45-airport-jet-bridge-gate-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module_textures_2k.zip",
+          "size": 8701529,
+          "sha256": "0c570f4c5656f2e792536da75993cb62f5a1744afc5eb22f84dffa55fe6ba12e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9a43cbe1-6c9e-4b65-8067-3845e20b96a3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A07%3A03Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A06%3A19Z&ske=2026-12-20T17%3A07%3A03Z&sks=b&skv=2018-11-09&sig=cZLqIW36d6DnQ3mshBbZ8TChq%2FbsWJ1kUyTZnzWUpCg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA0NSwibmJmIjoxNzk3NzgzNzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rh8Rn3qx_-JNh2tpN4s7Hp05GFdheG90U9So-H9PFqI&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 8701529,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:22:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-45-airport-jet-bridge-gate-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module_complete.zip",
+          "size": 28254577,
+          "sha256": "cd467fc79b945b37fd4b813816477cc44358f2b64015e65ac9f030b4705b36ed",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/349fc4b8-f3d8-4cfb-b0bf-e3fd48ae5ca2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A17%3A03Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A16%3A17Z&ske=2026-12-20T17%3A17%3A03Z&sks=b&skv=2018-11-09&sig=9IaJt%2FEw1zZ%2BPu0u6iRNeM4W0Q8Wv8jgjqfzoTHkzIc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTU0NSwibmJmIjoxNzk3NzgzNzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.c_Kdi7Rh44vjoI-HezULdogW7Q900Ko00sMGWNrlunU&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 28254577,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:22:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-45-airport-jet-bridge-gate-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 80,966 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.glb",
+            "size": 11035308,
+            "sha256": "e6990127a296ad3bd35fa1c14c28f880a2900da73859055c82d58e96cd7747fd",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/82408f2c-b46c-4f30-a6d1-234d63706465?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A23%3A07Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A22%3A08Z&ske=2026-12-20T17%3A23%3A07Z&sks=b&skv=2018-11-09&sig=PlR3O8JMBm3EwzITDLP4KqJcSzeXHIN4375EUoC6AHw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTU0MiwibmJmIjoxNzk3NzgzNzQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-P5FU8pTbh1xqakrSyRDkntEFjbxyo8gnwESx65ozUM&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 11035308,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:22:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-45-airport-jet-bridge-gate-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module_gltf.zip",
+            "size": 9128633,
+            "sha256": "96ad336ff4039a7ad742817de79d77017f44ed9c68b8d40f71f82f5fb2d142ce",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0f33f220-4623-4866-834f-5e7ecd87214d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A13%3A20Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A12%3A57Z&ske=2026-12-20T17%3A13%3A20Z&sks=b&skv=2018-11-09&sig=3fJLA3LjouDpR8xm9nVHKz1T0mVCaljvFpq2QSZfyJs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA0MywibmJmIjoxNzk3NzgzNzQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sOa3Jfnu8JwxLMdu5AwQJzg-qSh4_YoDc0Gh_HLwaBw&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9128633,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:22:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-45-airport-jet-bridge-gate-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 80,966 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.blend",
+            "size": 8852579,
+            "sha256": "0e1628b3a12c6ecb1524ae5fe18e5060543719825555ff4b865cf57ea744f3c7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6c40287a-92ba-44e0-b05a-1172300f7c28?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A20%3A49Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A20%3A39Z&ske=2026-12-20T17%3A20%3A49Z&sks=b&skv=2018-11-09&sig=0h3UkfOe6yo7wuBHVkpAT5sdSYhd8lrjpyj8GdEXGag%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA0MywibmJmIjoxNzk3NzgzNzQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sOa3Jfnu8JwxLMdu5AwQJzg-qSh4_YoDc0Gh_HLwaBw&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 8852579,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:22:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-45-airport-jet-bridge-gate-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 80,966 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.fbx",
+            "size": 2846460,
+            "sha256": "d7fcfcefa52293c8f5f0dfb9b4b06b57759ade0e246327dd8b576de093b5f3c3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/17bb3327-e728-4cfb-8657-cdeddf445c44?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A15%3A38Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A14%3A57Z&ske=2026-12-20T17%3A15%3A38Z&sks=b&skv=2018-11-09&sig=n5Tbp0jwLZLSGVE6TKOf4A4lgJtewM7h6imhdsHK8ks%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA0MywibmJmIjoxNzk3NzgzNzQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sOa3Jfnu8JwxLMdu5AwQJzg-qSh4_YoDc0Gh_HLwaBw&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2846460,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:22:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-45-airport-jet-bridge-gate-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 80,966 삼각형 · UV/노멀 · mtllib arch-45-airport-jet-bridge-gate-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.obj",
+            "size": 6769999,
+            "sha256": "0fee53c6a9fb375ed4dfa5a6cdb431034a820b9098fdda86f7ecec6cee5ce3e4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a21425cf-f83a-4352-b7a5-74be1efc1a58?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A14%3A18Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A13%3A49Z&ske=2026-12-20T17%3A14%3A18Z&sks=b&skv=2018-11-09&sig=za7cWoOLJCcj%2BvB0We1tMsbGHK%2B%2FYIe4sMvojOFe790%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA0NCwibmJmIjoxNzk3NzgzNzQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hDAXY6lBD3_-EPe0quU-CEzdx8uwI3OO3D_kYIvZMDs&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 6769999,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:22:24Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-45-airport-jet-bridge-gate-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.mtl",
+            "size": 6374,
+            "sha256": "ec12dbf7a42f147b812b8ec56e6cc1aa623b69c2e7bbfe94c6418aadacaf9b37",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/76506a96-0b76-4827-bb9b-fe6fd9b88ba4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A04%3A53Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A04%3A12Z&ske=2026-12-20T17%3A04%3A53Z&sks=b&skv=2018-11-09&sig=h4F05028Fa9Me9UOQjXzJyZqmeN0lQtQgZzNgq06QVc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA0NCwibmJmIjoxNzk3NzgzNzQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hDAXY6lBD3_-EPe0quU-CEzdx8uwI3OO3D_kYIvZMDs&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6374,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:22:24Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-45-airport-jet-bridge-gate-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 80,966 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.stl",
+            "size": 4048384,
+            "sha256": "d0d7fcb9a8a8ecf4c6f75614e9e8c0ca938d18be4355f559c01f4c9badea7230",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/70e7ec07-8dd6-4eeb-99b5-e39562c20b19?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A18%3A14Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A17%3A49Z&ske=2026-12-20T17%3A18%3A14Z&sks=b&skv=2018-11-09&sig=gCJflTCVcRo4eagDxpgVLvcZdn2MQQyvJUoTLMslr0A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA0NCwibmJmIjoxNzk3NzgzNzQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hDAXY6lBD3_-EPe0quU-CEzdx8uwI3OO3D_kYIvZMDs&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 4048384,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:22:24Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-45-airport-jet-bridge-gate-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module_textures_2k.zip",
+            "size": 8701529,
+            "sha256": "0c570f4c5656f2e792536da75993cb62f5a1744afc5eb22f84dffa55fe6ba12e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9a43cbe1-6c9e-4b65-8067-3845e20b96a3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A07%3A03Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A06%3A19Z&ske=2026-12-20T17%3A07%3A03Z&sks=b&skv=2018-11-09&sig=cZLqIW36d6DnQ3mshBbZ8TChq%2FbsWJ1kUyTZnzWUpCg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA0NSwibmJmIjoxNzk3NzgzNzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rh8Rn3qx_-JNh2tpN4s7Hp05GFdheG90U9So-H9PFqI&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 8701529,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:22:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-45-airport-jet-bridge-gate-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module_complete.zip",
+            "size": 28254577,
+            "sha256": "cd467fc79b945b37fd4b813816477cc44358f2b64015e65ac9f030b4705b36ed",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/349fc4b8-f3d8-4cfb-b0bf-e3fd48ae5ca2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A17%3A03Z&rscd=attachment%3B+filename%3Darch-45-airport-jet-bridge-gate-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A16%3A17Z&ske=2026-12-20T17%3A17%3A03Z&sks=b&skv=2018-11-09&sig=9IaJt%2FEw1zZ%2BPu0u6iRNeM4W0Q8Wv8jgjqfzoTHkzIc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTU0NSwibmJmIjoxNzk3NzgzNzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.c_Kdi7Rh44vjoI-HezULdogW7Q900Ko00sMGWNrlunU&response-content-disposition=attachment%3B%20filename%3Darch-45-airport-jet-bridge-gate-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 28254577,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:22:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T16:22:25Z"
     },
     {
       "id": "smart-recycling-sorting-station",
