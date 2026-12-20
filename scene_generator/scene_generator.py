@@ -280,7 +280,7 @@ KEYWORD_GROUPS = [
 ]
 
 TIME_NIGHT = ['밤', '야간', '야밤', '자정', '어두운', '어둠', 'night', 'midnight', 'dark']
-TIME_DUSK = ['노을', '석양', '저녁', '해질녘', '일몰', 'dusk', 'sunset', 'evening']
+TIME_DUSK = ['노을', '석양', '저녁', '해질녘', '해 질 녘', '해질 녘', '해넘이', '저녁노을', '황혼', '일몰', 'dusk', 'sunset', 'evening', 'twilight']
 TIME_DAY = ['낮', '아침', '대낮', 'day', 'morning', 'noon']
 WEATHER_RAIN = ['비 오는', '비오는', '소나기', '폭우', 'rain', 'rainy', 'storm']
 WEATHER_SNOW = ['눈 오는', '눈오는', '눈이 오', '겨울', 'snow', 'snowy', 'winter']

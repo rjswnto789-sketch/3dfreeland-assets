@@ -437,7 +437,7 @@ const KEYWORD_GROUPS = [
 ];
 
 const TIME_NIGHT = ['\ubc24', '\uc57c\uac04', '\uc57c\ubc24', '\uc790\uc815', '\uc5b4\ub450\uc6b4', '\uc5b4\ub460', 'night', 'midnight', 'dark'];
-const TIME_DUSK = ['\ub178\uc744', '\uc11d\uc591', '\uc800\ub141', '\ud574\uc9c8\ub158', '\uc77c\ubab0', 'dusk', 'sunset', 'evening'];
+const TIME_DUSK = ['\ub178\uc744', '\uc11d\uc591', '\uc800\ub141', '\ud574\uc9c8\ub158', '\ud574 \uc9c8 \ub158', '\ud574\uc9c8 \ub158', '\ud574\ub118\uc774', '\uc800\ub141\ub178\uc744', '\ud669\ud63c', '\uc77c\ubab0', 'dusk', 'sunset', 'evening', 'twilight'];
 const TIME_DAY = ['\ub0ae', '\uc544\uce68', '\ub300\ub0ae', 'day', 'morning', 'noon'];
 const WEATHER_RAIN = ['\ube44 \uc624\ub294', '\ube44\uc624\ub294', '\uc18c\ub098\uae30', '\ud3ed\uc6b0', 'rain', 'rainy', 'storm'];
 const WEATHER_SNOW = ['\ub208 \uc624\ub294', '\ub208\uc624\ub294', '\ub208\uc774 \uc624', '\uaca8\uc6b8', 'snow', 'snowy', 'winter'];
@@ -1209,7 +1209,18 @@ window.addEventListener('unhandledrejection', function (e) { try { var r = e.rea
 if (!window.__dfSceneGenInit) {
   window.__dfSceneGenInit = true;
 
+  var CDN_BASE = 'https://cdn.jsdelivr.net/gh/rjswnto789-sketch/3dfreeland-assets@main';
   var $ = function (id) { return document.getElementById(id); };
+
+  function fetchWithTimeout(url, ms, opts) {
+    var ctl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    var timer = ctl ? setTimeout(function () { try { ctl.abort(); } catch (e) {} }, ms) : null;
+    var o = {}; Object.keys(opts || {}).forEach(function (k) { o[k] = opts[k]; });
+    if (ctl) o.signal = ctl.signal;
+    return fetch(url, o).then(function (r) { if (timer) clearTimeout(timer); return r; }, function (e) { if (timer) clearTimeout(timer); throw e; });
+  }
+  function okJson(r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }
+  function okBuf(r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.arrayBuffer(); }
   var fmtInt = function (v) { return (v === null || v === undefined || isNaN(v)) ? '\u2014' : Number(v).toLocaleString('ko-KR'); };
   var fmtBytes = function (n) {
     if (!n && n !== 0) return '\u2014';
@@ -1223,6 +1234,7 @@ if (!window.__dfSceneGenInit) {
     manifest: null, assetErrors: [], loadedStats: {}, busy: false,
     spin: false, wire: false, lastExport: null, lastManifestExport: null,
     weatherObj: null, camSnapshot: null, ready: false,
+    cdnFails: 0, cdnDown: false, source: null,
   };
 
   var renderer = null, scene3d = null, camera = null, controls = null;
@@ -1251,10 +1263,12 @@ if (!window.__dfSceneGenInit) {
   function loadData() {
     if (state.catalog) return Promise.resolve();
     setOverlay('\uce74\ud0c8\ub85c\uadf8(assets.json)\uc640 \uc52c LOD \ud329 \ubaa9\ub85d\uc744 \ubd88\ub7ec\uc624\ub294 \uc911\u2026');
-    return Promise.all([
-      fetch(DEFAULT_CATALOG_URL, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error('catalog HTTP ' + r.status); return r.json(); }),
-      fetch(PACK_INDEX_URL, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error('pack HTTP ' + r.status); return r.json(); }),
-    ]).then(function (arr) {
+    var catP = fetchWithTimeout(CDN_BASE + '/api/v1/assets.json', 15000, { cache: 'force-cache' }).then(okJson)
+      .then(function (j) { state.source = 'jsdelivr'; return j; })
+      .catch(function () { state.cdnFails++; return fetch(DEFAULT_CATALOG_URL).then(okJson).then(function (j) { state.source = 'raw-github'; return j; }); });
+    var packP = fetchWithTimeout(CDN_BASE + '/scene_generator/pack/pack.json', 15000, { cache: 'force-cache' }).then(okJson)
+      .catch(function () { state.cdnFails++; return fetch(PACK_INDEX_URL).then(okJson); });
+    return Promise.all([catP, packP]).then(function (arr) {
       state.catalog = arr[0];
       state.packIndexRaw = arr[1];
       state.packIndex = {};
@@ -1416,9 +1430,20 @@ if (!window.__dfSceneGenInit) {
   }
 
   function loadAssetGltf(id) {
-    var url = PACK_BASE + '/' + id + '.glb';
-    return fetch(url).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.arrayBuffer(); })
-      .then(function (buf) { return new Promise(function (resolve, reject) { loader.parse(buf, '', resolve, reject); }); });
+    var cdnUrl = CDN_BASE + '/scene_generator/pack/' + id + '.glb';
+    var rawUrl = PACK_BASE + '/' + id + '.glb';
+    function fromRaw() { return fetch(rawUrl).then(okBuf); }
+    var p;
+    if (state.cdnDown) {
+      p = fromRaw();
+    } else {
+      p = fetchWithTimeout(cdnUrl, 12000).then(okBuf).catch(function (e) {
+        state.cdnFails++;
+        if (state.cdnFails >= 4) state.cdnDown = true;
+        return fromRaw();
+      });
+    }
+    return p.then(function (buf) { return new Promise(function (resolve, reject) { loader.parse(buf, '', resolve, reject); }); });
   }
 
   function countTriangles(obj) {
@@ -1473,7 +1498,7 @@ if (!window.__dfSceneGenInit) {
         });
       }
       var workers = [];
-      for (var i = 0; i < Math.min(4, Math.max(1, total)); i++) workers.push(next());
+      for (var i = 0; i < Math.min(6, Math.max(1, total)); i++) workers.push(next());
       Promise.all(workers).then(function () { resolve(failures); });
     });
   }
@@ -1484,7 +1509,7 @@ if (!window.__dfSceneGenInit) {
     var sx = b.max[0] - b.min[0], sz = b.max[2] - b.min[2];
     var h = Math.max(1, b.max[1] - b.min[1]);
     var span = Math.max(sx, sz, 8);
-    var dist = span * 0.95 + 6;
+    var dist = span * 0.72 + 4;
     camera.position.set(cx + dist * 0.32, dist * 0.62 + h * 0.22, cz + dist * 0.95);
     controls.target.set(cx, Math.min(2.2, h * 0.22 + 0.6), cz);
     controls.minDistance = Math.max(1.5, span * 0.12);
@@ -1573,6 +1598,7 @@ if (!window.__dfSceneGenInit) {
       applyEnvironment(manifest.environment);
       exportRoot = new THREE.Group();
       exportRoot.name = '3DFreeland_Scene_' + manifest.preset.id;
+      exportRoot.userData = { generator: '3DFreeland AI Scene Generator', version: VERSION, prompt: p, preset: manifest.preset.id, seed: manifest.seed, asset_count: manifest.assets.length, procedural_count: manifest.procedural.length, license: manifest.license, attribution: manifest.attribution };
       scene3d.add(exportRoot);
       proceduralGroup = new THREE.Group(); proceduralGroup.name = 'Procedural_Environment'; exportRoot.add(proceduralGroup);
       manifest.procedural.forEach(function (item) { proceduralGroup.add(buildProceduralMesh(item)); });
@@ -1746,6 +1772,8 @@ if (!window.__dfSceneGenInit) {
     ready: function () { return !!(state.catalog && state.packIndex); },
     catalogCount: function () { return state.catalog ? state.catalog.assets.length : 0; },
     packCount: function () { return Object.keys(state.packIndex || {}).length; },
+    source: function () { return state.source; },
+    cdnDown: function () { return state.cdnDown; },
     generate: generate,
     exportGLB: exportGLB,
     exportManifest: exportManifest,
