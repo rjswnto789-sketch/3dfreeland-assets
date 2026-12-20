@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T04:13:22Z",
+  "updated_at": "2026-12-20T04:14:00Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -36258,6 +36258,447 @@
         ]
       },
       "updated_at": "2026-12-20T04:13:22Z"
+    },
+    {
+      "id": "airport-baggage-xray-scanner",
+      "index": 60,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "공항 수하물 X선 보안 검색대",
+        "en": "Airport Baggage X-Ray Security Screening Scanner with Roller Conveyor"
+      },
+      "description": "공항 수하물 X선 보안 검색대(Airport Baggage X-Ray Security Screening Scanner with Roller Conveyor) — Free 3D Model · Free 3D Asset. 3800 x 2100 x 1976 mm 공항 수하물 X선 보안 검색대입니다. 화이트 터널 스캐너 하우징(좌우 캐비닛·상부 브리지·정비 도어·루버·트라이포일 경고 라벨), 전후면 납 커튼 스트립 12장과 레일, 내부 벨트 컨베이어와 스테인리스 롤러 테이블 2기(입구·출구)와 다리·풋, 보안 검사 트레이와 열린 노트북, 터널 안 캐리온 캐빈 수하물, 출구의 리브 하드쉘 여행가방과 태그, 오퍼레이터 워크스테이션(자체 발광 ui_baggage X선 화면 모니터·키보드·마우스·PC 타워·라벨 프린터·검사 빈 카트), SECURITY CHECKPOINT · X-RAY 헤더 사인, 3색 신호등, 비상정지 버튼, 해저드 스트라이프가 포함됩니다. 크기 3.800 x 2.100 x 1.976 m · 삼각형 48,174개 · 오브젝트 302개 · 재질 26개 · PBR 텍스처 11세트(alu_brushed·anodized·chrome·grille·powder_black·powderw·rubber·steel_brushed·sticker·ui_baggage·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-60-airport-baggage-xray-scanner · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 공항·터미널·보안 검색 시설 아키비즈, 여행·물류 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "X선검색대",
+        "공항보안",
+        "수하물검사",
+        "X레이",
+        "보안검색",
+        "컨베이어",
+        "여행가방",
+        "공항터미널",
+        "아키비즈",
+        "검색대",
+        "X-Ray Scanner",
+        "Baggage Scanner",
+        "Airport Security",
+        "Security Checkpoint",
+        "Conveyor",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/airport-baggage-xray-scanner",
+      "previews": [],
+      "specs": {
+        "triangles": 48174,
+        "objects": 302,
+        "materials": 26,
+        "dimensions_mm": [
+          3800,
+          2100,
+          1976
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "chrome",
+          "grille",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "ui_baggage",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-60-airport-baggage-xray-scanner",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-60-airport-baggage-xray-scanner",
+        "release_id": 489696813,
+        "title": "공항 수하물 X선 보안 검색대 (Airport Baggage X-Ray Security Screening Scanner with Roller Conveyor) — 원본 48,174 tris · 2K PBR",
+        "published_at": "2026-12-20T04:13:36Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-60-airport-baggage-xray-scanner.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 48,174 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner.glb",
+          "size": 6562596,
+          "sha256": "efe34ab2496767960842cacbce33a39eb22144ecf15745a7862ea4a4ef43684f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/43f5ea81-6565-4a19-b988-d33ed19d62d2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A05%3A07Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A04%3A59Z&ske=2026-12-20T05%3A05%3A07Z&sks=b&skv=2018-11-09&sig=eMhiYe650fRBtfz4%2BjNbnTN89eQ7q8lsIkAVBKN1Ims%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDMzNywibmJmIjoxNzk3NzQwMDM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Tg1EuowFmPuun19Rmkay2AVWV6blapvKwlvpgV8QCnI&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6562596,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:13:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-60-airport-baggage-xray-scanner_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner_gltf.zip",
+          "size": 5191951,
+          "sha256": "a8fff81697bcc36331b5e69eb9a3a28a49dca81d93583351337d0829d14dca81",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3ab3fd01-60ba-4d2e-8aa3-60298c6a317a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A52%3A01Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A52%3A00Z&ske=2026-12-20T04%3A52%3A01Z&sks=b&skv=2018-11-09&sig=%2FKqsCnpVyKB3lKpCaUy46rGlDdjBrm3KEmgugf5V%2Bag%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDMzNywibmJmIjoxNzk3NzQwMDM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Tg1EuowFmPuun19Rmkay2AVWV6blapvKwlvpgV8QCnI&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5191951,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:13:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-60-airport-baggage-xray-scanner.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 48,174 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner.blend",
+          "size": 5051978,
+          "sha256": "36d6436ca94b938fdaa0eb45a9b1693e817cd249ffece51ebecdd2b6bdcc7a48",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b1d5bded-7c35-4215-bb41-ce737bb474ab?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A06%3A07Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A05%3A46Z&ske=2026-12-20T05%3A06%3A07Z&sks=b&skv=2018-11-09&sig=1n7La0obJEu5Qbuisr1wL9cvDT9t8MOw0YZ7PjdnZ%2F8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDMzNywibmJmIjoxNzk3NzQwMDM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Tg1EuowFmPuun19Rmkay2AVWV6blapvKwlvpgV8QCnI&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5051978,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:13:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-60-airport-baggage-xray-scanner.fbx",
+          "format": "FBX",
+          "description": "FBX · 48,174 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner.fbx",
+          "size": 1782764,
+          "sha256": "d0aee895df91dcbf72bedd0aceb2067fa58ae72e9205b4f644d4926f07621808",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b4bcc4c2-2ee4-4ea5-8527-883fdd0f4f5d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A05%3A11Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A04%3A42Z&ske=2026-12-20T05%3A05%3A11Z&sks=b&skv=2018-11-09&sig=UAFbmtIVnl%2B0gzItKUZRQJVwz22fzxpD5DIWJcD%2FH0A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDMzOCwibmJmIjoxNzk3NzQwMDM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UjiBfD1s0JBB8Wb0Jm6cVvb46ZHwytYYr09pdZVTqT0&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1782764,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:13:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-60-airport-baggage-xray-scanner.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 48,174 삼각형 · UV/노멀 · mtllib props-60-airport-baggage-xray-scanner.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner.obj",
+          "size": 4088212,
+          "sha256": "b79da98f0d1c72f7203528b35018e70be0274a895f6c452cae762a2c183bc2ed",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3c321f69-9356-422c-87d6-0d2012d3f150?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A57%3A00Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A56%3A24Z&ske=2026-12-20T04%3A57%3A00Z&sks=b&skv=2018-11-09&sig=jMJWapgxrKIdJl9GYO%2F8LUctDqrYKLm8jiui9KIR96A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDMzOCwibmJmIjoxNzk3NzQwMDM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UjiBfD1s0JBB8Wb0Jm6cVvb46ZHwytYYr09pdZVTqT0&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4088212,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:13:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-60-airport-baggage-xray-scanner.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner.mtl",
+          "size": 5409,
+          "sha256": "ae04146cda45ce6d37187b1391ff9c49c292aefef4394bbb2f9d7e46a830aca5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b7298a25-0856-4031-85d5-9b64c04feab3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A47%3A06Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A46%3A59Z&ske=2026-12-20T04%3A47%3A06Z&sks=b&skv=2018-11-09&sig=lZuAHThX5KWuP9ZiMy0fmPns%2BPyPa3%2FfEloxpnjIrFs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDMzOCwibmJmIjoxNzk3NzQwMDM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UjiBfD1s0JBB8Wb0Jm6cVvb46ZHwytYYr09pdZVTqT0&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 5409,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:13:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-60-airport-baggage-xray-scanner.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 48,174 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner.stl",
+          "size": 2408784,
+          "sha256": "8365614b639e9ae2fbf48bc44b80551c8d9ae848891fe597165330e932bc4c31",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/22731f99-5a72-4c9b-8ec1-13e785d39062?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A06%3A57Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A06%3A19Z&ske=2026-12-20T05%3A06%3A57Z&sks=b&skv=2018-11-09&sig=31udw%2B1AbypeVbYX5dCh%2FKt%2B1vRgipNLxX7v2PPHY7c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDMzOSwibmJmIjoxNzk3NzQwMDM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.36csYHMrgYt3MUYG_eruC0qRiPlrUHki6kek2mbdiKA&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2408784,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:13:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-60-airport-baggage-xray-scanner_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner_textures_2k.zip",
+          "size": 4830703,
+          "sha256": "d5e96fb50931d58866f393ba925ec233b9be031fab5940a6370061f949a6771d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/08b54df2-a5bb-44ea-af9a-15b69dc8b872?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A00%3A55Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A00%3A28Z&ske=2026-12-20T05%3A00%3A55Z&sks=b&skv=2018-11-09&sig=gSm%2FX9n1jkdpUDCeojkHA%2BazMceaZwdU8vGaoMNXzds%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDMzOSwibmJmIjoxNzk3NzQwMDM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.36csYHMrgYt3MUYG_eruC0qRiPlrUHki6kek2mbdiKA&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4830703,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:13:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-60-airport-baggage-xray-scanner_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner_complete.zip",
+          "size": 16371994,
+          "sha256": "3cc6919b427d765ab2f350f00e0461eb4177512388f000c5b3ee8688a97de485",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f39d2eda-66c9-446c-a3f6-5d87174332a8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A55%3A47Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A55%3A39Z&ske=2026-12-20T04%3A55%3A47Z&sks=b&skv=2018-11-09&sig=zTn%2BlINb2jIFaQXi9Sdh9lY5b6mMhh4B2SDbKHiSa8Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MTgzOSwibmJmIjoxNzk3NzQwMDM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IMFe4h4_lqyaqA1K7uFxqwDgczQqpaSr0zu95eOyKUs&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 16371994,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:13:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-60-airport-baggage-xray-scanner.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 48,174 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner.glb",
+            "size": 6562596,
+            "sha256": "efe34ab2496767960842cacbce33a39eb22144ecf15745a7862ea4a4ef43684f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/43f5ea81-6565-4a19-b988-d33ed19d62d2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A05%3A07Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A04%3A59Z&ske=2026-12-20T05%3A05%3A07Z&sks=b&skv=2018-11-09&sig=eMhiYe650fRBtfz4%2BjNbnTN89eQ7q8lsIkAVBKN1Ims%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDMzNywibmJmIjoxNzk3NzQwMDM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Tg1EuowFmPuun19Rmkay2AVWV6blapvKwlvpgV8QCnI&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6562596,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:13:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-60-airport-baggage-xray-scanner_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner_gltf.zip",
+            "size": 5191951,
+            "sha256": "a8fff81697bcc36331b5e69eb9a3a28a49dca81d93583351337d0829d14dca81",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3ab3fd01-60ba-4d2e-8aa3-60298c6a317a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A52%3A01Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A52%3A00Z&ske=2026-12-20T04%3A52%3A01Z&sks=b&skv=2018-11-09&sig=%2FKqsCnpVyKB3lKpCaUy46rGlDdjBrm3KEmgugf5V%2Bag%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDMzNywibmJmIjoxNzk3NzQwMDM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Tg1EuowFmPuun19Rmkay2AVWV6blapvKwlvpgV8QCnI&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5191951,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:13:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-60-airport-baggage-xray-scanner.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 48,174 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner.blend",
+            "size": 5051978,
+            "sha256": "36d6436ca94b938fdaa0eb45a9b1693e817cd249ffece51ebecdd2b6bdcc7a48",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b1d5bded-7c35-4215-bb41-ce737bb474ab?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A06%3A07Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A05%3A46Z&ske=2026-12-20T05%3A06%3A07Z&sks=b&skv=2018-11-09&sig=1n7La0obJEu5Qbuisr1wL9cvDT9t8MOw0YZ7PjdnZ%2F8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDMzNywibmJmIjoxNzk3NzQwMDM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Tg1EuowFmPuun19Rmkay2AVWV6blapvKwlvpgV8QCnI&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5051978,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:13:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-60-airport-baggage-xray-scanner.fbx",
+            "format": "FBX",
+            "description": "FBX · 48,174 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner.fbx",
+            "size": 1782764,
+            "sha256": "d0aee895df91dcbf72bedd0aceb2067fa58ae72e9205b4f644d4926f07621808",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b4bcc4c2-2ee4-4ea5-8527-883fdd0f4f5d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A05%3A11Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A04%3A42Z&ske=2026-12-20T05%3A05%3A11Z&sks=b&skv=2018-11-09&sig=UAFbmtIVnl%2B0gzItKUZRQJVwz22fzxpD5DIWJcD%2FH0A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDMzOCwibmJmIjoxNzk3NzQwMDM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UjiBfD1s0JBB8Wb0Jm6cVvb46ZHwytYYr09pdZVTqT0&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1782764,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:13:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-60-airport-baggage-xray-scanner.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 48,174 삼각형 · UV/노멀 · mtllib props-60-airport-baggage-xray-scanner.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner.obj",
+            "size": 4088212,
+            "sha256": "b79da98f0d1c72f7203528b35018e70be0274a895f6c452cae762a2c183bc2ed",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3c321f69-9356-422c-87d6-0d2012d3f150?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A57%3A00Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A56%3A24Z&ske=2026-12-20T04%3A57%3A00Z&sks=b&skv=2018-11-09&sig=jMJWapgxrKIdJl9GYO%2F8LUctDqrYKLm8jiui9KIR96A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDMzOCwibmJmIjoxNzk3NzQwMDM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UjiBfD1s0JBB8Wb0Jm6cVvb46ZHwytYYr09pdZVTqT0&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4088212,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:13:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-60-airport-baggage-xray-scanner.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner.mtl",
+            "size": 5409,
+            "sha256": "ae04146cda45ce6d37187b1391ff9c49c292aefef4394bbb2f9d7e46a830aca5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b7298a25-0856-4031-85d5-9b64c04feab3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A47%3A06Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A46%3A59Z&ske=2026-12-20T04%3A47%3A06Z&sks=b&skv=2018-11-09&sig=lZuAHThX5KWuP9ZiMy0fmPns%2BPyPa3%2FfEloxpnjIrFs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDMzOCwibmJmIjoxNzk3NzQwMDM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UjiBfD1s0JBB8Wb0Jm6cVvb46ZHwytYYr09pdZVTqT0&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 5409,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:13:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-60-airport-baggage-xray-scanner.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 48,174 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner.stl",
+            "size": 2408784,
+            "sha256": "8365614b639e9ae2fbf48bc44b80551c8d9ae848891fe597165330e932bc4c31",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/22731f99-5a72-4c9b-8ec1-13e785d39062?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A06%3A57Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A06%3A19Z&ske=2026-12-20T05%3A06%3A57Z&sks=b&skv=2018-11-09&sig=31udw%2B1AbypeVbYX5dCh%2FKt%2B1vRgipNLxX7v2PPHY7c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDMzOSwibmJmIjoxNzk3NzQwMDM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.36csYHMrgYt3MUYG_eruC0qRiPlrUHki6kek2mbdiKA&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2408784,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:13:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-60-airport-baggage-xray-scanner_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner_textures_2k.zip",
+            "size": 4830703,
+            "sha256": "d5e96fb50931d58866f393ba925ec233b9be031fab5940a6370061f949a6771d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/08b54df2-a5bb-44ea-af9a-15b69dc8b872?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A00%3A55Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A00%3A28Z&ske=2026-12-20T05%3A00%3A55Z&sks=b&skv=2018-11-09&sig=gSm%2FX9n1jkdpUDCeojkHA%2BazMceaZwdU8vGaoMNXzds%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDMzOSwibmJmIjoxNzk3NzQwMDM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.36csYHMrgYt3MUYG_eruC0qRiPlrUHki6kek2mbdiKA&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4830703,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:13:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-60-airport-baggage-xray-scanner_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-60-airport-baggage-xray-scanner/props-60-airport-baggage-xray-scanner_complete.zip",
+            "size": 16371994,
+            "sha256": "3cc6919b427d765ab2f350f00e0461eb4177512388f000c5b3ee8688a97de485",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f39d2eda-66c9-446c-a3f6-5d87174332a8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A55%3A47Z&rscd=attachment%3B+filename%3Dprops-60-airport-baggage-xray-scanner_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A55%3A39Z&ske=2026-12-20T04%3A55%3A47Z&sks=b&skv=2018-11-09&sig=zTn%2BlINb2jIFaQXi9Sdh9lY5b6mMhh4B2SDbKHiSa8Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MTgzOSwibmJmIjoxNzk3NzQwMDM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IMFe4h4_lqyaqA1K7uFxqwDgczQqpaSr0zu95eOyKUs&response-content-disposition=attachment%3B%20filename%3Dprops-60-airport-baggage-xray-scanner_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 16371994,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:13:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T04:14:00Z"
     }
   ]
 }
