@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T22:58:03Z",
+  "updated_at": "2026-12-20T22:58:39Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -112358,6 +112358,455 @@
         ]
       },
       "updated_at": "2026-12-20T07:29:06Z"
+    },
+    {
+      "id": "film-studio-chroma-key-light-rig-module",
+      "index": 70,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "영화 촬영 스튜디오 크로마키·조명 리그 모듈",
+        "en": "Film Studio Chroma Key and Light Rig Module"
+      },
+      "description": "영화 촬영 스튜디오 크로마키·조명 리그 모듈(Film Studio Chroma Key and Light Rig Module) — Free 3D Model · Free 3D Asset. 8000 x 8020 x 5560 mm(그리드 2 m, -Y 개방 스테이지) 영화 촬영 스튜디오 크로마키·조명 리그 모듈입니다. 어두운 에폭시 스테이지 바닥과 펠트 벽, 녹색 크로마키 사이클로라마(코브 r 0.8 m·폭 5.2 m), 검은 드레이프 윙, 알루미늄 박스 트러스 그리드(트러스 5기·체인 호이스트 6기), 소프트박스 2기, 프레넬 스팟 4기(바른도어), LED 패널 2기, 시네마 카메라(매트 박스·팔로우 포커스·온보드 모니터·레코더·배터리)와 돌리·레일 2열, C-스탠드 2기(플래그·디퓨전), 감독 모니터 카트(레코더·키보드), 감독 의자, 애플 박스 4개, 샌드백, 가퍼 테이프 마크, 슬레이트, 분전함과 케이블, 천장 작업등이 포함됩니다. 크기 8.000 x 8.020 x 5.560 m · 삼각형 29,700개 · 오브젝트 595개 · 재질 23개 · PBR 텍스처 11세트(alu_brushed·canvas_white·chroma_green·epoxy_floor·felt·powder_black·rubber·steel_brushed·ui_monitor·velvet·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-70-film-studio-chroma-key-light-rig-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 영화 스튜디오·방송 제작 배경, 스튜디오 시각화, VR 촬영 세트 용도로 사용할 수 있습니다.",
+      "tags": [
+        "영화스튜디오",
+        "크로마키",
+        "사이클로라마",
+        "촬영",
+        "카메라",
+        "트러스",
+        "조명",
+        "소프트박스",
+        "프레넬",
+        "돌리",
+        "영화세트",
+        "모듈형",
+        "Film Studio",
+        "Chroma Key",
+        "Green Screen",
+        "Cyclorama",
+        "Cinema Camera",
+        "Light Rig",
+        "Truss",
+        "Softbox",
+        "Fresnel",
+        "Stage",
+        "Backstage",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/film-studio-chroma-key-light-rig-module",
+      "previews": [],
+      "specs": {
+        "triangles": 29700,
+        "objects": 595,
+        "materials": 23,
+        "dimensions_mm": [
+          8000,
+          8020,
+          5560
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "canvas_white",
+          "chroma_green",
+          "epoxy_floor",
+          "felt",
+          "powder_black",
+          "rubber",
+          "steel_brushed",
+          "ui_monitor",
+          "velvet",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-70-film-studio-chroma-key-light-rig-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-70-film-studio-chroma-key-light-rig-module",
+        "release_id": 490484093,
+        "title": "영화 촬영 스튜디오 크로마키·조명 리그 모듈 (Film Studio Chroma Key and Light Rig Module) — 원본 29,700 tris · 2K PBR",
+        "published_at": "2026-12-20T22:58:16Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-70-film-studio-chroma-key-light-rig-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 29,700 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module.glb",
+          "size": 6878352,
+          "sha256": "62f56f05a2441f9f49b210d4117992e00bfba1b39f5259a0e8f792fef8d7ef9b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7b80bc28-d55a-45d7-824e-2b67351fbe8f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A49%3A35Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A49%3A00Z&ske=2026-12-20T23%3A49%3A35Z&sks=b&skv=2018-11-09&sig=HtbeBQEq9YUpSYZbR7Hyhogd3Au0bV%2F7lttD0McZ8Rc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzgxNiwibmJmIjoxNzk3ODA3NTE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.24wTxNyQORQSMpTvHBrRtPE7C7xPg7SWO7jJwMhIG6Q&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6878352,
+            "size_matches": true,
+            "checked_at": "2026-12-20T22:58:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-70-film-studio-chroma-key-light-rig-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module_gltf.zip",
+          "size": 5877001,
+          "sha256": "0bf82a642ec1a8f08ca1bfb7144b9877ad150632b18f34f3835912f318c6a711",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3866845c-6a9e-457e-8468-a9a42b47a378?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A46%3A50Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A46%3A24Z&ske=2026-12-20T23%3A46%3A50Z&sks=b&skv=2018-11-09&sig=r58lIMZ1%2FxPOXHvxYrzyd6UWDk8DN%2Bu%2F4bbqYekEl5Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzgxNywibmJmIjoxNzk3ODA3NTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Dks84sHACnuu-EKE_t67aIenzmByDp2Fr9X_wPNXKGQ&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5877001,
+            "size_matches": true,
+            "checked_at": "2026-12-20T22:58:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-70-film-studio-chroma-key-light-rig-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 29,700 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module.blend",
+          "size": 5837969,
+          "sha256": "0466ef631f679656f8d8f2eb66441f2251dc260a25a5e1079e481f2c81bfc564",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5377cb56-4546-45fc-891d-b32d2d28a627?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A50%3A14Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A49%3A19Z&ske=2026-12-20T23%3A50%3A14Z&sks=b&skv=2018-11-09&sig=1sMhvXtD%2BDyM8KZD4XZWn3%2FyzgziyfxV%2BL98SSa5S2M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzgxNywibmJmIjoxNzk3ODA3NTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Dks84sHACnuu-EKE_t67aIenzmByDp2Fr9X_wPNXKGQ&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5837969,
+            "size_matches": true,
+            "checked_at": "2026-12-20T22:58:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-70-film-studio-chroma-key-light-rig-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 29,700 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module.fbx",
+          "size": 2228044,
+          "sha256": "a28f08c1b9d16c752059efaa9cc2fe41b610c0ab459801f15d6b700a08c41a72",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/01b61226-da45-4ee8-840e-f960ce8380e7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A51%3A51Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A51%3A10Z&ske=2026-12-20T23%3A51%3A51Z&sks=b&skv=2018-11-09&sig=KCeCq23MzflbcPeFwYzTy6%2BhofhBCX0KtidUvZVBJBU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzgxNywibmJmIjoxNzk3ODA3NTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Dks84sHACnuu-EKE_t67aIenzmByDp2Fr9X_wPNXKGQ&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2228044,
+            "size_matches": true,
+            "checked_at": "2026-12-20T22:58:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-70-film-studio-chroma-key-light-rig-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 29,700 삼각형 · UV/노멀 · mtllib arch-70-film-studio-chroma-key-light-rig-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module.obj",
+          "size": 2741784,
+          "sha256": "8300d95d80bf65bc7e0a529efe507cb0b01df9ef3002e64b2a7ae4bbf3fb3d1b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f81947df-65d6-4672-987f-c1c5662f9d09?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A43%3A43Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A43%3A42Z&ske=2026-12-20T23%3A43%3A43Z&sks=b&skv=2018-11-09&sig=jWH%2FEIFSAptE%2F1zgk5x%2FAQ2jjmEjmzORRBU4cYXRe0U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzgxOCwibmJmIjoxNzk3ODA3NTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Or9Qy1KxLjNqpS_yOZC82pcblJfEjcuO_RDQuU0JK68&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2741784,
+            "size_matches": true,
+            "checked_at": "2026-12-20T22:58:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-70-film-studio-chroma-key-light-rig-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module.mtl",
+          "size": 4705,
+          "sha256": "a2acea32596096ebfc20ac8042c42636748c17b2ed0e806b0b3533325fc12177",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/38315673-3fda-4a17-817e-e08a8826267c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A41%3A48Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A41%3A18Z&ske=2026-12-20T23%3A41%3A48Z&sks=b&skv=2018-11-09&sig=tcXFSy6PTtkFoZhtBhaOw1d3%2BpYmb2QD7V9Rm6FpnQ8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzgxOCwibmJmIjoxNzk3ODA3NTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Or9Qy1KxLjNqpS_yOZC82pcblJfEjcuO_RDQuU0JK68&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4705,
+            "size_matches": true,
+            "checked_at": "2026-12-20T22:58:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-70-film-studio-chroma-key-light-rig-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 29,700 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module.stl",
+          "size": 1485084,
+          "sha256": "ed14ac5dccd351b3bd1c24fbc52bdda5143c2fdaeee1bebec6a9e1af89766d48",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c57f40c4-4652-4adb-b457-0fc851e36993?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A51%3A14Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A50%3A51Z&ske=2026-12-20T23%3A51%3A14Z&sks=b&skv=2018-11-09&sig=gDILUmkDdgX1FL6CCyTgoX7kQzkD8BhnJEBI%2F4FnXio%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzgxOCwibmJmIjoxNzk3ODA3NTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Or9Qy1KxLjNqpS_yOZC82pcblJfEjcuO_RDQuU0JK68&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1485084,
+            "size_matches": true,
+            "checked_at": "2026-12-20T22:58:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-70-film-studio-chroma-key-light-rig-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module_textures_2k.zip",
+          "size": 5652040,
+          "sha256": "03157c6882557006a108bd893f64953234d74714657b2bc2add0cf60d704b162",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/60c66cdb-ecc0-4234-b562-d79d6d7c28f1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A55%3A57Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A55%3A24Z&ske=2026-12-20T23%3A55%3A57Z&sks=b&skv=2018-11-09&sig=63q%2F6VTflmGYOeEtKI%2F60cgfugqLc5Vuh7%2F5yViD1sA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzgxOCwibmJmIjoxNzk3ODA3NTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Or9Qy1KxLjNqpS_yOZC82pcblJfEjcuO_RDQuU0JK68&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5652040,
+            "size_matches": true,
+            "checked_at": "2026-12-20T22:58:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-70-film-studio-chroma-key-light-rig-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module_complete.zip",
+          "size": 17903732,
+          "sha256": "a69631d8caa998bd3ec6e2f24d378fb1a7b7a485518fc55234b3e290fcd9d3de",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/626b8073-68f2-41d7-b5a8-f36f608e46ff?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A45%3A30Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A44%3A42Z&ske=2026-12-20T23%3A45%3A30Z&sks=b&skv=2018-11-09&sig=ygutfA7gOTGDp5X2hfofZzawUB2sgcox68tta1k%2F3Xw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwOTMxOSwibmJmIjoxNzk3ODA3NTE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.S-pUhgZ3FbRk5sLzXRfPrODw4kofht2J-EsNv4_tH6g&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 17903732,
+            "size_matches": true,
+            "checked_at": "2026-12-20T22:58:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-70-film-studio-chroma-key-light-rig-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 29,700 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module.glb",
+            "size": 6878352,
+            "sha256": "62f56f05a2441f9f49b210d4117992e00bfba1b39f5259a0e8f792fef8d7ef9b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7b80bc28-d55a-45d7-824e-2b67351fbe8f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A49%3A35Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A49%3A00Z&ske=2026-12-20T23%3A49%3A35Z&sks=b&skv=2018-11-09&sig=HtbeBQEq9YUpSYZbR7Hyhogd3Au0bV%2F7lttD0McZ8Rc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzgxNiwibmJmIjoxNzk3ODA3NTE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.24wTxNyQORQSMpTvHBrRtPE7C7xPg7SWO7jJwMhIG6Q&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6878352,
+              "size_matches": true,
+              "checked_at": "2026-12-20T22:58:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-70-film-studio-chroma-key-light-rig-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module_gltf.zip",
+            "size": 5877001,
+            "sha256": "0bf82a642ec1a8f08ca1bfb7144b9877ad150632b18f34f3835912f318c6a711",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3866845c-6a9e-457e-8468-a9a42b47a378?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A46%3A50Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A46%3A24Z&ske=2026-12-20T23%3A46%3A50Z&sks=b&skv=2018-11-09&sig=r58lIMZ1%2FxPOXHvxYrzyd6UWDk8DN%2Bu%2F4bbqYekEl5Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzgxNywibmJmIjoxNzk3ODA3NTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Dks84sHACnuu-EKE_t67aIenzmByDp2Fr9X_wPNXKGQ&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5877001,
+              "size_matches": true,
+              "checked_at": "2026-12-20T22:58:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-70-film-studio-chroma-key-light-rig-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 29,700 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module.blend",
+            "size": 5837969,
+            "sha256": "0466ef631f679656f8d8f2eb66441f2251dc260a25a5e1079e481f2c81bfc564",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5377cb56-4546-45fc-891d-b32d2d28a627?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A50%3A14Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A49%3A19Z&ske=2026-12-20T23%3A50%3A14Z&sks=b&skv=2018-11-09&sig=1sMhvXtD%2BDyM8KZD4XZWn3%2FyzgziyfxV%2BL98SSa5S2M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzgxNywibmJmIjoxNzk3ODA3NTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Dks84sHACnuu-EKE_t67aIenzmByDp2Fr9X_wPNXKGQ&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5837969,
+              "size_matches": true,
+              "checked_at": "2026-12-20T22:58:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-70-film-studio-chroma-key-light-rig-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 29,700 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module.fbx",
+            "size": 2228044,
+            "sha256": "a28f08c1b9d16c752059efaa9cc2fe41b610c0ab459801f15d6b700a08c41a72",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/01b61226-da45-4ee8-840e-f960ce8380e7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A51%3A51Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A51%3A10Z&ske=2026-12-20T23%3A51%3A51Z&sks=b&skv=2018-11-09&sig=KCeCq23MzflbcPeFwYzTy6%2BhofhBCX0KtidUvZVBJBU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzgxNywibmJmIjoxNzk3ODA3NTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Dks84sHACnuu-EKE_t67aIenzmByDp2Fr9X_wPNXKGQ&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2228044,
+              "size_matches": true,
+              "checked_at": "2026-12-20T22:58:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-70-film-studio-chroma-key-light-rig-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 29,700 삼각형 · UV/노멀 · mtllib arch-70-film-studio-chroma-key-light-rig-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module.obj",
+            "size": 2741784,
+            "sha256": "8300d95d80bf65bc7e0a529efe507cb0b01df9ef3002e64b2a7ae4bbf3fb3d1b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f81947df-65d6-4672-987f-c1c5662f9d09?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A43%3A43Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A43%3A42Z&ske=2026-12-20T23%3A43%3A43Z&sks=b&skv=2018-11-09&sig=jWH%2FEIFSAptE%2F1zgk5x%2FAQ2jjmEjmzORRBU4cYXRe0U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzgxOCwibmJmIjoxNzk3ODA3NTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Or9Qy1KxLjNqpS_yOZC82pcblJfEjcuO_RDQuU0JK68&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2741784,
+              "size_matches": true,
+              "checked_at": "2026-12-20T22:58:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-70-film-studio-chroma-key-light-rig-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module.mtl",
+            "size": 4705,
+            "sha256": "a2acea32596096ebfc20ac8042c42636748c17b2ed0e806b0b3533325fc12177",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/38315673-3fda-4a17-817e-e08a8826267c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A41%3A48Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A41%3A18Z&ske=2026-12-20T23%3A41%3A48Z&sks=b&skv=2018-11-09&sig=tcXFSy6PTtkFoZhtBhaOw1d3%2BpYmb2QD7V9Rm6FpnQ8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzgxOCwibmJmIjoxNzk3ODA3NTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Or9Qy1KxLjNqpS_yOZC82pcblJfEjcuO_RDQuU0JK68&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4705,
+              "size_matches": true,
+              "checked_at": "2026-12-20T22:58:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-70-film-studio-chroma-key-light-rig-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 29,700 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module.stl",
+            "size": 1485084,
+            "sha256": "ed14ac5dccd351b3bd1c24fbc52bdda5143c2fdaeee1bebec6a9e1af89766d48",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c57f40c4-4652-4adb-b457-0fc851e36993?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A51%3A14Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A50%3A51Z&ske=2026-12-20T23%3A51%3A14Z&sks=b&skv=2018-11-09&sig=gDILUmkDdgX1FL6CCyTgoX7kQzkD8BhnJEBI%2F4FnXio%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzgxOCwibmJmIjoxNzk3ODA3NTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Or9Qy1KxLjNqpS_yOZC82pcblJfEjcuO_RDQuU0JK68&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1485084,
+              "size_matches": true,
+              "checked_at": "2026-12-20T22:58:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-70-film-studio-chroma-key-light-rig-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module_textures_2k.zip",
+            "size": 5652040,
+            "sha256": "03157c6882557006a108bd893f64953234d74714657b2bc2add0cf60d704b162",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/60c66cdb-ecc0-4234-b562-d79d6d7c28f1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A55%3A57Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A55%3A24Z&ske=2026-12-20T23%3A55%3A57Z&sks=b&skv=2018-11-09&sig=63q%2F6VTflmGYOeEtKI%2F60cgfugqLc5Vuh7%2F5yViD1sA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwNzgxOCwibmJmIjoxNzk3ODA3NTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Or9Qy1KxLjNqpS_yOZC82pcblJfEjcuO_RDQuU0JK68&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5652040,
+              "size_matches": true,
+              "checked_at": "2026-12-20T22:58:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-70-film-studio-chroma-key-light-rig-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-70-film-studio-chroma-key-light-rig-module/arch-70-film-studio-chroma-key-light-rig-module_complete.zip",
+            "size": 17903732,
+            "sha256": "a69631d8caa998bd3ec6e2f24d378fb1a7b7a485518fc55234b3e290fcd9d3de",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/626b8073-68f2-41d7-b5a8-f36f608e46ff?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T23%3A45%3A30Z&rscd=attachment%3B+filename%3Darch-70-film-studio-chroma-key-light-rig-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T22%3A44%3A42Z&ske=2026-12-20T23%3A45%3A30Z&sks=b&skv=2018-11-09&sig=ygutfA7gOTGDp5X2hfofZzawUB2sgcox68tta1k%2F3Xw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgwOTMxOSwibmJmIjoxNzk3ODA3NTE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.S-pUhgZ3FbRk5sLzXRfPrODw4kofht2J-EsNv4_tH6g&response-content-disposition=attachment%3B%20filename%3Darch-70-film-studio-chroma-key-light-rig-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 17903732,
+              "size_matches": true,
+              "checked_at": "2026-12-20T22:58:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T22:58:39Z"
     },
     {
       "id": "industrial-injection-molding-machine",
