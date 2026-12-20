@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T16:27:02Z",
+  "updated_at": "2026-12-20T16:27:38Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -10840,6 +10840,445 @@
         ]
       },
       "updated_at": "2026-12-20T16:24:46Z"
+    },
+    {
+      "id": "desert-ruins-temple-colonnade-module",
+      "index": 3,
+      "category": "game-props",
+      "category_ko": "게임 소품",
+      "name": {
+        "ko": "사막 유적 사원 열주 모듈",
+        "en": "Desert Ruins Temple Colonnade Module"
+      },
+      "description": "사막 유적 사원 열주 모듈(Desert Ruins Temple Colonnade Module) — Free 3D Model · Free 3D Asset. 12558 x 12000 x 7440 mm(그리드 4 m) 사막 유적 사원 열주 모듈입니다. 모래 지반과 모래 언덕·자갈 블록, 3단 사암 기단(전면 계단 4단·깨진 모서리·부조 띠), 전면 열주 6본(홈 파인 사암 원주·주좌·기단·에키누스·아바쿠스, 1본은 파손된 절단 기둥, 아키트레이브·프리즈·코니스 잔편), 후면 열주 4본과 측면 아키트레이브, 성소 벽(어두운 문·문상인방·설주·태양 부조 패널 2면·코니스), 제단과 청동 향로 2기·금장, 테라코타 항아리 2기, 쓰러진 기둥 드럼 5개, 흩어진 사암 블록, 금탑 오벨리스크(기단·받침·3단 몸체·명문·탑), 모래 더미가 포함됩니다. X·Y축 12 m 주기로 사막 타일을 이어 붙일 수 있습니다. 크기 12.558 x 12.000 x 7.440 m · 삼각형 26,208개 · 오브젝트 302개 · 재질 9개 · PBR 텍스처 6세트(brass_brushed·patina·sand·sandstone·sandstone_relief·terracotta). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-03-desert-ruins-temple-colonnade-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 사막 유적·고대 사원 게임 레벨 모듈, 어드벤처 아키비즈, VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "사막",
+        "유적",
+        "사원",
+        "열주",
+        "기둥",
+        "석주",
+        "사암",
+        "오벨리스크",
+        "제단",
+        "부조",
+        "게임모듈",
+        "모듈형",
+        "Desert Ruins",
+        "Temple",
+        "Colonnade",
+        "Sandstone",
+        "Ancient Ruins",
+        "Obelisk",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/desert-ruins-temple-colonnade-module",
+      "previews": [],
+      "specs": {
+        "triangles": 26208,
+        "objects": 302,
+        "materials": 9,
+        "dimensions_mm": [
+          12558,
+          12000,
+          7440
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "brass_brushed",
+          "patina",
+          "sand",
+          "sandstone",
+          "sandstone_relief",
+          "terracotta"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "game-props-03-desert-ruins-temple-colonnade-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-03-desert-ruins-temple-colonnade-module",
+        "release_id": 490193747,
+        "title": "사막 유적 사원 열주 모듈 (Desert Ruins Temple Colonnade Module) — 원본 26,208 tris · 2K PBR",
+        "published_at": "2026-12-20T16:27:15Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "game-props-03-desert-ruins-temple-colonnade-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 26,208 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module.glb",
+          "size": 4518872,
+          "sha256": "a8ce2953a0f98f042f5a6f6f6dbde632886424c2c630d0ac6bcab17f37afab64",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8bf68818-b8d7-4e35-ae9b-bf52053a6af9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A26%3A54Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A26%3A53Z&ske=2026-12-20T17%3A26%3A54Z&sks=b&skv=2018-11-09&sig=0uX56GCyIshAQVYDk3wVZRLj3IelWD2m2%2Bh24s3zDpk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDM1NSwibmJmIjoxNzk3Nzg0MDU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GPc3xZxaMEnqAlVNZizCmDBK4UAhyMuTTg3ZA4aFNY4&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 4518872,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:27:35Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-03-desert-ruins-temple-colonnade-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module_gltf.zip",
+          "size": 3921191,
+          "sha256": "dc6a70aeb176edd0a29f18130d24e2a4fab7eadb2523adfb187ab8ba0037fa57",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/923050b0-6acd-4604-8e58-83856eb205b8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A24%3A58Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A24%3A11Z&ske=2026-12-20T17%3A24%3A58Z&sks=b&skv=2018-11-09&sig=oKxGsmGtO6o6%2FB8AWcDri7MZ0Smf6IAByaIQ8WWxwc8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDM1NSwibmJmIjoxNzk3Nzg0MDU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GPc3xZxaMEnqAlVNZizCmDBK4UAhyMuTTg3ZA4aFNY4&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3921191,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:27:35Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-03-desert-ruins-temple-colonnade-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 26,208 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module.blend",
+          "size": 3821203,
+          "sha256": "454344af2a7ba3f0c7db5c117f296426953155cbbf1b65b481be5dda12295426",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/811b5cc7-119a-4cb5-8f46-a817aaa20a69?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A04%3A44Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A03%3A56Z&ske=2026-12-20T17%3A04%3A44Z&sks=b&skv=2018-11-09&sig=t3ncKbj8C0YIx%2FWqDDI1cY1mx2X4%2B5tRa2sHkhLeg3U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDM1NiwibmJmIjoxNzk3Nzg0MDU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dyt7Hdja37KbbRbOtrdfqEGRLBdivEOE-7yP0j9d3m4&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 3821203,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:27:35Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-03-desert-ruins-temple-colonnade-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 26,208 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module.fbx",
+          "size": 1421516,
+          "sha256": "f8088cc8e9af89a6598c519ceabadf4d92db96e1d28d0d12694ae1645009e37a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/72653198-a65c-49ba-a655-1cd875933a71?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A11%3A28Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A11%3A10Z&ske=2026-12-20T17%3A11%3A28Z&sks=b&skv=2018-11-09&sig=%2Bw3kIA7SUapRLXbCS5Qcv3MAv3eYRrCRjYPSQ4iUMrk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDM1NiwibmJmIjoxNzk3Nzg0MDU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dyt7Hdja37KbbRbOtrdfqEGRLBdivEOE-7yP0j9d3m4&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1421516,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:27:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-03-desert-ruins-temple-colonnade-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 26,208 삼각형 · UV/노멀 · mtllib game-props-03-desert-ruins-temple-colonnade-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module.obj",
+          "size": 2457808,
+          "sha256": "e2dd48969e59314f13aa39c98d425e131fb20391097771f7e6bc882b79fb08ca",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/40057924-922f-4cdc-b4c6-953ce9924b10?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A26%3A14Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A26%3A10Z&ske=2026-12-20T17%3A26%3A14Z&sks=b&skv=2018-11-09&sig=6x61TlnaaFlF9zGIGIGtSVr203osylA2KizubRwSY5k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDM1NiwibmJmIjoxNzk3Nzg0MDU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dyt7Hdja37KbbRbOtrdfqEGRLBdivEOE-7yP0j9d3m4&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2457808,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:27:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-03-desert-ruins-temple-colonnade-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module.mtl",
+          "size": 2050,
+          "sha256": "968e04c58ae661ccc1428a4edc353fee7a8da18ef32e313f2027b32b271c89be",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e9439219-3b6f-4ba1-94c5-d50394f483b2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A06%3A18Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A05%3A56Z&ske=2026-12-20T17%3A06%3A18Z&sks=b&skv=2018-11-09&sig=n969soGW%2FFVIyoi9FW93f7gDNCfFJIouwcp2rXRVl7Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDM1NywibmJmIjoxNzk3Nzg0MDU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bDCWECX1rVSktHKPfW9SvTVM1Uwzp6TfurcHSt4G89U&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 2050,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:27:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-03-desert-ruins-temple-colonnade-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 26,208 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module.stl",
+          "size": 1310484,
+          "sha256": "12913fd0695d9041f7bd7d778c82c77dc4bedac4e9251db1cd49d1e75fb69fdc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0a50944d-86b1-4e30-8c8b-57ca28a5a8fb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A01%3A21Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A01%3A05Z&ske=2026-12-20T17%3A01%3A21Z&sks=b&skv=2018-11-09&sig=eclc3RaImvt9MLYcYrQ7AA2gPiOWGVnTLT8o0fArtyo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDM1NywibmJmIjoxNzk3Nzg0MDU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bDCWECX1rVSktHKPfW9SvTVM1Uwzp6TfurcHSt4G89U&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1310484,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:27:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-03-desert-ruins-temple-colonnade-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module_textures_2k.zip",
+          "size": 3644051,
+          "sha256": "13a1b59d768b8ce31984c872cef555ce7ec941ad8be9cdc49994c9374d7c28e1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7fd2d0dd-0f13-4da6-838b-d5985cac3e2d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A15%3A52Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A15%3A37Z&ske=2026-12-20T17%3A15%3A52Z&sks=b&skv=2018-11-09&sig=NHzNs0V4sLgFA8L1AIuCkmTsBNNSQpJ00jarjjnSTfc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDM1NywibmJmIjoxNzk3Nzg0MDU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bDCWECX1rVSktHKPfW9SvTVM1Uwzp6TfurcHSt4G89U&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3644051,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:27:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-03-desert-ruins-temple-colonnade-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module_complete.zip",
+          "size": 12502087,
+          "sha256": "75ac3c6a0fce9680636573bed33f06c595ddff9af7f1129f4b0e205cdf783910",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/435ffad9-ec3f-4cb4-af8f-a75ba328a97c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A01%3A53Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A01%3A26Z&ske=2026-12-20T17%3A01%3A53Z&sks=b&skv=2018-11-09&sig=6rsjWsxACVZ%2BoMY%2FkZSO5IuoywQSJeybnx7TCEHaLHY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTg1NywibmJmIjoxNzk3Nzg0MDU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.g6pXYfwtw0LFO6dMfizr1BP5P1BsZUTEwrLYPeaHoYo&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 12502087,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:27:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "game-props-03-desert-ruins-temple-colonnade-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 26,208 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module.glb",
+            "size": 4518872,
+            "sha256": "a8ce2953a0f98f042f5a6f6f6dbde632886424c2c630d0ac6bcab17f37afab64",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8bf68818-b8d7-4e35-ae9b-bf52053a6af9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A26%3A54Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A26%3A53Z&ske=2026-12-20T17%3A26%3A54Z&sks=b&skv=2018-11-09&sig=0uX56GCyIshAQVYDk3wVZRLj3IelWD2m2%2Bh24s3zDpk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDM1NSwibmJmIjoxNzk3Nzg0MDU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GPc3xZxaMEnqAlVNZizCmDBK4UAhyMuTTg3ZA4aFNY4&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 4518872,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:27:35Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "game-props-03-desert-ruins-temple-colonnade-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module_gltf.zip",
+            "size": 3921191,
+            "sha256": "dc6a70aeb176edd0a29f18130d24e2a4fab7eadb2523adfb187ab8ba0037fa57",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/923050b0-6acd-4604-8e58-83856eb205b8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A24%3A58Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A24%3A11Z&ske=2026-12-20T17%3A24%3A58Z&sks=b&skv=2018-11-09&sig=oKxGsmGtO6o6%2FB8AWcDri7MZ0Smf6IAByaIQ8WWxwc8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDM1NSwibmJmIjoxNzk3Nzg0MDU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GPc3xZxaMEnqAlVNZizCmDBK4UAhyMuTTg3ZA4aFNY4&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3921191,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:27:35Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "game-props-03-desert-ruins-temple-colonnade-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 26,208 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module.blend",
+            "size": 3821203,
+            "sha256": "454344af2a7ba3f0c7db5c117f296426953155cbbf1b65b481be5dda12295426",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/811b5cc7-119a-4cb5-8f46-a817aaa20a69?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A04%3A44Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A03%3A56Z&ske=2026-12-20T17%3A04%3A44Z&sks=b&skv=2018-11-09&sig=t3ncKbj8C0YIx%2FWqDDI1cY1mx2X4%2B5tRa2sHkhLeg3U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDM1NiwibmJmIjoxNzk3Nzg0MDU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dyt7Hdja37KbbRbOtrdfqEGRLBdivEOE-7yP0j9d3m4&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 3821203,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:27:35Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "game-props-03-desert-ruins-temple-colonnade-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 26,208 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module.fbx",
+            "size": 1421516,
+            "sha256": "f8088cc8e9af89a6598c519ceabadf4d92db96e1d28d0d12694ae1645009e37a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/72653198-a65c-49ba-a655-1cd875933a71?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A11%3A28Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A11%3A10Z&ske=2026-12-20T17%3A11%3A28Z&sks=b&skv=2018-11-09&sig=%2Bw3kIA7SUapRLXbCS5Qcv3MAv3eYRrCRjYPSQ4iUMrk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDM1NiwibmJmIjoxNzk3Nzg0MDU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dyt7Hdja37KbbRbOtrdfqEGRLBdivEOE-7yP0j9d3m4&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1421516,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:27:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "game-props-03-desert-ruins-temple-colonnade-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 26,208 삼각형 · UV/노멀 · mtllib game-props-03-desert-ruins-temple-colonnade-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module.obj",
+            "size": 2457808,
+            "sha256": "e2dd48969e59314f13aa39c98d425e131fb20391097771f7e6bc882b79fb08ca",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/40057924-922f-4cdc-b4c6-953ce9924b10?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A26%3A14Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A26%3A10Z&ske=2026-12-20T17%3A26%3A14Z&sks=b&skv=2018-11-09&sig=6x61TlnaaFlF9zGIGIGtSVr203osylA2KizubRwSY5k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDM1NiwibmJmIjoxNzk3Nzg0MDU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dyt7Hdja37KbbRbOtrdfqEGRLBdivEOE-7yP0j9d3m4&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2457808,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:27:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "game-props-03-desert-ruins-temple-colonnade-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module.mtl",
+            "size": 2050,
+            "sha256": "968e04c58ae661ccc1428a4edc353fee7a8da18ef32e313f2027b32b271c89be",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e9439219-3b6f-4ba1-94c5-d50394f483b2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A06%3A18Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A05%3A56Z&ske=2026-12-20T17%3A06%3A18Z&sks=b&skv=2018-11-09&sig=n969soGW%2FFVIyoi9FW93f7gDNCfFJIouwcp2rXRVl7Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDM1NywibmJmIjoxNzk3Nzg0MDU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bDCWECX1rVSktHKPfW9SvTVM1Uwzp6TfurcHSt4G89U&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 2050,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:27:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "game-props-03-desert-ruins-temple-colonnade-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 26,208 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module.stl",
+            "size": 1310484,
+            "sha256": "12913fd0695d9041f7bd7d778c82c77dc4bedac4e9251db1cd49d1e75fb69fdc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0a50944d-86b1-4e30-8c8b-57ca28a5a8fb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A01%3A21Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A01%3A05Z&ske=2026-12-20T17%3A01%3A21Z&sks=b&skv=2018-11-09&sig=eclc3RaImvt9MLYcYrQ7AA2gPiOWGVnTLT8o0fArtyo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDM1NywibmJmIjoxNzk3Nzg0MDU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bDCWECX1rVSktHKPfW9SvTVM1Uwzp6TfurcHSt4G89U&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1310484,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:27:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "game-props-03-desert-ruins-temple-colonnade-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module_textures_2k.zip",
+            "size": 3644051,
+            "sha256": "13a1b59d768b8ce31984c872cef555ce7ec941ad8be9cdc49994c9374d7c28e1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7fd2d0dd-0f13-4da6-838b-d5985cac3e2d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A15%3A52Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A15%3A37Z&ske=2026-12-20T17%3A15%3A52Z&sks=b&skv=2018-11-09&sig=NHzNs0V4sLgFA8L1AIuCkmTsBNNSQpJ00jarjjnSTfc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDM1NywibmJmIjoxNzk3Nzg0MDU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bDCWECX1rVSktHKPfW9SvTVM1Uwzp6TfurcHSt4G89U&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3644051,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:27:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "game-props-03-desert-ruins-temple-colonnade-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-03-desert-ruins-temple-colonnade-module/game-props-03-desert-ruins-temple-colonnade-module_complete.zip",
+            "size": 12502087,
+            "sha256": "75ac3c6a0fce9680636573bed33f06c595ddff9af7f1129f4b0e205cdf783910",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/435ffad9-ec3f-4cb4-af8f-a75ba328a97c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A01%3A53Z&rscd=attachment%3B+filename%3Dgame-props-03-desert-ruins-temple-colonnade-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A01%3A26Z&ske=2026-12-20T17%3A01%3A53Z&sks=b&skv=2018-11-09&sig=6rsjWsxACVZ%2BoMY%2FkZSO5IuoywQSJeybnx7TCEHaLHY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTg1NywibmJmIjoxNzk3Nzg0MDU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.g6pXYfwtw0LFO6dMfizr1BP5P1BsZUTEwrLYPeaHoYo&response-content-disposition=attachment%3B%20filename%3Dgame-props-03-desert-ruins-temple-colonnade-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 12502087,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:27:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T16:27:38Z"
     },
     {
       "id": "ergonomic-mesh-office-chair",
