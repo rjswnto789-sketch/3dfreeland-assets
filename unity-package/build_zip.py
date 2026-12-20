@@ -48,7 +48,7 @@ FILES = [
 INSTALL_NOTICE = """3DFreeland Free 3D Assets — Unity Editor plugin v{version}
 ================================================================
 
-Three ways to install (pick one):
+Four ways to install (pick one):
 
 1) UPM embedded package (from this zip)
    Extract `com.dfreeland.assets/` into  <YourProject>/Packages/com.dfreeland.assets/
