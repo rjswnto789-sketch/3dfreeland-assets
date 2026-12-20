@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T02:37:06Z",
+  "updated_at": "2026-12-20T02:37:40Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -33177,6 +33177,445 @@
         ]
       },
       "updated_at": "2026-12-20T02:37:06Z"
+    },
+    {
+      "id": "atm-banking-kiosk",
+      "index": 55,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "현금자동입출금기(ATM) 키오스크",
+        "en": "24H ATM Banking Kiosk with Lightbox Sign"
+      },
+      "description": "현금자동입출금기(ATM) 키오스크(24H ATM Banking Kiosk with Lightbox Sign) — Free 3D Model · Free 3D Asset. 1021 x 1287 x 2040 mm 무인 현금자동입출금기(ATM) 키오스크입니다. 콘크리트 플린스와 스틸 킥플레이트, 그래파이트 본체와 브러시드 스틸 측면 패널·블루 밴드·3D BANK 레터링, 알코브 안의 자체 발광 ATM 화면(ui_atm)과 스테인리스 프라이버시 후드, 4x4 메탈 PIN 키패드와 EPP 실드, 카드리더 슬롯·NFC 패드·영수증 출력구, 출금구 플레이트·슬롯·고무 립·LED, 스피커 그릴·보안 카메라 돔·상단 자체 발광 3D BANK · ATM 24H 사인박스가 포함됩니다. 크기 1.021 x 1.287 x 2.040 m · 삼각형 34,174개 · 오브젝트 89개 · 재질 19개 · PBR 텍스처 11세트(anodized·castcrete·chrome·grille·hdpe·powder_black·rubber·steel_brushed·sticker·ui_atm·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-55-atm-banking-kiosk · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 은행·로비·거리 아키비즈, 핀테크·금융 시설 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "ATM",
+        "현금자동입출금기",
+        "현금인출기",
+        "키오스크",
+        "은행",
+        "금융",
+        "핀테크",
+        "아키비즈",
+        "Cash Machine",
+        "ATM Kiosk",
+        "Banking",
+        "Bank",
+        "Self Service",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/atm-banking-kiosk",
+      "previews": [],
+      "specs": {
+        "triangles": 34174,
+        "objects": 89,
+        "materials": 19,
+        "dimensions_mm": [
+          1021,
+          1287,
+          2040
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "anodized",
+          "castcrete",
+          "chrome",
+          "grille",
+          "hdpe",
+          "powder_black",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "ui_atm",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-55-atm-banking-kiosk",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-55-atm-banking-kiosk",
+        "release_id": 489645026,
+        "title": "현금자동입출금기(ATM) 키오스크 (24H ATM Banking Kiosk with Lightbox Sign) — 원본 34,174 tris · 2K PBR",
+        "published_at": "2026-12-20T02:37:19Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-55-atm-banking-kiosk.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 34,174 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk.glb",
+          "size": 5516744,
+          "sha256": "a645b3dbc28db99e37faf0d2b27c74ad27d3b028d7718a7f965246ebd2f82703",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2aa83a84-4248-4d07-b04e-bdef8fecb2b4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A18%3A55Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A18%3A12Z&ske=2026-12-20T03%3A18%3A55Z&sks=b&skv=2018-11-09&sig=a2s6gfueacnppPSjKb0%2B1c1buZUDfAB%2F%2BXEb0PzbaaQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU1NywibmJmIjoxNzk3NzM0MjU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BU86JbnEwxRF9DAFqe7ROozjyHPIn5EOluLIZILnl6I&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 5516744,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:37:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-55-atm-banking-kiosk_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk_gltf.zip",
+          "size": 5922532,
+          "sha256": "1b119caebe190168605bf3ab0b445ffc91ef1e69a913013f7dbd85b504d5d390",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/35d25348-2ec7-4460-8fe9-6f7bb997927f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A38%3A14Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A37%3A37Z&ske=2026-12-20T03%3A38%3A14Z&sks=b&skv=2018-11-09&sig=PHcuPraGjqoIbM7Nt0m6JtzNGrhR%2BsL%2BxwGYjYM7A1E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU1OCwibmJmIjoxNzk3NzM0MjU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ac4uLIciqFP6r76jRQ6ZrZX_a01w9HF3p-AAfN0jlxw&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5922532,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:37:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-55-atm-banking-kiosk.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 34,174 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk.blend",
+          "size": 4799225,
+          "sha256": "cd946f373da2e49430a71b51533625c6fd2a27248dd56e4e4036b9ded98b2325",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bd36823f-ded2-43be-88fa-de9a1a23c6b9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A47Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A27Z&ske=2026-12-20T03%3A21%3A47Z&sks=b&skv=2018-11-09&sig=v8h7%2F5d3cf92LjEF4tL5aATuWSVeUlW6A2cbVQDtd6c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU1OCwibmJmIjoxNzk3NzM0MjU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ac4uLIciqFP6r76jRQ6ZrZX_a01w9HF3p-AAfN0jlxw&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4799225,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:37:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-55-atm-banking-kiosk.fbx",
+          "format": "FBX",
+          "description": "FBX · 34,174 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk.fbx",
+          "size": 918364,
+          "sha256": "7a1d05eef317cc1b40b5420e3c69ca78399b60868675135d4d15fe1640a38d70",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e8abf71d-6d45-4f6d-ae1c-f542da3df439?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A29%3A33Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A29%3A31Z&ske=2026-12-20T03%3A29%3A33Z&sks=b&skv=2018-11-09&sig=iwcrWSc%2BeVa5q9UzilvUecgR1gXMaYaecXFj4yv1v84%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU1OCwibmJmIjoxNzk3NzM0MjU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ac4uLIciqFP6r76jRQ6ZrZX_a01w9HF3p-AAfN0jlxw&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 918364,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:37:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-55-atm-banking-kiosk.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 34,174 삼각형 · UV/노멀 · mtllib props-55-atm-banking-kiosk.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk.obj",
+          "size": 2710998,
+          "sha256": "14c701a32980ac5dc02c6178cdb0a4d5bc85a206ef28da7108a579774b49759c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/821c15e0-5acf-4f78-93a0-c0d1d98215e5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A30%3A42Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A30%3A24Z&ske=2026-12-20T03%3A30%3A42Z&sks=b&skv=2018-11-09&sig=Sal5dI8VdwElT6z9fRHyNg%2Ff31IYr5zQ3ziTr43mwlY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU1OSwibmJmIjoxNzk3NzM0MjU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sbPdZ0mzdNbAZduy7ae_xDq3WVEX6jLDJVhp_FUnKGY&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2710998,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:37:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-55-atm-banking-kiosk.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk.mtl",
+          "size": 3657,
+          "sha256": "e46d84817f33cff63db7b23538a568fe756000b37ccb4fe9487d318ef2fb4f7f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a0acf21c-9b33-4bb5-bb9c-e855af5e1f05?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A03Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A20%3A52Z&ske=2026-12-20T03%3A21%3A03Z&sks=b&skv=2018-11-09&sig=EF42F%2FoBpTeFvHpKolffccwsfiUcYhmyI0AWrTdKz7E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU1OSwibmJmIjoxNzk3NzM0MjU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sbPdZ0mzdNbAZduy7ae_xDq3WVEX6jLDJVhp_FUnKGY&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3657,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:37:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-55-atm-banking-kiosk.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 34,174 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk.stl",
+          "size": 1708784,
+          "sha256": "a8b7ce51456d50a8fbc2d401767c637e28689561e967f6f003c292fc3483e337",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7c22457a-d62a-4892-bcdd-00fb94f69d69?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A37%3A03Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A36%3A25Z&ske=2026-12-20T03%3A37%3A03Z&sks=b&skv=2018-11-09&sig=LjZyw%2F9R%2FOKeId2KSLJpkql3LCWhvQ9coaJ6tMihq60%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU1OSwibmJmIjoxNzk3NzM0MjU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sbPdZ0mzdNbAZduy7ae_xDq3WVEX6jLDJVhp_FUnKGY&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1708784,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:37:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-55-atm-banking-kiosk_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk_textures_2k.zip",
+          "size": 5573801,
+          "sha256": "3337f88073fb044b14945094353bd06c376aca80792573cb78012c3f29eb31c9",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7e05b175-1a62-480d-8b2f-83ae122b1d98?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A28%3A13Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A27%3A24Z&ske=2026-12-20T03%3A28%3A13Z&sks=b&skv=2018-11-09&sig=A%2FrpS%2FrXZQZGjg5vEPPHqHVO%2FI4c%2B%2BjV4OK1lRmSgNE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU2MCwibmJmIjoxNzk3NzM0MjYwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PCH1oWDWQHKw17ry4T-zlCBGnY5UPD6F3hRgS7oOPGo&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5573801,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:37:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-55-atm-banking-kiosk_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk_complete.zip",
+          "size": 16200177,
+          "sha256": "793740ff200df197098cd1e28ef06940f77d8b3118c33db1db86786d736df86c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e5a97935-4049-4b10-914a-af9d8d312475?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A12Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A20%3A54Z&ske=2026-12-20T03%3A21%3A12Z&sks=b&skv=2018-11-09&sig=d94zwgKaWlHldqDgC6QSQjUQml13gmMVS%2F4pHBANXpQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNjA2MCwibmJmIjoxNzk3NzM0MjYwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CYbHHZv_2muA4kXCumhdoT4ihp6Oggk5nzRFDvlVoW4&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 16200177,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:37:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-55-atm-banking-kiosk.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 34,174 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk.glb",
+            "size": 5516744,
+            "sha256": "a645b3dbc28db99e37faf0d2b27c74ad27d3b028d7718a7f965246ebd2f82703",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2aa83a84-4248-4d07-b04e-bdef8fecb2b4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A18%3A55Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A18%3A12Z&ske=2026-12-20T03%3A18%3A55Z&sks=b&skv=2018-11-09&sig=a2s6gfueacnppPSjKb0%2B1c1buZUDfAB%2F%2BXEb0PzbaaQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU1NywibmJmIjoxNzk3NzM0MjU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BU86JbnEwxRF9DAFqe7ROozjyHPIn5EOluLIZILnl6I&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 5516744,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:37:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-55-atm-banking-kiosk_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk_gltf.zip",
+            "size": 5922532,
+            "sha256": "1b119caebe190168605bf3ab0b445ffc91ef1e69a913013f7dbd85b504d5d390",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/35d25348-2ec7-4460-8fe9-6f7bb997927f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A38%3A14Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A37%3A37Z&ske=2026-12-20T03%3A38%3A14Z&sks=b&skv=2018-11-09&sig=PHcuPraGjqoIbM7Nt0m6JtzNGrhR%2BsL%2BxwGYjYM7A1E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU1OCwibmJmIjoxNzk3NzM0MjU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ac4uLIciqFP6r76jRQ6ZrZX_a01w9HF3p-AAfN0jlxw&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5922532,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:37:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-55-atm-banking-kiosk.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 34,174 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk.blend",
+            "size": 4799225,
+            "sha256": "cd946f373da2e49430a71b51533625c6fd2a27248dd56e4e4036b9ded98b2325",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bd36823f-ded2-43be-88fa-de9a1a23c6b9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A47Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A27Z&ske=2026-12-20T03%3A21%3A47Z&sks=b&skv=2018-11-09&sig=v8h7%2F5d3cf92LjEF4tL5aATuWSVeUlW6A2cbVQDtd6c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU1OCwibmJmIjoxNzk3NzM0MjU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ac4uLIciqFP6r76jRQ6ZrZX_a01w9HF3p-AAfN0jlxw&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4799225,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:37:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-55-atm-banking-kiosk.fbx",
+            "format": "FBX",
+            "description": "FBX · 34,174 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk.fbx",
+            "size": 918364,
+            "sha256": "7a1d05eef317cc1b40b5420e3c69ca78399b60868675135d4d15fe1640a38d70",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e8abf71d-6d45-4f6d-ae1c-f542da3df439?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A29%3A33Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A29%3A31Z&ske=2026-12-20T03%3A29%3A33Z&sks=b&skv=2018-11-09&sig=iwcrWSc%2BeVa5q9UzilvUecgR1gXMaYaecXFj4yv1v84%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU1OCwibmJmIjoxNzk3NzM0MjU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ac4uLIciqFP6r76jRQ6ZrZX_a01w9HF3p-AAfN0jlxw&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 918364,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:37:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-55-atm-banking-kiosk.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 34,174 삼각형 · UV/노멀 · mtllib props-55-atm-banking-kiosk.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk.obj",
+            "size": 2710998,
+            "sha256": "14c701a32980ac5dc02c6178cdb0a4d5bc85a206ef28da7108a579774b49759c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/821c15e0-5acf-4f78-93a0-c0d1d98215e5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A30%3A42Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A30%3A24Z&ske=2026-12-20T03%3A30%3A42Z&sks=b&skv=2018-11-09&sig=Sal5dI8VdwElT6z9fRHyNg%2Ff31IYr5zQ3ziTr43mwlY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU1OSwibmJmIjoxNzk3NzM0MjU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sbPdZ0mzdNbAZduy7ae_xDq3WVEX6jLDJVhp_FUnKGY&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2710998,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:37:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-55-atm-banking-kiosk.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk.mtl",
+            "size": 3657,
+            "sha256": "e46d84817f33cff63db7b23538a568fe756000b37ccb4fe9487d318ef2fb4f7f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a0acf21c-9b33-4bb5-bb9c-e855af5e1f05?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A03Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A20%3A52Z&ske=2026-12-20T03%3A21%3A03Z&sks=b&skv=2018-11-09&sig=EF42F%2FoBpTeFvHpKolffccwsfiUcYhmyI0AWrTdKz7E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU1OSwibmJmIjoxNzk3NzM0MjU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sbPdZ0mzdNbAZduy7ae_xDq3WVEX6jLDJVhp_FUnKGY&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3657,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:37:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-55-atm-banking-kiosk.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 34,174 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk.stl",
+            "size": 1708784,
+            "sha256": "a8b7ce51456d50a8fbc2d401767c637e28689561e967f6f003c292fc3483e337",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7c22457a-d62a-4892-bcdd-00fb94f69d69?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A37%3A03Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A36%3A25Z&ske=2026-12-20T03%3A37%3A03Z&sks=b&skv=2018-11-09&sig=LjZyw%2F9R%2FOKeId2KSLJpkql3LCWhvQ9coaJ6tMihq60%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU1OSwibmJmIjoxNzk3NzM0MjU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sbPdZ0mzdNbAZduy7ae_xDq3WVEX6jLDJVhp_FUnKGY&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1708784,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:37:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-55-atm-banking-kiosk_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk_textures_2k.zip",
+            "size": 5573801,
+            "sha256": "3337f88073fb044b14945094353bd06c376aca80792573cb78012c3f29eb31c9",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7e05b175-1a62-480d-8b2f-83ae122b1d98?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A28%3A13Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A27%3A24Z&ske=2026-12-20T03%3A28%3A13Z&sks=b&skv=2018-11-09&sig=A%2FrpS%2FrXZQZGjg5vEPPHqHVO%2FI4c%2B%2BjV4OK1lRmSgNE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDU2MCwibmJmIjoxNzk3NzM0MjYwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PCH1oWDWQHKw17ry4T-zlCBGnY5UPD6F3hRgS7oOPGo&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5573801,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:37:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-55-atm-banking-kiosk_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-55-atm-banking-kiosk/props-55-atm-banking-kiosk_complete.zip",
+            "size": 16200177,
+            "sha256": "793740ff200df197098cd1e28ef06940f77d8b3118c33db1db86786d736df86c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e5a97935-4049-4b10-914a-af9d8d312475?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A12Z&rscd=attachment%3B+filename%3Dprops-55-atm-banking-kiosk_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A20%3A54Z&ske=2026-12-20T03%3A21%3A12Z&sks=b&skv=2018-11-09&sig=d94zwgKaWlHldqDgC6QSQjUQml13gmMVS%2F4pHBANXpQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNjA2MCwibmJmIjoxNzk3NzM0MjYwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CYbHHZv_2muA4kXCumhdoT4ihp6Oggk5nzRFDvlVoW4&response-content-disposition=attachment%3B%20filename%3Dprops-55-atm-banking-kiosk_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 16200177,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:37:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T02:37:40Z"
     }
   ]
 }
