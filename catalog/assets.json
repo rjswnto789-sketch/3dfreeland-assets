@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T10:53:14Z",
+  "updated_at": "2026-12-20T12:28:28Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -37251,6 +37251,447 @@
         ]
       },
       "updated_at": "2026-12-19T22:46:51Z"
+    },
+    {
+      "id": "asphalt-road-sidewalk-module",
+      "index": 34,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "아스팔트 2차선 직선 도로 & 보도블록 모듈",
+        "en": "Asphalt Two-Lane Straight Road & Sidewalk Paver Module"
+      },
+      "description": "아스팔트 2차선 직선 도로 & 보도블록 모듈(Asphalt Two-Lane Straight Road & Sidewalk Paver Module) — Free 3D Model · Free 3D Asset. 10040 x 8000 x 6428 mm(그리드 2 m) 아스팔트 2차선 직선 도로 & 보도블록 모듈입니다. 6.4 m 아스팔트 차도(황색 중앙 이중선·백색 가장자리선·진행방향 화살표·노면 제한속도 30), 화강석 연석(1 m 줄눈)·콘크리트 측구와 배수 그레이팅, 양쪽 1.65 m 보도블록 인도(경계석·황색 시선유도선), 맨홀 2기, LED 가로등 2기, 30 km/h 원형 속도표지와 3DF AVE 도로명판, 소화전, 반사 밴드 볼라드 6기, 가로 설비함, 라바콘 2기가 포함됩니다. 양 끝단이 정확히 8 m로 맞물려 직선 도로 모듈을 이어 붙일 수 있습니다. 크기 10.040 x 8.000 x 6.428 m · 삼각형 18,000개 · 오브젝트 220개 · 재질 17개 · PBR 텍스처 8세트(asphalt·paver·granite·formcrete·steel_brushed·powder_black·zinc·iron). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-34-asphalt-road-sidewalk-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 도시·도로 아키비즈, 교통 시뮬레이션, 게임·VR 도시 맵 모듈 조립 용도로 사용할 수 있습니다.",
+      "tags": [
+        "도로",
+        "아스팔트",
+        "2차선",
+        "보도블록",
+        "인도",
+        "가로등",
+        "연석",
+        "배수구",
+        "맨홀",
+        "속도표지",
+        "도로모듈",
+        "모듈형",
+        "Road",
+        "Street Module",
+        "Asphalt Road",
+        "Sidewalk",
+        "Two Lane",
+        "Modular Road",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/asphalt-road-sidewalk-module",
+      "previews": [],
+      "specs": {
+        "triangles": 18000,
+        "objects": 220,
+        "materials": 17,
+        "dimensions_mm": [
+          10040,
+          8000,
+          6428
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "asphalt",
+          "paver",
+          "granite",
+          "formcrete",
+          "steel_brushed",
+          "powder_black",
+          "zinc",
+          "iron"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-34-asphalt-road-sidewalk-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-34-asphalt-road-sidewalk-module",
+        "release_id": 490002754,
+        "title": "아스팔트 2차선 직선 도로 & 보도블록 모듈 (Asphalt Two-Lane Straight Road & Sidewalk Paver Module) — 원본 18,000 tris · 2K PBR",
+        "published_at": "2026-12-20T12:28:06Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-34-asphalt-road-sidewalk-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 18,000 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.glb",
+          "size": 5611296,
+          "sha256": "bad12a22449c574b3cd9f69dd2f73a3bece33eec59dc130a20997f87d0a1e904",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/80c648dd-d6b4-4902-9f32-2460a964bbc1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A12%3A38Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A11%3A42Z&ske=2026-12-20T13%3A12%3A38Z&sks=b&skv=2018-11-09&sig=m43z1lfRAXAiB5GComzfxOg4pKjzHN%2F%2BAsrNMfS23t0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDAwNSwibmJmIjoxNzk3NzY5NzA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JGOuv0X22LvmQaPfzuOvDwWljQDj0GHPeRzMb-DGlms&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 5611296,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:28:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-34-asphalt-road-sidewalk-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module_gltf.zip",
+          "size": 5472684,
+          "sha256": "fc64597675ca6bcdb129843e9f82d7e3ef591fdb06353ec4a9c83489bf7653e0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7e68c40-8da4-4f20-ae1d-b843daa794a9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A08%3A05Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A07%3A20Z&ske=2026-12-20T13%3A08%3A05Z&sks=b&skv=2018-11-09&sig=cqUj%2FMgf6Bv%2BPmSjXZOoNzTQ9%2BWV13jp8PE7JnlRC2g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDAwNiwibmJmIjoxNzk3NzY5NzA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.I2lALuKiC25xe90JsiyOXxzUkdWjpUhEUybl-DX9gv0&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5472684,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:28:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-34-asphalt-road-sidewalk-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 18,000 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.blend",
+          "size": 5340882,
+          "sha256": "2b2a8ef47b421f40abf83f865c3e70c87911065f5ce74c80f1e325193cebb6b3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a52a3753-8b5b-4bf4-ab6e-1dc210ece985?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A17%3A16Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A16%3A55Z&ske=2026-12-20T13%3A17%3A16Z&sks=b&skv=2018-11-09&sig=ItqXw6dz4OozUtcz8cb5b3C2VibRq9QhaMzKswi6ti4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDAwNiwibmJmIjoxNzk3NzY5NzA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.I2lALuKiC25xe90JsiyOXxzUkdWjpUhEUybl-DX9gv0&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5340882,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:28:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-34-asphalt-road-sidewalk-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 18,000 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.fbx",
+          "size": 911996,
+          "sha256": "fcc52669d998b94041e93a6cfd18f20d8e9f8bfcd31b75578e700cd230a6dded",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7996f61e-b07b-415f-8592-73b7898c096e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A15%3A55Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A15%3A21Z&ske=2026-12-20T13%3A15%3A55Z&sks=b&skv=2018-11-09&sig=5hV8%2F%2B6qfIhiZNLp%2BlevJETv3GbSPx2tvfYx0Q1zMck%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDAwNiwibmJmIjoxNzk3NzY5NzA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.I2lALuKiC25xe90JsiyOXxzUkdWjpUhEUybl-DX9gv0&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 911996,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:28:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-34-asphalt-road-sidewalk-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 18,000 삼각형 · UV/노멀 · mtllib arch-34-asphalt-road-sidewalk-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.obj",
+          "size": 1390091,
+          "sha256": "5b9e52e9681c4dda6b0b12d7f1e82af1bd73c7aecc3971b7edf9c6ea3db712c8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b4bf5b8a-639c-4596-be36-8f8aa141eaad?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A24%3A57Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A23%3A59Z&ske=2026-12-20T13%3A24%3A57Z&sks=b&skv=2018-11-09&sig=EMw%2B80Iosi8cMnckWhyTZwEPTfkFHim0Ah%2FAXUP5fKk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDAwNywibmJmIjoxNzk3NzY5NzA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CKYnh019VoIB54lf3GBduTQCLsHr_vXoYMBI87zazAM&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 1390091,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:28:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-34-asphalt-road-sidewalk-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.mtl",
+          "size": 3547,
+          "sha256": "915f4dbe30a610744bb63247d3fcb65c0c098613c978d74a8dce12825c6d9c5d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6dcfe335-1a2d-4951-b625-0c4e6f2cfb37?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A23%3A16Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A22%3A30Z&ske=2026-12-20T13%3A23%3A16Z&sks=b&skv=2018-11-09&sig=NLquU0XsVxjoL%2FhlhaPLnXiOqaKdPzpT1Ki3rgIqj2s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDAwNywibmJmIjoxNzk3NzY5NzA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CKYnh019VoIB54lf3GBduTQCLsHr_vXoYMBI87zazAM&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3547,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:28:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-34-asphalt-road-sidewalk-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 18,000 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.stl",
+          "size": 900084,
+          "sha256": "781a5ce043a5fd24389c2cddb7b5936e6fabbbbd5ade284b9b1ceb376f184769",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a41bbc89-1526-4e17-b57e-018ff3f0827d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A28%3A01Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A27%3A28Z&ske=2026-12-20T13%3A28%3A01Z&sks=b&skv=2018-11-09&sig=ya7pgw1I%2B%2B%2FCuTn%2FYATfTE%2FjCOF2o34irDYbCQIS158%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDAwNywibmJmIjoxNzk3NzY5NzA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CKYnh019VoIB54lf3GBduTQCLsHr_vXoYMBI87zazAM&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 900084,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:28:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-34-asphalt-road-sidewalk-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module_textures_2k.zip",
+          "size": 5358637,
+          "sha256": "aea282a0024a70fbec1c553f86ccd82fa6cbd726d4b47c2f95d8a9c2df19fcd9",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/447b8925-ac26-45b2-8d18-3eddc5b54baf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A02%3A48Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A02%3A11Z&ske=2026-12-20T13%3A02%3A48Z&sks=b&skv=2018-11-09&sig=JsvHCunt15tJEapibD%2Fb65eCVaNzAchZWrqKuU9nq3w%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDAwOCwibmJmIjoxNzk3NzY5NzA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._JTKzsgFdPFacIFzPsSooZ9TM6B3-iMUbHY4STResWc&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5358637,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:28:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-34-asphalt-road-sidewalk-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module_complete.zip",
+          "size": 16056040,
+          "sha256": "f21a8b785811443e5e9da7271c120da8cfb7000a610ee5fa5fd1f449076ba271",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5d0e07d5-32cc-4fa1-889f-46bef6779dea?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A01%3A42Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A01%3A06Z&ske=2026-12-20T13%3A01%3A42Z&sks=b&skv=2018-11-09&sig=DPrfR%2B0%2BGeq4SNr0kcrL%2FUxG4rLr6TMr7wmNJLxsiMc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MTUwOCwibmJmIjoxNzk3NzY5NzA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KpzUmYIfClf9OqPlZUoeBIgWIEsR4lx1Dpzr1XdUwjE&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 16056040,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:28:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-34-asphalt-road-sidewalk-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 18,000 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.glb",
+            "size": 5611296,
+            "sha256": "bad12a22449c574b3cd9f69dd2f73a3bece33eec59dc130a20997f87d0a1e904",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/80c648dd-d6b4-4902-9f32-2460a964bbc1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A12%3A38Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A11%3A42Z&ske=2026-12-20T13%3A12%3A38Z&sks=b&skv=2018-11-09&sig=m43z1lfRAXAiB5GComzfxOg4pKjzHN%2F%2BAsrNMfS23t0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDAwNSwibmJmIjoxNzk3NzY5NzA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JGOuv0X22LvmQaPfzuOvDwWljQDj0GHPeRzMb-DGlms&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 5611296,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:28:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-34-asphalt-road-sidewalk-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module_gltf.zip",
+            "size": 5472684,
+            "sha256": "fc64597675ca6bcdb129843e9f82d7e3ef591fdb06353ec4a9c83489bf7653e0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7e68c40-8da4-4f20-ae1d-b843daa794a9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A08%3A05Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A07%3A20Z&ske=2026-12-20T13%3A08%3A05Z&sks=b&skv=2018-11-09&sig=cqUj%2FMgf6Bv%2BPmSjXZOoNzTQ9%2BWV13jp8PE7JnlRC2g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDAwNiwibmJmIjoxNzk3NzY5NzA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.I2lALuKiC25xe90JsiyOXxzUkdWjpUhEUybl-DX9gv0&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5472684,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:28:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-34-asphalt-road-sidewalk-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 18,000 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.blend",
+            "size": 5340882,
+            "sha256": "2b2a8ef47b421f40abf83f865c3e70c87911065f5ce74c80f1e325193cebb6b3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a52a3753-8b5b-4bf4-ab6e-1dc210ece985?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A17%3A16Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A16%3A55Z&ske=2026-12-20T13%3A17%3A16Z&sks=b&skv=2018-11-09&sig=ItqXw6dz4OozUtcz8cb5b3C2VibRq9QhaMzKswi6ti4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDAwNiwibmJmIjoxNzk3NzY5NzA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.I2lALuKiC25xe90JsiyOXxzUkdWjpUhEUybl-DX9gv0&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5340882,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:28:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-34-asphalt-road-sidewalk-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 18,000 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.fbx",
+            "size": 911996,
+            "sha256": "fcc52669d998b94041e93a6cfd18f20d8e9f8bfcd31b75578e700cd230a6dded",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7996f61e-b07b-415f-8592-73b7898c096e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A15%3A55Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A15%3A21Z&ske=2026-12-20T13%3A15%3A55Z&sks=b&skv=2018-11-09&sig=5hV8%2F%2B6qfIhiZNLp%2BlevJETv3GbSPx2tvfYx0Q1zMck%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDAwNiwibmJmIjoxNzk3NzY5NzA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.I2lALuKiC25xe90JsiyOXxzUkdWjpUhEUybl-DX9gv0&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 911996,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:28:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-34-asphalt-road-sidewalk-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 18,000 삼각형 · UV/노멀 · mtllib arch-34-asphalt-road-sidewalk-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.obj",
+            "size": 1390091,
+            "sha256": "5b9e52e9681c4dda6b0b12d7f1e82af1bd73c7aecc3971b7edf9c6ea3db712c8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b4bf5b8a-639c-4596-be36-8f8aa141eaad?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A24%3A57Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A23%3A59Z&ske=2026-12-20T13%3A24%3A57Z&sks=b&skv=2018-11-09&sig=EMw%2B80Iosi8cMnckWhyTZwEPTfkFHim0Ah%2FAXUP5fKk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDAwNywibmJmIjoxNzk3NzY5NzA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CKYnh019VoIB54lf3GBduTQCLsHr_vXoYMBI87zazAM&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 1390091,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:28:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-34-asphalt-road-sidewalk-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.mtl",
+            "size": 3547,
+            "sha256": "915f4dbe30a610744bb63247d3fcb65c0c098613c978d74a8dce12825c6d9c5d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6dcfe335-1a2d-4951-b625-0c4e6f2cfb37?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A23%3A16Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A22%3A30Z&ske=2026-12-20T13%3A23%3A16Z&sks=b&skv=2018-11-09&sig=NLquU0XsVxjoL%2FhlhaPLnXiOqaKdPzpT1Ki3rgIqj2s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDAwNywibmJmIjoxNzk3NzY5NzA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CKYnh019VoIB54lf3GBduTQCLsHr_vXoYMBI87zazAM&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3547,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:28:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-34-asphalt-road-sidewalk-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 18,000 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module.stl",
+            "size": 900084,
+            "sha256": "781a5ce043a5fd24389c2cddb7b5936e6fabbbbd5ade284b9b1ceb376f184769",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a41bbc89-1526-4e17-b57e-018ff3f0827d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A28%3A01Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A27%3A28Z&ske=2026-12-20T13%3A28%3A01Z&sks=b&skv=2018-11-09&sig=ya7pgw1I%2B%2B%2FCuTn%2FYATfTE%2FjCOF2o34irDYbCQIS158%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDAwNywibmJmIjoxNzk3NzY5NzA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CKYnh019VoIB54lf3GBduTQCLsHr_vXoYMBI87zazAM&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 900084,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:28:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-34-asphalt-road-sidewalk-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module_textures_2k.zip",
+            "size": 5358637,
+            "sha256": "aea282a0024a70fbec1c553f86ccd82fa6cbd726d4b47c2f95d8a9c2df19fcd9",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/447b8925-ac26-45b2-8d18-3eddc5b54baf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A02%3A48Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A02%3A11Z&ske=2026-12-20T13%3A02%3A48Z&sks=b&skv=2018-11-09&sig=JsvHCunt15tJEapibD%2Fb65eCVaNzAchZWrqKuU9nq3w%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDAwOCwibmJmIjoxNzk3NzY5NzA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._JTKzsgFdPFacIFzPsSooZ9TM6B3-iMUbHY4STResWc&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5358637,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:28:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-34-asphalt-road-sidewalk-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-34-asphalt-road-sidewalk-module/arch-34-asphalt-road-sidewalk-module_complete.zip",
+            "size": 16056040,
+            "sha256": "f21a8b785811443e5e9da7271c120da8cfb7000a610ee5fa5fd1f449076ba271",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5d0e07d5-32cc-4fa1-889f-46bef6779dea?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A01%3A42Z&rscd=attachment%3B+filename%3Darch-34-asphalt-road-sidewalk-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A01%3A06Z&ske=2026-12-20T13%3A01%3A42Z&sks=b&skv=2018-11-09&sig=DPrfR%2B0%2BGeq4SNr0kcrL%2FUxG4rLr6TMr7wmNJLxsiMc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MTUwOCwibmJmIjoxNzk3NzY5NzA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KpzUmYIfClf9OqPlZUoeBIgWIEsR4lx1Dpzr1XdUwjE&response-content-disposition=attachment%3B%20filename%3Darch-34-asphalt-road-sidewalk-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 16056040,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:28:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T12:28:28Z"
     },
     {
       "id": "smart-parcel-locker-station",
