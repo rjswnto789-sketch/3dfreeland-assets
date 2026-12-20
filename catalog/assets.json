@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T04:14:34Z",
+  "updated_at": "2026-12-20T04:15:12Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -16421,6 +16421,442 @@
         ]
       },
       "updated_at": "2026-12-20T04:14:34Z"
+    },
+    {
+      "id": "indoor-climbing-bouldering-wall",
+      "index": 13,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "실내 클라이밍 볼더링 월 모듈",
+        "en": "Indoor Climbing Bouldering Wall Module with Holds and Crash Mats"
+      },
+      "description": "실내 클라이밍 볼더링 월 모듈(Indoor Climbing Bouldering Wall Module with Holds and Crash Mats) — Free 3D Model · Free 3D Asset. 4540 x 3249 x 3195 mm 실내 볼더링 클라이밍 월 모듈입니다. 4개 오버행 각도(4도·14도·24도·8도)로 꺾인 자작합판 패널과 패널 조인트, 블랙 스틸 서포트 프레임(업라이트 5개·베이스플레이트·바닥레일·대각 브레이스·퍼린·타이), 탑아웃 바와 상단 LED 세척등, 색상별 루트로 배치된 수지 홀드 약 100개(레드·옐로·블루·화이트·그린·오렌지·퍼플·틸·블랙), 대형 유리섬유 볼륨 8개와 매크로 디스크 2개, BOULDER WALL V0~V8 등급판, 크래시 매트 3장(네이비·차콜·레드·이음 테이프·손잡이 밴드), 초크통과 초크브러시가 포함됩니다. 크기 4.540 x 3.249 x 3.195 m · 삼각형 117,086개 · 오브젝트 278개 · 재질 26개 · PBR 텍스처 6세트(anodized·chrome·powder_black·rubber·twill·whiteoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-13-indoor-climbing-bouldering-wall · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 실내 클라이밍 짐·스포츠 시설·체육관 아키비즈, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "클라이밍",
+        "볼더링",
+        "실내암벽",
+        "암벽장",
+        "클라이밍홀드",
+        "크래시매트",
+        "스포츠시설",
+        "체육관",
+        "아키비즈",
+        "볼더링월",
+        "Climbing Wall",
+        "Bouldering Wall",
+        "Indoor Climbing",
+        "Climbing Holds",
+        "Crash Mat",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/indoor-climbing-bouldering-wall",
+      "previews": [],
+      "specs": {
+        "triangles": 117086,
+        "objects": 278,
+        "materials": 26,
+        "dimensions_mm": [
+          4540,
+          3249,
+          3195
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "anodized",
+          "chrome",
+          "powder_black",
+          "rubber",
+          "twill",
+          "whiteoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-13-indoor-climbing-bouldering-wall",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-13-indoor-climbing-bouldering-wall",
+        "release_id": 489697429,
+        "title": "실내 클라이밍 볼더링 월 모듈 (Indoor Climbing Bouldering Wall Module with Holds and Crash Mats) — 원본 117,086 tris · 2K PBR",
+        "published_at": "2026-12-20T04:14:48Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-13-indoor-climbing-bouldering-wall.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 117,086 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall.glb",
+          "size": 6283032,
+          "sha256": "8b3fc9283ce2b9a5a3419693ddd7e8634d0c4b6b563726dae0c1e5c47b39be30",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/16e95bcd-f0fb-4612-a15e-473fee437bc0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A54%3A18Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A53%3A38Z&ske=2026-12-20T04%3A54%3A18Z&sks=b&skv=2018-11-09&sig=9XoyYW7UqzDYBGZ7YPPgv5%2FrWXeyIxkfXsW22DDxF%2Fo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQwOSwibmJmIjoxNzk3NzQwMTA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.v9ohQJuQRvqV0e1H4DBXUg1vHcK7Kph7K0CVvnWGBOM&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6283032,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:09Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-13-indoor-climbing-bouldering-wall_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall_gltf.zip",
+          "size": 4940660,
+          "sha256": "4d5a10ed2d8d06742e66b943b778599ce6128cc44198ed42aeb6feb99b46e8a3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b838f524-18ef-4067-899e-d9b92eecd96b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A13%3A50Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A13%3A38Z&ske=2026-12-20T05%3A13%3A50Z&sks=b&skv=2018-11-09&sig=RyOTNVN7L%2B%2BlXNKGbHvmKXox4q%2BKvaxIrrps84vq9fs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQwOSwibmJmIjoxNzk3NzQwMTA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.v9ohQJuQRvqV0e1H4DBXUg1vHcK7Kph7K0CVvnWGBOM&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4940660,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:09Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-13-indoor-climbing-bouldering-wall.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 117,086 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall.blend",
+          "size": 3976062,
+          "sha256": "85ea8b896a1845d65645b266b4ca8aedddcc1dfd70e328a4a4d2dc4a39e26380",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/060d5de5-5b2e-42fd-a267-1f230e3ccfe2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A50%3A12Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A49%3A24Z&ske=2026-12-20T04%3A50%3A12Z&sks=b&skv=2018-11-09&sig=%2BKQNVpj2NIXgM5uNrUHgJxx%2BvVL2ien86jtRzcSbHVI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQxMCwibmJmIjoxNzk3NzQwMTEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3h_wjBAYEIQuCENVxHFD66-mq5vs1Kq_wSQooVKdvuA&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 3976062,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:09Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-13-indoor-climbing-bouldering-wall.fbx",
+          "format": "FBX",
+          "description": "FBX · 117,086 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall.fbx",
+          "size": 3324476,
+          "sha256": "6f11d5d63ccba36a15cf535eb0353965500145d715ff2e57e6981badcc78c9a0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/aa5f900e-70b1-4fd4-a5a0-d8d776df7dbd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A02%3A48Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A02%3A33Z&ske=2026-12-20T05%3A02%3A48Z&sks=b&skv=2018-11-09&sig=qxuIxF7PRZTkJtpNQ0F69ZBZXDPrhQ8d%2FwEz5sPnUQE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQxMCwibmJmIjoxNzk3NzQwMTEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3h_wjBAYEIQuCENVxHFD66-mq5vs1Kq_wSQooVKdvuA&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 3324476,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:10Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-13-indoor-climbing-bouldering-wall.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 117,086 삼각형 · UV/노멀 · mtllib arch-13-indoor-climbing-bouldering-wall.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall.obj",
+          "size": 10768619,
+          "sha256": "6a2642976fcf3b8115c9beb00710d7cd2b48fffb2907663ef3b1bbe27a4b4f74",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7061cf23-0a99-41ef-a21c-0c32e4016671?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A12%3A32Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A11%3A47Z&ske=2026-12-20T05%3A12%3A32Z&sks=b&skv=2018-11-09&sig=qbeP9t3tHo3CxQq3QxFVo4W78CH%2BDOOrlH%2FyWNKinZc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MTkxMCwibmJmIjoxNzk3NzQwMTEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NS_LjZmM9epSXyMroUVw3qhB2CG5bxltsn3ruBchTYQ&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 10768619,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:10Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-13-indoor-climbing-bouldering-wall.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall.mtl",
+          "size": 5064,
+          "sha256": "5438db7f47c4d454021e5103ce94ac1188cc367264b9655f08bc49166ed354d7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c2d1439e-be80-4e47-ba25-5b714ef48dd3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A12%3A50Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A12%3A21Z&ske=2026-12-20T05%3A12%3A50Z&sks=b&skv=2018-11-09&sig=dmpEcyEoos21kpCnxyWQ0PSGd8DZSHJ%2Fhmj%2BFsZEJ7A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQxMSwibmJmIjoxNzk3NzQwMTExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VVFL3X_d7EuhtNh1c2vtRgZ-plJoZQlzruwi52hpmHU&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 5064,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:11Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-13-indoor-climbing-bouldering-wall.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 117,086 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall.stl",
+          "size": 5854384,
+          "sha256": "9feb2cbd4cde93f737e6ff38a0190344f765add0e9fb6bd066f7027584860f66",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/efa7f304-f327-4b79-bb0e-1b3d12203815?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A11%3A29Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A11%3A04Z&ske=2026-12-20T05%3A11%3A29Z&sks=b&skv=2018-11-09&sig=et%2BamqRFQzGRzEqgjA7bxbp0dLGcyzvbuvbaPFxjNRM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQxMSwibmJmIjoxNzk3NzQwMTExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VVFL3X_d7EuhtNh1c2vtRgZ-plJoZQlzruwi52hpmHU&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 5854384,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:11Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-13-indoor-climbing-bouldering-wall_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall_textures_2k.zip",
+          "size": 3297835,
+          "sha256": "d93cfc09c15b4f849a86e3d653200aae8fd419d2cacd7a432f1188abdcdf8174",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8a203f6b-49c9-4cd3-94db-41cb31236590?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A51%3A01Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A50%3A40Z&ske=2026-12-20T04%3A51%3A01Z&sks=b&skv=2018-11-09&sig=g%2F7z8yFiKLZr37DtbJDCNwZKPVnjv0MaUbUgRindoUI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQxMSwibmJmIjoxNzk3NzQwMTExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VVFL3X_d7EuhtNh1c2vtRgZ-plJoZQlzruwi52hpmHU&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 3297835,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:11Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-13-indoor-climbing-bouldering-wall_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall_complete.zip",
+          "size": 19672793,
+          "sha256": "f40b3f0b004565e946b4d4e33e3b47798847f84447e02d0ecde65c0e6b8b1c55",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6506aa84-1a0b-4dfd-bace-c5c02a57e376?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A53%3A02Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A52%3A48Z&ske=2026-12-20T04%3A53%3A02Z&sks=b&skv=2018-11-09&sig=tf1uooAEnBiXCSLHTnFn5pXiED906Uor2jk3gN%2B7UMA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MTkxMiwibmJmIjoxNzk3NzQwMTEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.cHMe3b3AifCor_23VK7x5Nl6IPwBHrM3_YKlDUTsY-Y&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 19672793,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:11Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-13-indoor-climbing-bouldering-wall.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 117,086 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall.glb",
+            "size": 6283032,
+            "sha256": "8b3fc9283ce2b9a5a3419693ddd7e8634d0c4b6b563726dae0c1e5c47b39be30",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/16e95bcd-f0fb-4612-a15e-473fee437bc0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A54%3A18Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A53%3A38Z&ske=2026-12-20T04%3A54%3A18Z&sks=b&skv=2018-11-09&sig=9XoyYW7UqzDYBGZ7YPPgv5%2FrWXeyIxkfXsW22DDxF%2Fo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQwOSwibmJmIjoxNzk3NzQwMTA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.v9ohQJuQRvqV0e1H4DBXUg1vHcK7Kph7K0CVvnWGBOM&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6283032,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:09Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-13-indoor-climbing-bouldering-wall_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall_gltf.zip",
+            "size": 4940660,
+            "sha256": "4d5a10ed2d8d06742e66b943b778599ce6128cc44198ed42aeb6feb99b46e8a3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b838f524-18ef-4067-899e-d9b92eecd96b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A13%3A50Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A13%3A38Z&ske=2026-12-20T05%3A13%3A50Z&sks=b&skv=2018-11-09&sig=RyOTNVN7L%2B%2BlXNKGbHvmKXox4q%2BKvaxIrrps84vq9fs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQwOSwibmJmIjoxNzk3NzQwMTA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.v9ohQJuQRvqV0e1H4DBXUg1vHcK7Kph7K0CVvnWGBOM&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4940660,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:09Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-13-indoor-climbing-bouldering-wall.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 117,086 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall.blend",
+            "size": 3976062,
+            "sha256": "85ea8b896a1845d65645b266b4ca8aedddcc1dfd70e328a4a4d2dc4a39e26380",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/060d5de5-5b2e-42fd-a267-1f230e3ccfe2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A50%3A12Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A49%3A24Z&ske=2026-12-20T04%3A50%3A12Z&sks=b&skv=2018-11-09&sig=%2BKQNVpj2NIXgM5uNrUHgJxx%2BvVL2ien86jtRzcSbHVI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQxMCwibmJmIjoxNzk3NzQwMTEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3h_wjBAYEIQuCENVxHFD66-mq5vs1Kq_wSQooVKdvuA&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 3976062,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:09Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-13-indoor-climbing-bouldering-wall.fbx",
+            "format": "FBX",
+            "description": "FBX · 117,086 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall.fbx",
+            "size": 3324476,
+            "sha256": "6f11d5d63ccba36a15cf535eb0353965500145d715ff2e57e6981badcc78c9a0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/aa5f900e-70b1-4fd4-a5a0-d8d776df7dbd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A02%3A48Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A02%3A33Z&ske=2026-12-20T05%3A02%3A48Z&sks=b&skv=2018-11-09&sig=qxuIxF7PRZTkJtpNQ0F69ZBZXDPrhQ8d%2FwEz5sPnUQE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQxMCwibmJmIjoxNzk3NzQwMTEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3h_wjBAYEIQuCENVxHFD66-mq5vs1Kq_wSQooVKdvuA&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 3324476,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:10Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-13-indoor-climbing-bouldering-wall.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 117,086 삼각형 · UV/노멀 · mtllib arch-13-indoor-climbing-bouldering-wall.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall.obj",
+            "size": 10768619,
+            "sha256": "6a2642976fcf3b8115c9beb00710d7cd2b48fffb2907663ef3b1bbe27a4b4f74",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7061cf23-0a99-41ef-a21c-0c32e4016671?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A12%3A32Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A11%3A47Z&ske=2026-12-20T05%3A12%3A32Z&sks=b&skv=2018-11-09&sig=qbeP9t3tHo3CxQq3QxFVo4W78CH%2BDOOrlH%2FyWNKinZc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MTkxMCwibmJmIjoxNzk3NzQwMTEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NS_LjZmM9epSXyMroUVw3qhB2CG5bxltsn3ruBchTYQ&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 10768619,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:10Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-13-indoor-climbing-bouldering-wall.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall.mtl",
+            "size": 5064,
+            "sha256": "5438db7f47c4d454021e5103ce94ac1188cc367264b9655f08bc49166ed354d7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c2d1439e-be80-4e47-ba25-5b714ef48dd3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A12%3A50Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A12%3A21Z&ske=2026-12-20T05%3A12%3A50Z&sks=b&skv=2018-11-09&sig=dmpEcyEoos21kpCnxyWQ0PSGd8DZSHJ%2Fhmj%2BFsZEJ7A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQxMSwibmJmIjoxNzk3NzQwMTExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VVFL3X_d7EuhtNh1c2vtRgZ-plJoZQlzruwi52hpmHU&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 5064,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:11Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-13-indoor-climbing-bouldering-wall.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 117,086 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall.stl",
+            "size": 5854384,
+            "sha256": "9feb2cbd4cde93f737e6ff38a0190344f765add0e9fb6bd066f7027584860f66",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/efa7f304-f327-4b79-bb0e-1b3d12203815?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A11%3A29Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A11%3A04Z&ske=2026-12-20T05%3A11%3A29Z&sks=b&skv=2018-11-09&sig=et%2BamqRFQzGRzEqgjA7bxbp0dLGcyzvbuvbaPFxjNRM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQxMSwibmJmIjoxNzk3NzQwMTExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VVFL3X_d7EuhtNh1c2vtRgZ-plJoZQlzruwi52hpmHU&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 5854384,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:11Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-13-indoor-climbing-bouldering-wall_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall_textures_2k.zip",
+            "size": 3297835,
+            "sha256": "d93cfc09c15b4f849a86e3d653200aae8fd419d2cacd7a432f1188abdcdf8174",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8a203f6b-49c9-4cd3-94db-41cb31236590?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A51%3A01Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A50%3A40Z&ske=2026-12-20T04%3A51%3A01Z&sks=b&skv=2018-11-09&sig=g%2F7z8yFiKLZr37DtbJDCNwZKPVnjv0MaUbUgRindoUI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQxMSwibmJmIjoxNzk3NzQwMTExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VVFL3X_d7EuhtNh1c2vtRgZ-plJoZQlzruwi52hpmHU&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 3297835,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:11Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-13-indoor-climbing-bouldering-wall_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-13-indoor-climbing-bouldering-wall/arch-13-indoor-climbing-bouldering-wall_complete.zip",
+            "size": 19672793,
+            "sha256": "f40b3f0b004565e946b4d4e33e3b47798847f84447e02d0ecde65c0e6b8b1c55",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6506aa84-1a0b-4dfd-bace-c5c02a57e376?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A53%3A02Z&rscd=attachment%3B+filename%3Darch-13-indoor-climbing-bouldering-wall_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A52%3A48Z&ske=2026-12-20T04%3A53%3A02Z&sks=b&skv=2018-11-09&sig=tf1uooAEnBiXCSLHTnFn5pXiED906Uor2jk3gN%2B7UMA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MTkxMiwibmJmIjoxNzk3NzQwMTEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.cHMe3b3AifCor_23VK7x5Nl6IPwBHrM3_YKlDUTsY-Y&response-content-disposition=attachment%3B%20filename%3Darch-13-indoor-climbing-bouldering-wall_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 19672793,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:11Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T04:15:12Z"
     },
     {
       "id": "espresso-grinder-tamping-station",
