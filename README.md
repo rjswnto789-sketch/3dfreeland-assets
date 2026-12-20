@@ -242,3 +242,32 @@ const opt = await df.optimize('model.glb', { preset: 'web', output_path: 'model_
 - 서버 단일 파일: [`api/v1/3dfreeland_mcp_server.py`](api/v1/3dfreeland_mcp_server.py) (= `mcp/python/3dfreeland_mcp_server.py`)
 - 사람이 쓰는 페이지: <https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html>
 - 데이터 출처: `catalog/assets.json`(GitHub Releases 원본 패키지) + 라이브 3DFreeland 사이트 `/api/assets` 메타데이터, 치수는 실제 GLB POSITION bounds 실측
+
+---
+
+## 7. 자동화 툴킷 & Blender 애드온
+
+반복 업무 자동화 CLI와 Blender N-패널 애드온을 함께 배포합니다. 코드 라이선스는 MIT([`LICENSE-CODE`](LICENSE-CODE)), 3D 에셋은 CC BY 4.0입니다.
+
+| 경로 | 설명 |
+| --- | --- |
+| [`tools/automation/`](tools/automation/) | 단일 CLI 파이프라인 `python3 -m tools.automation` — 표준 에셋 스키마·검증, 한/영 SEO·JSON-LD(`3DModel`+`ItemList`+`FAQPage`), `sitemap.xml`, Blogger HTML 패키지, Pinterest/X 배치 결과물(JSON·CSV·이미지), API 동기화, 미디어 헬퍼(tex2k·webp·webglb·p3lib) |
+| [`blender-addon/`](blender-addon/) | Blender 4.x / 5.0 애드온 — 3DFreeland N-패널에서 키워드·카테고리 검색(실시간 API + 오프라인 캐시), 썸네일·메타·삼각형·규격·CC BY 4.0 표시, 원클릭 GLB 임포트(씬 원점 또는 3D 커서, 바닥 Z=0 정렬) |
+
+### Blender 애드온 설치
+
+1. Releases에서 `3dfreeland_blender_addon.zip` (또는 `3dfreeland_blender_addon.py`) 내려받기 → <https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/tools-v1.0.0>
+2. Blender **Edit > Preferences > Add-ons > Install from Disk...**에서 선택 후 **3DFreeland Free 3D Assets** 활성화
+3. 3D 뷰포트 **N** 키 → **3DFreeland** 탭 → **카탈로그 새로고침** → 검색 → **원클릭 임포트 (GLB)**
+
+### 자동화 툴킷 빠른 실행
+
+```bash
+# 최신 배치 10종 드라이런 (외부 게시 없음) → pipeline_report.json + 모든 산출물
+python3 -m tools.automation pipeline --latest 10 --out dist/automation --dry-run
+
+# 테스트 (11개)
+python3 -m unittest tools.automation.tests.test_dryrun -v
+```
+
+자세한 사용법은 [`tools/automation/README.md`](tools/automation/README.md), [`blender-addon/README.md`](blender-addon/README.md)를 보세요.
