@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T05:47:57Z",
+  "updated_at": "2026-12-20T05:48:33Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -40659,6 +40659,448 @@
         ]
       },
       "updated_at": "2026-12-20T05:47:57Z"
+    },
+    {
+      "id": "dental-cbct-xray-scanner",
+      "index": 63,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "치과 3D CT(CBCT) 스캐너 & 파노라마 촬영기",
+        "en": "Dental CBCT 3D X-Ray Scanner & Panoramic Imaging Unit"
+      },
+      "description": "치과 3D CT(CBCT) 스캐너 & 파노라마 촬영기(Dental CBCT 3D X-Ray Scanner & Panoramic Imaging Unit) — Free 3D Model · Free 3D Asset. 2445 x 2010 x 2334 mm 치과용 CBCT 3D CT·파노라마 촬영기입니다. 화이트 컬럼과 라운드 사각 회전 갠트리 링, 좌측 X선 소스 헤드(콜리메이터·경고램프·방사선 라벨), 우측 플랫패널 디텍터(패널·핸들·벤트), 환자 스툴(높이조절 포스트·블루 시트·풋레스트·등받이·턱받침·바이트블록·측두 클램프·핸드그립·이마 밴드), 터치 콘솔(ui_cbct 파노라마 화면), 이동식 리뷰 카트(캐스터 4개·모니터 ui_cbct·키보드·마우스·납 에이프런), 노출 풋스위치와 케이블, 상태등 타워가 포함됩니다. 크기 2.445 x 2.010 x 2.334 m · 삼각형 47,840개 · 오브젝트 225개 · 재질 24개 · PBR 텍스처 12세트(alu_brushed·chrome·grille·leather·powder_black·powderw·rubber·steel_brushed·sticker·tread·ui_cbct·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-63-dental-cbct-xray-scanner · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 치과·병원·의료기기 시각화, 의료 아키비즈, 제품 렌더, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "CBCT",
+        "치과CT",
+        "3D CT",
+        "파노라마",
+        "치과의료기기",
+        "X선",
+        "갠트리",
+        "의료장비",
+        "병원",
+        "아키비즈",
+        "Dental CBCT",
+        "X-Ray Scanner",
+        "Panoramic X-Ray",
+        "Dental Equipment",
+        "Medical Device",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/dental-cbct-xray-scanner",
+      "previews": [],
+      "specs": {
+        "triangles": 47840,
+        "objects": 225,
+        "materials": 24,
+        "dimensions_mm": [
+          2445,
+          2010,
+          2334
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "chrome",
+          "grille",
+          "leather",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "tread",
+          "ui_cbct",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-63-dental-cbct-xray-scanner",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-63-dental-cbct-xray-scanner",
+        "release_id": 489745231,
+        "title": "치과 3D CT(CBCT) 스캐너 & 파노라마 촬영기 (Dental CBCT 3D X-Ray Scanner & Panoramic Imaging Unit) — 원본 47,840 tris · 2K PBR",
+        "published_at": "2026-12-20T05:48:11Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-63-dental-cbct-xray-scanner.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 47,840 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner.glb",
+          "size": 6944332,
+          "sha256": "cb8f1e661b0395ad98082bdcd6a74e3604a1e65bea4f7ee57fac56358d2a627c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2aaf4e3c-89ee-469a-bd9b-7431b67e4bf0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A32%3A49Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A32%3A13Z&ske=2026-12-20T06%3A32%3A49Z&sks=b&skv=2018-11-09&sig=f5xrFo%2BaX8WQ3%2FFLFI%2FexCQChAKWFE5TayosjgDvCbs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjAxMCwibmJmIjoxNzk3NzQ1NzEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.zM6KH2GjEOxVX8ZvNtFaE1dpNmn0qLZC2_w3fQWYC3k&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6944332,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:48:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-63-dental-cbct-xray-scanner_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner_gltf.zip",
+          "size": 6411524,
+          "sha256": "efc4c2441c07952ee4158287a479d61046e1ae0aa15773c4a31f539e5e332bd4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a02d67ef-55a7-4110-bbb7-d57b3abaf1ff?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A40%3A21Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A39%3A46Z&ske=2026-12-20T06%3A40%3A21Z&sks=b&skv=2018-11-09&sig=r6a2F%2BLuwnNkTL9GkMBLVcq46TXHXHKAviAc%2FVjNixE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjAxMSwibmJmIjoxNzk3NzQ1NzExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5InPkut1KJBecRtt_QfW3xeyGi05xjieVEUtUNVTXuw&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6411524,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:48:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-63-dental-cbct-xray-scanner.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 47,840 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner.blend",
+          "size": 5761034,
+          "sha256": "8156359aa544e6db13b13369e8116e4f28b13f7e84ca2aefeffccd7776270551",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c6ee7fab-cabb-4965-aaf5-b1c548b437ef?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A28%3A17Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A28%3A01Z&ske=2026-12-20T06%3A28%3A17Z&sks=b&skv=2018-11-09&sig=TPEAz8cENW8Bln87FYQ3ZMHZcz10LEYmie4nx9wq%2FIE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjAxMSwibmJmIjoxNzk3NzQ1NzExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5InPkut1KJBecRtt_QfW3xeyGi05xjieVEUtUNVTXuw&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5761034,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:48:31Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-63-dental-cbct-xray-scanner.fbx",
+          "format": "FBX",
+          "description": "FBX · 47,840 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner.fbx",
+          "size": 1621612,
+          "sha256": "1b23f6dcf060602c5ffe7a9bccc15668c5272669295ca8ce545a9596d22b03d6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/771ab26d-93cc-4877-83ea-0ce78473f18e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A44%3A08Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A43%3A44Z&ske=2026-12-20T06%3A44%3A08Z&sks=b&skv=2018-11-09&sig=BTocLiAMwWAhweHJJgIXUPwxwYdXbgOcpVPzDwKWJMA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjAxMSwibmJmIjoxNzk3NzQ1NzExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5InPkut1KJBecRtt_QfW3xeyGi05xjieVEUtUNVTXuw&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1621612,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:48:31Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-63-dental-cbct-xray-scanner.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 47,840 삼각형 · UV/노멀 · mtllib props-63-dental-cbct-xray-scanner.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner.obj",
+          "size": 4126169,
+          "sha256": "cca17b35eb841e5bb1fe97442affe25a0f3e941b2f4264257178d6dd507d1595",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d3ed2e75-1ab6-4f74-a4a7-158ebbc7acb6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A24%3A12Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A23%3A33Z&ske=2026-12-20T06%3A24%3A12Z&sks=b&skv=2018-11-09&sig=b%2F0%2FfkWaEpaSsSRY1%2FMBKpUxMP66E4kv8ilHQ00VHkg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjAxMiwibmJmIjoxNzk3NzQ1NzEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.T-msqdegoWwGKmKyoDIV0ICvSnq5nzJbDK-7dfMINsA&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4126169,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:48:32Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-63-dental-cbct-xray-scanner.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner.mtl",
+          "size": 4682,
+          "sha256": "82c9564059a46c56ec4c9efd11f988278869806831da85ebc66bce68a630a0c6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/55edfb61-9b64-4217-a63d-8e5ab17597df?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A22%3A39Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A22%3A02Z&ske=2026-12-20T06%3A22%3A39Z&sks=b&skv=2018-11-09&sig=KsKGUR%2FExHm%2FgSjJfk0rX96F06RYhLF6AYE%2FPREePvM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjAxMiwibmJmIjoxNzk3NzQ1NzEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.T-msqdegoWwGKmKyoDIV0ICvSnq5nzJbDK-7dfMINsA&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4682,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:48:32Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-63-dental-cbct-xray-scanner.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 47,840 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner.stl",
+          "size": 2392084,
+          "sha256": "46d51b66d8e3fb50470ff8e6c2c0ab91310a92391cc5c02c897682708c8496d2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7f63810a-717b-45b3-aee0-4625f53b6b04?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A41%3A33Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A40%3A41Z&ske=2026-12-20T06%3A41%3A33Z&sks=b&skv=2018-11-09&sig=h4sS7gjAjGhoZR8vuzFDwd1LWRZYgTIK7q1mNfx0rEM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjAxMiwibmJmIjoxNzk3NzQ1NzEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.T-msqdegoWwGKmKyoDIV0ICvSnq5nzJbDK-7dfMINsA&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2392084,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:48:32Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-63-dental-cbct-xray-scanner_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner_textures_2k.zip",
+          "size": 5946045,
+          "sha256": "67d2ca460d6c0573822f2449c879cfc5530fc63fb4da346e0d7a22df9e6e1570",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/38c367bc-7ab3-49e9-987d-769c9cf62536?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A25%3A54Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A25%3A41Z&ske=2026-12-20T06%3A25%3A54Z&sks=b&skv=2018-11-09&sig=lUZA1adutmkuJd%2BO%2BrqYIKhZuQAHc2EfLAkEp1y8Zys%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjAxMywibmJmIjoxNzk3NzQ1NzEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ebzquQEtp0400e0dJwG4QJU7e8dWgxraVvLuq0vPjJI&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5946045,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:48:32Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-63-dental-cbct-xray-scanner_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner_complete.zip",
+          "size": 19189280,
+          "sha256": "43b878c1eac2eceadf289d154bf76cfd4cf695d18e530db4bce6ee8d4554eaf3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5052aa35-990f-4d78-b6a9-62bf43239b92?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A46%3A44Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A45%3A50Z&ske=2026-12-20T06%3A46%3A44Z&sks=b&skv=2018-11-09&sig=mJtemioUGHPSEcGWvdnZ7BC7eswiZlLis6RAaNWynk0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NzUxMywibmJmIjoxNzk3NzQ1NzEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SyGiyhPI9N_IdQm2coAFFylVGC_ikuKuaNnP_DGPkxM&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 19189280,
+            "size_matches": true,
+            "checked_at": "2026-12-20T05:48:33Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-63-dental-cbct-xray-scanner.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 47,840 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner.glb",
+            "size": 6944332,
+            "sha256": "cb8f1e661b0395ad98082bdcd6a74e3604a1e65bea4f7ee57fac56358d2a627c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2aaf4e3c-89ee-469a-bd9b-7431b67e4bf0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A32%3A49Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A32%3A13Z&ske=2026-12-20T06%3A32%3A49Z&sks=b&skv=2018-11-09&sig=f5xrFo%2BaX8WQ3%2FFLFI%2FexCQChAKWFE5TayosjgDvCbs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjAxMCwibmJmIjoxNzk3NzQ1NzEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.zM6KH2GjEOxVX8ZvNtFaE1dpNmn0qLZC2_w3fQWYC3k&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6944332,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:48:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-63-dental-cbct-xray-scanner_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner_gltf.zip",
+            "size": 6411524,
+            "sha256": "efc4c2441c07952ee4158287a479d61046e1ae0aa15773c4a31f539e5e332bd4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a02d67ef-55a7-4110-bbb7-d57b3abaf1ff?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A40%3A21Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A39%3A46Z&ske=2026-12-20T06%3A40%3A21Z&sks=b&skv=2018-11-09&sig=r6a2F%2BLuwnNkTL9GkMBLVcq46TXHXHKAviAc%2FVjNixE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjAxMSwibmJmIjoxNzk3NzQ1NzExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5InPkut1KJBecRtt_QfW3xeyGi05xjieVEUtUNVTXuw&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6411524,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:48:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-63-dental-cbct-xray-scanner.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 47,840 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner.blend",
+            "size": 5761034,
+            "sha256": "8156359aa544e6db13b13369e8116e4f28b13f7e84ca2aefeffccd7776270551",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c6ee7fab-cabb-4965-aaf5-b1c548b437ef?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A28%3A17Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A28%3A01Z&ske=2026-12-20T06%3A28%3A17Z&sks=b&skv=2018-11-09&sig=TPEAz8cENW8Bln87FYQ3ZMHZcz10LEYmie4nx9wq%2FIE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjAxMSwibmJmIjoxNzk3NzQ1NzExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5InPkut1KJBecRtt_QfW3xeyGi05xjieVEUtUNVTXuw&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5761034,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:48:31Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-63-dental-cbct-xray-scanner.fbx",
+            "format": "FBX",
+            "description": "FBX · 47,840 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner.fbx",
+            "size": 1621612,
+            "sha256": "1b23f6dcf060602c5ffe7a9bccc15668c5272669295ca8ce545a9596d22b03d6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/771ab26d-93cc-4877-83ea-0ce78473f18e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A44%3A08Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A43%3A44Z&ske=2026-12-20T06%3A44%3A08Z&sks=b&skv=2018-11-09&sig=BTocLiAMwWAhweHJJgIXUPwxwYdXbgOcpVPzDwKWJMA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjAxMSwibmJmIjoxNzk3NzQ1NzExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5InPkut1KJBecRtt_QfW3xeyGi05xjieVEUtUNVTXuw&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1621612,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:48:31Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-63-dental-cbct-xray-scanner.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 47,840 삼각형 · UV/노멀 · mtllib props-63-dental-cbct-xray-scanner.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner.obj",
+            "size": 4126169,
+            "sha256": "cca17b35eb841e5bb1fe97442affe25a0f3e941b2f4264257178d6dd507d1595",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d3ed2e75-1ab6-4f74-a4a7-158ebbc7acb6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A24%3A12Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A23%3A33Z&ske=2026-12-20T06%3A24%3A12Z&sks=b&skv=2018-11-09&sig=b%2F0%2FfkWaEpaSsSRY1%2FMBKpUxMP66E4kv8ilHQ00VHkg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjAxMiwibmJmIjoxNzk3NzQ1NzEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.T-msqdegoWwGKmKyoDIV0ICvSnq5nzJbDK-7dfMINsA&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4126169,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:48:32Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-63-dental-cbct-xray-scanner.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner.mtl",
+            "size": 4682,
+            "sha256": "82c9564059a46c56ec4c9efd11f988278869806831da85ebc66bce68a630a0c6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/55edfb61-9b64-4217-a63d-8e5ab17597df?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A22%3A39Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A22%3A02Z&ske=2026-12-20T06%3A22%3A39Z&sks=b&skv=2018-11-09&sig=KsKGUR%2FExHm%2FgSjJfk0rX96F06RYhLF6AYE%2FPREePvM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjAxMiwibmJmIjoxNzk3NzQ1NzEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.T-msqdegoWwGKmKyoDIV0ICvSnq5nzJbDK-7dfMINsA&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4682,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:48:32Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-63-dental-cbct-xray-scanner.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 47,840 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner.stl",
+            "size": 2392084,
+            "sha256": "46d51b66d8e3fb50470ff8e6c2c0ab91310a92391cc5c02c897682708c8496d2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7f63810a-717b-45b3-aee0-4625f53b6b04?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A41%3A33Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A40%3A41Z&ske=2026-12-20T06%3A41%3A33Z&sks=b&skv=2018-11-09&sig=h4sS7gjAjGhoZR8vuzFDwd1LWRZYgTIK7q1mNfx0rEM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjAxMiwibmJmIjoxNzk3NzQ1NzEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.T-msqdegoWwGKmKyoDIV0ICvSnq5nzJbDK-7dfMINsA&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2392084,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:48:32Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-63-dental-cbct-xray-scanner_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner_textures_2k.zip",
+            "size": 5946045,
+            "sha256": "67d2ca460d6c0573822f2449c879cfc5530fc63fb4da346e0d7a22df9e6e1570",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/38c367bc-7ab3-49e9-987d-769c9cf62536?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A25%3A54Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A25%3A41Z&ske=2026-12-20T06%3A25%3A54Z&sks=b&skv=2018-11-09&sig=lUZA1adutmkuJd%2BO%2BrqYIKhZuQAHc2EfLAkEp1y8Zys%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NjAxMywibmJmIjoxNzk3NzQ1NzEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ebzquQEtp0400e0dJwG4QJU7e8dWgxraVvLuq0vPjJI&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5946045,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:48:32Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-63-dental-cbct-xray-scanner_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-63-dental-cbct-xray-scanner/props-63-dental-cbct-xray-scanner_complete.zip",
+            "size": 19189280,
+            "sha256": "43b878c1eac2eceadf289d154bf76cfd4cf695d18e530db4bce6ee8d4554eaf3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5052aa35-990f-4d78-b6a9-62bf43239b92?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T06%3A46%3A44Z&rscd=attachment%3B+filename%3Dprops-63-dental-cbct-xray-scanner_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T05%3A45%3A50Z&ske=2026-12-20T06%3A46%3A44Z&sks=b&skv=2018-11-09&sig=mJtemioUGHPSEcGWvdnZ7BC7eswiZlLis6RAaNWynk0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0NzUxMywibmJmIjoxNzk3NzQ1NzEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SyGiyhPI9N_IdQm2coAFFylVGC_ikuKuaNnP_DGPkxM&response-content-disposition=attachment%3B%20filename%3Dprops-63-dental-cbct-xray-scanner_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 19189280,
+              "size_matches": true,
+              "checked_at": "2026-12-20T05:48:33Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T05:48:33Z"
     }
   ]
 }
