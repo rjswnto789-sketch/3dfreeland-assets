@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T00:34:16Z",
+  "updated_at": "2026-12-20T00:34:49Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -29216,6 +29216,444 @@
         ]
       },
       "updated_at": "2026-12-20T00:33:42Z"
+    },
+    {
+      "id": "compact-camera-drone-charger",
+      "index": 47,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "소형 촬영 드론 & 충전 스테이션",
+        "en": "Compact 4K Camera Drone & Charging Station"
+      },
+      "description": "소형 촬영 드론 & 충전 스테이션(Compact 4K Camera Drone & Charging Station) — Free 3D Model · Free 3D Asset. 1028 x 658 x 193 mm 소형 4K 촬영 드론과 충전 스테이션 세트입니다. 카본 암 4개와 모터·프로펠러·착륙 레그·짐벌 카메라(렌즈·상태 LED)·배터리 팩이 있는 쿼드콥터, 배터리 2개가 꽂힌 4슬롯 충전 허브(LED 레벨 바·USB-C 케이블·65W GaN 어댑터), 자체 발광 FPV 화면(ui_drone)·조이스틱 2개·안테나가 있는 RC 컨트롤러로 구성됩니다. 크기 1.028 x 0.658 x 0.193 m · 삼각형 15,302개 · 오브젝트 136개 · 재질 19개 · PBR 텍스처 10세트(alu_brushed·anodized·carbon·chrome·powder_black·powderw·rubber·sticker·ui_drone·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-47-compact-camera-drone-charger · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 촬영·드론·테크 장비 시각화, 게임·VR 소품, 아키비즈 용도로 사용할 수 있습니다.",
+      "tags": [
+        "드론",
+        "쿼드콥터",
+        "FPV",
+        "짐벌카메라",
+        "충전스테이션",
+        "RC컨트롤러",
+        "테크",
+        "아키비즈",
+        "Drone",
+        "Quadcopter",
+        "Camera Drone",
+        "Charging Station",
+        "Controller",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/compact-camera-drone-charger",
+      "previews": [],
+      "specs": {
+        "triangles": 15302,
+        "objects": 136,
+        "materials": 19,
+        "dimensions_mm": [
+          1028,
+          658,
+          193
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "carbon",
+          "chrome",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "sticker",
+          "ui_drone",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-47-compact-camera-drone-charger",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-47-compact-camera-drone-charger",
+        "release_id": 489580499,
+        "title": "소형 촬영 드론 & 충전 스테이션 (Compact 4K Camera Drone & Charging Station) — 원본 15,302 tris · 2K PBR",
+        "published_at": "2026-12-20T00:34:28Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-47-compact-camera-drone-charger.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 15,302 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger.glb",
+          "size": 4259660,
+          "sha256": "caaa0670fd29342e1c123869dd66c0e42d754ac754dc7b65e932ca64ccedca60",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c3dd0245-ffe1-4113-be6c-250e731220fc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A11%3A08Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A11%3A02Z&ske=2026-12-20T01%3A11%3A08Z&sks=b&skv=2018-11-09&sig=3qfUuhG7RshLmTY5nDku6Vd1cxbte%2BcE4GsqAse5fnA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzE4NiwibmJmIjoxNzk3NzI2ODg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HuoLu2thotAiKaQLNL3g2pUj7pwL8U11jbn5HwlP1aU&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 4259660,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:34:46Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-47-compact-camera-drone-charger_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger_gltf.zip",
+          "size": 4641317,
+          "sha256": "d56e0422d4124ed57557d164e8b1e9c02a2273c1992ec252fea6f57a1b324ae5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/be907a7b-228b-4a41-9321-5798d2c5de8f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A12%3A41Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A11%3A49Z&ske=2026-12-20T01%3A12%3A41Z&sks=b&skv=2018-11-09&sig=%2BM6Eyt15koY7C3vLTWyiYGC9NkIQFFlhR%2FleYrEDwSA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzE4NywibmJmIjoxNzk3NzI2ODg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.u0dqaJtU4eOKRaP3dx-EPDHMhvM_TvxVOcHRpt83uiA&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4641317,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:34:47Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-47-compact-camera-drone-charger.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 15,302 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger.blend",
+          "size": 3967527,
+          "sha256": "48af81c97153eb7371b120bd96ce22d397d7f5647bfa2a54fe68e1bdf8e84339",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5f226a6a-53f5-443f-a22a-46ffd0c8502a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A13%3A16Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A12%3A31Z&ske=2026-12-20T01%3A13%3A16Z&sks=b&skv=2018-11-09&sig=zuatEnqdMUFAf1zgjRKGW0JpqvOeStOtfyPO1Rr1Ww0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzE4NywibmJmIjoxNzk3NzI2ODg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.u0dqaJtU4eOKRaP3dx-EPDHMhvM_TvxVOcHRpt83uiA&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 3967527,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:34:47Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-47-compact-camera-drone-charger.fbx",
+          "format": "FBX",
+          "description": "FBX · 15,302 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger.fbx",
+          "size": 696956,
+          "sha256": "eea67a00de952d41c6bb749033a4a0f2cc2b7e9ec0861682c3aee399c5fa8307",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/944996b9-1568-416a-933f-3e92c5df139e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A15%3A00Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A14%3A56Z&ske=2026-12-20T01%3A15%3A00Z&sks=b&skv=2018-11-09&sig=hFx00SPXMmYp0PC5VHLFW1WvPFQ3dovgLSv%2FndP4%2Bv4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzE4OCwibmJmIjoxNzk3NzI2ODg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jbTmokpzi1AXnRJvOGQgdMNM09znAntdR_Eb6bUmEks&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 696956,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:34:47Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-47-compact-camera-drone-charger.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 15,302 삼각형 · UV/노멀 · mtllib props-47-compact-camera-drone-charger.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger.obj",
+          "size": 1233883,
+          "sha256": "fd2f8503a1869c0e110360a15bcae2bad09d76ea9ef34e34277452f5dc84b508",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8a46b06b-2bc3-4cca-bbca-6b2414574b39?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A19%3A52Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A19%3A29Z&ske=2026-12-20T01%3A19%3A52Z&sks=b&skv=2018-11-09&sig=VywnjF3fgfCaUDl9SDPTtywAL5MvFZ379NherYeaLwM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzE4OCwibmJmIjoxNzk3NzI2ODg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jbTmokpzi1AXnRJvOGQgdMNM09znAntdR_Eb6bUmEks&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 1233883,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:34:48Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-47-compact-camera-drone-charger.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger.mtl",
+          "size": 3763,
+          "sha256": "fbedda544924d9384d1bd2a10986b9d9d65f660eed9f10204b79750541554e4e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7c6ccf3f-b808-478b-b6d8-8585679a3c38?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A08%3A03Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A07%3A29Z&ske=2026-12-20T01%3A08%3A03Z&sks=b&skv=2018-11-09&sig=hetudW0fhG7kgMSsHGyW%2B5x1FKXbgUL56Zbq57SqOtc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzE4OCwibmJmIjoxNzk3NzI2ODg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jbTmokpzi1AXnRJvOGQgdMNM09znAntdR_Eb6bUmEks&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3763,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:34:48Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-47-compact-camera-drone-charger.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 15,302 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger.stl",
+          "size": 765184,
+          "sha256": "9048bf09a5ea301b5c35e91ca9fc5e9d3ff56be2d380a810cc81dbe2eb78fc6f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/33b6e93e-afa8-433b-88e8-9921b0f8a6dd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A13%3A58Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A13%3A25Z&ske=2026-12-20T01%3A13%3A58Z&sks=b&skv=2018-11-09&sig=0DKV2w3dHBfRrO4CretPQeTOx%2BDKy212HeQ3yx7Z89I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzE4OSwibmJmIjoxNzk3NzI2ODg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fE9tdCfJw7oM7zhXFUhdpwC-ZIhS6_K_n-FeAzh4xOo&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 765184,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:34:48Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-47-compact-camera-drone-charger_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger_textures_2k.zip",
+          "size": 4504955,
+          "sha256": "1be12b5ab1518e4b5ffb13e24470877ba8da32cde7f4ccde563c863447b7fe1a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b22fc492-adba-4304-9166-7ad96b4e287a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A16%3A14Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A15%3A32Z&ske=2026-12-20T01%3A16%3A14Z&sks=b&skv=2018-11-09&sig=u6d2dl5EcUHzzu%2FrNtfqqvd0S1Wl8%2Fy0zFHWGGZdOvI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzE4OSwibmJmIjoxNzk3NzI2ODg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fE9tdCfJw7oM7zhXFUhdpwC-ZIhS6_K_n-FeAzh4xOo&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4504955,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:34:49Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-47-compact-camera-drone-charger_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger_complete.zip",
+          "size": 12579755,
+          "sha256": "05e806e27e34352a05b14cc2f2567c873732cb124307e7f52f65f9fd2ef62804",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3902d8dc-a591-4831-a5fb-7570e0c09644?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A16%3A17Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A15%3A29Z&ske=2026-12-20T01%3A16%3A17Z&sks=b&skv=2018-11-09&sig=s497gJhp2yJssBG%2BA6mnK4BhBprh7fZgyRagcUZBJqM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyODY4OSwibmJmIjoxNzk3NzI2ODg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.n6lIYQwVRBVFAsGUqYJF3U_8ENCQXZT9HBOJcDePT54&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 12579755,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:34:49Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-47-compact-camera-drone-charger.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 15,302 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger.glb",
+            "size": 4259660,
+            "sha256": "caaa0670fd29342e1c123869dd66c0e42d754ac754dc7b65e932ca64ccedca60",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c3dd0245-ffe1-4113-be6c-250e731220fc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A11%3A08Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A11%3A02Z&ske=2026-12-20T01%3A11%3A08Z&sks=b&skv=2018-11-09&sig=3qfUuhG7RshLmTY5nDku6Vd1cxbte%2BcE4GsqAse5fnA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzE4NiwibmJmIjoxNzk3NzI2ODg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HuoLu2thotAiKaQLNL3g2pUj7pwL8U11jbn5HwlP1aU&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 4259660,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:34:46Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-47-compact-camera-drone-charger_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger_gltf.zip",
+            "size": 4641317,
+            "sha256": "d56e0422d4124ed57557d164e8b1e9c02a2273c1992ec252fea6f57a1b324ae5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/be907a7b-228b-4a41-9321-5798d2c5de8f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A12%3A41Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A11%3A49Z&ske=2026-12-20T01%3A12%3A41Z&sks=b&skv=2018-11-09&sig=%2BM6Eyt15koY7C3vLTWyiYGC9NkIQFFlhR%2FleYrEDwSA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzE4NywibmJmIjoxNzk3NzI2ODg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.u0dqaJtU4eOKRaP3dx-EPDHMhvM_TvxVOcHRpt83uiA&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4641317,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:34:47Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-47-compact-camera-drone-charger.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 15,302 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger.blend",
+            "size": 3967527,
+            "sha256": "48af81c97153eb7371b120bd96ce22d397d7f5647bfa2a54fe68e1bdf8e84339",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5f226a6a-53f5-443f-a22a-46ffd0c8502a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A13%3A16Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A12%3A31Z&ske=2026-12-20T01%3A13%3A16Z&sks=b&skv=2018-11-09&sig=zuatEnqdMUFAf1zgjRKGW0JpqvOeStOtfyPO1Rr1Ww0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzE4NywibmJmIjoxNzk3NzI2ODg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.u0dqaJtU4eOKRaP3dx-EPDHMhvM_TvxVOcHRpt83uiA&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 3967527,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:34:47Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-47-compact-camera-drone-charger.fbx",
+            "format": "FBX",
+            "description": "FBX · 15,302 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger.fbx",
+            "size": 696956,
+            "sha256": "eea67a00de952d41c6bb749033a4a0f2cc2b7e9ec0861682c3aee399c5fa8307",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/944996b9-1568-416a-933f-3e92c5df139e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A15%3A00Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A14%3A56Z&ske=2026-12-20T01%3A15%3A00Z&sks=b&skv=2018-11-09&sig=hFx00SPXMmYp0PC5VHLFW1WvPFQ3dovgLSv%2FndP4%2Bv4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzE4OCwibmJmIjoxNzk3NzI2ODg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jbTmokpzi1AXnRJvOGQgdMNM09znAntdR_Eb6bUmEks&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 696956,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:34:47Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-47-compact-camera-drone-charger.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 15,302 삼각형 · UV/노멀 · mtllib props-47-compact-camera-drone-charger.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger.obj",
+            "size": 1233883,
+            "sha256": "fd2f8503a1869c0e110360a15bcae2bad09d76ea9ef34e34277452f5dc84b508",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8a46b06b-2bc3-4cca-bbca-6b2414574b39?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A19%3A52Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A19%3A29Z&ske=2026-12-20T01%3A19%3A52Z&sks=b&skv=2018-11-09&sig=VywnjF3fgfCaUDl9SDPTtywAL5MvFZ379NherYeaLwM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzE4OCwibmJmIjoxNzk3NzI2ODg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jbTmokpzi1AXnRJvOGQgdMNM09znAntdR_Eb6bUmEks&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 1233883,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:34:48Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-47-compact-camera-drone-charger.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger.mtl",
+            "size": 3763,
+            "sha256": "fbedda544924d9384d1bd2a10986b9d9d65f660eed9f10204b79750541554e4e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7c6ccf3f-b808-478b-b6d8-8585679a3c38?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A08%3A03Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A07%3A29Z&ske=2026-12-20T01%3A08%3A03Z&sks=b&skv=2018-11-09&sig=hetudW0fhG7kgMSsHGyW%2B5x1FKXbgUL56Zbq57SqOtc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzE4OCwibmJmIjoxNzk3NzI2ODg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jbTmokpzi1AXnRJvOGQgdMNM09znAntdR_Eb6bUmEks&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3763,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:34:48Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-47-compact-camera-drone-charger.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 15,302 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger.stl",
+            "size": 765184,
+            "sha256": "9048bf09a5ea301b5c35e91ca9fc5e9d3ff56be2d380a810cc81dbe2eb78fc6f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/33b6e93e-afa8-433b-88e8-9921b0f8a6dd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A13%3A58Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A13%3A25Z&ske=2026-12-20T01%3A13%3A58Z&sks=b&skv=2018-11-09&sig=0DKV2w3dHBfRrO4CretPQeTOx%2BDKy212HeQ3yx7Z89I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzE4OSwibmJmIjoxNzk3NzI2ODg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fE9tdCfJw7oM7zhXFUhdpwC-ZIhS6_K_n-FeAzh4xOo&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 765184,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:34:48Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-47-compact-camera-drone-charger_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger_textures_2k.zip",
+            "size": 4504955,
+            "sha256": "1be12b5ab1518e4b5ffb13e24470877ba8da32cde7f4ccde563c863447b7fe1a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b22fc492-adba-4304-9166-7ad96b4e287a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A16%3A14Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A15%3A32Z&ske=2026-12-20T01%3A16%3A14Z&sks=b&skv=2018-11-09&sig=u6d2dl5EcUHzzu%2FrNtfqqvd0S1Wl8%2Fy0zFHWGGZdOvI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzE4OSwibmJmIjoxNzk3NzI2ODg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fE9tdCfJw7oM7zhXFUhdpwC-ZIhS6_K_n-FeAzh4xOo&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4504955,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:34:49Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-47-compact-camera-drone-charger_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-47-compact-camera-drone-charger/props-47-compact-camera-drone-charger_complete.zip",
+            "size": 12579755,
+            "sha256": "05e806e27e34352a05b14cc2f2567c873732cb124307e7f52f65f9fd2ef62804",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3902d8dc-a591-4831-a5fb-7570e0c09644?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A16%3A17Z&rscd=attachment%3B+filename%3Dprops-47-compact-camera-drone-charger_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A15%3A29Z&ske=2026-12-20T01%3A16%3A17Z&sks=b&skv=2018-11-09&sig=s497gJhp2yJssBG%2BA6mnK4BhBprh7fZgyRagcUZBJqM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyODY4OSwibmJmIjoxNzk3NzI2ODg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.n6lIYQwVRBVFAsGUqYJF3U_8ENCQXZT9HBOJcDePT54&response-content-disposition=attachment%3B%20filename%3Dprops-47-compact-camera-drone-charger_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 12579755,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:34:49Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T00:34:49Z"
     }
   ]
 }
