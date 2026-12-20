@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T10:47:19Z",
+  "updated_at": "2026-12-20T10:48:00Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -33242,6 +33242,451 @@
         ]
       },
       "updated_at": "2026-12-19T15:56:10Z"
+    },
+    {
+      "id": "platform-screen-door-module",
+      "index": 30,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "고속열차 승강장 스크린도어(PSD) 모듈",
+        "en": "High-Speed Rail Platform Screen Door (PSD) Module with Train"
+      },
+      "description": "고속열차 승강장 스크린도어(PSD) 모듈(High-Speed Rail Platform Screen Door (PSD) Module with Train) — Free 3D Model · Free 3D Asset. 14560 x 9116 x 5716 mm 고속열차 승강장 스크린도어 모듈입니다. 화강석 승강장과 노란 안전선·점자블록, 알루미늄 프레임 전고(全高) 강화유리 스크린도어 8베이(고정 6·슬라이딩 도어 4짝), 헤더 빔과 도어 표시등(녹·적)·도어 번호, 3면 행선·노선 안내 화면(ui_psd), 캔틸레버 지붕과 선형 LED 조명, 행선 안내판과 PLATFORM 2 · KTX 현수 사인, 벤치 2개·분리수거함, 비상 통화 기둥, 포스터 라이트박스, 소화기함, 점검 발판; 뒤에는 자갈 도상·침목·레일과 백색/블루 고속열차 차량 모듈(창·도어·에어컨·판토그래프·대차·차륜)이 포함됩니다. 크기 14.560 x 9.116 x 5.716 m · 삼각형 46,990개 · 오브젝트 507개 · 재질 25개 · PBR 텍스처 12세트(alu_brushed·chrome·clinic·formcrete·gravel·iron·powder_black·rubber·steel_brushed·sticker·terrazzo·ui_psd). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-30-platform-screen-door-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 철도역·고속철도 승강장 아키비즈, 교통 인프라, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "스크린도어",
+        "PSD",
+        "승강장",
+        "고속열차",
+        "KTX",
+        "철도역",
+        "플랫폼",
+        "안전문",
+        "기차",
+        "교통시설",
+        "아키비즈",
+        "Platform Screen Door",
+        "Railway Platform",
+        "High Speed Train",
+        "Train Station",
+        "Transit",
+        "Railway",
+        "Metro Station",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/platform-screen-door-module",
+      "previews": [],
+      "specs": {
+        "triangles": 46990,
+        "objects": 507,
+        "materials": 25,
+        "dimensions_mm": [
+          14560,
+          9116,
+          5716
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "chrome",
+          "clinic",
+          "formcrete",
+          "gravel",
+          "iron",
+          "powder_black",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "terrazzo",
+          "ui_psd"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-30-platform-screen-door-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-30-platform-screen-door-module",
+        "release_id": 489928871,
+        "title": "고속열차 승강장 스크린도어(PSD) 모듈 (High-Speed Rail Platform Screen Door (PSD) Module with Train) — 원본 46,990 tris · 2K PBR",
+        "published_at": "2026-12-20T10:47:34Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-30-platform-screen-door-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 46,990 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module.glb",
+          "size": 7135352,
+          "sha256": "19ac67eaa0fb774b6f9da7a501ce86e9c8eacfd31de4852365532e0a177152ca",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5a25f1fb-632f-4d75-ab7b-16682e302387?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A24%3A04Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A23%3A32Z&ske=2026-12-20T11%3A24%3A04Z&sks=b&skv=2018-11-09&sig=C7OV5vMHSF9J7r7N0xySbwgKw4s0eeFgKRVrvM7bomw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2Mzk3NywibmJmIjoxNzk3NzYzNjc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.baT4a6k9q2BgAATE0EFevutBL0RzvnGRVZgnkf2unbI&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7135352,
+            "size_matches": true,
+            "checked_at": "2026-12-20T10:47:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-30-platform-screen-door-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module_gltf.zip",
+          "size": 6187022,
+          "sha256": "8a8580bb26f542c6aedea101a3b3ea55f9418f2fb554bdf67a1f59a8abc0419c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/173ea734-10b4-4f64-ba31-4e7eda407ed7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A31%3A48Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A31%3A12Z&ske=2026-12-20T11%3A31%3A48Z&sks=b&skv=2018-11-09&sig=pYJEHC%2B5UfEi%2FkTT5Q3h33bQYPVLfzjB8rc8QwSYmqI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2Mzk3NywibmJmIjoxNzk3NzYzNjc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.baT4a6k9q2BgAATE0EFevutBL0RzvnGRVZgnkf2unbI&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6187022,
+            "size_matches": true,
+            "checked_at": "2026-12-20T10:47:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-30-platform-screen-door-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 46,990 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module.blend",
+          "size": 5972670,
+          "sha256": "0f1b84fff1d9f31eaec91952f0477d391c8cfbe3eaf63bae43a9c03078e646a7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f1d4c070-c6c5-4b6f-a6d9-ce04faab08f9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A42%3A57Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A42%3A27Z&ske=2026-12-20T11%3A42%3A57Z&sks=b&skv=2018-11-09&sig=pN%2FuES6s3LnNeFiJOFTwY%2FXdi7%2BXDrCS40%2Fxj%2FHpzck%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2Mzk3OCwibmJmIjoxNzk3NzYzNjc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.y28kWl_62iymnVqFMtJnZSaQOtR3luEvntTx4dgN7io&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5972670,
+            "size_matches": true,
+            "checked_at": "2026-12-20T10:47:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-30-platform-screen-door-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 46,990 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module.fbx",
+          "size": 2169948,
+          "sha256": "303dfce0ead6ec81a338a8ed4b5941da3f9d7498e45f44b896532c093b1c3baa",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2853386e-9bac-43be-b82d-13994b7c5fe9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A38%3A23Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A38%3A13Z&ske=2026-12-20T11%3A38%3A23Z&sks=b&skv=2018-11-09&sig=dXTEUY8fpX0L01pd5yryRXg62GAz2S%2FN%2B5hL5krJLk0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2Mzk3OCwibmJmIjoxNzk3NzYzNjc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.y28kWl_62iymnVqFMtJnZSaQOtR3luEvntTx4dgN7io&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2169948,
+            "size_matches": true,
+            "checked_at": "2026-12-20T10:47:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-30-platform-screen-door-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 46,990 삼각형 · UV/노멀 · mtllib arch-30-platform-screen-door-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module.obj",
+          "size": 3811155,
+          "sha256": "61495d85757b9c070f5302b1e7f27f89e80ebac410ea9a4ea25f546814d00298",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/111b919d-7410-43b3-92fe-ddccc42bad9d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A47%3A23Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A46%3A47Z&ske=2026-12-20T11%3A47%3A23Z&sks=b&skv=2018-11-09&sig=azuGShDeU18xj23qoiRkmtMkls7zfJpY0EnlItjs4qI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2Mzk3OCwibmJmIjoxNzk3NzYzNjc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.y28kWl_62iymnVqFMtJnZSaQOtR3luEvntTx4dgN7io&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3811155,
+            "size_matches": true,
+            "checked_at": "2026-12-20T10:47:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-30-platform-screen-door-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module.mtl",
+          "size": 5097,
+          "sha256": "5e975e49f6c0f8aaac2965d71a1446434965779d374a03b85a03b202af5d7892",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/547d9189-8ada-4742-bcbd-caf8f965b1ef?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A46%3A23Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A45%3A35Z&ske=2026-12-20T11%3A46%3A23Z&sks=b&skv=2018-11-09&sig=rHl1cLUjgWO1KwDkSpP7T6niIz53s6saK%2FNLQu4sf8g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2Mzk3OSwibmJmIjoxNzk3NzYzNjc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.8gVSMRXtfUfaxeXxvYJkfNreNjVqIwYbedpyxFgcJ_c&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 5097,
+            "size_matches": true,
+            "checked_at": "2026-12-20T10:47:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-30-platform-screen-door-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 46,990 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module.stl",
+          "size": 2349584,
+          "sha256": "54e9d6e380893d40ae65166ee07e41f8a5d1a081d7b5abba8074df834cc1ed7c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/69e14b3e-8b71-4996-9029-aca58a5925cc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A28%3A06Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A27%3A30Z&ske=2026-12-20T11%3A28%3A06Z&sks=b&skv=2018-11-09&sig=PU6DoREHwXtmElJ7nwdtp07Y5vLPwWtM1MsCMtzcqrs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2Mzk3OSwibmJmIjoxNzk3NzYzNjc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.8gVSMRXtfUfaxeXxvYJkfNreNjVqIwYbedpyxFgcJ_c&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2349584,
+            "size_matches": true,
+            "checked_at": "2026-12-20T10:47:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-30-platform-screen-door-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module_textures_2k.zip",
+          "size": 5951404,
+          "sha256": "adddf85c6489f816f6d781c0c89fb331801faf24cc2aca16114fefea6c1826b8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ef2da06d-0cc5-4714-a65d-bb48b317f519?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A21%3A27Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A20%3A30Z&ske=2026-12-20T11%3A21%3A27Z&sks=b&skv=2018-11-09&sig=Cdbon6%2BE0r96kGqNS6K6eAdmRMPKjYUImCKObJHJbHU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2Mzk3OSwibmJmIjoxNzk3NzYzNjc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.8gVSMRXtfUfaxeXxvYJkfNreNjVqIwYbedpyxFgcJ_c&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5951404,
+            "size_matches": true,
+            "checked_at": "2026-12-20T10:47:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-30-platform-screen-door-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module_complete.zip",
+          "size": 18717249,
+          "sha256": "28dd53acb6ea45f18b18e4d717ed836fc43455d4cbffbce2f3c12c1b1301e265",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b6890856-381b-43ca-8321-c0023d0781d1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A29%3A05Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A28%3A56Z&ske=2026-12-20T11%3A29%3A05Z&sks=b&skv=2018-11-09&sig=%2BaHRD59U1k4%2Fnsc%2FplzLf8P0KEipcCgYahQcmhacS80%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2NTQ4MCwibmJmIjoxNzk3NzYzNjgwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.l7EsYEmglF-cLQX7XrzxY1tyUNESJ48pUt9KTslLhaI&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 18717249,
+            "size_matches": true,
+            "checked_at": "2026-12-20T10:47:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-30-platform-screen-door-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 46,990 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module.glb",
+            "size": 7135352,
+            "sha256": "19ac67eaa0fb774b6f9da7a501ce86e9c8eacfd31de4852365532e0a177152ca",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5a25f1fb-632f-4d75-ab7b-16682e302387?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A24%3A04Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A23%3A32Z&ske=2026-12-20T11%3A24%3A04Z&sks=b&skv=2018-11-09&sig=C7OV5vMHSF9J7r7N0xySbwgKw4s0eeFgKRVrvM7bomw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2Mzk3NywibmJmIjoxNzk3NzYzNjc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.baT4a6k9q2BgAATE0EFevutBL0RzvnGRVZgnkf2unbI&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7135352,
+              "size_matches": true,
+              "checked_at": "2026-12-20T10:47:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-30-platform-screen-door-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module_gltf.zip",
+            "size": 6187022,
+            "sha256": "8a8580bb26f542c6aedea101a3b3ea55f9418f2fb554bdf67a1f59a8abc0419c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/173ea734-10b4-4f64-ba31-4e7eda407ed7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A31%3A48Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A31%3A12Z&ske=2026-12-20T11%3A31%3A48Z&sks=b&skv=2018-11-09&sig=pYJEHC%2B5UfEi%2FkTT5Q3h33bQYPVLfzjB8rc8QwSYmqI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2Mzk3NywibmJmIjoxNzk3NzYzNjc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.baT4a6k9q2BgAATE0EFevutBL0RzvnGRVZgnkf2unbI&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6187022,
+              "size_matches": true,
+              "checked_at": "2026-12-20T10:47:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-30-platform-screen-door-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 46,990 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module.blend",
+            "size": 5972670,
+            "sha256": "0f1b84fff1d9f31eaec91952f0477d391c8cfbe3eaf63bae43a9c03078e646a7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f1d4c070-c6c5-4b6f-a6d9-ce04faab08f9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A42%3A57Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A42%3A27Z&ske=2026-12-20T11%3A42%3A57Z&sks=b&skv=2018-11-09&sig=pN%2FuES6s3LnNeFiJOFTwY%2FXdi7%2BXDrCS40%2Fxj%2FHpzck%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2Mzk3OCwibmJmIjoxNzk3NzYzNjc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.y28kWl_62iymnVqFMtJnZSaQOtR3luEvntTx4dgN7io&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5972670,
+              "size_matches": true,
+              "checked_at": "2026-12-20T10:47:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-30-platform-screen-door-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 46,990 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module.fbx",
+            "size": 2169948,
+            "sha256": "303dfce0ead6ec81a338a8ed4b5941da3f9d7498e45f44b896532c093b1c3baa",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2853386e-9bac-43be-b82d-13994b7c5fe9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A38%3A23Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A38%3A13Z&ske=2026-12-20T11%3A38%3A23Z&sks=b&skv=2018-11-09&sig=dXTEUY8fpX0L01pd5yryRXg62GAz2S%2FN%2B5hL5krJLk0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2Mzk3OCwibmJmIjoxNzk3NzYzNjc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.y28kWl_62iymnVqFMtJnZSaQOtR3luEvntTx4dgN7io&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2169948,
+              "size_matches": true,
+              "checked_at": "2026-12-20T10:47:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-30-platform-screen-door-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 46,990 삼각형 · UV/노멀 · mtllib arch-30-platform-screen-door-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module.obj",
+            "size": 3811155,
+            "sha256": "61495d85757b9c070f5302b1e7f27f89e80ebac410ea9a4ea25f546814d00298",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/111b919d-7410-43b3-92fe-ddccc42bad9d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A47%3A23Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A46%3A47Z&ske=2026-12-20T11%3A47%3A23Z&sks=b&skv=2018-11-09&sig=azuGShDeU18xj23qoiRkmtMkls7zfJpY0EnlItjs4qI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2Mzk3OCwibmJmIjoxNzk3NzYzNjc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.y28kWl_62iymnVqFMtJnZSaQOtR3luEvntTx4dgN7io&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3811155,
+              "size_matches": true,
+              "checked_at": "2026-12-20T10:47:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-30-platform-screen-door-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module.mtl",
+            "size": 5097,
+            "sha256": "5e975e49f6c0f8aaac2965d71a1446434965779d374a03b85a03b202af5d7892",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/547d9189-8ada-4742-bcbd-caf8f965b1ef?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A46%3A23Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A45%3A35Z&ske=2026-12-20T11%3A46%3A23Z&sks=b&skv=2018-11-09&sig=rHl1cLUjgWO1KwDkSpP7T6niIz53s6saK%2FNLQu4sf8g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2Mzk3OSwibmJmIjoxNzk3NzYzNjc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.8gVSMRXtfUfaxeXxvYJkfNreNjVqIwYbedpyxFgcJ_c&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 5097,
+              "size_matches": true,
+              "checked_at": "2026-12-20T10:47:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-30-platform-screen-door-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 46,990 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module.stl",
+            "size": 2349584,
+            "sha256": "54e9d6e380893d40ae65166ee07e41f8a5d1a081d7b5abba8074df834cc1ed7c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/69e14b3e-8b71-4996-9029-aca58a5925cc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A28%3A06Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A27%3A30Z&ske=2026-12-20T11%3A28%3A06Z&sks=b&skv=2018-11-09&sig=PU6DoREHwXtmElJ7nwdtp07Y5vLPwWtM1MsCMtzcqrs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2Mzk3OSwibmJmIjoxNzk3NzYzNjc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.8gVSMRXtfUfaxeXxvYJkfNreNjVqIwYbedpyxFgcJ_c&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2349584,
+              "size_matches": true,
+              "checked_at": "2026-12-20T10:47:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-30-platform-screen-door-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module_textures_2k.zip",
+            "size": 5951404,
+            "sha256": "adddf85c6489f816f6d781c0c89fb331801faf24cc2aca16114fefea6c1826b8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ef2da06d-0cc5-4714-a65d-bb48b317f519?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A21%3A27Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A20%3A30Z&ske=2026-12-20T11%3A21%3A27Z&sks=b&skv=2018-11-09&sig=Cdbon6%2BE0r96kGqNS6K6eAdmRMPKjYUImCKObJHJbHU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2Mzk3OSwibmJmIjoxNzk3NzYzNjc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.8gVSMRXtfUfaxeXxvYJkfNreNjVqIwYbedpyxFgcJ_c&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5951404,
+              "size_matches": true,
+              "checked_at": "2026-12-20T10:47:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-30-platform-screen-door-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-30-platform-screen-door-module/arch-30-platform-screen-door-module_complete.zip",
+            "size": 18717249,
+            "sha256": "28dd53acb6ea45f18b18e4d717ed836fc43455d4cbffbce2f3c12c1b1301e265",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b6890856-381b-43ca-8321-c0023d0781d1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T11%3A29%3A05Z&rscd=attachment%3B+filename%3Darch-30-platform-screen-door-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T10%3A28%3A56Z&ske=2026-12-20T11%3A29%3A05Z&sks=b&skv=2018-11-09&sig=%2BaHRD59U1k4%2Fnsc%2FplzLf8P0KEipcCgYahQcmhacS80%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc2NTQ4MCwibmJmIjoxNzk3NzYzNjgwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.l7EsYEmglF-cLQX7XrzxY1tyUNESJ48pUt9KTslLhaI&response-content-disposition=attachment%3B%20filename%3Darch-30-platform-screen-door-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 18717249,
+              "size_matches": true,
+              "checked_at": "2026-12-20T10:47:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T10:48:00Z"
     },
     {
       "id": "steel-storage-rack-pallet-truck",
