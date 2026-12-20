@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T19:27:43Z",
+  "updated_at": "2026-12-20T19:28:20Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -87711,6 +87711,448 @@
         ]
       },
       "updated_at": "2026-12-20T04:13:22Z"
+    },
+    {
+      "id": "polar-glacier-research-base-module",
+      "index": 59,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "극지방 빙하·설원 연구기지 모듈",
+        "en": "Polar Glacier Research Base Module"
+      },
+      "description": "극지방 빙하·설원 연구기지 모듈(Polar Glacier Research Base Module) — Free 3D Model · Free 3D Asset. 9000 x 8880 x 7670 mm(그리드 2 m) 극지방 빙하·설원 연구기지 모듈입니다. 눈 지면과 바람 눈더미 5개, 노출된 푸른 빙하와 얼음 조각 6개·얼음 블록 3개, 강재 지지 기둥·가새 위에 올라선 단열 패널 캐빈(5.2 x 3.8 m, 주황 띠·모서리 포스트·PORTHOLE 창 4개·POLAR-7 명판), 현관 에어록(문·창·눈 덮인 지붕·계단 7단·손잡이·현관등), 지붕 눈층과 처마 눈, 태양광 패널 3장, 위성 돔, 환기 굴뚝, 가이 와이어 라디오 마스트·파라볼·항공장애등, 연료 탱크 2기와 배관, 기상대(풍속계·풍향계·적설계), 주황 표지 폴 5개와 깃대가 포함됩니다. 크기 8.002 x 8.047 x 7.670 m · 삼각형 19,992개 · 오브젝트 212개 · 재질 22개 · PBR 텍스처 10세트(alu_brushed·castcrete·hazardstripe·ice·insul_panel·powder_black·snow·solar_cell·steel_brushed·treadplate). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-59-polar-glacier-research-base-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 극지·빙하 연구기지 아키비즈, 생존 게임·SF 기지, VR 혹한 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "극지",
+        "빙하",
+        "설원",
+        "연구기지",
+        "기지",
+        "태양광",
+        "위성돔",
+        "연료탱크",
+        "기상대",
+        "단열패널",
+        "눈",
+        "모듈형",
+        "Polar",
+        "Glacier",
+        "Research Station",
+        "Arctic",
+        "Antarctic",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/polar-glacier-research-base-module",
+      "previews": [],
+      "specs": {
+        "triangles": 19992,
+        "objects": 212,
+        "materials": 22,
+        "dimensions_mm": [
+          8002,
+          8047,
+          7670
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "castcrete",
+          "hazardstripe",
+          "ice",
+          "insul_panel",
+          "powder_black",
+          "snow",
+          "solar_cell",
+          "steel_brushed",
+          "treadplate"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-59-polar-glacier-research-base-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-59-polar-glacier-research-base-module",
+        "release_id": 490333618,
+        "title": "극지방 빙하·설원 연구기지 모듈 (Polar Glacier Research Base Module) — 원본 19,992 tris · 2K PBR",
+        "published_at": "2026-12-20T19:27:57Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-59-polar-glacier-research-base-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 19,992 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module.glb",
+          "size": 6626292,
+          "sha256": "58d172f1e5875e2c6955a8b95555000ebab31e9c7517e844dc1a7eda46ba2270",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/70927fd3-7b46-4ac2-9adb-522a4179e265?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A15%3A18Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A14%3A28Z&ske=2026-12-20T20%3A15%3A18Z&sks=b&skv=2018-11-09&sig=t4GwoM8B0yhPSusmc38hJMlGbxVaUSJfKfn0ks7g%2Fvg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE5NywibmJmIjoxNzk3Nzk0ODk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ViwQxMMrznzw1OWEKMmxjm9b24LsI51pGVVyHXeYK58&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6626292,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:28:17Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-59-polar-glacier-research-base-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module_gltf.zip",
+          "size": 5763401,
+          "sha256": "23a62f5eade376660dc65bb464b28e02b3c135244859e6dd5d9043eb53037b5e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5b57d5b5-fb1a-42ee-a56d-73901f3a0666?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A03%3A31Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A02%3A52Z&ske=2026-12-20T20%3A03%3A31Z&sks=b&skv=2018-11-09&sig=5I77ITBPv1V6XHZ2V8dgLkkmFvN07Zr1Gf%2FGjyskkHw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE5OCwibmJmIjoxNzk3Nzk0ODk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.i6TsnCq6dbgJ0Zobtw5w6zAQb95giuo7vSZ9fIYsOYM&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5763401,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:28:18Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-59-polar-glacier-research-base-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 19,992 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module.blend",
+          "size": 5641030,
+          "sha256": "19d51ddfe22f753f145b46fb1e027a6588920e8268238cdc665beedd32bc18b5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c28058b1-fe52-40f8-baf7-9d1fdc14dc09?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A17%3A11Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A16%3A26Z&ske=2026-12-20T20%3A17%3A11Z&sks=b&skv=2018-11-09&sig=kCMWGO065JA2%2BfeuojyZ2DAG0Crx%2F34QHcFCbGuOQ2k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE5OCwibmJmIjoxNzk3Nzk0ODk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.i6TsnCq6dbgJ0Zobtw5w6zAQb95giuo7vSZ9fIYsOYM&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5641030,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:28:18Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-59-polar-glacier-research-base-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 19,992 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module.fbx",
+          "size": 961356,
+          "sha256": "403f5132047d12e3084690722c8149c440e6ee1e7df388ce247d42791c53eb7b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d7d44644-cae1-4a52-beb2-7ebf37f369bf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A22%3A12Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A21%3A59Z&ske=2026-12-20T20%3A22%3A12Z&sks=b&skv=2018-11-09&sig=ZvuBuYfXtD44ZjAOVDqDoIwIgdJSfCBsIaVwUBQFBbw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE5OCwibmJmIjoxNzk3Nzk0ODk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.i6TsnCq6dbgJ0Zobtw5w6zAQb95giuo7vSZ9fIYsOYM&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 961356,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:28:18Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-59-polar-glacier-research-base-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 19,992 삼각형 · UV/노멀 · mtllib arch-59-polar-glacier-research-base-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module.obj",
+          "size": 1648435,
+          "sha256": "0649e80fe361e841e1f5176de04ea29a4c801d62ef0dbfacfbe90187c1f0c56f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a8966536-4602-4226-9ada-93b07a779ed3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A03%3A43Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A03%3A23Z&ske=2026-12-20T20%3A03%3A43Z&sks=b&skv=2018-11-09&sig=uyDWRXdj9DACob0tOJ4nnyltm4tXFUieul%2BiLWIeuyY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE5OSwibmJmIjoxNzk3Nzk0ODk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.az7Kataz7bBWwPzUJwN_ePL8wpINqfibZ9EIgMmYeyc&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 1648435,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:28:19Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-59-polar-glacier-research-base-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module.mtl",
+          "size": 4471,
+          "sha256": "a82e65adbe60db650d6b63825b8b398e8c8c210e6cf5ce7ad09d34a4a5643702",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5a42c7dd-2760-4c97-bc8a-93bb783be217?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A01%3A26Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A00%3A52Z&ske=2026-12-20T20%3A01%3A26Z&sks=b&skv=2018-11-09&sig=iknHhXMoF7wia7fnoYfyoIkM%2BV2InkxXW0aNNJAEm%2Fk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE5OSwibmJmIjoxNzk3Nzk0ODk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.az7Kataz7bBWwPzUJwN_ePL8wpINqfibZ9EIgMmYeyc&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4471,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:28:19Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-59-polar-glacier-research-base-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 19,992 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module.stl",
+          "size": 999684,
+          "sha256": "c986118b10fd66af2fab7892a058aa0477f1c4da3e4876e672fc89f138bcced2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/06583303-2da7-4a55-ada3-7909b4530bce?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A21%3A37Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A20%3A57Z&ske=2026-12-20T20%3A21%3A37Z&sks=b&skv=2018-11-09&sig=cJ4jb8eM9YzGki5tYgZVvyDajwIqLnKsg%2Fe620HoqqE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIwMCwibmJmIjoxNzk3Nzk0OTAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0aAgnNoIkXKn3ZTFZ8lRlIY4-XWJwiU-oMkYcgqK3Xw&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 999684,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:28:19Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-59-polar-glacier-research-base-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module_textures_2k.zip",
+          "size": 5640451,
+          "sha256": "10ff8f3b03c9a41d9f067e87429b19aca2bb6c33741a415928a543b8a6cbca30",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6564e6dd-ddc1-4196-8731-838b155e4906?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A13%3A40Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A43Z&ske=2026-12-20T20%3A13%3A40Z&sks=b&skv=2018-11-09&sig=Zdu21WOOcAhBWtXl5Qvnss6VINJlzxw7COomZVyTEMw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIwMCwibmJmIjoxNzk3Nzk0OTAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0aAgnNoIkXKn3ZTFZ8lRlIY4-XWJwiU-oMkYcgqK3Xw&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5640451,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:28:20Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-59-polar-glacier-research-base-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module_complete.zip",
+          "size": 16999428,
+          "sha256": "1f193aeb586eb5dc4a1b14d643c4f840b9717215247156465e03867c62b72c85",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d579ccea-1d8f-4dff-8b39-cd6a1d9349c9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A08%3A33Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A08%3A00Z&ske=2026-12-20T20%3A08%3A33Z&sks=b&skv=2018-11-09&sig=wenj19h3PVNNrUBCmtyW%2F1oIbGWpi2sDB8H2iItz%2FVU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NjcwMCwibmJmIjoxNzk3Nzk0OTAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.X7oCy_v-w1fWhFJbsRSZMCdZFo88BSwQAmmjtgpzgoM&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 16999428,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:28:20Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-59-polar-glacier-research-base-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 19,992 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module.glb",
+            "size": 6626292,
+            "sha256": "58d172f1e5875e2c6955a8b95555000ebab31e9c7517e844dc1a7eda46ba2270",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/70927fd3-7b46-4ac2-9adb-522a4179e265?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A15%3A18Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A14%3A28Z&ske=2026-12-20T20%3A15%3A18Z&sks=b&skv=2018-11-09&sig=t4GwoM8B0yhPSusmc38hJMlGbxVaUSJfKfn0ks7g%2Fvg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE5NywibmJmIjoxNzk3Nzk0ODk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ViwQxMMrznzw1OWEKMmxjm9b24LsI51pGVVyHXeYK58&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6626292,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:28:17Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-59-polar-glacier-research-base-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module_gltf.zip",
+            "size": 5763401,
+            "sha256": "23a62f5eade376660dc65bb464b28e02b3c135244859e6dd5d9043eb53037b5e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5b57d5b5-fb1a-42ee-a56d-73901f3a0666?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A03%3A31Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A02%3A52Z&ske=2026-12-20T20%3A03%3A31Z&sks=b&skv=2018-11-09&sig=5I77ITBPv1V6XHZ2V8dgLkkmFvN07Zr1Gf%2FGjyskkHw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE5OCwibmJmIjoxNzk3Nzk0ODk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.i6TsnCq6dbgJ0Zobtw5w6zAQb95giuo7vSZ9fIYsOYM&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5763401,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:28:18Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-59-polar-glacier-research-base-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 19,992 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module.blend",
+            "size": 5641030,
+            "sha256": "19d51ddfe22f753f145b46fb1e027a6588920e8268238cdc665beedd32bc18b5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c28058b1-fe52-40f8-baf7-9d1fdc14dc09?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A17%3A11Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A16%3A26Z&ske=2026-12-20T20%3A17%3A11Z&sks=b&skv=2018-11-09&sig=kCMWGO065JA2%2BfeuojyZ2DAG0Crx%2F34QHcFCbGuOQ2k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE5OCwibmJmIjoxNzk3Nzk0ODk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.i6TsnCq6dbgJ0Zobtw5w6zAQb95giuo7vSZ9fIYsOYM&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5641030,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:28:18Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-59-polar-glacier-research-base-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 19,992 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module.fbx",
+            "size": 961356,
+            "sha256": "403f5132047d12e3084690722c8149c440e6ee1e7df388ce247d42791c53eb7b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d7d44644-cae1-4a52-beb2-7ebf37f369bf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A22%3A12Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A21%3A59Z&ske=2026-12-20T20%3A22%3A12Z&sks=b&skv=2018-11-09&sig=ZvuBuYfXtD44ZjAOVDqDoIwIgdJSfCBsIaVwUBQFBbw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE5OCwibmJmIjoxNzk3Nzk0ODk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.i6TsnCq6dbgJ0Zobtw5w6zAQb95giuo7vSZ9fIYsOYM&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 961356,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:28:18Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-59-polar-glacier-research-base-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 19,992 삼각형 · UV/노멀 · mtllib arch-59-polar-glacier-research-base-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module.obj",
+            "size": 1648435,
+            "sha256": "0649e80fe361e841e1f5176de04ea29a4c801d62ef0dbfacfbe90187c1f0c56f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a8966536-4602-4226-9ada-93b07a779ed3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A03%3A43Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A03%3A23Z&ske=2026-12-20T20%3A03%3A43Z&sks=b&skv=2018-11-09&sig=uyDWRXdj9DACob0tOJ4nnyltm4tXFUieul%2BiLWIeuyY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE5OSwibmJmIjoxNzk3Nzk0ODk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.az7Kataz7bBWwPzUJwN_ePL8wpINqfibZ9EIgMmYeyc&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 1648435,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:28:19Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-59-polar-glacier-research-base-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module.mtl",
+            "size": 4471,
+            "sha256": "a82e65adbe60db650d6b63825b8b398e8c8c210e6cf5ce7ad09d34a4a5643702",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5a42c7dd-2760-4c97-bc8a-93bb783be217?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A01%3A26Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A00%3A52Z&ske=2026-12-20T20%3A01%3A26Z&sks=b&skv=2018-11-09&sig=iknHhXMoF7wia7fnoYfyoIkM%2BV2InkxXW0aNNJAEm%2Fk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE5OSwibmJmIjoxNzk3Nzk0ODk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.az7Kataz7bBWwPzUJwN_ePL8wpINqfibZ9EIgMmYeyc&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4471,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:28:19Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-59-polar-glacier-research-base-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 19,992 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module.stl",
+            "size": 999684,
+            "sha256": "c986118b10fd66af2fab7892a058aa0477f1c4da3e4876e672fc89f138bcced2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/06583303-2da7-4a55-ada3-7909b4530bce?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A21%3A37Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A20%3A57Z&ske=2026-12-20T20%3A21%3A37Z&sks=b&skv=2018-11-09&sig=cJ4jb8eM9YzGki5tYgZVvyDajwIqLnKsg%2Fe620HoqqE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIwMCwibmJmIjoxNzk3Nzk0OTAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0aAgnNoIkXKn3ZTFZ8lRlIY4-XWJwiU-oMkYcgqK3Xw&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 999684,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:28:19Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-59-polar-glacier-research-base-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module_textures_2k.zip",
+            "size": 5640451,
+            "sha256": "10ff8f3b03c9a41d9f067e87429b19aca2bb6c33741a415928a543b8a6cbca30",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6564e6dd-ddc1-4196-8731-838b155e4906?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A13%3A40Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A43Z&ske=2026-12-20T20%3A13%3A40Z&sks=b&skv=2018-11-09&sig=Zdu21WOOcAhBWtXl5Qvnss6VINJlzxw7COomZVyTEMw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTIwMCwibmJmIjoxNzk3Nzk0OTAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0aAgnNoIkXKn3ZTFZ8lRlIY4-XWJwiU-oMkYcgqK3Xw&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5640451,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:28:20Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-59-polar-glacier-research-base-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-59-polar-glacier-research-base-module/arch-59-polar-glacier-research-base-module_complete.zip",
+            "size": 16999428,
+            "sha256": "1f193aeb586eb5dc4a1b14d643c4f840b9717215247156465e03867c62b72c85",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d579ccea-1d8f-4dff-8b39-cd6a1d9349c9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A08%3A33Z&rscd=attachment%3B+filename%3Darch-59-polar-glacier-research-base-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A08%3A00Z&ske=2026-12-20T20%3A08%3A33Z&sks=b&skv=2018-11-09&sig=wenj19h3PVNNrUBCmtyW%2F1oIbGWpi2sDB8H2iItz%2FVU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NjcwMCwibmJmIjoxNzk3Nzk0OTAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.X7oCy_v-w1fWhFJbsRSZMCdZFo88BSwQAmmjtgpzgoM&response-content-disposition=attachment%3B%20filename%3Darch-59-polar-glacier-research-base-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 16999428,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:28:20Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T19:28:20Z"
     },
     {
       "id": "airport-baggage-xray-scanner",
