@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T19:25:11Z",
+  "updated_at": "2026-12-20T19:25:42Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -84608,6 +84608,452 @@
         ]
       },
       "updated_at": "2026-12-20T02:38:56Z"
+    },
+    {
+      "id": "parisian-cafe-terrace-facade-module",
+      "index": 56,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "파리풍 노천 카페 테라스 외벽 모듈",
+        "en": "Parisian Cafe Terrace Facade Module"
+      },
+      "description": "파리풍 노천 카페 테라스 외벽 모듈(Parisian Cafe Terrace Facade Module) — Free 3D Model · Free 3D Asset. 8100 x 4539 x 7630 mm(그리드 2 m, X축 8 m 타일) 파리풍 노천 카페 테라스 외벽 모듈입니다. 석회암 아셜러 외벽과 화강암 기단, 초록 목조 상점 정면(하부 판·몰딩·창 멀리언·유리·내부 불빛과 펜던트), 황동 테두리 간판과 CAFE BRASSERIE 도금 입체 글씨, 층간 코니스, 줄무늬 천 차양(앞막·물결·철제 암), 테라스 포장과 연석, 대리석 라운드 테이블 4조와 라탄 비스트로 의자 12개, 상자 생울타리와 단조철 난간(입구 간격), 칠판 A형 메뉴판, 지구의 가로등 2기, 2층 프렌치 창 4개(녹색 셔터·단조철 발코니·꽃상자), 상부 코니스와 징크 망사르 지붕·돔창 2개가 포함됩니다. 크기 8.100 x 4.539 x 7.630 m · 삼각형 61,790개 · 오브젝트 860개 · 재질 26개 · PBR 텍스처 13세트(awning·brass_brushed·cane·forgediron·granite·leaf·leaf_dark·marble_white·paris_stone·terrazzo·whiteoak·workoak·zinc). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-56-parisian-cafe-terrace-facade-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 유럽 도심 거리·카페 거리 아키비즈, 파리 배경 게임·VR, 상업 공간 시각화 용도로 사용할 수 있습니다.",
+      "tags": [
+        "카페",
+        "테라스",
+        "파리",
+        "외벽",
+        "차양",
+        "망사르",
+        "발코니",
+        "비스트로",
+        "라탄의자",
+        "간판",
+        "석회암",
+        "가로등",
+        "모듈형",
+        "Paris",
+        "Cafe",
+        "Terrace",
+        "Facade",
+        "Haussmann",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/parisian-cafe-terrace-facade-module",
+      "previews": [],
+      "specs": {
+        "triangles": 61790,
+        "objects": 860,
+        "materials": 26,
+        "dimensions_mm": [
+          8100,
+          4539,
+          7630
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "awning",
+          "brass_brushed",
+          "cane",
+          "forgediron",
+          "granite",
+          "leaf",
+          "leaf_dark",
+          "marble_white",
+          "paris_stone",
+          "terrazzo",
+          "whiteoak",
+          "workoak",
+          "zinc"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-56-parisian-cafe-terrace-facade-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-56-parisian-cafe-terrace-facade-module",
+        "release_id": 490331704,
+        "title": "파리풍 노천 카페 테라스 외벽 모듈 (Parisian Cafe Terrace Facade Module) — 원본 61,790 tris · 2K PBR",
+        "published_at": "2026-12-20T19:25:16Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-56-parisian-cafe-terrace-facade-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 61,790 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module.glb",
+          "size": 10446536,
+          "sha256": "d0c544191a06dbcfa6c8c094fc2c742be6e4f4e27434bd6ff41eda8914829651",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d8b029dc-1d20-48d1-baf1-a0aa2625ed87?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A17%3A32Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A17%3A05Z&ske=2026-12-20T20%3A17%3A32Z&sks=b&skv=2018-11-09&sig=j1F2y2vR%2FI29vXz59RJgyqpEZv3u63ACm6Ek9A6q2Uw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTAzOSwibmJmIjoxNzk3Nzk0NzM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JBeObMkEppFCPYZ_lWylkTRWL3tZY_Nu3yDsniubxz0&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 10446536,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:25:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-56-parisian-cafe-terrace-facade-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module_gltf.zip",
+          "size": 8156644,
+          "sha256": "d2e2631462c2cafe76bbcfe19cf5fd720363d9153baa6468a4935b3923aa14c2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0cafabdc-e66a-425a-a5e6-83b018460224?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A14%3A17Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A14%3A13Z&ske=2026-12-20T20%3A14%3A17Z&sks=b&skv=2018-11-09&sig=QllbBcJ3GsumE3X2VVA4cnoOC3iNP22YDk7DwT%2F7BjE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTAzOSwibmJmIjoxNzk3Nzk0NzM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JBeObMkEppFCPYZ_lWylkTRWL3tZY_Nu3yDsniubxz0&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 8156644,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:25:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-56-parisian-cafe-terrace-facade-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 61,790 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module.blend",
+          "size": 8618805,
+          "sha256": "418ccf42362b3457424e32c29c953105727a36ba507a4e4a81c60a25c0933bec",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/26f7d94f-8e6f-4fb9-9e60-828b17847238?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A00%3A08Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T18%3A59%3A47Z&ske=2026-12-20T20%3A00%3A08Z&sks=b&skv=2018-11-09&sig=3zUFK%2BkBmY9A5RuAh3pgkq%2BR9cH9zctt1zH86d8F5yk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA0MCwibmJmIjoxNzk3Nzk0NzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jgCzqXq2szC9GL2dsoUFsIwOhZUOaYGSu0yE2XN8bH4&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 8618805,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:25:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-56-parisian-cafe-terrace-facade-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 61,790 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module.fbx",
+          "size": 3617468,
+          "sha256": "19854f38d234ab6aacd28ebccd0a9a9beb62e2bbc1bcc313edaa01ff8615ab50",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fdcd7765-d8b7-4ad0-a418-5b441b258993?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A10%3A22Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A09%3A34Z&ske=2026-12-20T20%3A10%3A22Z&sks=b&skv=2018-11-09&sig=LEcDnxMUrWSQMLXs4UMLEiQY7nx0XdKodAgbOEs%2BUls%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA0MCwibmJmIjoxNzk3Nzk0NzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jgCzqXq2szC9GL2dsoUFsIwOhZUOaYGSu0yE2XN8bH4&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 3617468,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:25:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-56-parisian-cafe-terrace-facade-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 61,790 삼각형 · UV/노멀 · mtllib arch-56-parisian-cafe-terrace-facade-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module.obj",
+          "size": 5703976,
+          "sha256": "9e1dd64d4feae80de5e1c7f4f19ba9ef6c556a3658a9f0ddf518e4edab5cd1c7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/668ea67b-752e-4709-877c-d29a07c78a67?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A02%3A38Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A01%3A47Z&ske=2026-12-20T20%3A02%3A38Z&sks=b&skv=2018-11-09&sig=73O1n0ZJB6FkN0jr9hKgryDL3WS2z9MQ2ky0FekE4zM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA0MCwibmJmIjoxNzk3Nzk0NzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jgCzqXq2szC9GL2dsoUFsIwOhZUOaYGSu0yE2XN8bH4&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 5703976,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:25:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-56-parisian-cafe-terrace-facade-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module.mtl",
+          "size": 5578,
+          "sha256": "61ad30b58ce7d811a8bf78ff14871a93b195fd23d4bc7b951125fc43b0dd05cf",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ad0d8b16-70f0-4639-b7b2-04142832e261?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A13%3A47Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A13%3A35Z&ske=2026-12-20T20%3A13%3A47Z&sks=b&skv=2018-11-09&sig=gwOh2W7OEB3QP40pWJXdEfGM%2FfqzjM5q9NsI27K7KsM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA0MSwibmJmIjoxNzk3Nzk0NzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yCmoyrCII0p5ZC50-gQnE_odbMjydrkn96uDA9FX6z0&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 5578,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:25:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-56-parisian-cafe-terrace-facade-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 61,790 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module.stl",
+          "size": 3089584,
+          "sha256": "71aac146da4a2bfb7dd0abb19480bc94bbe89608655579de8a150d9d0ac415bc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bf78c59e-147e-4a55-84f9-a8b288bff7ad?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A15%3A58Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A15%3A58Z&ske=2026-12-20T20%3A15%3A58Z&sks=b&skv=2018-11-09&sig=poFo25ZptJlGaBs%2BHtYIYcVby6QnNKL%2F72pU20P5p5c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA0MSwibmJmIjoxNzk3Nzk0NzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yCmoyrCII0p5ZC50-gQnE_odbMjydrkn96uDA9FX6z0&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3089584,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:25:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-56-parisian-cafe-terrace-facade-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module_textures_2k.zip",
+          "size": 7598112,
+          "sha256": "9d5dd9700a8d96fc878f660aa231b38a1918bda743410fa672cabaedaa931eb7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/25174685-012f-43b5-ad02-c949eaf4d731?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A24%3A23Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A24%3A03Z&ske=2026-12-20T20%3A24%3A23Z&sks=b&skv=2018-11-09&sig=D1Fb%2FXdMpF0hw2UR8tNgE%2F0hNIyq5%2Bd6rCt6nnviXFE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA0MSwibmJmIjoxNzk3Nzk0NzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yCmoyrCII0p5ZC50-gQnE_odbMjydrkn96uDA9FX6z0&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7598112,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:25:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-56-parisian-cafe-terrace-facade-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module_complete.zip",
+          "size": 26860003,
+          "sha256": "51f90b2b8f724321df74c4e74cef8ce18ab807cd950d31bc52d065319df22d56",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ff3fa751-4c86-4f84-9419-3377bc7e9410?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A04%3A27Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A04%3A22Z&ske=2026-12-20T20%3A04%3A27Z&sks=b&skv=2018-11-09&sig=DGaCiria4Ss5k0uHmGlWxRTs7Gjc6OV8BB8ztlinXaQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NjU0MiwibmJmIjoxNzk3Nzk0NzQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nMEc7ojMpt2QUtz6Dr60FCqAfPJsXKZwPo_SEGZgPiI&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 26860003,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:25:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-56-parisian-cafe-terrace-facade-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 61,790 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module.glb",
+            "size": 10446536,
+            "sha256": "d0c544191a06dbcfa6c8c094fc2c742be6e4f4e27434bd6ff41eda8914829651",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d8b029dc-1d20-48d1-baf1-a0aa2625ed87?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A17%3A32Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A17%3A05Z&ske=2026-12-20T20%3A17%3A32Z&sks=b&skv=2018-11-09&sig=j1F2y2vR%2FI29vXz59RJgyqpEZv3u63ACm6Ek9A6q2Uw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTAzOSwibmJmIjoxNzk3Nzk0NzM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JBeObMkEppFCPYZ_lWylkTRWL3tZY_Nu3yDsniubxz0&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 10446536,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:25:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-56-parisian-cafe-terrace-facade-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module_gltf.zip",
+            "size": 8156644,
+            "sha256": "d2e2631462c2cafe76bbcfe19cf5fd720363d9153baa6468a4935b3923aa14c2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0cafabdc-e66a-425a-a5e6-83b018460224?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A14%3A17Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A14%3A13Z&ske=2026-12-20T20%3A14%3A17Z&sks=b&skv=2018-11-09&sig=QllbBcJ3GsumE3X2VVA4cnoOC3iNP22YDk7DwT%2F7BjE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTAzOSwibmJmIjoxNzk3Nzk0NzM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JBeObMkEppFCPYZ_lWylkTRWL3tZY_Nu3yDsniubxz0&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 8156644,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:25:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-56-parisian-cafe-terrace-facade-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 61,790 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module.blend",
+            "size": 8618805,
+            "sha256": "418ccf42362b3457424e32c29c953105727a36ba507a4e4a81c60a25c0933bec",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/26f7d94f-8e6f-4fb9-9e60-828b17847238?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A00%3A08Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T18%3A59%3A47Z&ske=2026-12-20T20%3A00%3A08Z&sks=b&skv=2018-11-09&sig=3zUFK%2BkBmY9A5RuAh3pgkq%2BR9cH9zctt1zH86d8F5yk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA0MCwibmJmIjoxNzk3Nzk0NzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jgCzqXq2szC9GL2dsoUFsIwOhZUOaYGSu0yE2XN8bH4&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 8618805,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:25:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-56-parisian-cafe-terrace-facade-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 61,790 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module.fbx",
+            "size": 3617468,
+            "sha256": "19854f38d234ab6aacd28ebccd0a9a9beb62e2bbc1bcc313edaa01ff8615ab50",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fdcd7765-d8b7-4ad0-a418-5b441b258993?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A10%3A22Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A09%3A34Z&ske=2026-12-20T20%3A10%3A22Z&sks=b&skv=2018-11-09&sig=LEcDnxMUrWSQMLXs4UMLEiQY7nx0XdKodAgbOEs%2BUls%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA0MCwibmJmIjoxNzk3Nzk0NzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jgCzqXq2szC9GL2dsoUFsIwOhZUOaYGSu0yE2XN8bH4&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 3617468,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:25:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-56-parisian-cafe-terrace-facade-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 61,790 삼각형 · UV/노멀 · mtllib arch-56-parisian-cafe-terrace-facade-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module.obj",
+            "size": 5703976,
+            "sha256": "9e1dd64d4feae80de5e1c7f4f19ba9ef6c556a3658a9f0ddf518e4edab5cd1c7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/668ea67b-752e-4709-877c-d29a07c78a67?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A02%3A38Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A01%3A47Z&ske=2026-12-20T20%3A02%3A38Z&sks=b&skv=2018-11-09&sig=73O1n0ZJB6FkN0jr9hKgryDL3WS2z9MQ2ky0FekE4zM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA0MCwibmJmIjoxNzk3Nzk0NzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jgCzqXq2szC9GL2dsoUFsIwOhZUOaYGSu0yE2XN8bH4&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 5703976,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:25:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-56-parisian-cafe-terrace-facade-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module.mtl",
+            "size": 5578,
+            "sha256": "61ad30b58ce7d811a8bf78ff14871a93b195fd23d4bc7b951125fc43b0dd05cf",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ad0d8b16-70f0-4639-b7b2-04142832e261?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A13%3A47Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A13%3A35Z&ske=2026-12-20T20%3A13%3A47Z&sks=b&skv=2018-11-09&sig=gwOh2W7OEB3QP40pWJXdEfGM%2FfqzjM5q9NsI27K7KsM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA0MSwibmJmIjoxNzk3Nzk0NzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yCmoyrCII0p5ZC50-gQnE_odbMjydrkn96uDA9FX6z0&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 5578,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:25:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-56-parisian-cafe-terrace-facade-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 61,790 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module.stl",
+            "size": 3089584,
+            "sha256": "71aac146da4a2bfb7dd0abb19480bc94bbe89608655579de8a150d9d0ac415bc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bf78c59e-147e-4a55-84f9-a8b288bff7ad?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A15%3A58Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A15%3A58Z&ske=2026-12-20T20%3A15%3A58Z&sks=b&skv=2018-11-09&sig=poFo25ZptJlGaBs%2BHtYIYcVby6QnNKL%2F72pU20P5p5c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA0MSwibmJmIjoxNzk3Nzk0NzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yCmoyrCII0p5ZC50-gQnE_odbMjydrkn96uDA9FX6z0&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3089584,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:25:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-56-parisian-cafe-terrace-facade-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module_textures_2k.zip",
+            "size": 7598112,
+            "sha256": "9d5dd9700a8d96fc878f660aa231b38a1918bda743410fa672cabaedaa931eb7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/25174685-012f-43b5-ad02-c949eaf4d731?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A24%3A23Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A24%3A03Z&ske=2026-12-20T20%3A24%3A23Z&sks=b&skv=2018-11-09&sig=D1Fb%2FXdMpF0hw2UR8tNgE%2F0hNIyq5%2Bd6rCt6nnviXFE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA0MSwibmJmIjoxNzk3Nzk0NzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.yCmoyrCII0p5ZC50-gQnE_odbMjydrkn96uDA9FX6z0&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7598112,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:25:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-56-parisian-cafe-terrace-facade-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-56-parisian-cafe-terrace-facade-module/arch-56-parisian-cafe-terrace-facade-module_complete.zip",
+            "size": 26860003,
+            "sha256": "51f90b2b8f724321df74c4e74cef8ce18ab807cd950d31bc52d065319df22d56",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ff3fa751-4c86-4f84-9419-3377bc7e9410?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A04%3A27Z&rscd=attachment%3B+filename%3Darch-56-parisian-cafe-terrace-facade-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A04%3A22Z&ske=2026-12-20T20%3A04%3A27Z&sks=b&skv=2018-11-09&sig=DGaCiria4Ss5k0uHmGlWxRTs7Gjc6OV8BB8ztlinXaQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NjU0MiwibmJmIjoxNzk3Nzk0NzQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nMEc7ojMpt2QUtz6Dr60FCqAfPJsXKZwPo_SEGZgPiI&response-content-disposition=attachment%3B%20filename%3Darch-56-parisian-cafe-terrace-facade-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 26860003,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:25:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T19:25:42Z"
     },
     {
       "id": "industrial-fiber-laser-cutter",
