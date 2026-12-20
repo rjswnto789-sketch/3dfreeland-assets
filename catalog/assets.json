@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T16:22:25Z",
+  "updated_at": "2026-12-20T16:23:08Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -36331,6 +36331,450 @@
         ]
       },
       "updated_at": "2026-12-20T07:26:22Z"
+    },
+    {
+      "id": "hospital-ward-corridor-module",
+      "index": 22,
+      "category": "furniture",
+      "category_ko": "가구",
+      "name": {
+        "ko": "병원 병동 복도 & 간호 스테이션 모듈",
+        "en": "Hospital Ward Corridor & Nurse Station Module"
+      },
+      "description": "병원 병동 복도 & 간호 스테이션 모듈(Hospital Ward Corridor & Nurse Station Module) — Free 3D Model · Free 3D Asset. 8004 x 4000 x 3090 mm(그리드 2 m) 병원 병동 복도 & 간호 스테이션 모듈입니다. 비닐 타일 바닥과 청록 유도선·출입 매트, 벽 패널·알루미늄 범퍼레일·스테인리스 손잡이, 병실문 301(슬라이딩)과 302(양개 스윙·관찰창·보호판·번호판), 간호 스테이션(하부장·원목 상판·상부장·간접조명·전면 패널 표기), 환자 모니터 2대(ui_nurse)·키보드·마우스·전화기·차트 바인더·스탠드 램프·화분·스툴·벽시계, 의료가스 패널(O2·VAC·AIR), 손소독제 디스펜서·장갑함·게시판, 화재경보기·소화기, 천장 LED 패널 3기·환기 그릴·스프링클러·연기감지기·CCTV, 복도 현수판·비상구 사인, 대기 벤치, 손소독 스탠드, 분리수거함, 링거 스탠드, 휠체어가 포함됩니다. -Y면이 열린 인테리어 모듈입니다. 크기 8.004 x 4.000 x 3.090 m · 삼각형 41,746개 · 오브젝트 251개 · 재질 23개 · PBR 텍스처 12세트(alu_brushed·hospital_floor·hospital_wall·lab_panel·leaf·officewall·powder_black·steel_brushed·terracotta·twill·ui_nurse·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-22-hospital-ward-corridor-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 병원·의료시설 아키비즈, 게임·VR 병원 복도 모듈, 의료 시뮬레이션 용도로 사용할 수 있습니다.",
+      "tags": [
+        "병원",
+        "병동",
+        "복도",
+        "간호스테이션",
+        "병실문",
+        "환자모니터",
+        "휠체어",
+        "의료가스",
+        "손잡이",
+        "인테리어모듈",
+        "모듈형",
+        "Hospital",
+        "Ward Corridor",
+        "Nurse Station",
+        "Hospital Module",
+        "Clinic Interior",
+        "Wheelchair",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/hospital-ward-corridor-module",
+      "previews": [],
+      "specs": {
+        "triangles": 41746,
+        "objects": 251,
+        "materials": 23,
+        "dimensions_mm": [
+          8004,
+          4000,
+          3090
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "hospital_floor",
+          "hospital_wall",
+          "lab_panel",
+          "leaf",
+          "officewall",
+          "powder_black",
+          "steel_brushed",
+          "terracotta",
+          "twill",
+          "ui_nurse",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "furniture-22-hospital-ward-corridor-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-22-hospital-ward-corridor-module",
+        "release_id": 490189969,
+        "title": "병원 병동 복도 & 간호 스테이션 모듈 (Hospital Ward Corridor & Nurse Station Module) — 원본 41,746 tris · 2K PBR",
+        "published_at": "2026-12-20T16:22:41Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "furniture-22-hospital-ward-corridor-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 41,746 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.glb",
+          "size": 6529704,
+          "sha256": "a22d13662651d40f33aa49b4afda37f1bee523d26c25583bf3493269bbc768a3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f505ca35-9de8-46dc-ae3b-c15bd5f9a3ec?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A00%3A33Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A00%3A21Z&ske=2026-12-20T17%3A00%3A33Z&sks=b&skv=2018-11-09&sig=%2FudyGuWZrR87bSyes76tzXZtsKDNd%2FK%2Fso%2FWe4CoZro%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA4NCwibmJmIjoxNzk3NzgzNzg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.DhSDYtXB5dPYsWzSR5g-jla0MvipRfKHu6VAssWFiX8&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6529704,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:23:04Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-22-hospital-ward-corridor-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module_gltf.zip",
+          "size": 5296657,
+          "sha256": "2af3e89278f71f9408a14c9324e4dfb91078ef8c80389c39efa0d0d380be8cc4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/261954e9-b6f8-40b0-9fa9-3ae89e66e559?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A09%3A58Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A09%3A46Z&ske=2026-12-20T17%3A09%3A58Z&sks=b&skv=2018-11-09&sig=qyXPTQn79Q9LrE2G5RxwrrCXPSVLJ8CbsVuRH93JOcg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA4NSwibmJmIjoxNzk3NzgzNzg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5dqdvoQIwD4QzVa0aE4z0lmVTJMRVuA4pFlVyK47pVA&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5296657,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:23:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-22-hospital-ward-corridor-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 41,746 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.blend",
+          "size": 5302968,
+          "sha256": "ed080547797deaa53d4540d9d90992570e5bfefc1eb3db0f81fe33c0f6796101",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ece647b2-164e-443e-9232-46286a662656?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A06%3A57Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A06%3A31Z&ske=2026-12-20T17%3A06%3A57Z&sks=b&skv=2018-11-09&sig=8C1nF1AEiL%2B8lNRUbqUSkE6JshvFzsBSU%2Fs4yzA2%2FWw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA4NSwibmJmIjoxNzk3NzgzNzg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5dqdvoQIwD4QzVa0aE4z0lmVTJMRVuA4pFlVyK47pVA&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5302968,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:23:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-22-hospital-ward-corridor-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 41,746 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.fbx",
+          "size": 1404828,
+          "sha256": "5c44577e9c914772d23c43e8aaac0e71c267a9b84a68b17c0b021915b43179e3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9a256272-8ba8-4211-8975-96c6171aaf93?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A07%3A32Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A06%3A59Z&ske=2026-12-20T17%3A07%3A32Z&sks=b&skv=2018-11-09&sig=3TaTgfrvFPyVOSu3bRpoCfia5q02tImF1NFu5mt35Bc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA4NiwibmJmIjoxNzk3NzgzNzg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.DB03I11NX7vFa9pbHv_C6PuHolYrFIoCvo4AtUwBGnY&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1404828,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:23:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-22-hospital-ward-corridor-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 41,746 삼각형 · UV/노멀 · mtllib furniture-22-hospital-ward-corridor-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.obj",
+          "size": 3067429,
+          "sha256": "a4407841df604376d5abe274afa1a7570b671c6252a9a65debabd45b716754bf",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3793a628-bfe8-4e4d-ada6-a962f1330486?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A10%3A22Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A09%3A44Z&ske=2026-12-20T17%3A10%3A22Z&sks=b&skv=2018-11-09&sig=4Mm9iogyp4F%2FD48behjqY32pRlAQNzfqcWsVeNsBA5Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA4NiwibmJmIjoxNzk3NzgzNzg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.DB03I11NX7vFa9pbHv_C6PuHolYrFIoCvo4AtUwBGnY&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3067429,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:23:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-22-hospital-ward-corridor-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.mtl",
+          "size": 4843,
+          "sha256": "3b7904aaa034237796b34b38025370cba2702661d8141bdc773ffc5d8738814a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cb68a2bb-5a60-429d-81ff-36b58bdcae87?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A07%3A26Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A07%3A19Z&ske=2026-12-20T17%3A07%3A26Z&sks=b&skv=2018-11-09&sig=wiXxSPZtkxBx0FluWdSp1IJJGc44BgvpbRDWjWAqgBw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA4NiwibmJmIjoxNzk3NzgzNzg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.DB03I11NX7vFa9pbHv_C6PuHolYrFIoCvo4AtUwBGnY&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4843,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:23:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-22-hospital-ward-corridor-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 41,746 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.stl",
+          "size": 2087384,
+          "sha256": "95cba23b858517126b6bd0618f45c5ff32cc141d276257e752157c5829b72218",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/48fe5bc2-2685-4817-ad48-4296cf36c54f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A15%3A32Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A15%3A32Z&ske=2026-12-20T17%3A15%3A32Z&sks=b&skv=2018-11-09&sig=QshU4urZRJmvooIeVJpRrePGN87WjBh0ARsbfS%2B9s3g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA4NywibmJmIjoxNzk3NzgzNzg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.weiDEFFjm2cMuOwz3fdSOyT3-CYHtlYEvG-r2fUnV_c&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2087384,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:23:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-22-hospital-ward-corridor-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module_textures_2k.zip",
+          "size": 4936947,
+          "sha256": "50c66ac5410e6a565a80cbb971718b8ec67449df63adad0a8bb86e4bf41dce86",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/deb12f87-0079-46f9-8ac8-0a9820c05d1b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A00%3A21Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A00%3A11Z&ske=2026-12-20T17%3A00%3A21Z&sks=b&skv=2018-11-09&sig=IThdgQI3a44P2X4A9OCRfIJeoeRifDdKflKkTGcd41I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA4NywibmJmIjoxNzk3NzgzNzg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.weiDEFFjm2cMuOwz3fdSOyT3-CYHtlYEvG-r2fUnV_c&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4936947,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:23:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-22-hospital-ward-corridor-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module_complete.zip",
+          "size": 16619174,
+          "sha256": "5c13ac2210589a3be3533cb82a99b7d424e2efd045505749e21af94e2ccb5cca",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bbb4ea3b-87ce-4091-9f0a-4326a13a8720?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A00%3A52Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A00%3A27Z&ske=2026-12-20T17%3A00%3A52Z&sks=b&skv=2018-11-09&sig=2%2B1FR4lqBX6fvQAxlnlUfMQlzPV8awCYc%2ByHbzO8cRQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTU4NywibmJmIjoxNzk3NzgzNzg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rRYL1wtJoo3EqJDEoxyHwroxro9DuEqDYoMnQOVZO2g&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 16619174,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:23:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "furniture-22-hospital-ward-corridor-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 41,746 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.glb",
+            "size": 6529704,
+            "sha256": "a22d13662651d40f33aa49b4afda37f1bee523d26c25583bf3493269bbc768a3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f505ca35-9de8-46dc-ae3b-c15bd5f9a3ec?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A00%3A33Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A00%3A21Z&ske=2026-12-20T17%3A00%3A33Z&sks=b&skv=2018-11-09&sig=%2FudyGuWZrR87bSyes76tzXZtsKDNd%2FK%2Fso%2FWe4CoZro%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA4NCwibmJmIjoxNzk3NzgzNzg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.DhSDYtXB5dPYsWzSR5g-jla0MvipRfKHu6VAssWFiX8&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6529704,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:23:04Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "furniture-22-hospital-ward-corridor-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module_gltf.zip",
+            "size": 5296657,
+            "sha256": "2af3e89278f71f9408a14c9324e4dfb91078ef8c80389c39efa0d0d380be8cc4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/261954e9-b6f8-40b0-9fa9-3ae89e66e559?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A09%3A58Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A09%3A46Z&ske=2026-12-20T17%3A09%3A58Z&sks=b&skv=2018-11-09&sig=qyXPTQn79Q9LrE2G5RxwrrCXPSVLJ8CbsVuRH93JOcg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA4NSwibmJmIjoxNzk3NzgzNzg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5dqdvoQIwD4QzVa0aE4z0lmVTJMRVuA4pFlVyK47pVA&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5296657,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:23:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "furniture-22-hospital-ward-corridor-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 41,746 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.blend",
+            "size": 5302968,
+            "sha256": "ed080547797deaa53d4540d9d90992570e5bfefc1eb3db0f81fe33c0f6796101",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ece647b2-164e-443e-9232-46286a662656?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A06%3A57Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A06%3A31Z&ske=2026-12-20T17%3A06%3A57Z&sks=b&skv=2018-11-09&sig=8C1nF1AEiL%2B8lNRUbqUSkE6JshvFzsBSU%2Fs4yzA2%2FWw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA4NSwibmJmIjoxNzk3NzgzNzg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5dqdvoQIwD4QzVa0aE4z0lmVTJMRVuA4pFlVyK47pVA&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5302968,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:23:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "furniture-22-hospital-ward-corridor-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 41,746 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.fbx",
+            "size": 1404828,
+            "sha256": "5c44577e9c914772d23c43e8aaac0e71c267a9b84a68b17c0b021915b43179e3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9a256272-8ba8-4211-8975-96c6171aaf93?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A07%3A32Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A06%3A59Z&ske=2026-12-20T17%3A07%3A32Z&sks=b&skv=2018-11-09&sig=3TaTgfrvFPyVOSu3bRpoCfia5q02tImF1NFu5mt35Bc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA4NiwibmJmIjoxNzk3NzgzNzg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.DB03I11NX7vFa9pbHv_C6PuHolYrFIoCvo4AtUwBGnY&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1404828,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:23:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "furniture-22-hospital-ward-corridor-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 41,746 삼각형 · UV/노멀 · mtllib furniture-22-hospital-ward-corridor-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.obj",
+            "size": 3067429,
+            "sha256": "a4407841df604376d5abe274afa1a7570b671c6252a9a65debabd45b716754bf",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3793a628-bfe8-4e4d-ada6-a962f1330486?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A10%3A22Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A09%3A44Z&ske=2026-12-20T17%3A10%3A22Z&sks=b&skv=2018-11-09&sig=4Mm9iogyp4F%2FD48behjqY32pRlAQNzfqcWsVeNsBA5Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA4NiwibmJmIjoxNzk3NzgzNzg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.DB03I11NX7vFa9pbHv_C6PuHolYrFIoCvo4AtUwBGnY&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3067429,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:23:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "furniture-22-hospital-ward-corridor-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.mtl",
+            "size": 4843,
+            "sha256": "3b7904aaa034237796b34b38025370cba2702661d8141bdc773ffc5d8738814a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cb68a2bb-5a60-429d-81ff-36b58bdcae87?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A07%3A26Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A07%3A19Z&ske=2026-12-20T17%3A07%3A26Z&sks=b&skv=2018-11-09&sig=wiXxSPZtkxBx0FluWdSp1IJJGc44BgvpbRDWjWAqgBw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA4NiwibmJmIjoxNzk3NzgzNzg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.DB03I11NX7vFa9pbHv_C6PuHolYrFIoCvo4AtUwBGnY&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4843,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:23:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "furniture-22-hospital-ward-corridor-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 41,746 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.stl",
+            "size": 2087384,
+            "sha256": "95cba23b858517126b6bd0618f45c5ff32cc141d276257e752157c5829b72218",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/48fe5bc2-2685-4817-ad48-4296cf36c54f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A15%3A32Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A15%3A32Z&ske=2026-12-20T17%3A15%3A32Z&sks=b&skv=2018-11-09&sig=QshU4urZRJmvooIeVJpRrePGN87WjBh0ARsbfS%2B9s3g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA4NywibmJmIjoxNzk3NzgzNzg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.weiDEFFjm2cMuOwz3fdSOyT3-CYHtlYEvG-r2fUnV_c&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2087384,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:23:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "furniture-22-hospital-ward-corridor-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module_textures_2k.zip",
+            "size": 4936947,
+            "sha256": "50c66ac5410e6a565a80cbb971718b8ec67449df63adad0a8bb86e4bf41dce86",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/deb12f87-0079-46f9-8ac8-0a9820c05d1b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A00%3A21Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A00%3A11Z&ske=2026-12-20T17%3A00%3A21Z&sks=b&skv=2018-11-09&sig=IThdgQI3a44P2X4A9OCRfIJeoeRifDdKflKkTGcd41I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDA4NywibmJmIjoxNzk3NzgzNzg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.weiDEFFjm2cMuOwz3fdSOyT3-CYHtlYEvG-r2fUnV_c&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4936947,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:23:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "furniture-22-hospital-ward-corridor-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module_complete.zip",
+            "size": 16619174,
+            "sha256": "5c13ac2210589a3be3533cb82a99b7d424e2efd045505749e21af94e2ccb5cca",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bbb4ea3b-87ce-4091-9f0a-4326a13a8720?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A00%3A52Z&rscd=attachment%3B+filename%3Dfurniture-22-hospital-ward-corridor-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A00%3A27Z&ske=2026-12-20T17%3A00%3A52Z&sks=b&skv=2018-11-09&sig=2%2B1FR4lqBX6fvQAxlnlUfMQlzPV8awCYc%2ByHbzO8cRQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTU4NywibmJmIjoxNzk3NzgzNzg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rRYL1wtJoo3EqJDEoxyHwroxro9DuEqDYoMnQOVZO2g&response-content-disposition=attachment%3B%20filename%3Dfurniture-22-hospital-ward-corridor-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 16619174,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:23:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T16:23:08Z"
     },
     {
       "id": "analog-synthesizer-keyboard-stand",
