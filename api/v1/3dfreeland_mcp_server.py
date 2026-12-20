@@ -3042,7 +3042,12 @@ def make_handler(srv):
                     data = open(OPENAPI_PATH, 'rb').read()
                     return self._text(200, data, 'application/json; charset=utf-8')
                 except Exception:
-                    return self._json(404, {'error': 'openapi.json not found at %s' % OPENAPI_PATH})
+                    try:
+                        req = urllib.request.Request(RAW_BASE + '/openapi/openapi.json', headers={'User-Agent': '3dfreeland-mcp/%s' % SERVER_VERSION})
+                        with urllib.request.urlopen(req, timeout=20) as r:
+                            return self._text(200, r.read(), 'application/json; charset=utf-8')
+                    except Exception:
+                        return self._json(404, {'error': 'openapi.json not found at %s (and raw fallback failed)' % OPENAPI_PATH})
             if path == '/api/v1/tools':
                 return self._json(200, {'tools': _tools(srv.idx())})
             if path == '/api/v1/search':

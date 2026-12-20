@@ -118,7 +118,13 @@ function runHttp(core, host = '127.0.0.1', port = 8787) {
           let n = null, err = null; try { const idx = await core.idx(); n = idx.data.assets.length; } catch (e) { err = e.message; }
           return sendJson(res, 200, { status: 'ok', name: SERVER_NAME, title: SERVER_TITLE, version: SERVER_VERSION, runtime: 'node ' + process.version, mcp_protocol: PROTOCOL_VERSION, transports: ['stdio', 'streamable-http (/mcp)', 'sse (/sse)'], assets: n, data_url: core.dataUrl, error: err, time: new Date().toISOString() });
         }
-        if (p === '/openapi.json') { try { return sendText(res, 200, fs.readFileSync(OPENAPI_PATH), 'application/json; charset=utf-8'); } catch { return sendJson(res, 404, { error: 'openapi.json not found at ' + OPENAPI_PATH }); } }
+        if (p === '/openapi.json') {
+          try { return sendText(res, 200, fs.readFileSync(OPENAPI_PATH), 'application/json; charset=utf-8'); }
+          catch {
+            try { const r = await fetch(RAW_BASE + '/openapi/openapi.json', { headers: { 'User-Agent': '3dfreeland-mcp/' + SERVER_VERSION } }); if (r.ok) return sendText(res, 200, Buffer.from(await r.arrayBuffer()), 'application/json; charset=utf-8'); } catch {}
+            return sendJson(res, 404, { error: 'openapi.json not found at ' + OPENAPI_PATH + ' (and raw fallback failed)' });
+          }
+        }
         if (p === '/api/v1/tools') { const idx = await core.idx(); return sendJson(res, 200, { tools: buildToolSchemas(idx.data) }); }
         if (p === '/api/v1/search') {
           const args = { query: q.q || q.query || '' }; for (const k of ['category', 'license', 'format', 'module_spec', 'usecase', 'sort']) if (q[k]) args[k] = q[k]; for (const k of ['max_triangles', 'limit']) if (q[k]) args[k] = +q[k];
