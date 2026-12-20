@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T07:24:21Z",
+  "updated_at": "2026-12-20T07:24:59Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -45090,6 +45090,447 @@
         ]
       },
       "updated_at": "2026-12-20T07:24:21Z"
+    },
+    {
+      "id": "pharmacy-automated-dispensing-machine",
+      "index": 69,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "병원 약국 자동 조제기",
+        "en": "Automated Pharmacy Dispensing Robot & Pick-Up Counter"
+      },
+      "description": "병원 약국 자동 조제기(Automated Pharmacy Dispensing Robot & Pick-Up Counter) — Free 3D Model · Free 3D Asset. 3900 x 2000 x 2906 mm 약국 자동 조제기입니다. 3베이 유리 도어 약품 캐비닛(약품 박스 400여 개가 담긴 6단 선반·틸 선반바), XY 갠트리 로봇(수직 레일·캐리지·진공 흡착 그리퍼·케이블체인), 전면 스테인리스 수령 카운터(약봉투·처방전·바코드 스캐너·라벨 프린터), 수령 트레이와 배출 약품·라벨지, 픽업 사인, 약국 모니터(ui_pharm 화면), 3색 상태등·비상정지 제어함, 후면 서비스 도어·벤트, 3DF PHARMACY 간판과 적십자 배지가 포함됩니다. 크기 3.900 x 2.000 x 2.906 m · 삼각형 53,574개 · 오브젝트 623개 · 재질 32개 · PBR 텍스처 10세트(alu_brushed·chrome·formcrete·grille·plaster·powder_black·powderw·rubber·steel_brushed·ui_pharm). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-69-pharmacy-automated-dispensing-machine · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 병원·약국·의료 설비 아키비즈, 제약 자동화 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "약국",
+        "자동조제기",
+        "조제로봇",
+        "약품선반",
+        "처방약",
+        "병원",
+        "의료장비",
+        "자동화",
+        "아키비즈",
+        "Pharmacy Robot",
+        "Dispensing Machine",
+        "Medicine Cabinet",
+        "Prescription",
+        "Hospital",
+        "Automation",
+        "Kiosk",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/pharmacy-automated-dispensing-machine",
+      "previews": [],
+      "specs": {
+        "triangles": 53574,
+        "objects": 623,
+        "materials": 32,
+        "dimensions_mm": [
+          3900,
+          2000,
+          2906
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "chrome",
+          "formcrete",
+          "grille",
+          "plaster",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "steel_brushed",
+          "ui_pharm"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-69-pharmacy-automated-dispensing-machine",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-69-pharmacy-automated-dispensing-machine",
+        "release_id": 489796654,
+        "title": "병원 약국 자동 조제기 (Automated Pharmacy Dispensing Robot & Pick-Up Counter) — 원본 53,574 tris · 2K PBR",
+        "published_at": "2026-12-20T07:24:36Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-69-pharmacy-automated-dispensing-machine.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 53,574 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine.glb",
+          "size": 6435084,
+          "sha256": "c24eb9e10c924c712748807c2270f2f48bcab7ee0ee86ad1ba2b7f39723d3bfb",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/22ff110c-5a0c-4b84-abde-e667f6df6ce6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T07%3A58%3A11Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T06%3A57%3A14Z&ske=2026-12-20T07%3A58%3A11Z&sks=b&skv=2018-11-09&sig=JmEYplnibf8NX8KXSfk6mIKO4L%2FWEeTUzBmBHHazkZk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTc5NiwibmJmIjoxNzk3NzUxNDk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.G7vO31xer-YshbhxX_UCWxf_j2lZaQslKKpMV-Chgik&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6435084,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:24:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-69-pharmacy-automated-dispensing-machine_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine_gltf.zip",
+          "size": 4855336,
+          "sha256": "a5dcee28229b89eaeb49575a27f04746f3a949bbe9b4d6e1e3a63e74d066df00",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0f98d514-bf5f-4d55-8360-c05507b6a593?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T07%3A58%3A06Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T06%3A57%3A41Z&ske=2026-12-20T07%3A58%3A06Z&sks=b&skv=2018-11-09&sig=u9AkZUK3Bi%2BJeth3ChYB3%2B%2BkHXWqGAt6VVNS%2F2zVzrY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTc5NiwibmJmIjoxNzk3NzUxNDk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.G7vO31xer-YshbhxX_UCWxf_j2lZaQslKKpMV-Chgik&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4855336,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:24:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-69-pharmacy-automated-dispensing-machine.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 53,574 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine.blend",
+          "size": 4809191,
+          "sha256": "52fcb28b0abc9e8df62442682bd412812127637d70821f1e79c5aa4ebcf0d097",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b501efa3-aade-4ff2-8de5-8513ae7d18a9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A21%3A01Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A20%3A20Z&ske=2026-12-20T08%3A21%3A01Z&sks=b&skv=2018-11-09&sig=N3wK%2FIz9dxlB%2Bd5%2BvT9Z0kSjSwu0vKb18wktEsEPHqg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTc5NywibmJmIjoxNzk3NzUxNDk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZCHn8BYVGPk9z4xemLPhyYBc8do0F-jQw-ePBtjiwnI&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4809191,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:24:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-69-pharmacy-automated-dispensing-machine.fbx",
+          "format": "FBX",
+          "description": "FBX · 53,574 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine.fbx",
+          "size": 2513260,
+          "sha256": "6a31ec175d4f519265dad7e80e8a540366f7512fc6dadaf0d457d36af37b57d7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9414959c-7f76-4ded-9c3a-5da6b172849f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A12%3A06Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A11%3A52Z&ske=2026-12-20T08%3A12%3A06Z&sks=b&skv=2018-11-09&sig=6k15oBstr%2BHx4zZMXejiE3zZyRq6NWIN5oENoNw8zlc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTc5NywibmJmIjoxNzk3NzUxNDk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZCHn8BYVGPk9z4xemLPhyYBc8do0F-jQw-ePBtjiwnI&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2513260,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:24:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-69-pharmacy-automated-dispensing-machine.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 53,574 삼각형 · UV/노멀 · mtllib props-69-pharmacy-automated-dispensing-machine.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine.obj",
+          "size": 4306405,
+          "sha256": "64d87711cc5b383cc2349571646f17b8b9531f79f7b6041dfe60562f125950aa",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/98d44ca1-c084-4aa5-a38e-ce218d1183b3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A12%3A17Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A11%3A42Z&ske=2026-12-20T08%3A12%3A17Z&sks=b&skv=2018-11-09&sig=8kKQ58wbNkk%2BljcfWUYvsTIQgMvR0K2N9rBAATg%2BrfI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTc5OCwibmJmIjoxNzk3NzUxNDk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VJyWaUsjdvKfF3mzWtYPLoW4iJMX1zqR9KcrYDdzvQ4&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4306405,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:24:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-69-pharmacy-automated-dispensing-machine.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine.mtl",
+          "size": 6389,
+          "sha256": "c1c8de04a2a2338a6c26040bf5e4d0ae5e5a0e265f49a123a4789fa284034677",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/429c8443-e2a9-4688-9486-0ec6f45326e4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A01%3A23Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A00%3A53Z&ske=2026-12-20T08%3A01%3A23Z&sks=b&skv=2018-11-09&sig=3pf5UTJkFAzz7uS2LTnFnVSlrY8rYkPTSwwlM1GRqxU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTc5OCwibmJmIjoxNzk3NzUxNDk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VJyWaUsjdvKfF3mzWtYPLoW4iJMX1zqR9KcrYDdzvQ4&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6389,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:24:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-69-pharmacy-automated-dispensing-machine.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 53,574 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine.stl",
+          "size": 2678784,
+          "sha256": "193596126b981eb7d42a3b2a964e5264857abfa84dcf7d9114b01d173e3766f0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/754ef835-17fc-4253-b2e0-9d891bce8da0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A13%3A06Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A12%3A40Z&ske=2026-12-20T08%3A13%3A06Z&sks=b&skv=2018-11-09&sig=nxk7KJ4z4ZkxLeDq1wwN9xVQcIrNyfPmXCz01itkkj0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTc5OCwibmJmIjoxNzk3NzUxNDk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VJyWaUsjdvKfF3mzWtYPLoW4iJMX1zqR9KcrYDdzvQ4&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2678784,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:24:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-69-pharmacy-automated-dispensing-machine_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine_textures_2k.zip",
+          "size": 4471167,
+          "sha256": "b6e574abe21f3aa11fdf075788a77678571cfcae7d83f02ecb5549c80ec3dc71",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6d82fd95-138c-4ed2-9cb4-c3db0fa0c1eb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A23%3A19Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A23%3A11Z&ske=2026-12-20T08%3A23%3A19Z&sks=b&skv=2018-11-09&sig=I8FWpnKfBbzFymTHBrO8jKSCE3jadRDXwT45C5yKSBM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTc5OSwibmJmIjoxNzk3NzUxNDk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pIUn-mesaiGGBuNy-ton0TtVxVrqFeGmKyQeEgN5gqI&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4471167,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:24:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-69-pharmacy-automated-dispensing-machine_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine_complete.zip",
+          "size": 15635379,
+          "sha256": "957b5853ad4685fe9f91ebb28f97a84374b4b9e9e21376b17e8f2e822cc7389c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/02751104-b2e0-4f1b-9517-07bfec760146?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A24%3A20Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A23%3A30Z&ske=2026-12-20T08%3A24%3A20Z&sks=b&skv=2018-11-09&sig=TNShefBRLb%2Bjk5q27wlWR9mahT394I6sv9k4RWErKjo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MzI5OSwibmJmIjoxNzk3NzUxNDk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._XIm1bX-s6dbfnVA6NY89iuEe-Sphk0lTGwhYTiOw4I&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 15635379,
+            "size_matches": true,
+            "checked_at": "2026-12-20T07:24:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-69-pharmacy-automated-dispensing-machine.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 53,574 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine.glb",
+            "size": 6435084,
+            "sha256": "c24eb9e10c924c712748807c2270f2f48bcab7ee0ee86ad1ba2b7f39723d3bfb",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/22ff110c-5a0c-4b84-abde-e667f6df6ce6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T07%3A58%3A11Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T06%3A57%3A14Z&ske=2026-12-20T07%3A58%3A11Z&sks=b&skv=2018-11-09&sig=JmEYplnibf8NX8KXSfk6mIKO4L%2FWEeTUzBmBHHazkZk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTc5NiwibmJmIjoxNzk3NzUxNDk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.G7vO31xer-YshbhxX_UCWxf_j2lZaQslKKpMV-Chgik&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6435084,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:24:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-69-pharmacy-automated-dispensing-machine_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine_gltf.zip",
+            "size": 4855336,
+            "sha256": "a5dcee28229b89eaeb49575a27f04746f3a949bbe9b4d6e1e3a63e74d066df00",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0f98d514-bf5f-4d55-8360-c05507b6a593?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T07%3A58%3A06Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T06%3A57%3A41Z&ske=2026-12-20T07%3A58%3A06Z&sks=b&skv=2018-11-09&sig=u9AkZUK3Bi%2BJeth3ChYB3%2B%2BkHXWqGAt6VVNS%2F2zVzrY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTc5NiwibmJmIjoxNzk3NzUxNDk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.G7vO31xer-YshbhxX_UCWxf_j2lZaQslKKpMV-Chgik&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4855336,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:24:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-69-pharmacy-automated-dispensing-machine.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 53,574 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine.blend",
+            "size": 4809191,
+            "sha256": "52fcb28b0abc9e8df62442682bd412812127637d70821f1e79c5aa4ebcf0d097",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b501efa3-aade-4ff2-8de5-8513ae7d18a9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A21%3A01Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A20%3A20Z&ske=2026-12-20T08%3A21%3A01Z&sks=b&skv=2018-11-09&sig=N3wK%2FIz9dxlB%2Bd5%2BvT9Z0kSjSwu0vKb18wktEsEPHqg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTc5NywibmJmIjoxNzk3NzUxNDk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZCHn8BYVGPk9z4xemLPhyYBc8do0F-jQw-ePBtjiwnI&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4809191,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:24:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-69-pharmacy-automated-dispensing-machine.fbx",
+            "format": "FBX",
+            "description": "FBX · 53,574 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine.fbx",
+            "size": 2513260,
+            "sha256": "6a31ec175d4f519265dad7e80e8a540366f7512fc6dadaf0d457d36af37b57d7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9414959c-7f76-4ded-9c3a-5da6b172849f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A12%3A06Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A11%3A52Z&ske=2026-12-20T08%3A12%3A06Z&sks=b&skv=2018-11-09&sig=6k15oBstr%2BHx4zZMXejiE3zZyRq6NWIN5oENoNw8zlc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTc5NywibmJmIjoxNzk3NzUxNDk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZCHn8BYVGPk9z4xemLPhyYBc8do0F-jQw-ePBtjiwnI&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2513260,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:24:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-69-pharmacy-automated-dispensing-machine.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 53,574 삼각형 · UV/노멀 · mtllib props-69-pharmacy-automated-dispensing-machine.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine.obj",
+            "size": 4306405,
+            "sha256": "64d87711cc5b383cc2349571646f17b8b9531f79f7b6041dfe60562f125950aa",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/98d44ca1-c084-4aa5-a38e-ce218d1183b3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A12%3A17Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A11%3A42Z&ske=2026-12-20T08%3A12%3A17Z&sks=b&skv=2018-11-09&sig=8kKQ58wbNkk%2BljcfWUYvsTIQgMvR0K2N9rBAATg%2BrfI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTc5OCwibmJmIjoxNzk3NzUxNDk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VJyWaUsjdvKfF3mzWtYPLoW4iJMX1zqR9KcrYDdzvQ4&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4306405,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:24:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-69-pharmacy-automated-dispensing-machine.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine.mtl",
+            "size": 6389,
+            "sha256": "c1c8de04a2a2338a6c26040bf5e4d0ae5e5a0e265f49a123a4789fa284034677",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/429c8443-e2a9-4688-9486-0ec6f45326e4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A01%3A23Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A00%3A53Z&ske=2026-12-20T08%3A01%3A23Z&sks=b&skv=2018-11-09&sig=3pf5UTJkFAzz7uS2LTnFnVSlrY8rYkPTSwwlM1GRqxU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTc5OCwibmJmIjoxNzk3NzUxNDk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VJyWaUsjdvKfF3mzWtYPLoW4iJMX1zqR9KcrYDdzvQ4&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6389,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:24:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-69-pharmacy-automated-dispensing-machine.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 53,574 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine.stl",
+            "size": 2678784,
+            "sha256": "193596126b981eb7d42a3b2a964e5264857abfa84dcf7d9114b01d173e3766f0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/754ef835-17fc-4253-b2e0-9d891bce8da0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A13%3A06Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A12%3A40Z&ske=2026-12-20T08%3A13%3A06Z&sks=b&skv=2018-11-09&sig=nxk7KJ4z4ZkxLeDq1wwN9xVQcIrNyfPmXCz01itkkj0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTc5OCwibmJmIjoxNzk3NzUxNDk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VJyWaUsjdvKfF3mzWtYPLoW4iJMX1zqR9KcrYDdzvQ4&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2678784,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:24:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-69-pharmacy-automated-dispensing-machine_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine_textures_2k.zip",
+            "size": 4471167,
+            "sha256": "b6e574abe21f3aa11fdf075788a77678571cfcae7d83f02ecb5549c80ec3dc71",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6d82fd95-138c-4ed2-9cb4-c3db0fa0c1eb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A23%3A19Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A23%3A11Z&ske=2026-12-20T08%3A23%3A19Z&sks=b&skv=2018-11-09&sig=I8FWpnKfBbzFymTHBrO8jKSCE3jadRDXwT45C5yKSBM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MTc5OSwibmJmIjoxNzk3NzUxNDk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pIUn-mesaiGGBuNy-ton0TtVxVrqFeGmKyQeEgN5gqI&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4471167,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:24:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-69-pharmacy-automated-dispensing-machine_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-69-pharmacy-automated-dispensing-machine/props-69-pharmacy-automated-dispensing-machine_complete.zip",
+            "size": 15635379,
+            "sha256": "957b5853ad4685fe9f91ebb28f97a84374b4b9e9e21376b17e8f2e822cc7389c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/02751104-b2e0-4f1b-9517-07bfec760146?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T08%3A24%3A20Z&rscd=attachment%3B+filename%3Dprops-69-pharmacy-automated-dispensing-machine_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T07%3A23%3A30Z&ske=2026-12-20T08%3A24%3A20Z&sks=b&skv=2018-11-09&sig=TNShefBRLb%2Bjk5q27wlWR9mahT394I6sv9k4RWErKjo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1MzI5OSwibmJmIjoxNzk3NzUxNDk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._XIm1bX-s6dbfnVA6NY89iuEe-Sphk0lTGwhYTiOw4I&response-content-disposition=attachment%3B%20filename%3Dprops-69-pharmacy-automated-dispensing-machine_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 15635379,
+              "size_matches": true,
+              "checked_at": "2026-12-20T07:24:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T07:24:59Z"
     }
   ]
 }
