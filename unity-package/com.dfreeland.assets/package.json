@@ -1,0 +1,31 @@
+{
+  "name": "com.dfreeland.assets",
+  "version": "1.0.0",
+  "displayName": "3DFreeland Free 3D Assets",
+  "description": "Search 3DFreeland's free CC BY 4.0 3D assets inside the Unity Editor (Window > 3DFreeland > Asset Browser) and import them into the open scene in one click: GLB via glTFast, or OBJ + MTL + 2K PBR textures as a built-in fallback. Live api/v1/assets.json catalog with an offline cache in Library/3DFreelandCache/.",
+  "unity": "2021.3",
+  "unityRelease": "0f1",
+  "keywords": [
+    "3d",
+    "assets",
+    "free",
+    "cc-by-4.0",
+    "model",
+    "browser",
+    "importer",
+    "glb",
+    "obj",
+    "pbr"
+  ],
+  "author": {
+    "name": "3DFreeland (최건주)",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets"
+  },
+  "license": "MIT",
+  "type": "tool",
+  "hideInEditor": false,
+  "documentationUrl": "https://github.com/rjswnto789-sketch/3dfreeland-assets/blob/main/unity-package/com.dfreeland.assets/README.md",
+  "changelogUrl": "https://github.com/rjswnto789-sketch/3dfreeland-assets/blob/main/unity-package/com.dfreeland.assets/CHANGELOG.md",
+  "licensesUrl": "https://github.com/rjswnto789-sketch/3dfreeland-assets/blob/main/LICENSE-CODE",
+  "dependencies": {}
+}

@@ -15,6 +15,7 @@
 catalog/
   assets.json          # 에셋 메타데이터 · SHA-256 · Release 직링크 인덱스
   previews/            # 에셋 대표 미리보기 (WebP)
+  thumbs-jpg/          # WebP를 못 읽는 클라이언트(Unity)용 JPEG 썸네일 <id>.jpg (560px · 80%)
 README.md
 LICENSE
 ```
@@ -270,15 +271,16 @@ curl -X POST http://127.0.0.1:8787/api/v1/scene -H 'Content-Type: application/js
 
 ---
 
-## 9. 자동화 툴킷 & Blender · Godot 애드온
+## 9. 자동화 툴킷 & Blender · Godot · Unity 애드온
 
-반복 업무 자동화 CLI와 Blender N-패널 애드온, Godot 4.x 에디터 플러그인을 함께 배포합니다. 코드 라이선스는 MIT([`LICENSE-CODE`](LICENSE-CODE)), 3D 에셋은 CC BY 4.0입니다.
+반복 업무 자동화 CLI와 Blender N-패널 애드온, Godot 4.x 에디터 플러그인, Unity 에디터 플러그인을 함께 배포합니다. 코드 라이선스는 MIT([`LICENSE-CODE`](LICENSE-CODE)), 3D 에셋은 CC BY 4.0입니다.
 
 | 경로 | 설명 |
 | --- | --- |
 | [`tools/automation/`](tools/automation/) | 단일 CLI 파이프라인 `python3 -m tools.automation` — 표준 에셋 스키마·검증, 한/영 SEO·JSON-LD(`3DModel`+`ItemList`+`FAQPage`), `sitemap.xml`, Blogger HTML 패키지, Pinterest/X 배치 결과물(JSON·CSV·이미지), API 동기화, 미디어 헬퍼(tex2k·webp·webglb·p3lib) |
 | [`blender-addon/`](blender-addon/) | Blender 4.x / 5.0 애드온 — 3DFreeland N-패널에서 키워드·카테고리 검색(실시간 API + 오프라인 캐시), 썸네일·메타·삼각형·규격·CC BY 4.0 표시, 원클릭 GLB 임포트(씬 원점 또는 3D 커서, 바닥 Z=0 정렬) |
 | [`godot-addon/`](godot-addon/) | Godot 4.x 에디터 플러그인(`addons/3dfreeland/`) — 독에서 키워드(한/영)·카테고리·정렬 검색(실시간 API + `user://3dfreeland_cache/` 오프라인 캐시), 썸네일·삼각형·크기(m)·CC BY 4.0 표시, **원클릭 GLB 임포트**(크기/SHA-256 검증 → `res://assets/3dfreeland/<id>.glb` → 현재 3D 씬에 `Node3D` 홀더 배치, 바닥 y=0) |
+| [`unity-package/`](unity-package/) | Unity 2021.3+ 에디터 플러그인(UPM `com.dfreeland.assets` · `.unitypackage`) — **Window > 3DFreeland > Asset Browser**에서 키워드(한/영)·카테고리·정렬 검색(실시간 API + `Library/3DFreelandCache/` 오프라인 캐시), 썸네일(`catalog/thumbs-jpg/`)·삼각형·크기(m)·CC BY 4.0 표시, **원클릭 임포트**(크기/SHA-256 검증 → `Assets/3DFreeland/<id>.glb` → glTFast 임포트, 미설치 시 **OBJ + MTL + 2K 텍스처 폴백** → 현재 씬에 `3DFreeland_<id>` 홀더 배치, 바닥 y=0, `DFreelandMetadata` 기록) |
 
 ### Blender 애드온 설치
 
@@ -294,6 +296,15 @@ curl -X POST http://127.0.0.1:8787/api/v1/scene -H 'Content-Type: application/js
 
 검증: Godot 4.8-stable · 4.3-stable에서 기능 테스트 53/53 + 에디터 통합 테스트 9/9 통과(스크립트 오류 0). 자세한 내용은 [`godot-addon/addons/3dfreeland/README.md`](godot-addon/addons/3dfreeland/README.md).
 
+### Unity 에디터 플러그인 설치
+
+1. **UPM git URL**: Package Manager > **+** > **Add package from git URL...** → `https://github.com/rjswnto789-sketch/3dfreeland-assets.git?path=/unity-package/com.dfreeland.assets#main`
+   (또는 [Releases `unity-addon-v1.0.0`](https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/unity-addon-v1.0.0)의 `com.dfreeland.assets-1.0.0.tgz`를 **Add package from tarball...**, `3dfreeland_unity_package.zip`을 풀어 `<Project>/Packages/com.dfreeland.assets/`, `3DFreelandAssetsUnity-1.0.0.unitypackage`를 **Assets > Import Package > Custom Package...**)
+2. 메뉴 **Window > 3DFreeland > Asset Browser** → 검색 → 에셋 선택 → **원클릭 임포트 (GLB/OBJ → 씬 배치)**
+3. GLB 임포트에는 glTFast(`com.unity.cloud.gltfast`)가 필요하며 창에서 감지·원클릭 설치를 안내합니다. 미설치 시 OBJ + MTL + 2K 텍스처 폴백으로 임포트합니다.
+
+검증: Roslyn C# 9 컴파일(Unity API 스텁, 경고 0) · tree-sitter 구문 오류 0 · 로직 테스트 59/59(실카탈로그 274종 검색·정렬·요약, SHA-256 검증/불일치 거부, web GLB 해시 기록, TEXTURE_2K ZIP 추출 50장, 썸네일 274장) · zip/tgz/.unitypackage 패키징 일치 검증. 자세한 내용은 [`unity-package/com.dfreeland.assets/README.md`](unity-package/com.dfreeland.assets/README.md).
+
 ### 자동화 툴킷 빠른 실행
 
 ```bash
@@ -304,4 +315,4 @@ python3 -m tools.automation pipeline --latest 10 --out dist/automation --dry-run
 python3 -m unittest tools.automation.tests.test_dryrun -v
 ```
 
-자세한 사용법은 [`tools/automation/README.md`](tools/automation/README.md), [`blender-addon/README.md`](blender-addon/README.md), [`godot-addon/addons/3dfreeland/README.md`](godot-addon/addons/3dfreeland/README.md)를 보세요.
+자세한 사용법은 [`tools/automation/README.md`](tools/automation/README.md), [`blender-addon/README.md`](blender-addon/README.md), [`godot-addon/addons/3dfreeland/README.md`](godot-addon/addons/3dfreeland/README.md), [`unity-package/com.dfreeland.assets/README.md`](unity-package/com.dfreeland.assets/README.md)를 보세요.

@@ -1,0 +1,18 @@
+{
+    "name": "com.dfreeland.assets.Editor",
+    "rootNamespace": "DFreeland.Assets.Editor",
+    "references": [
+        "com.dfreeland.assets.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
