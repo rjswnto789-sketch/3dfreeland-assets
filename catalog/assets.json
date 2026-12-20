@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T19:29:42Z",
+  "updated_at": "2026-12-20T19:30:18Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -89919,6 +89919,444 @@
         ]
       },
       "updated_at": "2026-12-20T05:47:20Z"
+    },
+    {
+      "id": "indoor-pool-lane-starting-block-module",
+      "index": 61,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "실내 수영장 레인·스타트대 모듈",
+        "en": "Indoor Pool Lane and Starting Block Module"
+      },
+      "description": "실내 수영장 레인·스타트대 모듈(Indoor Pool Lane and Starting Block Module) — Free 3D Model · Free 3D Asset. 8280 x 8584 x 4900 mm(그리드 2 m) 실내 수영장 레인·스타트대 모듈입니다. 모자이크 타일 6.4 x 5.4 m 수조(수심 1.45 m·진남색 레인 중심선과 T 끝·수위 밴드·오버플로우 그레이트·터치패드 6면·반투명 수면·거품), 출발대 3기(받침·기둥·경사 미끄럼 상판·배영 레지·번호 1~3·출발 그립·타이밍 배선·안전 매트), 레인 부표 로프 4줄(빨강·노랑·흰색·연파랑 부표), 스테인리스 풀 사다리 2기, 배영 깃발 줄(삼각기 17개), 감시의자(구조 튜브·호루라기), 페이스 클럭, DEPTH 2.0 m 표지판, 구명환 거치대, 레인 로프 릴 카트, 데크 벤치가 포함됩니다. 크기 8.300 x 8.344 x 4.900 m · 삼각형 28,282개 · 오브젝트 317개 · 재질 23개 · PBR 텍스처 7세트(grate·granite·pool_tile·rubber·steel_brushed·terrazzo·whiteoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-61-indoor-pool-lane-starting-block-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 수영장·체육관 아키비즈, 스포츠 게임·VR, 수영 대회 시각화 용도로 사용할 수 있습니다.",
+      "tags": [
+        "수영장",
+        "레인",
+        "스타트대",
+        "수조",
+        "부표",
+        "배영깃발",
+        "사다리",
+        "페이스클럭",
+        "감시의자",
+        "모자이크타일",
+        "모듈형",
+        "Swimming Pool",
+        "Starting Block",
+        "Lane",
+        "Pool Deck",
+        "Aquatic Center",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/indoor-pool-lane-starting-block-module",
+      "previews": [],
+      "specs": {
+        "triangles": 28282,
+        "objects": 317,
+        "materials": 23,
+        "dimensions_mm": [
+          8300,
+          8344,
+          4900
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "grate",
+          "granite",
+          "pool_tile",
+          "rubber",
+          "steel_brushed",
+          "terrazzo",
+          "whiteoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-61-indoor-pool-lane-starting-block-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-61-indoor-pool-lane-starting-block-module",
+        "release_id": 490335202,
+        "title": "실내 수영장 레인·스타트대 모듈 (Indoor Pool Lane and Starting Block Module) — 원본 28,282 tris · 2K PBR",
+        "published_at": "2026-12-20T19:29:56Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-61-indoor-pool-lane-starting-block-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 28,282 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.glb",
+          "size": 6435068,
+          "sha256": "85fa937f6e28a09aa321f6c6d507105de1c29bd9040a5e51ee9d2b48f65f31f2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/16dedee3-f0fa-45d3-969e-30892ee56c9c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A31%3A03Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A30%3A07Z&ske=2026-12-20T20%3A31%3A03Z&sks=b&skv=2018-11-09&sig=yuc7Gs8eSoBJ1kOR0SmMpQhnhLdaEE8x0x5fojRc05I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTMxNSwibmJmIjoxNzk3Nzk1MDE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4S3sFG2O_3VbGdri2Lfo7Ykkqpbcbaqj9RJsffnEzjk&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6435068,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:30:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-61-indoor-pool-lane-starting-block-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module_gltf.zip",
+          "size": 5423112,
+          "sha256": "27d7ffdd5e56d97db0d70c4d7355cff485f19bf92ae39356d8229b604c7fdaad",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d8c60832-f034-4ec0-94a3-013d84bab709?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A27%3A59Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A27%3A57Z&ske=2026-12-20T20%3A27%3A59Z&sks=b&skv=2018-11-09&sig=62C0FLKoYMnmH%2BbfKjiK7LiFVKTHn1GG6waJkrDOt%2FA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTMxNSwibmJmIjoxNzk3Nzk1MDE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4S3sFG2O_3VbGdri2Lfo7Ykkqpbcbaqj9RJsffnEzjk&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5423112,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:30:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-61-indoor-pool-lane-starting-block-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 28,282 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.blend",
+          "size": 5443236,
+          "sha256": "2fc29bc561b7409a9c08287726c723ff140e13be2de8fc48cfd158c8cb63f50d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e2d194f7-7a5e-476a-a4fa-60190db514be?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A04%3A43Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A04%3A20Z&ske=2026-12-20T20%3A04%3A43Z&sks=b&skv=2018-11-09&sig=yvvU8RMg%2FstxCiBkOV3MASZVz%2Bxw%2BWT7xNEJkHqjdQs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTMxNiwibmJmIjoxNzk3Nzk1MDE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hT8_GKNAGWeC-YkZwsu3nKDE2Huh40P7CdkxNXz6qUQ&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5443236,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:30:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-61-indoor-pool-lane-starting-block-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 28,282 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.fbx",
+          "size": 1226844,
+          "sha256": "8e8d369de0f74e46386786050aff7bf61d8eb578ac16f0f15624b9c96a543b65",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/31339e25-8e75-437c-9c97-033f18b93d92?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A12%3A57Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A36Z&ske=2026-12-20T20%3A12%3A57Z&sks=b&skv=2018-11-09&sig=w8Vf5hzyelYb%2BE2RmpnCO6YJ2G62agZUYgf5SGuRbWM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTMxNiwibmJmIjoxNzk3Nzk1MDE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hT8_GKNAGWeC-YkZwsu3nKDE2Huh40P7CdkxNXz6qUQ&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1226844,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:30:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-61-indoor-pool-lane-starting-block-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 28,282 삼각형 · UV/노멀 · mtllib arch-61-indoor-pool-lane-starting-block-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.obj",
+          "size": 2016234,
+          "sha256": "82a174de15e513e4cf986fdc41f249e743ff2449c267d8d03aaaf10c47741c56",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/78e7627e-03b0-4272-b12f-8bd765ad0bf6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A15%3A46Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A15%3A07Z&ske=2026-12-20T20%3A15%3A46Z&sks=b&skv=2018-11-09&sig=TABmckRxJrz8i7nZRg4u%2FL5XuhrYpXQH8XRqYcUbMCY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTMxNiwibmJmIjoxNzk3Nzk1MDE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hT8_GKNAGWeC-YkZwsu3nKDE2Huh40P7CdkxNXz6qUQ&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2016234,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:30:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-61-indoor-pool-lane-starting-block-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.mtl",
+          "size": 4139,
+          "sha256": "5987e205315402d3ba697da36cae4c4937cfca744e3a1b5a0066355b3d13cfb7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bc2ca110-6687-4c7c-af8a-728c2001c42e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A20%3A28Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A20%3A02Z&ske=2026-12-20T20%3A20%3A28Z&sks=b&skv=2018-11-09&sig=NJiTz3QvMxzyvnE4oGT0Aj6xe4HMglzG4tg5kK6ZOGQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTMxNywibmJmIjoxNzk3Nzk1MDE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iTbXtrbq3YMM5nMeybrZow6AkMN7kknPFShD9qS82Ec&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4139,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:30:17Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-61-indoor-pool-lane-starting-block-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 28,282 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.stl",
+          "size": 1414184,
+          "sha256": "947e8ed92a8f33961a189e60de656592a0fe1e008499fe006f74812a5e600884",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/162609ed-c55c-4aaf-ba9e-ce414d07863d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A29%3A48Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A29%3A16Z&ske=2026-12-20T20%3A29%3A48Z&sks=b&skv=2018-11-09&sig=7KAunOkPuqoN77Xud%2BOgKKmr4FLWqkjczsDHwyodMvU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTMxNywibmJmIjoxNzk3Nzk1MDE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iTbXtrbq3YMM5nMeybrZow6AkMN7kknPFShD9qS82Ec&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1414184,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:30:17Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-61-indoor-pool-lane-starting-block-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module_textures_2k.zip",
+          "size": 5315970,
+          "sha256": "d8365da30b00f0feaba06469f9fc89a89d5978c92cd25f37f452b008973b706b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4fb6f44a-f436-40ab-934c-065acb2c2a4c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A24%3A06Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A23%3A24Z&ske=2026-12-20T20%3A24%3A06Z&sks=b&skv=2018-11-09&sig=CfORuCsu5OzZ4FMiC%2FuqeCyOm9jWNab6oUgredxVyog%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTMxNywibmJmIjoxNzk3Nzk1MDE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iTbXtrbq3YMM5nMeybrZow6AkMN7kknPFShD9qS82Ec&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5315970,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:30:17Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-61-indoor-pool-lane-starting-block-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module_complete.zip",
+          "size": 16370046,
+          "sha256": "5759d1dec51202506067c05ba16c581240d6530c1ee0984f6c3dcdb5772ac69e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e29e8c0a-4cd3-40c4-bdf1-072829185d74?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A28%3A37Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A27%3A56Z&ske=2026-12-20T20%3A28%3A37Z&sks=b&skv=2018-11-09&sig=ID8SzzBfAE2efRAS4fCeM3FIoppMRPU%2FfYHaC2euP0g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NjgxOCwibmJmIjoxNzk3Nzk1MDE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FqQSbKyFx3HyxpWmEUK4k_8e_YSvwPtw27rfMtIYb4Y&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 16370046,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:30:18Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-61-indoor-pool-lane-starting-block-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 28,282 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.glb",
+            "size": 6435068,
+            "sha256": "85fa937f6e28a09aa321f6c6d507105de1c29bd9040a5e51ee9d2b48f65f31f2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/16dedee3-f0fa-45d3-969e-30892ee56c9c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A31%3A03Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A30%3A07Z&ske=2026-12-20T20%3A31%3A03Z&sks=b&skv=2018-11-09&sig=yuc7Gs8eSoBJ1kOR0SmMpQhnhLdaEE8x0x5fojRc05I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTMxNSwibmJmIjoxNzk3Nzk1MDE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4S3sFG2O_3VbGdri2Lfo7Ykkqpbcbaqj9RJsffnEzjk&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6435068,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:30:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-61-indoor-pool-lane-starting-block-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module_gltf.zip",
+            "size": 5423112,
+            "sha256": "27d7ffdd5e56d97db0d70c4d7355cff485f19bf92ae39356d8229b604c7fdaad",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d8c60832-f034-4ec0-94a3-013d84bab709?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A27%3A59Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A27%3A57Z&ske=2026-12-20T20%3A27%3A59Z&sks=b&skv=2018-11-09&sig=62C0FLKoYMnmH%2BbfKjiK7LiFVKTHn1GG6waJkrDOt%2FA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTMxNSwibmJmIjoxNzk3Nzk1MDE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4S3sFG2O_3VbGdri2Lfo7Ykkqpbcbaqj9RJsffnEzjk&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5423112,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:30:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-61-indoor-pool-lane-starting-block-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 28,282 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.blend",
+            "size": 5443236,
+            "sha256": "2fc29bc561b7409a9c08287726c723ff140e13be2de8fc48cfd158c8cb63f50d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e2d194f7-7a5e-476a-a4fa-60190db514be?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A04%3A43Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A04%3A20Z&ske=2026-12-20T20%3A04%3A43Z&sks=b&skv=2018-11-09&sig=yvvU8RMg%2FstxCiBkOV3MASZVz%2Bxw%2BWT7xNEJkHqjdQs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTMxNiwibmJmIjoxNzk3Nzk1MDE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hT8_GKNAGWeC-YkZwsu3nKDE2Huh40P7CdkxNXz6qUQ&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5443236,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:30:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-61-indoor-pool-lane-starting-block-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 28,282 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.fbx",
+            "size": 1226844,
+            "sha256": "8e8d369de0f74e46386786050aff7bf61d8eb578ac16f0f15624b9c96a543b65",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/31339e25-8e75-437c-9c97-033f18b93d92?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A12%3A57Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A36Z&ske=2026-12-20T20%3A12%3A57Z&sks=b&skv=2018-11-09&sig=w8Vf5hzyelYb%2BE2RmpnCO6YJ2G62agZUYgf5SGuRbWM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTMxNiwibmJmIjoxNzk3Nzk1MDE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hT8_GKNAGWeC-YkZwsu3nKDE2Huh40P7CdkxNXz6qUQ&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1226844,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:30:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-61-indoor-pool-lane-starting-block-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 28,282 삼각형 · UV/노멀 · mtllib arch-61-indoor-pool-lane-starting-block-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.obj",
+            "size": 2016234,
+            "sha256": "82a174de15e513e4cf986fdc41f249e743ff2449c267d8d03aaaf10c47741c56",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/78e7627e-03b0-4272-b12f-8bd765ad0bf6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A15%3A46Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A15%3A07Z&ske=2026-12-20T20%3A15%3A46Z&sks=b&skv=2018-11-09&sig=TABmckRxJrz8i7nZRg4u%2FL5XuhrYpXQH8XRqYcUbMCY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTMxNiwibmJmIjoxNzk3Nzk1MDE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hT8_GKNAGWeC-YkZwsu3nKDE2Huh40P7CdkxNXz6qUQ&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2016234,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:30:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-61-indoor-pool-lane-starting-block-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.mtl",
+            "size": 4139,
+            "sha256": "5987e205315402d3ba697da36cae4c4937cfca744e3a1b5a0066355b3d13cfb7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bc2ca110-6687-4c7c-af8a-728c2001c42e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A20%3A28Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A20%3A02Z&ske=2026-12-20T20%3A20%3A28Z&sks=b&skv=2018-11-09&sig=NJiTz3QvMxzyvnE4oGT0Aj6xe4HMglzG4tg5kK6ZOGQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTMxNywibmJmIjoxNzk3Nzk1MDE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iTbXtrbq3YMM5nMeybrZow6AkMN7kknPFShD9qS82Ec&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4139,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:30:17Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-61-indoor-pool-lane-starting-block-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 28,282 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module.stl",
+            "size": 1414184,
+            "sha256": "947e8ed92a8f33961a189e60de656592a0fe1e008499fe006f74812a5e600884",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/162609ed-c55c-4aaf-ba9e-ce414d07863d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A29%3A48Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A29%3A16Z&ske=2026-12-20T20%3A29%3A48Z&sks=b&skv=2018-11-09&sig=7KAunOkPuqoN77Xud%2BOgKKmr4FLWqkjczsDHwyodMvU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTMxNywibmJmIjoxNzk3Nzk1MDE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iTbXtrbq3YMM5nMeybrZow6AkMN7kknPFShD9qS82Ec&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1414184,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:30:17Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-61-indoor-pool-lane-starting-block-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module_textures_2k.zip",
+            "size": 5315970,
+            "sha256": "d8365da30b00f0feaba06469f9fc89a89d5978c92cd25f37f452b008973b706b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4fb6f44a-f436-40ab-934c-065acb2c2a4c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A24%3A06Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A23%3A24Z&ske=2026-12-20T20%3A24%3A06Z&sks=b&skv=2018-11-09&sig=CfORuCsu5OzZ4FMiC%2FuqeCyOm9jWNab6oUgredxVyog%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTMxNywibmJmIjoxNzk3Nzk1MDE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iTbXtrbq3YMM5nMeybrZow6AkMN7kknPFShD9qS82Ec&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5315970,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:30:17Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-61-indoor-pool-lane-starting-block-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-61-indoor-pool-lane-starting-block-module/arch-61-indoor-pool-lane-starting-block-module_complete.zip",
+            "size": 16370046,
+            "sha256": "5759d1dec51202506067c05ba16c581240d6530c1ee0984f6c3dcdb5772ac69e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e29e8c0a-4cd3-40c4-bdf1-072829185d74?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A28%3A37Z&rscd=attachment%3B+filename%3Darch-61-indoor-pool-lane-starting-block-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A27%3A56Z&ske=2026-12-20T20%3A28%3A37Z&sks=b&skv=2018-11-09&sig=ID8SzzBfAE2efRAS4fCeM3FIoppMRPU%2FfYHaC2euP0g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NjgxOCwibmJmIjoxNzk3Nzk1MDE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FqQSbKyFx3HyxpWmEUK4k_8e_YSvwPtw27rfMtIYb4Y&response-content-disposition=attachment%3B%20filename%3Darch-61-indoor-pool-lane-starting-block-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 16370046,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:30:18Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T19:30:18Z"
     },
     {
       "id": "food-truck-compact-kitchen",
