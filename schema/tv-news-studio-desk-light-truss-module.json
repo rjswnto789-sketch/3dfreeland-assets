@@ -1,0 +1,679 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "tv-news-studio-desk-light-truss-module",
+ "name": {
+  "ko": "방송국 뉴스 스튜디오 데스크·조명 트러스 모듈",
+  "en": "TV News Studio Desk and Lighting Truss Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "방송국 뉴스 스튜디오 데스크·조명 트러스 모듈(TV News Studio Desk and Lighting Truss Module) — Free 3D Model · Free 3D Asset. 8000 x 8028 x 5350 mm(그리드 2 m, -Y 개방 스튜디오 세트) 방송국 뉴스 스튜디오 데스크·조명 트러스 모듈입니다. 어두운 에폭시 바닥과 원형 카펫 무대, 펠트 흡음 패널 벽과 LED 스트립, LED 영상벽(8패널·알루미늄 프레임·ON AIR 표시등), 곡선형 앵커 데스크(화이트 오크 상판·남색 전면판·적색 라인·3DF NEWS 로고·모니터·대본·머그·태블릿), 앵커 의자 2개, 알루미늄 박스 트러스(체인 호이스트 4기·코너 조인트), 스포트 조명 8기, 스튜디오 카메라(삼각대·프롬프터·뷰파인더 모니터·케이블), 전광판 터치스크린, 패널등, 샌드백, 소화기, 전면 간판 3DF NEWS STUDIO가 포함됩니다. 크기 8.000 x 8.028 x 5.350 m · 삼각형 44,604개 · 오브젝트 665개 · 재질 28개 · PBR 텍스처 13세트(alu_brushed·castcrete·epoxy_floor·felt2·leather_cognac·powder_black·rubber·steel_brushed·studio_led·ui_monitor·ui_prompter·ui_viewscreen·whiteoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-65-tv-news-studio-desk-light-truss-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 방송국·TV 스튜디오 세트 시각화, 미디어 게임 배경, 가상 제작 배경 용도로 사용할 수 있습니다.",
+  "en": "TV News Studio Desk and Lighting Truss Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.000 × 8.028 × 5.350 m (X width × Y depth × Z height). Triangles: 44,604, 665 meshes. Materials: 26. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/tv-news-studio-desk-light-truss-module"
+ },
+ "tags": [
+  "뉴스",
+  "스튜디오",
+  "방송국",
+  "앵커",
+  "데스크",
+  "조명",
+  "트러스",
+  "카메라",
+  "전광판",
+  "프롬프터",
+  "ONAIR",
+  "영상벽",
+  "세트",
+  "모듈형",
+  "News Studio",
+  "TV Studio",
+  "Anchor Desk",
+  "Lighting Truss",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"방송국 뉴스 스튜디오 데스크·조명 트러스 모듈 (TV News Studio Desk and Lighting Truss Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/tv-news-studio-desk-light-truss-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.028,
+   "z": 5.35
+  },
+  "dimensions_mm": [
+   8000,
+   8028,
+   5350
+  ],
+  "polygons": {
+   "triangles": 44604,
+   "vertices": null,
+   "meshes": 665,
+   "materials": 28
+  },
+  "materials": {
+   "count": 28,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "castcrete",
+    "epoxy_floor",
+    "felt2",
+    "leather_cognac",
+    "powder_black",
+    "rubber",
+    "steel_brushed",
+    "studio_led",
+    "ui_monitor",
+    "ui_prompter",
+    "ui_viewscreen",
+    "whiteoak"
+   ],
+   "texture_sets_count": 13,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    5.35
+   ],
+   "position_mm": [
+    0,
+    0,
+    5350
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.014,
+    2.675
+   ],
+   "position_mm": [
+    0,
+    -4014,
+    2675
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.014,
+    2.675
+   ],
+   "position_mm": [
+    0,
+    4014,
+    2675
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    2.675
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    2675
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    2.675
+   ],
+   "position_mm": [
+    4000,
+    0,
+    2675
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "stage_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "stage_entry",
+   "compatible": [
+    "studio_entry",
+    "visitor_flow"
+   ]
+  },
+  {
+   "name": "anchor_seat_west",
+   "role": "base",
+   "position_m": [
+    -0.56,
+    1.52,
+    0.28
+   ],
+   "position_mm": [
+    -560,
+    1520,
+    280
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seat",
+   "compatible": [
+    "anchor",
+    "chair"
+   ]
+  },
+  {
+   "name": "anchor_seat_east",
+   "role": "base",
+   "position_m": [
+    0.56,
+    1.52,
+    0.28
+   ],
+   "position_mm": [
+    560,
+    1520,
+    280
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seat",
+   "compatible": [
+    "anchor",
+    "chair"
+   ]
+  },
+  {
+   "name": "anchor_desk",
+   "role": "front",
+   "position_m": [
+    0.0,
+    0.35,
+    0.28
+   ],
+   "position_mm": [
+    0,
+    350,
+    280
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "anchor_desk",
+   "compatible": [
+    "desk",
+    "presenter"
+   ]
+  },
+  {
+   "name": "video_wall",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    2.65,
+    1.75
+   ],
+   "position_mm": [
+    0,
+    2650,
+    1750
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "display_mount",
+   "compatible": [
+    "led_wall",
+    "screen"
+   ]
+  },
+  {
+   "name": "camera_position",
+   "role": "base",
+   "position_m": [
+    2.25,
+    -1.5,
+    0.15
+   ],
+   "position_mm": [
+    2250,
+    -1500,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "camera_mount",
+   "compatible": [
+    "camera",
+    "operator"
+   ]
+  },
+  {
+   "name": "truss_rig",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.4,
+    3.85
+   ],
+   "position_mm": [
+    0,
+    400,
+    3850
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "truss_mount",
+   "compatible": [
+    "lighting_truss",
+    "spot"
+   ]
+  },
+  {
+   "name": "touchscreen_stand",
+   "role": "base",
+   "position_m": [
+    -2.75,
+    0.1,
+    0.15
+   ],
+   "position_mm": [
+    -2750,
+    100,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "display_stand",
+   "compatible": [
+    "touchscreen",
+    "screen"
+   ]
+  },
+  {
+   "name": "floor_light",
+   "role": "base",
+   "position_m": [
+    2.8,
+    0.5,
+    0.15
+   ],
+   "position_mm": [
+    2800,
+    500,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "light_stand",
+   "compatible": [
+    "panel_light",
+    "light"
+   ]
+  },
+  {
+   "name": "onair_sign",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    2.6,
+    3.3
+   ],
+   "position_mm": [
+    0,
+    2600,
+    3300
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage_mount",
+   "compatible": [
+    "onair",
+    "signage"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.028
+  ],
+  "height_m": 5.35,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "stage_entry",
+   "anchor_seat_west",
+   "anchor_seat_east",
+   "anchor_desk",
+   "video_wall",
+   "camera_position",
+   "truss_rig",
+   "touchscreen_stand",
+   "floor_light",
+   "onair_sign"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "set"
+  ],
+  "tile_period_m": [
+   8.0,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 방송국 뉴스 스튜디오 모듈(-Y 개방): 바닥 z=0.15, 원형 무대 z=0.28(중심 (0, 0.35), r 2.85), 앵커 데스크 y 0.9~1.85, LED 영상벽 y=2.65(z 0.4~3.1), 조명 트러스 z=3.85, 천장 하면 z=5.2.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.028,
+   "z": 5.35
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   2.675
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-65-tv-news-studio-desk-light-truss-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-65-tv-news-studio-desk-light-truss-module/arch-65-tv-news-studio-desk-light-truss-module.glb",
+   "bytes": 8289860,
+   "sha256": "71e12ecee2c2036cd3209e473904f1e338eeed1783575c308b816be68aacd2df"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/tv-news-studio-desk-light-truss-module/f-dc392c9f0868b9dc216e6c080d46dce0cdd57b5fca9f0e0f829f9b5f42707f7c",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/tv-news-studio-desk-light-truss-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/tv-news-studio-desk-light-truss-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-65-tv-news-studio-desk-light-truss-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-65-tv-news-studio-desk-light-truss-module",
+  "release_title": "방송국 뉴스 스튜디오 데스크·조명 트러스 모듈 (TV News Studio Desk and Lighting Truss Module) — 원본 44,604 tris · 2K PBR",
+  "published_at": "2026-12-20T20:54:48Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-65-tv-news-studio-desk-light-truss-module.glb",
+    "format": "GLB",
+    "bytes": 8289860,
+    "sha256": "71e12ecee2c2036cd3209e473904f1e338eeed1783575c308b816be68aacd2df",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-65-tv-news-studio-desk-light-truss-module/arch-65-tv-news-studio-desk-light-truss-module.glb",
+    "description": "GLB 단일 파일 · 44,604 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-65-tv-news-studio-desk-light-truss-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 7548128,
+    "sha256": "a6cf700352af68fefa6e10072dfa62eaaa2a4268ae65bbca5d08e6cd94c6516f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-65-tv-news-studio-desk-light-truss-module/arch-65-tv-news-studio-desk-light-truss-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-65-tv-news-studio-desk-light-truss-module.blend",
+    "format": "BLEND",
+    "bytes": 7265472,
+    "sha256": "a0b6df9f39bbed0197e02b9112de2115995bbc02db3f15661b40aa6fc80da8ee",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-65-tv-news-studio-desk-light-truss-module/arch-65-tv-news-studio-desk-light-truss-module.blend",
+    "description": "Blender 5.0 · 44,604 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-65-tv-news-studio-desk-light-truss-module.fbx",
+    "format": "FBX",
+    "bytes": 2605468,
+    "sha256": "9f2b20437de520a0d89ebd79b74fc5f1e1a6032c598516aeaeab7ecf22c791f7",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-65-tv-news-studio-desk-light-truss-module/arch-65-tv-news-studio-desk-light-truss-module.fbx",
+    "description": "FBX · 44,604 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-65-tv-news-studio-desk-light-truss-module.obj",
+    "format": "OBJ",
+    "bytes": 3875168,
+    "sha256": "b4f840482226b40dd8169d68e4beb9035a911810477775b7461f8fc45140a05a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-65-tv-news-studio-desk-light-truss-module/arch-65-tv-news-studio-desk-light-truss-module.obj",
+    "description": "Wavefront OBJ · 44,604 삼각형 · UV/노멀 · mtllib arch-65-tv-news-studio-desk-light-truss-module.mtl"
+   },
+   {
+    "filename": "arch-65-tv-news-studio-desk-light-truss-module.mtl",
+    "format": "MTL",
+    "bytes": 5296,
+    "sha256": "f5bc7f883ce0adfc641ea846f459c0dc9c2efea2acdff9608335f122368e7beb",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-65-tv-news-studio-desk-light-truss-module/arch-65-tv-news-studio-desk-light-truss-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-65-tv-news-studio-desk-light-truss-module.stl",
+    "format": "STL",
+    "bytes": 2230284,
+    "sha256": "3e89a553b515044a92fe26acba3f23a8cce9f524e343aeb0c6927a78720acc69",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-65-tv-news-studio-desk-light-truss-module/arch-65-tv-news-studio-desk-light-truss-module.stl",
+    "description": "STL 바이너리 · 44,604 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-65-tv-news-studio-desk-light-truss-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 7237992,
+    "sha256": "836d582c0cd59cfc61888462628bf825641e1c7cff5058c417b427e1be57ab8f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-65-tv-news-studio-desk-light-truss-module/arch-65-tv-news-studio-desk-light-truss-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-65-tv-news-studio-desk-light-truss-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 22771851,
+    "sha256": "bbe873cf93bf3f83ee3ac088d371d99adbe2983312bb9dde0cd18503209729d3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-65-tv-news-studio-desk-light-truss-module/arch-65-tv-news-studio-desk-light-truss-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 93,
+ "updated_at": "2026-12-20T21:35:27Z"
+}

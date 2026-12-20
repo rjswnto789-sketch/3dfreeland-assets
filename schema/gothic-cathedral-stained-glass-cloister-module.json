@@ -1,0 +1,705 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "gothic-cathedral-stained-glass-cloister-module",
+ "name": {
+  "ko": "성당·고딕 아치 스테인드글라스 회랑 모듈",
+  "en": "Gothic Cathedral Stained-Glass Cloister Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "성당·고딕 아치 스테인드글라스 회랑 모듈(Gothic Cathedral Stained-Glass Cloister Module) — Free 3D Model · Free 3D Asset. 8060 x 8000 x 5000 mm(그리드 2 m, X축 8 m 타일) 성당·고딕 아치 스테인드글라스 회랑 모듈입니다. 첨두 아치 회랑(다발 기둥 4기·주두 잎 장식·아치 밴드·아치 반쪽 이음부·엔타블러처·뚫린 난간), 석재 회랑 지붕과 천장 리브, 석재 바닥과 잔디 정원, 후벽의 첨두 창 2개(발광 스테인드글라스·석재 트레이서리·장미창·쿠스프), 첨두 아치 정문과 월넛 문짝(철띠·고리), 석재 벤치, 철제 걸이 등 2기, 적색 성당 현수막(금색 문양), 촛대와 촛불 3개, 측백나무 화단 2개, 분수 수반, 정원 벤치, 계단과 경계석이 포함됩니다. 크기 8.060 x 8.000 x 5.000 m · 삼각형 25,600개 · 오브젝트 226개 · 재질 19개 · PBR 텍스처 14세트(aqua_water·brass_brushed·forgediron·gold·gothic_stone·mossrock·paver·pinebark·pineneedle·stained_glass·turf·velvet·walnut·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-66-gothic-cathedral-stained-glass-cloister-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 고딕 성당·수도원 회랑 아키비즈, 중세 판타지 게임·VR, 역사 건축 시각화 용도로 사용할 수 있습니다.",
+  "en": "Gothic Cathedral Stained-Glass Cloister Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.060 × 8.000 × 5.000 m (X width × Y depth × Z height). Triangles: 25,600, 226 meshes. Materials: 17. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/gothic-cathedral-stained-glass-cloister-module"
+ },
+ "tags": [
+  "성당",
+  "고딕",
+  "회랑",
+  "스테인드글라스",
+  "아치",
+  "첨두아치",
+  "석재",
+  "기둥",
+  "트레이서리",
+  "분수",
+  "측백나무",
+  "현수막",
+  "중세",
+  "모듈형",
+  "Gothic",
+  "Cathedral",
+  "Cloister",
+  "Stained Glass",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"성당·고딕 아치 스테인드글라스 회랑 모듈 (Gothic Cathedral Stained-Glass Cloister Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/gothic-cathedral-stained-glass-cloister-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.06,
+   "y": 8.0,
+   "z": 5.0
+  },
+  "dimensions_mm": [
+   8060,
+   8000,
+   5000
+  ],
+  "polygons": {
+   "triangles": 25600,
+   "vertices": null,
+   "meshes": 226,
+   "materials": 19
+  },
+  "materials": {
+   "count": 19,
+   "pbr": true,
+   "texture_sets": [
+    "aqua_water",
+    "brass_brushed",
+    "forgediron",
+    "gold",
+    "gothic_stone",
+    "mossrock",
+    "paver",
+    "pinebark",
+    "pineneedle",
+    "stained_glass",
+    "turf",
+    "velvet",
+    "walnut",
+    "workoak"
+   ],
+   "texture_sets_count": 14,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    5.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    5000
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    2.5
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    2500
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    2.5
+   ],
+   "position_mm": [
+    0,
+    4000,
+    2500
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.03,
+    0.0,
+    2.5
+   ],
+   "position_mm": [
+    -4030,
+    0,
+    2500
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.03,
+    0.0,
+    2.5
+   ],
+   "position_mm": [
+    4030,
+    0,
+    2500
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.1
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    100
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "cloister_tile",
+   "compatible": [
+    "cloister_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.1
+   ],
+   "position_mm": [
+    4000,
+    0,
+    100
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "cloister_tile",
+   "compatible": [
+    "cloister_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "walkway_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    1.5,
+    0.1
+   ],
+   "position_mm": [
+    0,
+    1500,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "walkway",
+   "compatible": [
+    "walkway",
+    "visitor_flow"
+   ]
+  },
+  {
+   "name": "portal_door",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    3.7,
+    0.1
+   ],
+   "position_mm": [
+    0,
+    3700,
+    100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "portal",
+   "compatible": [
+    "door",
+    "next_room"
+   ]
+  },
+  {
+   "name": "window_west",
+   "role": "mount",
+   "position_m": [
+    -2.0,
+    3.59,
+    2.4
+   ],
+   "position_mm": [
+    -2000,
+    3590,
+    2400
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "stained_glass_mount",
+   "compatible": [
+    "stained_glass",
+    "window"
+   ]
+  },
+  {
+   "name": "window_east",
+   "role": "mount",
+   "position_m": [
+    2.0,
+    3.59,
+    2.4
+   ],
+   "position_mm": [
+    2000,
+    3590,
+    2400
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "stained_glass_mount",
+   "compatible": [
+    "stained_glass",
+    "window"
+   ]
+  },
+  {
+   "name": "stone_bench",
+   "role": "base",
+   "position_m": [
+    -2.05,
+    3.34,
+    0.1
+   ],
+   "position_mm": [
+    -2050,
+    3340,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seat",
+   "compatible": [
+    "bench",
+    "seating"
+   ]
+  },
+  {
+   "name": "arcade_arch",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -0.6,
+    0.1
+   ],
+   "position_mm": [
+    0,
+    -600,
+    100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "archway",
+   "compatible": [
+    "arcade",
+    "arch"
+   ]
+  },
+  {
+   "name": "garth_fountain",
+   "role": "base",
+   "position_m": [
+    0.0,
+    -2.3,
+    0.1
+   ],
+   "position_mm": [
+    0,
+    -2300,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "fountain",
+   "compatible": [
+    "fountain",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "lantern_light",
+   "role": "ceiling",
+   "position_m": [
+    1.0,
+    1.55,
+    3.2
+   ],
+   "position_mm": [
+    1000,
+    1550,
+    3200
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "lantern",
+    "light"
+   ]
+  },
+  {
+   "name": "roof_top",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    1.55,
+    5.0
+   ],
+   "position_mm": [
+    0,
+    1550,
+    5000
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "roof_mount",
+   "compatible": [
+    "roof",
+    "statue"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.06,
+   8.0
+  ],
+  "height_m": 5.0,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "walkway_center",
+   "portal_door",
+   "window_west",
+   "window_east",
+   "stone_bench",
+   "arcade_arch",
+   "garth_fountain",
+   "lantern_light",
+   "roof_top"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 고딕 회랑 모듈(정면 -Y): edge_west/east에서 X축 8 m 주기로 아치와 지붕을 이어 붙입니다. 바닥 z=0.1, 아치 회랑 중심선 y=-0.6(기둥 x=-3/-1/+1/+3), 스프링 z=2.35, 아치 정점 z≈4.08, 회랑 지붕 z=4.85~5.0, 후벽 y=3.7.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.06,
+   "y": 8.0,
+   "z": 5.0
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   2.5
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-66-gothic-cathedral-stained-glass-cloister-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-66-gothic-cathedral-stained-glass-cloister-module/arch-66-gothic-cathedral-stained-glass-cloister-module.glb",
+   "bytes": 8417808,
+   "sha256": "3530272c0d369f166b8fd7ae88e41153b8790b9700a034169a74b0ecc5aad867"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/gothic-cathedral-stained-glass-cloister-module/f-2be2a379defe1e829506dc54de86c0ed237109a772d33a300224515e0b650f67",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/gothic-cathedral-stained-glass-cloister-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/gothic-cathedral-stained-glass-cloister-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-66-gothic-cathedral-stained-glass-cloister-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-66-gothic-cathedral-stained-glass-cloister-module",
+  "release_title": "성당·고딕 아치 스테인드글라스 회랑 모듈 (Gothic Cathedral Stained-Glass Cloister Module) — 원본 25,600 tris · 2K PBR",
+  "published_at": "2026-12-20T20:55:28Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-66-gothic-cathedral-stained-glass-cloister-module.glb",
+    "format": "GLB",
+    "bytes": 8417808,
+    "sha256": "3530272c0d369f166b8fd7ae88e41153b8790b9700a034169a74b0ecc5aad867",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-66-gothic-cathedral-stained-glass-cloister-module/arch-66-gothic-cathedral-stained-glass-cloister-module.glb",
+    "description": "GLB 단일 파일 · 25,600 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-66-gothic-cathedral-stained-glass-cloister-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 10463005,
+    "sha256": "7f97118569abcdc0dcb9298cc6300f003ee430425e3ba0e6f3cf618da9a18a13",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-66-gothic-cathedral-stained-glass-cloister-module/arch-66-gothic-cathedral-stained-glass-cloister-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-66-gothic-cathedral-stained-glass-cloister-module.blend",
+    "format": "BLEND",
+    "bytes": 7957881,
+    "sha256": "f61bc4b5aa0a0337664cc28df1447af98932e5d0fc1b23c0df94e0685ebc0c46",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-66-gothic-cathedral-stained-glass-cloister-module/arch-66-gothic-cathedral-stained-glass-cloister-module.blend",
+    "description": "Blender 5.0 · 25,600 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-66-gothic-cathedral-stained-glass-cloister-module.fbx",
+    "format": "FBX",
+    "bytes": 1186844,
+    "sha256": "df454d923d38c5ef02892fd9f06286532c368594491ac1806336fe98b4eb5f0a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-66-gothic-cathedral-stained-glass-cloister-module/arch-66-gothic-cathedral-stained-glass-cloister-module.fbx",
+    "description": "FBX · 25,600 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-66-gothic-cathedral-stained-glass-cloister-module.obj",
+    "format": "OBJ",
+    "bytes": 2334887,
+    "sha256": "be222c2c0801402d86fee10595f98bfcd69c7697b2165a880a91eca18cb6c28d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-66-gothic-cathedral-stained-glass-cloister-module/arch-66-gothic-cathedral-stained-glass-cloister-module.obj",
+    "description": "Wavefront OBJ · 25,600 삼각형 · UV/노멀 · mtllib arch-66-gothic-cathedral-stained-glass-cloister-module.mtl"
+   },
+   {
+    "filename": "arch-66-gothic-cathedral-stained-glass-cloister-module.mtl",
+    "format": "MTL",
+    "bytes": 3671,
+    "sha256": "df382721b69cccdd7323ea5cf65788df040c0e50405e39fdff485450d56e4913",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-66-gothic-cathedral-stained-glass-cloister-module/arch-66-gothic-cathedral-stained-glass-cloister-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-66-gothic-cathedral-stained-glass-cloister-module.stl",
+    "format": "STL",
+    "bytes": 1280084,
+    "sha256": "f2d472e86a43ac8fe310b13e0b415c32444c77321694d1dfbaab8fd63103dda0",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-66-gothic-cathedral-stained-glass-cloister-module/arch-66-gothic-cathedral-stained-glass-cloister-module.stl",
+    "description": "STL 바이너리 · 25,600 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-66-gothic-cathedral-stained-glass-cloister-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 10224672,
+    "sha256": "44bac50de8f4da6a2624d73f974ab6afab1d0dfb3a2dd075bcd33b52406c2aec",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-66-gothic-cathedral-stained-glass-cloister-module/arch-66-gothic-cathedral-stained-glass-cloister-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-66-gothic-cathedral-stained-glass-cloister-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 26699743,
+    "sha256": "7b9a8cc9ca3f63b41a85e788fa0eb8cd13e527efaadee594ecefff9adb121ba0",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-66-gothic-cathedral-stained-glass-cloister-module/arch-66-gothic-cathedral-stained-glass-cloister-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 93,
+ "updated_at": "2026-12-20T21:35:27Z"
+}

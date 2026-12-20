@@ -1,0 +1,701 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "sci-fi-space-elevator-docking-gate-module",
+ "name": {
+  "ko": "SF 우주엘리베이터 도킹 게이트 모듈",
+  "en": "Sci-Fi Space Elevator Docking Gate Module"
+ },
+ "category": {
+  "id": "sci-fi",
+  "ko": "SF",
+  "en": "Sci-Fi"
+ },
+ "description": {
+  "ko": "SF 우주엘리베이터 도킹 게이트 모듈(Sci-Fi Space Elevator Docking Gate Module) — Free 3D Model · Free 3D Asset. 8000 x 8100 x 7150 mm(그리드 2 m, -Y 개방 SF 데크) SF 우주엘리베이터 도킹 게이트 모듈입니다. 트레드플레이트 데크와 청색 유도선·안전 스트라이프, scifi 패널 벽·리브·파이프·라인등, 7 m 천장과 빔·라이트 바. 후면 도킹 게이트(재머·상인방·경광등·안전띠·DOCK 07)·반쯤 열린 장갑 도어 2짝(창·잠금봉·레일), 어두운 샤프트와 발광 엘리베이터 리본·가이드, 리본을 잡는 유압 클램프 아치, 천장 크레인 레일·대차·후크·매달린 화물, 경사 콘솔 2대(화면·버튼), 단말 콘솔, 벽면 스크린 4면(ui_space·ui_elev), 상태판, 화물 컨테이너, 화물 로더, 가드레일, 가스통, 전면 간판 DOCK 07 · SPACE ELEVATOR가 포함됩니다. 크기 8.000 x 8.100 x 7.150 m · 삼각형 35,104개 · 오브젝트 258개 · 재질 25개 · PBR 텍스처 10세트(alu_brushed·hazardstripe·powder_black·rubber·scifi_panel·steel_brushed·treadplate·ui_console·ui_elev·ui_space). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-06-sci-fi-space-elevator-docking-gate-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 SF 게임·영화 배경, 우주 정거장·엘리베이터 컨셉아트, VR SF 공간 용도로 사용할 수 있습니다.",
+  "en": "Sci-Fi Space Elevator Docking Gate Module — free 3D model from 3DFreeland. Category: Sci-Fi. Dimensions: 8.000 × 8.100 × 7.150 m (X width × Y depth × Z height). Triangles: 35,104, 258 meshes. Materials: 23. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-space-elevator-docking-gate-module"
+ },
+ "tags": [
+  "우주엘리베이터",
+  "도킹",
+  "게이트",
+  "SF",
+  "우주정거장",
+  "함선",
+  "콘솔",
+  "크레인",
+  "홀로그램",
+  "리본",
+  "사이버펑크",
+  "격납고",
+  "데크",
+  "모듈형",
+  "Space Elevator",
+  "Docking Gate",
+  "Sci-Fi",
+  "Space Station",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"SF 우주엘리베이터 도킹 게이트 모듈 (Sci-Fi Space Elevator Docking Gate Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-space-elevator-docking-gate-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.1,
+   "z": 7.15
+  },
+  "dimensions_mm": [
+   8000,
+   8100,
+   7150
+  ],
+  "polygons": {
+   "triangles": 35104,
+   "vertices": null,
+   "meshes": 258,
+   "materials": 25
+  },
+  "materials": {
+   "count": 25,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "hazardstripe",
+    "powder_black",
+    "rubber",
+    "scifi_panel",
+    "steel_brushed",
+    "treadplate",
+    "ui_console",
+    "ui_elev",
+    "ui_space"
+   ],
+   "texture_sets_count": 10,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    7.15
+   ],
+   "position_mm": [
+    0,
+    0,
+    7150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.05,
+    3.575
+   ],
+   "position_mm": [
+    0,
+    -4050,
+    3575
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.05,
+    3.575
+   ],
+   "position_mm": [
+    0,
+    4050,
+    3575
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    3.575
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    3575
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    3.575
+   ],
+   "position_mm": [
+    4000,
+    0,
+    3575
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "deck_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "deck_entry",
+   "compatible": [
+    "deck_entry",
+    "cargo_flow"
+   ]
+  },
+  {
+   "name": "dock_gate",
+   "role": "front",
+   "position_m": [
+    0.0,
+    3.6,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    3600,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "dock_gate",
+   "compatible": [
+    "gate",
+    "shaft"
+   ]
+  },
+  {
+   "name": "elevator_ribbon",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    3.87,
+    3.5
+   ],
+   "position_mm": [
+    0,
+    3870,
+    3500
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "elevator_ribbon",
+   "compatible": [
+    "ribbon",
+    "climber"
+   ]
+  },
+  {
+   "name": "clamp_arch",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    3.44,
+    5.6
+   ],
+   "position_mm": [
+    0,
+    3440,
+    5600
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "clamp_mount",
+   "compatible": [
+    "clamp",
+    "docking"
+   ]
+  },
+  {
+   "name": "console_west",
+   "role": "base",
+   "position_m": [
+    -2.75,
+    2.75,
+    0.15
+   ],
+   "position_mm": [
+    -2750,
+    2750,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "console_slot",
+   "compatible": [
+    "console",
+    "terminal"
+   ]
+  },
+  {
+   "name": "console_east",
+   "role": "base",
+   "position_m": [
+    2.75,
+    2.75,
+    0.15
+   ],
+   "position_mm": [
+    2750,
+    2750,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "console_slot",
+   "compatible": [
+    "console",
+    "terminal"
+   ]
+  },
+  {
+   "name": "lectern_terminal",
+   "role": "base",
+   "position_m": [
+    1.25,
+    1.45,
+    0.15
+   ],
+   "position_mm": [
+    1250,
+    1450,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "terminal",
+   "compatible": [
+    "terminal",
+    "console"
+   ]
+  },
+  {
+   "name": "crane_load",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.3,
+    2.2
+   ],
+   "position_mm": [
+    0,
+    300,
+    2200
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "crane_load",
+   "compatible": [
+    "crane",
+    "cargo"
+   ]
+  },
+  {
+   "name": "crate_stack",
+   "role": "base",
+   "position_m": [
+    -2.9,
+    -1.9,
+    0.15
+   ],
+   "position_mm": [
+    -2900,
+    -1900,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "cargo_slot",
+   "compatible": [
+    "cargo_crate",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "loader_cart",
+   "role": "base",
+   "position_m": [
+    2.5,
+    -2.3,
+    0.15
+   ],
+   "position_mm": [
+    2500,
+    -2300,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "cargo_slot",
+   "compatible": [
+    "loader",
+    "vehicle"
+   ]
+  },
+  {
+   "name": "wall_screen_west",
+   "role": "mount",
+   "position_m": [
+    -3.56,
+    -1.5,
+    3.5
+   ],
+   "position_mm": [
+    -3560,
+    -1500,
+    3500
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "display_mount",
+   "compatible": [
+    "screen",
+    "display"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.1
+  ],
+  "height_m": 7.15,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "deck_entry",
+   "dock_gate",
+   "elevator_ribbon",
+   "clamp_arch",
+   "console_west",
+   "console_east",
+   "lectern_terminal",
+   "crane_load",
+   "crate_stack",
+   "loader_cart",
+   "wall_screen_west"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "bay"
+  ],
+  "tile_period_m": [
+   8.0,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m SF 우주엘리베이터 도킹 게이트 모듈(-Y 개방): 데크 z=0.15, 도킹 게이트 개구부 x ±1.8(정점 z=4.7), 도어 리프 y=3.76, 엘리베이터 리본 (0, 3.87, z 0.15~7.0), 클램프 아치 z≈5.6, 크레인 레일 z≈6.38, 천장 하면 z=7.0.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.1,
+   "z": 7.15
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   3.575
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "sci-fi-06-sci-fi-space-elevator-docking-gate-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-06-sci-fi-space-elevator-docking-gate-module/sci-fi-06-sci-fi-space-elevator-docking-gate-module.glb",
+   "bytes": 4080480,
+   "sha256": "733193814f0e80d19f0ab1bc33d78789444f3c350ad83e6b620602cdf93f8f57"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/sci-fi-space-elevator-docking-gate-module/f-ba7746a52fc69e4307224ca40ab56dbf1695f6a1e520aa00af89243fb4871cc5",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-space-elevator-docking-gate-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-space-elevator-docking-gate-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "sci-fi-06-sci-fi-space-elevator-docking-gate-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-06-sci-fi-space-elevator-docking-gate-module",
+  "release_title": "SF 우주엘리베이터 도킹 게이트 모듈 (Sci-Fi Space Elevator Docking Gate Module) — 원본 35,104 tris · 2K PBR",
+  "published_at": "2026-12-20T20:57:27Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "sci-fi-06-sci-fi-space-elevator-docking-gate-module.glb",
+    "format": "GLB",
+    "bytes": 4080480,
+    "sha256": "733193814f0e80d19f0ab1bc33d78789444f3c350ad83e6b620602cdf93f8f57",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-06-sci-fi-space-elevator-docking-gate-module/sci-fi-06-sci-fi-space-elevator-docking-gate-module.glb",
+    "description": "GLB 단일 파일 · 35,104 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "sci-fi-06-sci-fi-space-elevator-docking-gate-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 3545471,
+    "sha256": "463a48a273b151d95259459bf802280813aecba1c449d8fc69db7954b774a2f3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-06-sci-fi-space-elevator-docking-gate-module/sci-fi-06-sci-fi-space-elevator-docking-gate-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "sci-fi-06-sci-fi-space-elevator-docking-gate-module.blend",
+    "format": "BLEND",
+    "bytes": 2995725,
+    "sha256": "ca4ad3b86a1947df2c2b9079bf6d86811b4f3ff47f6ca47f11c4aa20f64d9c7e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-06-sci-fi-space-elevator-docking-gate-module/sci-fi-06-sci-fi-space-elevator-docking-gate-module.blend",
+    "description": "Blender 5.0 · 35,104 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "sci-fi-06-sci-fi-space-elevator-docking-gate-module.fbx",
+    "format": "FBX",
+    "bytes": 1387436,
+    "sha256": "39c14a20783372da49204fc5f71b1f389eb8c6865249542af091765c85258ed2",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-06-sci-fi-space-elevator-docking-gate-module/sci-fi-06-sci-fi-space-elevator-docking-gate-module.fbx",
+    "description": "FBX · 35,104 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "sci-fi-06-sci-fi-space-elevator-docking-gate-module.obj",
+    "format": "OBJ",
+    "bytes": 2881087,
+    "sha256": "f42d11489500081bd86197e60716f84737d394ff27687b6169f859ae35d5495c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-06-sci-fi-space-elevator-docking-gate-module/sci-fi-06-sci-fi-space-elevator-docking-gate-module.obj",
+    "description": "Wavefront OBJ · 35,104 삼각형 · UV/노멀 · mtllib sci-fi-06-sci-fi-space-elevator-docking-gate-module.mtl"
+   },
+   {
+    "filename": "sci-fi-06-sci-fi-space-elevator-docking-gate-module.mtl",
+    "format": "MTL",
+    "bytes": 4727,
+    "sha256": "48154798926bbba3e042e747a2a3fbe18cc57fff43fac04cd2fdf88895967f7f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-06-sci-fi-space-elevator-docking-gate-module/sci-fi-06-sci-fi-space-elevator-docking-gate-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "sci-fi-06-sci-fi-space-elevator-docking-gate-module.stl",
+    "format": "STL",
+    "bytes": 1755284,
+    "sha256": "f572dfbf3fc2da7d1e441782b838cecc7d9fab33e789b5bf7cc4aa38e8410377",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-06-sci-fi-space-elevator-docking-gate-module/sci-fi-06-sci-fi-space-elevator-docking-gate-module.stl",
+    "description": "STL 바이너리 · 35,104 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "sci-fi-06-sci-fi-space-elevator-docking-gate-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 3287107,
+    "sha256": "7c35e9a354ecd6daf2061f41ed7b73facffeb99b950708f5cb0785f120147663",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-06-sci-fi-space-elevator-docking-gate-module/sci-fi-06-sci-fi-space-elevator-docking-gate-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "sci-fi-06-sci-fi-space-elevator-docking-gate-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 10333331,
+    "sha256": "4a400eefeaca6fa76db6db56fb1e9ce0cd01bfc501b4660fb081b8c6a198fa90",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-06-sci-fi-space-elevator-docking-gate-module/sci-fi-06-sci-fi-space-elevator-docking-gate-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 90,
+ "updated_at": "2026-12-20T21:35:27Z"
+}

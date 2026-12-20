@@ -1,0 +1,709 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "japanese-onsen-open-air-deck-module",
+ "name": {
+  "ko": "일본식 온천·노천탕 목조 덱 모듈",
+  "en": "Japanese Onsen Open-Air Wooden Deck Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "일본식 온천·노천탕 목조 덱 모듈(Japanese Onsen Open-Air Wooden Deck Module) — Free 3D Model · Free 3D Asset. 8355 x 8000 x 3873 mm(그리드 2 m, 단독 모듈) 일본식 온천·노천탕 목조 덱 모듈입니다. 자갈 바닥과 L자형 목조 덱(판재 이음·마감판·받침), 돌 테두리 노천탕(수면·기단·내벽·바위 13개·테돌·양동이·목욕 의자·쟁반·수건·바구니), 대나무 물대(수반·대나무 관·물줄기), 대나무 울타리(뒤·왼쪽, 결속 밧줄·기둥), 널지붕 세신 쉘터(기둥·보·서까래·루버·거울·수도꼭지·샤워기 3조·의자·대야·노렌 ゆ), 히노키 목욕통, 석등, 단풍나무, 고사리·이끼·풀, 露天風呂 간판, 덱 벤치와 수건, 국자가 포함됩니다. 크기 8.355 x 8.000 x 3.873 m · 삼각형 53,220개 · 오브젝트 589개 · 재질 28개 · PBR 텍스처 18세트(aqua_water·bamboo·cabin_shingle·canvas_white·chrome·forgediron·leaf·leaf_dark·machiya_wood·mossrock·pinebark·planks·riverstone·rope·searock·steel_brushed·tatami·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-67-japanese-onsen-open-air-deck-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 일본 료칸·온천 정원 시각화, 힐링 게임 배경, 관광 VR 용도로 사용할 수 있습니다.",
+  "en": "Japanese Onsen Open-Air Wooden Deck Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.355 × 8.000 × 3.873 m (X width × Y depth × Z height). Triangles: 53,220, 589 meshes. Materials: 25. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/japanese-onsen-open-air-deck-module"
+ },
+ "tags": [
+  "온천",
+  "노천탕",
+  "일본식",
+  "목조덱",
+  "대나무울타리",
+  "석등",
+  "단풍",
+  "세신",
+  "노렌",
+  "목욕통",
+  "료칸",
+  "정원",
+  "온천수",
+  "모듈형",
+  "Onsen",
+  "Japanese",
+  "Hot Spring",
+  "Rotenburo",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"일본식 온천·노천탕 목조 덱 모듈 (Japanese Onsen Open-Air Wooden Deck Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/japanese-onsen-open-air-deck-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.355,
+   "y": 8.0,
+   "z": 3.873
+  },
+  "dimensions_mm": [
+   8355,
+   8000,
+   3873
+  ],
+  "polygons": {
+   "triangles": 53220,
+   "vertices": null,
+   "meshes": 589,
+   "materials": 28
+  },
+  "materials": {
+   "count": 28,
+   "pbr": true,
+   "texture_sets": [
+    "aqua_water",
+    "bamboo",
+    "cabin_shingle",
+    "canvas_white",
+    "chrome",
+    "forgediron",
+    "leaf",
+    "leaf_dark",
+    "machiya_wood",
+    "mossrock",
+    "pinebark",
+    "planks",
+    "riverstone",
+    "rope",
+    "searock",
+    "steel_brushed",
+    "tatami",
+    "workoak"
+   ],
+   "texture_sets_count": 18,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.873
+   ],
+   "position_mm": [
+    0,
+    0,
+    3873
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    1.9365
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    1936
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    1.9365
+   ],
+   "position_mm": [
+    0,
+    4000,
+    1936
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.1775,
+    0.0,
+    1.9365
+   ],
+   "position_mm": [
+    -4178,
+    0,
+    1936
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.1775,
+    0.0,
+    1.9365
+   ],
+   "position_mm": [
+    4178,
+    0,
+    1936
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "garth_entry",
+   "role": "front",
+   "position_m": [
+    -1.2,
+    -4.0,
+    0.1
+   ],
+   "position_mm": [
+    -1200,
+    -4000,
+    100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "pathway",
+   "compatible": [
+    "pathway",
+    "visitor_flow"
+   ]
+  },
+  {
+   "name": "deck_front",
+   "role": "base",
+   "position_m": [
+    0.0,
+    -2.8,
+    0.42
+   ],
+   "position_mm": [
+    0,
+    -2800,
+    420
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "deck",
+   "compatible": [
+    "deck",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "deck_side",
+   "role": "base",
+   "position_m": [
+    2.55,
+    1.15,
+    0.42
+   ],
+   "position_mm": [
+    2550,
+    1150,
+    420
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "deck",
+   "compatible": [
+    "deck",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "pool_center",
+   "role": "base",
+   "position_m": [
+    -1.4,
+    1.1,
+    0.38
+   ],
+   "position_mm": [
+    -1400,
+    1100,
+    380
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "bath_water",
+   "compatible": [
+    "hot_spring",
+    "water"
+   ]
+  },
+  {
+   "name": "pool_edge",
+   "role": "base",
+   "position_m": [
+    -1.4,
+    -0.35,
+    0.5
+   ],
+   "position_mm": [
+    -1400,
+    -350,
+    500
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "pool_edge",
+   "compatible": [
+    "bath_prop",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "shower_station_1",
+   "role": "base",
+   "position_m": [
+    1.9,
+    2.0,
+    0.42
+   ],
+   "position_mm": [
+    1900,
+    2000,
+    420
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "shower_station",
+   "compatible": [
+    "shower",
+    "station"
+   ]
+  },
+  {
+   "name": "shower_station_2",
+   "role": "base",
+   "position_m": [
+    2.6,
+    2.0,
+    0.42
+   ],
+   "position_mm": [
+    2600,
+    2000,
+    420
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "shower_station",
+   "compatible": [
+    "shower",
+    "station"
+   ]
+  },
+  {
+   "name": "shower_station_3",
+   "role": "base",
+   "position_m": [
+    3.3,
+    2.0,
+    0.42
+   ],
+   "position_mm": [
+    3300,
+    2000,
+    420
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "shower_station",
+   "compatible": [
+    "shower",
+    "station"
+   ]
+  },
+  {
+   "name": "wooden_tub",
+   "role": "base",
+   "position_m": [
+    1.28,
+    1.25,
+    0.42
+   ],
+   "position_mm": [
+    1280,
+    1250,
+    420
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "wooden_tub",
+   "compatible": [
+    "bath_tub",
+    "water"
+   ]
+  },
+  {
+   "name": "stone_lantern",
+   "role": "base",
+   "position_m": [
+    1.12,
+    -1.65,
+    0.1
+   ],
+   "position_mm": [
+    1120,
+    -1650,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "stone_lantern",
+   "compatible": [
+    "lantern",
+    "light"
+   ]
+  },
+  {
+   "name": "water_basin",
+   "role": "base",
+   "position_m": [
+    -3.15,
+    -0.9,
+    0.1
+   ],
+   "position_mm": [
+    -3150,
+    -900,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "water_basin",
+   "compatible": [
+    "tsukubai",
+    "water"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.355,
+   8.0
+  ],
+  "height_m": 3.873,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "garth_entry",
+   "deck_front",
+   "deck_side",
+   "pool_center",
+   "pool_edge",
+   "shower_station_1",
+   "shower_station_2",
+   "shower_station_3",
+   "wooden_tub",
+   "stone_lantern",
+   "water_basin"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "garden"
+  ],
+  "tile_period_m": [
+   8.0,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 일본식 온천·노천탕 목조 덱 모듈(정면 -Y): 자갈 바닥 z=0.1, 덱 상면 z=0.42(앞 y -3.95~-1.65, 오른쪽 x 1.15~3.95), 노천탕 수면 z=0.38(중심 (-1.4, 1.1), 3.6 x 2.9 m), 쉘터 x 1.42~3.78 / y 0.25~2.5, 대나무 울타리 뒤 y=3.76·왼쪽 x=-3.74(높이 약 2.25).",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.355,
+   "y": 8.0,
+   "z": 3.873
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.9365
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-67-japanese-onsen-open-air-deck-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-67-japanese-onsen-open-air-deck-module/arch-67-japanese-onsen-open-air-deck-module.glb",
+   "bytes": 11809568,
+   "sha256": "c2a1092df055e937f79e5cc09ee3f111699046a8f66a128ef677a1a48cfc1f8d"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/japanese-onsen-open-air-deck-module/f-43f8b33b831178d386a24893c8b2523c90133428766532edecec98603e667c64",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/japanese-onsen-open-air-deck-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/japanese-onsen-open-air-deck-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-67-japanese-onsen-open-air-deck-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-67-japanese-onsen-open-air-deck-module",
+  "release_title": "일본식 온천·노천탕 목조 덱 모듈 (Japanese Onsen Open-Air Wooden Deck Module) — 원본 53,220 tris · 2K PBR",
+  "published_at": "2026-12-20T20:56:46Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-67-japanese-onsen-open-air-deck-module.glb",
+    "format": "GLB",
+    "bytes": 11809568,
+    "sha256": "c2a1092df055e937f79e5cc09ee3f111699046a8f66a128ef677a1a48cfc1f8d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-67-japanese-onsen-open-air-deck-module/arch-67-japanese-onsen-open-air-deck-module.glb",
+    "description": "GLB 단일 파일 · 53,220 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-67-japanese-onsen-open-air-deck-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 12322555,
+    "sha256": "d838ca453a541b8db0040394628b7a9f4599f7771948937c7534bcfb02879540",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-67-japanese-onsen-open-air-deck-module/arch-67-japanese-onsen-open-air-deck-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-67-japanese-onsen-open-air-deck-module.blend",
+    "format": "BLEND",
+    "bytes": 10408138,
+    "sha256": "cf2ba79fdd28b639d78cf003200705590ef9dbd9e07c1f72707633e967cc99c3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-67-japanese-onsen-open-air-deck-module/arch-67-japanese-onsen-open-air-deck-module.blend",
+    "description": "Blender 5.0 · 53,220 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-67-japanese-onsen-open-air-deck-module.fbx",
+    "format": "FBX",
+    "bytes": 2847100,
+    "sha256": "ba00392a17b56af8ac18fb0941861832d9680f0c77faeccd90f8ad016dd15978",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-67-japanese-onsen-open-air-deck-module/arch-67-japanese-onsen-open-air-deck-module.fbx",
+    "description": "FBX · 53,220 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-67-japanese-onsen-open-air-deck-module.obj",
+    "format": "OBJ",
+    "bytes": 5057665,
+    "sha256": "960a487d87f7b0dfd5f314b189df9724ce8203d3f64f5f5ea609742b9c4f56f5",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-67-japanese-onsen-open-air-deck-module/arch-67-japanese-onsen-open-air-deck-module.obj",
+    "description": "Wavefront OBJ · 53,220 삼각형 · UV/노멀 · mtllib arch-67-japanese-onsen-open-air-deck-module.mtl"
+   },
+   {
+    "filename": "arch-67-japanese-onsen-open-air-deck-module.mtl",
+    "format": "MTL",
+    "bytes": 5468,
+    "sha256": "9735bf76bea4bf5e86b9caebc153ed08106926c34811805e843ec473f3a048ee",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-67-japanese-onsen-open-air-deck-module/arch-67-japanese-onsen-open-air-deck-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-67-japanese-onsen-open-air-deck-module.stl",
+    "format": "STL",
+    "bytes": 2661084,
+    "sha256": "65eef1efe954b4dd4523ffae997ad710096dca318cc5f8efa6d669a4ce9853be",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-67-japanese-onsen-open-air-deck-module/arch-67-japanese-onsen-open-air-deck-module.stl",
+    "description": "STL 바이너리 · 53,220 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-67-japanese-onsen-open-air-deck-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 11747577,
+    "sha256": "9af08dfe7a52cd63cfaffff2a312a46e3c457729c84c9b9a80afb67c1edc8e87",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-67-japanese-onsen-open-air-deck-module/arch-67-japanese-onsen-open-air-deck-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-67-japanese-onsen-open-air-deck-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 34739330,
+    "sha256": "16fb34c73ebe359a33c7aac972a4910dc7a3e59c35369602bb3cc7cbfffdbab0",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-67-japanese-onsen-open-air-deck-module/arch-67-japanese-onsen-open-air-deck-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 97,
+ "updated_at": "2026-12-20T21:35:27Z"
+}
