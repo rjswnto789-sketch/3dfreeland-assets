@@ -1,0 +1,29 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0.0",
+  "FriendlyName": "3DFreeland Free 3D Assets",
+  "Description": "3DFreeland의 무료 CC BY 4.0 3D 에셋을 Unreal Editor 안에서 검색하고 원클릭으로 GLB/FBX로 임포트해 현재 레벨에 바닥 z=0으로 배치하는 에디터 플러그인입니다. Tools > 3DFreeland Asset Browser 메뉴로 열며 Python Editor Script Plugin 기반이라 C++ 컴파일 없이 UE 5.1~5.5에서 동작합니다.",
+  "Category": "Editor",
+  "CreatedBy": "최건주 (3DFreeland)",
+  "CreatedByURL": "https://hanpan-rest-arcade.blogspot.com/",
+  "DocsURL": "https://github.com/rjswnto789-sketch/3dfreeland-assets/tree/main/unreal-plugin/DFreelandAssets",
+  "MarketplaceURL": "",
+  "SupportURL": "https://github.com/rjswnto789-sketch/3dfreeland-assets/issues",
+  "CanContainContent": true,
+  "IsBetaVersion": false,
+  "Installed": false,
+  "HiddenByDefault": false,
+  "EnabledByDefault": true,
+  "Modules": [],
+  "Plugins": [
+    {
+      "Name": "PythonScriptPlugin",
+      "Enabled": true
+    },
+    {
+      "Name": "EditorScriptingUtilities",
+      "Enabled": true
+    }
+  ]
+}

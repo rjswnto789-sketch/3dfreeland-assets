@@ -48,6 +48,8 @@ MCP 서버 (도구 9종, 의존성 0):
 - Claude Desktop 예: `{"mcpServers": {"3dfreeland-assets": {"command": "python3", "args": ["/절대경로/3dfreeland_mcp_server.py"]}}}`
 - 다른 AI 설정 파일: `https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/ai-configs` · OpenAPI 3.1: `https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/openapi/openapi.json` · 설치 문서: `https://rjswnto789-sketch.github.io/3dfreeland-assets/`
 
+## 무료 에디터 플러그인
+- Unreal Engine 5.1~5.5 에디터 플러그인: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/unreal-addon-v1.0.0 (`3dfreeland_unreal_plugin.zip`, `DFreelandAssets/`) — Tools > 3DFreeland Asset Browser(Qt → Tkinter → 로컬 Web UI 자동 선택)에서 한/영 검색·썸네일·삼각형·크기(m)·CC BY 4.0 표시, 원클릭 임포트(크기/SHA-256 검증 → `/Game/3DFreeland/<id>/` → 현재 레벨에 바닥 z=0 배치, `df_asset_id`·`df_license`·`df_attribution` 기록)
 ## 에셋 데이터 요약
 - 전체 284종 · GitHub Releases 원본 7종 포맷 패키지 130종 · 치수 공개 284종
 - 카테고리: 가구 38, 소품 111, 건축 53, 건축·도시 21, SF 20, 게임 소품 20, 자연 20, 캐릭터·동물 1

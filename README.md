@@ -271,9 +271,9 @@ curl -X POST http://127.0.0.1:8787/api/v1/scene -H 'Content-Type: application/js
 
 ---
 
-## 9. 자동화 툴킷 & Blender · Godot · Unity 애드온
+## 9. 자동화 툴킷 & Blender · Godot · Unity · Unreal 애드온
 
-반복 업무 자동화 CLI와 Blender N-패널 애드온, Godot 4.x 에디터 플러그인, Unity 에디터 플러그인을 함께 배포합니다. 코드 라이선스는 MIT([`LICENSE-CODE`](LICENSE-CODE)), 3D 에셋은 CC BY 4.0입니다.
+반복 업무 자동화 CLI와 Blender N-패널 애드온, Godot 4.x 에디터 플러그인, Unity 에디터 플러그인, Unreal Engine 5.x 에디터 플러그인을 함께 배포합니다. 코드 라이선스는 MIT([`LICENSE-CODE`](LICENSE-CODE)), 3D 에셋은 CC BY 4.0입니다.
 
 | 경로 | 설명 |
 | --- | --- |
@@ -281,6 +281,7 @@ curl -X POST http://127.0.0.1:8787/api/v1/scene -H 'Content-Type: application/js
 | [`blender-addon/`](blender-addon/) | Blender 4.x / 5.0 애드온 — 3DFreeland N-패널에서 키워드·카테고리 검색(실시간 API + 오프라인 캐시), 썸네일·메타·삼각형·규격·CC BY 4.0 표시, 원클릭 GLB 임포트(씬 원점 또는 3D 커서, 바닥 Z=0 정렬) |
 | [`godot-addon/`](godot-addon/) | Godot 4.x 에디터 플러그인(`addons/3dfreeland/`) — 독에서 키워드(한/영)·카테고리·정렬 검색(실시간 API + `user://3dfreeland_cache/` 오프라인 캐시), 썸네일·삼각형·크기(m)·CC BY 4.0 표시, **원클릭 GLB 임포트**(크기/SHA-256 검증 → `res://assets/3dfreeland/<id>.glb` → 현재 3D 씬에 `Node3D` 홀더 배치, 바닥 y=0) |
 | [`unity-package/`](unity-package/) | Unity 2021.3+ 에디터 플러그인(UPM `com.dfreeland.assets` · `.unitypackage`) — **Window > 3DFreeland > Asset Browser**에서 키워드(한/영)·카테고리·정렬 검색(실시간 API + `Library/3DFreelandCache/` 오프라인 캐시), 썸네일(`catalog/thumbs-jpg/`)·삼각형·크기(m)·CC BY 4.0 표시, **원클릭 임포트**(크기/SHA-256 검증 → `Assets/3DFreeland/<id>.glb` → glTFast 임포트, 미설치 시 **OBJ + MTL + 2K 텍스처 폴백** → 현재 씬에 `3DFreeland_<id>` 홀더 배치, 바닥 y=0, `DFreelandMetadata` 기록) |
+| [`unreal-plugin/`](unreal-plugin/) | Unreal Engine 5.1~5.5 에디터 플러그인(`DFreelandAssets/`, Python 전용 · C++ 컴파일 없음) — **Tools > 3DFreeland Asset Browser**에서 키워드(한/영)·카테고리·정렬 검색(실시간 API + `Saved/3DFreelandCache/` 오프라인 캐시), 썸네일·삼각형·크기(m)·CC BY 4.0 표시(Qt 창 → Tkinter → 로컬 Web UI 자동 선택), **원클릭 임포트**(GLB 크기/SHA-256 검증 → `AssetImportTask`/Interchange로 `/Game/3DFreeland/<id>/` 임포트, 실패 시 **FBX + 2K 텍스처 → OBJ + MTL 폴백** → 현재 레벨에 `3DFreeland_<id>` 액터 배치, 바닥 z=0, 액터 태그·에셋 메타데이터·JSON 사이드카에 `df_asset_id`·`df_license`·`df_attribution` 기록) |
 
 ### Blender 애드온 설치
 
@@ -305,6 +306,14 @@ curl -X POST http://127.0.0.1:8787/api/v1/scene -H 'Content-Type: application/js
 
 검증: Roslyn C# 9 컴파일(Unity API 스텁, 경고 0) · tree-sitter 구문 오류 0 · 로직 테스트 59/59(실카탈로그 274종 검색·정렬·요약, SHA-256 검증/불일치 거부, web GLB 해시 기록, TEXTURE_2K ZIP 추출 50장, 썸네일 274장) · zip/tgz/.unitypackage 패키징 일치 검증. 자세한 내용은 [`unity-package/com.dfreeland.assets/README.md`](unity-package/com.dfreeland.assets/README.md).
 
+### Unreal Engine 에디터 플러그인 설치
+
+1. [Releases `unreal-addon-v1.0.0`](https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/unreal-addon-v1.0.0)에서 `3dfreeland_unreal_plugin.zip`을 내려받아 `<프로젝트>/Plugins/`에 풉니다 → `<프로젝트>/Plugins/DFreelandAssets/DFreelandAssets.uplugin`
+2. Unreal Editor 5.1 ~ 5.5에서 프로젝트를 열면 자동 활성화됩니다(`EnabledByDefault`, 내장 `Python Editor Script Plugin` · `Editor Scripting Utilities` 자동 활성화). 필요하면 **편집 > 플러그인 > 편집기 > 3DFreeland Free 3D Assets**에서 확인합니다.
+3. 메뉴 **Tools > 3DFreeland Asset Browser** → 검색 → 에셋 선택 → **원클릭 임포트 (GLB → 레벨 배치)**. UI는 편집기 환경에 따라 Qt(PySide6/PySide2/QtPy/PyQt) 창 → Tkinter 창 → 로컬 Web UI(`http://127.0.0.1:8765/<token>/`, 표준 라이브러리 서버) 순으로 자동 선택됩니다. C++ 컴파일이 필요 없습니다.
+
+검증: 112개 정적 검사(레이아웃·uplugin JSON·AST 구문·구조·비밀정보 스캔·zip 일치) + 단위 테스트 90/90(가짜 `unreal` 모듈 + 로컬 HTTP 서버: 실카탈로그 검색·정렬·요약, Releases 원본 GLB·web GLB·커뮤니티 FBX 후보, SHA-256 불일치 거부, GLB→FBX→OBJ 폴백, 바닥 z=0 정렬, 메타데이터, Qt/Web UI 경로, 메뉴 등록) · `3dfreeland_unreal_plugin.zip` 결정적 패키징·SHA-256 검증. 자세한 내용은 [`unreal-plugin/DFreelandAssets/README.md`](unreal-plugin/DFreelandAssets/README.md).
+
 ### 자동화 툴킷 빠른 실행
 
 ```bash
@@ -315,4 +324,4 @@ python3 -m tools.automation pipeline --latest 10 --out dist/automation --dry-run
 python3 -m unittest tools.automation.tests.test_dryrun -v
 ```
 
-자세한 사용법은 [`tools/automation/README.md`](tools/automation/README.md), [`blender-addon/README.md`](blender-addon/README.md), [`godot-addon/addons/3dfreeland/README.md`](godot-addon/addons/3dfreeland/README.md), [`unity-package/com.dfreeland.assets/README.md`](unity-package/com.dfreeland.assets/README.md)를 보세요.
+자세한 사용법은 [`tools/automation/README.md`](tools/automation/README.md), [`blender-addon/README.md`](blender-addon/README.md), [`godot-addon/addons/3dfreeland/README.md`](godot-addon/addons/3dfreeland/README.md), [`unity-package/com.dfreeland.assets/README.md`](unity-package/com.dfreeland.assets/README.md), [`unreal-plugin/DFreelandAssets/README.md`](unreal-plugin/DFreelandAssets/README.md)를 보세요.
