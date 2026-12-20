@@ -1,12 +1,12 @@
 # 3DFreeland AI Agent Asset Network
 
-> 3DFreeland(3D 프리랜드)가 공개하는 무료 3D 에셋 264종을 AI 에이전트가 자연어로 검색·조회·추천받아 로그인 없이 다운로드받을 수 있게 정리한 공개 정적 JSON API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 출처 표시(3DFreeland · 최건주) 시 상업 이용·개작이 가능합니다. 사람이 쓰는 페이지: https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html
+> 3DFreeland(3D 프리랜드)가 공개하는 무료 3D 에셋 274종을 AI 에이전트가 자연어로 검색·조회·추천받아 로그인 없이 다운로드받을 수 있게 정리한 공개 정적 JSON API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 출처 표시(3DFreeland · 최건주) 시 상업 이용·개작이 가능합니다. 사람이 쓰는 페이지: https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html
 
 ## API 엔드포인트
-- [assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json): 에셋 264종 전체 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100), 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game, pc-game, web, vr-ar, archviz, render, 3d-printing), 비로그인 직링크 다운로드 URL (HTTP 200, CORS `*`)
+- [assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json): 에셋 274종 전체 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100), 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game, pc-game, web, vr-ar, archviz, render, 3d-printing), 비로그인 직링크 다운로드 URL (HTTP 200, CORS `*`)
 - [mcp-manifest.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/mcp-manifest.json): MCP(Model Context Protocol) 도구 정의 4종 — `search_3d_assets`, `get_asset_spec`, `recommend_by_usecase`, `get_download_links` + 서버 설치·설정 안내
 - [3dfreeland_mcp_server.py](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/3dfreeland_mcp_server.py): 위 4개 도구를 구현한 stdio MCP 서버 (Python 3 표준 라이브러리만, `python3 3dfreeland_mcp_server.py`)
-- [catalog/assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/catalog/assets.json): GitHub Releases 원본 7종 포맷 패키지 카탈로그 (70종, SHA-256·직링크)
+- [catalog/assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/catalog/assets.json): GitHub Releases 원본 7종 포맷 패키지 카탈로그 (120종, SHA-256·직링크)
 - [Live 3DFreeland 사이트](https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site): 사람이 보는 에셋 페이지 · 각 에셋 페이지 `https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/{id}`
 
 ## 빠른 사용법
@@ -35,11 +35,11 @@ EOF
 `claude_desktop_config.json` 예: `{"mcpServers": {"3dfreeland-assets": {"command": "python3", "args": ["/절대경로/3dfreeland_mcp_server.py"]}}}`
 
 ## 에셋 데이터 요약
-- 전체 264종 · GitHub Releases 원본 7종 포맷 패키지 110종 · 치수 공개 264종
-- 카테고리: 가구 36, 소품 102, 건축 44, 건축·도시 21, SF 20, 게임 소품 20, 자연 20, 캐릭터·동물 1
-- 용도별 태그: mobile-game 114, pc-game 254, web 218, vr-ar 253, archviz 224, render 235, 3d-printing 110
+- 전체 274종 · GitHub Releases 원본 7종 포맷 패키지 120종 · 치수 공개 274종
+- 카테고리: 가구 37, 소품 108, 건축 47, 건축·도시 21, SF 20, 게임 소품 20, 자연 20, 캐릭터·동물 1
+- 용도별 태그: mobile-game 123, pc-game 264, web 228, vr-ar 263, archviz 234, render 245, 3d-printing 120
 - 품질 점수: PBR 텍스처(30) + 메시 밀도(25) + 텍스처 해상도(20) + 완성도(25) = 0~100점
-- 실제 치수: GLB POSITION bounds 실측 227종, 설명 표기 4종, 커뮤니티 스펙 3종
+- 실제 치수: GLB POSITION bounds 실측 267종, 설명 표기 4종, 커뮤니티 스펙 3종
 
 ## 대표 에셋 (품질 점수 상위)
 - `wine-cellar-cabinet-oak` — 대형 원목 와인 셀러 & 진열장 / Large Oak Wine Cellar Cabinet & Glass-Door Wine Display · 가구 · 116,974 tris · 품질 97 · 2.50×0.81×2.73 m · CC BY 4.0
