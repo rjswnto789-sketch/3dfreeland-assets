@@ -1,0 +1,598 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "shipping-port-quay-container-module",
+ "name": {
+  "ko": "항만 컨테이너 부두 & 갠트리 크레인 모듈",
+  "en": "Shipping Port Container Quay & Gantry Crane Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "항만 컨테이너 부두 & 갠트리 크레인 모듈(Shipping Port Container Quay & Gantry Crane Module) — Free 3D Model · Free 3D Asset. 12000 x 12430 x 13590 mm(그리드 4 m) 항만 컨테이너 부두 & 갠트리 크레인 모듈입니다. 승강된 콘크리트 부두(안전 황선·연석·고무 펜더 4기·계선주 4기·사다리·크레인 레일 2선), RTG 갠트리 크레인(보기·바퀴 8기·노란 포털 레그 4본·안전밴드·사이드/크로스 빔·호이스트 거더·트롤리·기계실 RTG-04·운전실·투광등·경광등·사다리), 와이어로 매단 20피트 컨테이너(스프레더·트위스트락), 적재 컨테이너 2단과 냉동기 유닛, 라바콘·팔레트 화물, 조명 마스트 2기, 3DF PORT BERTH 4 안내판이 포함됩니다. 크기 12.000 x 12.430 x 13.590 m · 삼각형 36,270개 · 오브젝트 423개 · 재질 24개 · PBR 텍스처 9세트(formcrete·castcrete·granite·steel_brushed·zinc·iron·powder_black·corrug·hazardstripe). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-40-shipping-port-quay-container-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 항만·물류 터미널 아키비즈, 산업 시뮬레이션, 게임·VR 항구 환경 용도로 사용할 수 있습니다.",
+  "en": "Shipping Port Container Quay & Gantry Crane Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 12.000 × 12.430 × 13.590 m (X width × Y depth × Z height). Triangles: 36,270, 423 meshes. Materials: 22. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/shipping-port-quay-container-module"
+ },
+ "tags": [
+  "항만",
+  "부두",
+  "컨테이너",
+  "크레인",
+  "갠트리크레인",
+  "RTG",
+  "선착장",
+  "물류터미널",
+  "항구모듈",
+  "계선주",
+  "모듈형",
+  "Shipping Port",
+  "Container Terminal",
+  "Gantry Crane",
+  "Quay",
+  "Harbor",
+  "Logistics",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"항만 컨테이너 부두 & 갠트리 크레인 모듈 (Shipping Port Container Quay & Gantry Crane Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/shipping-port-quay-container-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 12.0,
+   "y": 12.43,
+   "z": 13.59
+  },
+  "dimensions_mm": [
+   12000,
+   12430,
+   13590
+  ],
+  "polygons": {
+   "triangles": 36270,
+   "vertices": null,
+   "meshes": 423,
+   "materials": 24
+  },
+  "materials": {
+   "count": 24,
+   "pbr": true,
+   "texture_sets": [
+    "formcrete",
+    "castcrete",
+    "granite",
+    "steel_brushed",
+    "zinc",
+    "iron",
+    "powder_black",
+    "corrug",
+    "hazardstripe"
+   ],
+   "texture_sets_count": 9,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 4.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    13.59
+   ],
+   "position_mm": [
+    0,
+    0,
+    13590
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -6.215,
+    6.795
+   ],
+   "position_mm": [
+    0,
+    -6215,
+    6795
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    6.215,
+    6.795
+   ],
+   "position_mm": [
+    0,
+    6215,
+    6795
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -6.0,
+    0.0,
+    6.795
+   ],
+   "position_mm": [
+    -6000,
+    0,
+    6795
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    6.0,
+    0.0,
+    6.795
+   ],
+   "position_mm": [
+    6000,
+    0,
+    6795
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "quay_edge_south",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    -6.0,
+    1.4
+   ],
+   "position_mm": [
+    0,
+    -6000,
+    1400
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "quay_edge",
+   "compatible": [
+    "quay_edge",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "quay_edge_north",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    6.0,
+    1.4
+   ],
+   "position_mm": [
+    0,
+    6000,
+    1400
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "quay_edge",
+   "compatible": [
+    "quay_edge",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "crane_rail_west",
+   "role": "connector",
+   "position_m": [
+    -3.4,
+    0.0,
+    1.67
+   ],
+   "position_mm": [
+    -3400,
+    0,
+    1670
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "crane_rail",
+   "compatible": [
+    "crane_rail"
+   ]
+  },
+  {
+   "name": "crane_rail_east",
+   "role": "connector",
+   "position_m": [
+    3.4,
+    0.0,
+    1.67
+   ],
+   "position_mm": [
+    3400,
+    0,
+    1670
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "crane_rail",
+   "compatible": [
+    "crane_rail"
+   ]
+  },
+  {
+   "name": "berth_slot",
+   "role": "anchor",
+   "position_m": [
+    0.0,
+    -4.0,
+    1.4
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    1400
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "berth_slot",
+   "compatible": [
+    "berth_slot",
+    "vessel"
+   ]
+  },
+  {
+   "name": "cargo_slot",
+   "role": "anchor",
+   "position_m": [
+    0.0,
+    4.4,
+    1.4
+   ],
+   "position_mm": [
+    0,
+    4400,
+    1400
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "cargo_slot",
+   "compatible": [
+    "cargo_slot",
+    "container"
+   ]
+  },
+  {
+   "name": "light_mast_top",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    5.6,
+    12.0
+   ],
+   "position_mm": [
+    0,
+    5600,
+    12000
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "light",
+    "fixture"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 4.0,
+  "footprint_m": [
+   12.0,
+   12.0
+  ],
+  "height_m": 13.59,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "quay_edge_south",
+   "quay_edge_north",
+   "crane_rail_west",
+   "crane_rail_east",
+   "berth_slot",
+   "cargo_slot",
+   "light_mast_top"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x",
+   "y"
+  ],
+  "tile_period_m": [
+   12.0,
+   12.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "4 m 그리드. 12 m x 12 m 부두 모듈: quay_edge_south/north·berth_slot에서 12 m 주기로 부두를 이어 붙이고 crane_rail_west/east에서 크레인 레일이 X축으로 연속됩니다. 부두 데크 z=1.4.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 12.0,
+   "y": 12.43,
+   "z": 13.59
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   6.795
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 4.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-40-shipping-port-quay-container-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.glb",
+   "bytes": 7081280,
+   "sha256": "d9e65c57df2820295e2321b1ffd779fb37dc382865c8dcad0a6de4a781b1ed89"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/shipping-port-quay-container-module/f-cd93843232817287f422db002cdb9de1577626bf3c6065f318161b7827653eb2",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/shipping-port-quay-container-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/shipping-port-quay-container-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-40-shipping-port-quay-container-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-40-shipping-port-quay-container-module",
+  "release_title": "항만 컨테이너 부두 & 갠트리 크레인 모듈 (Shipping Port Container Quay & Gantry Crane Module) — 원본 36,270 tris · 2K PBR",
+  "published_at": "2026-12-20T14:15:18Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-40-shipping-port-quay-container-module.glb",
+    "format": "GLB",
+    "bytes": 7081280,
+    "sha256": "d9e65c57df2820295e2321b1ffd779fb37dc382865c8dcad0a6de4a781b1ed89",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.glb",
+    "description": "GLB 단일 파일 · 36,270 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-40-shipping-port-quay-container-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 6141843,
+    "sha256": "ee089cbc4a1457092d453099ce06b479b02f4c2a42262acf6cf437e0d4f3d1da",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-40-shipping-port-quay-container-module.blend",
+    "format": "BLEND",
+    "bytes": 6041806,
+    "sha256": "3ccf863b37c97515abce6cff175455b1231ee526031de50ec9f1567cd5d3f38e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.blend",
+    "description": "Blender 5.0 · 36,270 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-40-shipping-port-quay-container-module.fbx",
+    "format": "FBX",
+    "bytes": 1805148,
+    "sha256": "2a306b398538075862150353229d73491cc5ba0ae06e064ec5327092086e92a3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.fbx",
+    "description": "FBX · 36,270 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-40-shipping-port-quay-container-module.obj",
+    "format": "OBJ",
+    "bytes": 2913331,
+    "sha256": "d7aff16e89363fad85ef46f11144060c7e63b596b44c0948786ca006fc2fb382",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.obj",
+    "description": "Wavefront OBJ · 36,270 삼각형 · UV/노멀 · mtllib arch-40-shipping-port-quay-container-module.mtl"
+   },
+   {
+    "filename": "arch-40-shipping-port-quay-container-module.mtl",
+    "format": "MTL",
+    "bytes": 4633,
+    "sha256": "29bacc0ebb803a9d77d2065e7f3510c56e65949ea29fd0ed6fd67f0bfcdb7dc6",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-40-shipping-port-quay-container-module.stl",
+    "format": "STL",
+    "bytes": 1813584,
+    "sha256": "d56c6f68e8474e4cbb9bf7eeabd8e05084fb2cbdf36405f30a4fc279c4bf08ce",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.stl",
+    "description": "STL 바이너리 · 36,270 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-40-shipping-port-quay-container-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 5926757,
+    "sha256": "ddbbd355c71d39593e9769f4c544f7c479e6cf25350721fb96187c9583d97f70",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-40-shipping-port-quay-container-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 18609098,
+    "sha256": "082991312798fb3be1c7e46a60c63e6d3b36c85ce67326f53365c6ac3c9ff641",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 90,
+ "updated_at": "2026-12-20T14:46:00Z"
+}

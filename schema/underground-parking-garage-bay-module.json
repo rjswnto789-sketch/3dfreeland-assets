@@ -1,0 +1,548 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "underground-parking-garage-bay-module",
+ "name": {
+  "ko": "실내 주차장 & EV 충전 베이 모듈",
+  "en": "Underground Parking Garage Bay & EV Charging Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "실내 주차장 & EV 충전 베이 모듈(Underground Parking Garage Bay & EV Charging Module) — Free 3D Model · Free 3D Asset. 8000 x 8145 x 3200 mm(그리드 2 m) 실내 주차장 & EV 충전 베이 모듈입니다. 에폭시 바닥과 일반 주차 베이 2면·EV 충전 베이(녹색 도장·EV CHARGING ONLY), 베이 번호 12·13·EV, 진행 화살표·출구 표기, 휠스토퍼 3기, 안전 스트라이프 밴드 기둥 4본(C-11~C-21 번호판), 와플 천장 보·가장자리 보, LED 배튼 4기, 스프링클러 주관·헤드, 케이블 트레이, 급기 덕트·그릴, 2.1 m 높이제한 표지, EXIT 사인, 기둥 부착 EV 충전기(화면·RFID·상태등·케이블·홀스터)와 보호 볼라드, 소화기함, 비상 통화함, 후면 벽체 B1 표기·다도 밴드, 배수 그레이팅이 포함됩니다. 크기 8.000 x 8.145 x 3.200 m · 삼각형 22,038개 · 오브젝트 190개 · 재질 19개 · PBR 텍스처 9세트(epoxy_floor·formcrete·castcrete·steel_brushed·zinc·iron·powder_black·hazardstripe·ui_evcharger). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-41-underground-parking-garage-bay-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 지하 주차장·EV 충전소 아키비즈, 게임·VR 실내 주차장 모듈 용도로 사용할 수 있습니다.",
+  "en": "Underground Parking Garage Bay & EV Charging Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.000 × 8.145 × 3.200 m (X width × Y depth × Z height). Triangles: 22,038, 190 meshes. Materials: 19. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/underground-parking-garage-bay-module"
+ },
+ "tags": [
+  "주차장",
+  "지하주차장",
+  "주차베이",
+  "EV충전기",
+  "전기차충전",
+  "주차모듈",
+  "기둥",
+  "배수그레이팅",
+  "스프링클러",
+  "모듈형",
+  "Parking Garage",
+  "EV Charger",
+  "Parking Bay",
+  "Underground Parking",
+  "Car Park Module",
+  "Urban",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"실내 주차장 & EV 충전 베이 모듈 (Underground Parking Garage Bay & EV Charging Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/underground-parking-garage-bay-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.145,
+   "z": 3.2
+  },
+  "dimensions_mm": [
+   8000,
+   8145,
+   3200
+  ],
+  "polygons": {
+   "triangles": 22038,
+   "vertices": null,
+   "meshes": 190,
+   "materials": 19
+  },
+  "materials": {
+   "count": 19,
+   "pbr": true,
+   "texture_sets": [
+    "epoxy_floor",
+    "formcrete",
+    "castcrete",
+    "steel_brushed",
+    "zinc",
+    "iron",
+    "powder_black",
+    "hazardstripe",
+    "ui_evcharger"
+   ],
+   "texture_sets_count": 9,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.2
+   ],
+   "position_mm": [
+    0,
+    0,
+    3200
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0725,
+    1.6
+   ],
+   "position_mm": [
+    0,
+    -4072,
+    1600
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0725,
+    1.6
+   ],
+   "position_mm": [
+    0,
+    4072,
+    1600
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    1.6
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    1600
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    1.6
+   ],
+   "position_mm": [
+    4000,
+    0,
+    1600
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "parking_bay_12",
+   "role": "anchor",
+   "position_m": [
+    -1.8,
+    -0.9,
+    0.15
+   ],
+   "position_mm": [
+    -1800,
+    -900,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "parking_bay",
+   "compatible": [
+    "parking_bay",
+    "vehicle"
+   ]
+  },
+  {
+   "name": "parking_bay_13",
+   "role": "anchor",
+   "position_m": [
+    0.6,
+    -0.9,
+    0.15
+   ],
+   "position_mm": [
+    600,
+    -900,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "parking_bay",
+   "compatible": [
+    "parking_bay",
+    "vehicle"
+   ]
+  },
+  {
+   "name": "ev_bay_center",
+   "role": "anchor",
+   "position_m": [
+    2.55,
+    -0.9,
+    0.15
+   ],
+   "position_mm": [
+    2550,
+    -900,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ev_bay",
+   "compatible": [
+    "ev_bay",
+    "vehicle"
+   ]
+  },
+  {
+   "name": "ev_charger_mount",
+   "role": "mount",
+   "position_m": [
+    3.44,
+    -3.79,
+    1.25
+   ],
+   "position_mm": [
+    3440,
+    -3790,
+    1250
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "charger_mount",
+   "compatible": [
+    "charger",
+    "fixture"
+   ]
+  },
+  {
+   "name": "ceiling_grid",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    0.0,
+    3.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    3000
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "ceiling_mount",
+   "compatible": [
+    "light",
+    "fixture"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.0
+  ],
+  "height_m": 3.2,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "parking_bay_12",
+   "parking_bay_13",
+   "ev_bay_center",
+   "ev_charger_mount",
+   "ceiling_grid"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "bay"
+  ],
+  "tile_period_m": [
+   2.4,
+   5.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 실내 주차장 베이(천장·후면 벽체 포함, -Y 개방): parking_bay 2면(폭 2.4 m)과 EV 충전 베이(폭 2.6 m)가 X축으로 배열되고 ceiling_grid(z=3.0)로 조명·배관을 배치합니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.145,
+   "z": 3.2
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.6
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-41-underground-parking-garage-bay-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.glb",
+   "bytes": 4987864,
+   "sha256": "55a9b84129fdc8d5203bf58949dbd58049b83ac6cd60f4030c4383b7f26cbc1c"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/underground-parking-garage-bay-module/f-d69c4bf3449c05cbea54722840a6c1cc658ccd3427c7562846d30119b795c03b",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/underground-parking-garage-bay-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/underground-parking-garage-bay-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-41-underground-parking-garage-bay-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-41-underground-parking-garage-bay-module",
+  "release_title": "실내 주차장 & EV 충전 베이 모듈 (Underground Parking Garage Bay & EV Charging Module) — 원본 22,038 tris · 2K PBR",
+  "published_at": "2026-12-20T14:15:55Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-41-underground-parking-garage-bay-module.glb",
+    "format": "GLB",
+    "bytes": 4987864,
+    "sha256": "55a9b84129fdc8d5203bf58949dbd58049b83ac6cd60f4030c4383b7f26cbc1c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.glb",
+    "description": "GLB 단일 파일 · 22,038 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-41-underground-parking-garage-bay-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 4533669,
+    "sha256": "2820f5bf80d365f4518f44422b0c17a62cffd5437c46141cb628e786243a7ab6",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-41-underground-parking-garage-bay-module.blend",
+    "format": "BLEND",
+    "bytes": 4447155,
+    "sha256": "8350c8581cc1fb332def91f6a36dc2466d1d5171120d23c2386a601fbd62e2ba",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.blend",
+    "description": "Blender 5.0 · 22,038 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-41-underground-parking-garage-bay-module.fbx",
+    "format": "FBX",
+    "bytes": 887948,
+    "sha256": "79d8e8260b2c39690991af26407ba9e5a0b313125d5808a703ce1cf830f58ae7",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.fbx",
+    "description": "FBX · 22,038 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-41-underground-parking-garage-bay-module.obj",
+    "format": "OBJ",
+    "bytes": 1524534,
+    "sha256": "ad6fea05cbeb1404812ab4ff724f93b603e4db0fa40be6eb772d7c7825917e54",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.obj",
+    "description": "Wavefront OBJ · 22,038 삼각형 · UV/노멀 · mtllib arch-41-underground-parking-garage-bay-module.mtl"
+   },
+   {
+    "filename": "arch-41-underground-parking-garage-bay-module.mtl",
+    "format": "MTL",
+    "bytes": 3912,
+    "sha256": "06c9a067601043321d9cdec331e06b247a835ec84fed1d1d860c6806c0379731",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-41-underground-parking-garage-bay-module.stl",
+    "format": "STL",
+    "bytes": 1101984,
+    "sha256": "cff930d317e4e6c2b7b1217ad4263cbc1d709d9739372f3de7c2d421843599b0",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.stl",
+    "description": "STL 바이너리 · 22,038 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-41-underground-parking-garage-bay-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 4358328,
+    "sha256": "9befe831ba497959cf6092d974bdaa74674f2242a15ef0727d2f8efae75d0566",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-41-underground-parking-garage-bay-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 13522362,
+    "sha256": "4b22b11e5a9dd7f366a3a63c83609bc81ee742480e5f634fc0d8a5ecd9961239",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 90,
+ "updated_at": "2026-12-20T14:46:00Z"
+}

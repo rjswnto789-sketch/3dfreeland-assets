@@ -1,0 +1,576 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "subway-tunnel-track-module",
+ "name": {
+  "ko": "지하철 터널 & 선로 세그먼트 모듈",
+  "en": "Subway Tunnel Track Segment Module with Third Rail & Signage"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "지하철 터널 & 선로 세그먼트 모듈(Subway Tunnel Track Segment Module with Third Rail & Signage) — Free 3D Model · Free 3D Asset. 8000 x 8040 x 6000 mm(그리드 2 m) 지하철 터널 & 선로 세그먼트 모듈입니다. 콘크리트 기초 바닥과 자갈 도상, 콘크리트 침목 13개·클립·볼트, 2개 러닝 레일(궤간 1435 mm·이음판), 우측 제3궤조와 애자 받침 5기·노란 보호판, 중앙 배수 그레이팅, 세그먼트 콘크리트 아치 라이닝(링 리브 5기·볼트), 좌측 점검 통로(안전선·난이방지·손잡이), 양쪽 케이블 트레이·전선관, 터널 LED등 4기, 2등식 신호기, 비상전화함, 3DF METRO 역 라운델·행선 현판, 급전 케이블이 포함됩니다. Y축 8 m 주기로 터널과 선로를 이어 붙일 수 있습니다. 크기 8.000 x 8.040 x 6.000 m · 삼각형 32,188개 · 오브젝트 465개 · 재질 21개 · PBR 텍스처 10세트(tunnel_conc·gravel·castcrete·formcrete·steel_brushed·iron·zinc·powder_black·porcelain·hazardstripe). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-38-subway-tunnel-track-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 도시철도·지하철 터널 아키비즈, 교통 시뮬레이션, 게임·VR 지하철 맵 모듈 용도로 사용할 수 있습니다.",
+  "en": "Subway Tunnel Track Segment Module with Third Rail & Signage — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.000 × 8.040 × 6.000 m (X width × Y depth × Z height). Triangles: 32,188, 465 meshes. Materials: 20. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/subway-tunnel-track-module"
+ },
+ "tags": [
+  "지하철",
+  "터널",
+  "선로",
+  "레일",
+  "침목",
+  "제3궤조",
+  "콘크리트라이닝",
+  "터널모듈",
+  "선로모듈",
+  "지하철모듈",
+  "신호기",
+  "모듈형",
+  "Subway",
+  "Tunnel",
+  "Rail Track",
+  "Train Track",
+  "Third Rail",
+  "Metro Module",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"지하철 터널 & 선로 세그먼트 모듈 (Subway Tunnel Track Segment Module with Third Rail & Signage)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/subway-tunnel-track-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.04,
+   "z": 6.0
+  },
+  "dimensions_mm": [
+   8000,
+   8040,
+   6000
+  ],
+  "polygons": {
+   "triangles": 32188,
+   "vertices": null,
+   "meshes": 465,
+   "materials": 21
+  },
+  "materials": {
+   "count": 21,
+   "pbr": true,
+   "texture_sets": [
+    "tunnel_conc",
+    "gravel",
+    "castcrete",
+    "formcrete",
+    "steel_brushed",
+    "iron",
+    "zinc",
+    "powder_black",
+    "porcelain",
+    "hazardstripe"
+   ],
+   "texture_sets_count": 10,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    6.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    6000
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.02,
+    3.0
+   ],
+   "position_mm": [
+    0,
+    -4020,
+    3000
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.02,
+    3.0
+   ],
+   "position_mm": [
+    0,
+    4020,
+    3000
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    3.0
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    3000
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    3.0
+   ],
+   "position_mm": [
+    4000,
+    0,
+    3000
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "tunnel_end_south",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    0
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "tunnel_end",
+   "compatible": [
+    "tunnel_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "tunnel_end_north",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    4.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    4000,
+    0
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "tunnel_end",
+   "compatible": [
+    "tunnel_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "track_center",
+   "role": "anchor",
+   "position_m": [
+    0.0,
+    0.0,
+    0.65
+   ],
+   "position_mm": [
+    0,
+    0,
+    650
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "track_center",
+   "compatible": [
+    "track_center",
+    "rail_vehicle"
+   ]
+  },
+  {
+   "name": "platform_walkway",
+   "role": "anchor",
+   "position_m": [
+    -3.35,
+    0.0,
+    0.42
+   ],
+   "position_mm": [
+    -3350,
+    0,
+    420
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "walkway",
+   "compatible": [
+    "walkway",
+    "player_spawn"
+   ]
+  },
+  {
+   "name": "signal_head",
+   "role": "mount",
+   "position_m": [
+    -3.3,
+    2.7,
+    2.55
+   ],
+   "position_mm": [
+    -3300,
+    2700,
+    2550
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "signal_mount",
+   "compatible": [
+    "fixture",
+    "signal"
+   ]
+  },
+  {
+   "name": "ceiling_light_row",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    -3.0,
+    5.55
+   ],
+   "position_mm": [
+    0,
+    -3000,
+    5550
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "light",
+    "fixture"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.0
+  ],
+  "height_m": 6.0,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "tunnel_end_south",
+   "tunnel_end_north",
+   "track_center",
+   "platform_walkway",
+   "signal_head",
+   "ceiling_light_row"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "y"
+  ],
+  "tile_period_m": [
+   null,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 터널 세그먼트: tunnel_end_south/north에서 Y축 8 m 주기로 터널과 선로를 이어 붙입니다. 궤간 1435 mm, 레일 상면 z~0.65, 터널 아치 정점 z~5.6.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.04,
+   "z": 6.0
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   3.0
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-38-subway-tunnel-track-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-38-subway-tunnel-track-module/arch-38-subway-tunnel-track-module.glb",
+   "bytes": 6471160,
+   "sha256": "067c9d74f5a80ff7bd024078ed9e1cc66041f7b0f56a4e88265016fb27480ad5"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/subway-tunnel-track-module/f-043f73403fa6d26995df57bcfadbe0a8dcb972e2bed8ffc799640759db000369",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/subway-tunnel-track-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/subway-tunnel-track-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-38-subway-tunnel-track-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-38-subway-tunnel-track-module",
+  "release_title": "지하철 터널 & 선로 세그먼트 모듈 (Subway Tunnel Track Segment Module with Third Rail & Signage) — 원본 32,188 tris · 2K PBR",
+  "published_at": "2026-12-20T14:14:00Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-38-subway-tunnel-track-module.glb",
+    "format": "GLB",
+    "bytes": 6471160,
+    "sha256": "067c9d74f5a80ff7bd024078ed9e1cc66041f7b0f56a4e88265016fb27480ad5",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-38-subway-tunnel-track-module/arch-38-subway-tunnel-track-module.glb",
+    "description": "GLB 단일 파일 · 32,188 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-38-subway-tunnel-track-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 5461656,
+    "sha256": "9f7d52cd500a3dc795d1fed128ec88026b1362aa17463f01b64bfe6b1fc8bdc7",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-38-subway-tunnel-track-module/arch-38-subway-tunnel-track-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-38-subway-tunnel-track-module.blend",
+    "format": "BLEND",
+    "bytes": 5362827,
+    "sha256": "cc19c381cb4bbe923494f9ca8c921e57a4513956aa6cccd763ac03983c617f1c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-38-subway-tunnel-track-module/arch-38-subway-tunnel-track-module.blend",
+    "description": "Blender 5.0 · 32,188 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-38-subway-tunnel-track-module.fbx",
+    "format": "FBX",
+    "bytes": 1919628,
+    "sha256": "89a1c4d131db1dc1fe3db213e7ba729d1a04133dd1cfb4ee109235e139bf2e64",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-38-subway-tunnel-track-module/arch-38-subway-tunnel-track-module.fbx",
+    "description": "FBX · 32,188 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-38-subway-tunnel-track-module.obj",
+    "format": "OBJ",
+    "bytes": 2841430,
+    "sha256": "bbec0247a6fd9fb3cfbdb0af59ee63cda610c7fe6d13eed78bcc5e4852ae0fa6",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-38-subway-tunnel-track-module/arch-38-subway-tunnel-track-module.obj",
+    "description": "Wavefront OBJ · 32,188 삼각형 · UV/노멀 · mtllib arch-38-subway-tunnel-track-module.mtl"
+   },
+   {
+    "filename": "arch-38-subway-tunnel-track-module.mtl",
+    "format": "MTL",
+    "bytes": 4267,
+    "sha256": "7adacacccaea1033bde5a2f2bdfb49b93e8fb0d8f701c6942c389d9243ddefd2",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-38-subway-tunnel-track-module/arch-38-subway-tunnel-track-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-38-subway-tunnel-track-module.stl",
+    "format": "STL",
+    "bytes": 1609484,
+    "sha256": "c072d8d95a39b10da6a71c74b2fa2767c0e8176170247241ee6e3df004362e50",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-38-subway-tunnel-track-module/arch-38-subway-tunnel-track-module.stl",
+    "description": "STL 바이너리 · 32,188 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-38-subway-tunnel-track-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 5310707,
+    "sha256": "702116074d35021605f36c1efcf5d3eba52e7ead3f7b058bb850ae61a0c6fe78",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-38-subway-tunnel-track-module/arch-38-subway-tunnel-track-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-38-subway-tunnel-track-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 16414743,
+    "sha256": "6a979059abeac2138a5a60ce8633ecceb18048cda3661d2c6c666d3fb9c897fd",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-38-subway-tunnel-track-module/arch-38-subway-tunnel-track-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 90,
+ "updated_at": "2026-12-20T14:46:00Z"
+}

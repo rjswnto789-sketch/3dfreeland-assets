@@ -1,0 +1,553 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "modern-elevator-hall-door-module",
+ "name": {
+  "ko": "모던 엘리베이터 홀 & 승강기 도어 모듈",
+  "en": "Modern Elevator Hall & Stainless Sliding Door Module"
+ },
+ "category": {
+  "id": "furniture",
+  "ko": "가구",
+  "en": "Furniture"
+ },
+ "description": {
+  "ko": "모던 엘리베이터 홀 & 승강기 도어 모듈(Modern Elevator Hall & Stainless Sliding Door Module) — Free 3D Model · Free 3D Asset. 4000 x 4000 x 3150 mm(그리드 2 m) 모던 엘리베이터 홀 & 승강기 도어 모듈입니다. 트래버틴 포털과 브러시드 스테인리스 센터 오프닝 승강기 도어(손끝홈·문턱·잼), 층 표시 디스플레이(12층·홀 랜턴), 호출 버튼 스테이션(점등 화살표·점자판), 12층 번호판, 테라조 바닥과 화강암 경계·브라스 인레이, 도어 매트, 좌측 벽 건물 안내판(3DF TOWER)과 벽등·소화기함·비상안내, 우측 벽 우편함 4기·액자·월넛 가죽 벤치·옷걸이, 화분, 우산꽂이, 천장 다운라이트 4기·선형 LED·급기 디퓨저·연기감지기·스프링클러가 포함됩니다. -Y면이 열린 인테리어 모듈입니다. 크기 4.000 x 4.000 x 3.150 m · 삼각형 23,935개 · 오브젝트 153개 · 재질 23개 · PBR 텍스처 15세트(terrazzo·granite·travertine·plaster·steel_brushed·alu_brushed·brass·walnut·leather_cognac·powder_black·terracotta·soil·leaf·leaf_dark·ui_elev). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-20-modern-elevator-hall-door-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 오피스·아파트 코어 인테리어 아키비즈, 게임·VR 실내 환경 용도로 사용할 수 있습니다.",
+  "en": "Modern Elevator Hall & Stainless Sliding Door Module — free 3D model from 3DFreeland. Category: Furniture. Dimensions: 4.000 × 4.000 × 3.150 m (X width × Y depth × Z height). Triangles: 23,935, 153 meshes. Materials: 22. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modern-elevator-hall-door-module"
+ },
+ "tags": [
+  "엘리베이터",
+  "승강기",
+  "엘리베이터홀",
+  "도어모듈",
+  "층표시",
+  "우편함",
+  "벤치",
+  "테라조",
+  "인테리어모듈",
+  "모듈형",
+  "Elevator",
+  "Elevator Hall",
+  "Sliding Door",
+  "Lobby",
+  "Modern Interior",
+  "Modular Interior",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"모던 엘리베이터 홀 & 승강기 도어 모듈 (Modern Elevator Hall & Stainless Sliding Door Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modern-elevator-hall-door-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 4.0,
+   "y": 4.0,
+   "z": 3.15
+  },
+  "dimensions_mm": [
+   4000,
+   4000,
+   3150
+  ],
+  "polygons": {
+   "triangles": 23935,
+   "vertices": null,
+   "meshes": 153,
+   "materials": 23
+  },
+  "materials": {
+   "count": 23,
+   "pbr": true,
+   "texture_sets": [
+    "terrazzo",
+    "granite",
+    "travertine",
+    "plaster",
+    "steel_brushed",
+    "alu_brushed",
+    "brass",
+    "walnut",
+    "leather_cognac",
+    "powder_black",
+    "terracotta",
+    "soil",
+    "leaf",
+    "leaf_dark",
+    "ui_elev"
+   ],
+   "texture_sets_count": 15,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.15
+   ],
+   "position_mm": [
+    0,
+    0,
+    3150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -2.0,
+    1.575
+   ],
+   "position_mm": [
+    0,
+    -2000,
+    1575
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    2.0,
+    1.575
+   ],
+   "position_mm": [
+    0,
+    2000,
+    1575
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -2.0,
+    0.0,
+    1.575
+   ],
+   "position_mm": [
+    -2000,
+    0,
+    1575
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    2.0,
+    0.0,
+    1.575
+   ],
+   "position_mm": [
+    2000,
+    0,
+    1575
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "elevator_door_center",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    1.83,
+    1.2
+   ],
+   "position_mm": [
+    0,
+    1830,
+    1200
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "elevator_door",
+   "compatible": [
+    "elevator_door"
+   ]
+  },
+  {
+   "name": "call_panel",
+   "role": "mount",
+   "position_m": [
+    1.0,
+    1.76,
+    1.2
+   ],
+   "position_mm": [
+    1000,
+    1760,
+    1200
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "call_panel",
+   "compatible": [
+    "call_panel",
+    "fixture"
+   ]
+  },
+  {
+   "name": "bench_seat",
+   "role": "anchor",
+   "position_m": [
+    1.68,
+    -0.45,
+    0.53
+   ],
+   "position_mm": [
+    1680,
+    -450,
+    530
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "seat",
+   "compatible": [
+    "seat",
+    "player_spawn"
+   ]
+  },
+  {
+   "name": "hall_entry",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    -2.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    -2000,
+    0
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "hall_entry",
+   "compatible": [
+    "hall_entry",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "ceiling_light",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    1.45,
+    3.0
+   ],
+   "position_mm": [
+    0,
+    1450,
+    3000
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "light",
+    "fixture"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   4.0,
+   4.0
+  ],
+  "height_m": 3.15,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "elevator_door_center",
+   "call_panel",
+   "bench_seat",
+   "hall_entry",
+   "ceiling_light"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "hall"
+  ],
+  "tile_period_m": [
+   4.0,
+   4.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 4 m x 4 m 엘리베이터 홀(개방면 -Y): 승강기 도어 중심 (0, 1.83), 홀 진입점 hall_entry(0,-2.0), 천장 등 z=3.0.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 4.0,
+   "y": 4.0,
+   "z": 3.15
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.575
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "furniture-20-modern-elevator-hall-door-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-20-modern-elevator-hall-door-module/furniture-20-modern-elevator-hall-door-module.glb",
+   "bytes": 9441984,
+   "sha256": "ae97822ba68e94294d689552b86baa6cf5a33efee31a74a587200ce2e5e1c8f8"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/modern-elevator-hall-door-module/f-df7dbd440051698cc7f71efa6a4155712ef6de88bc9ab29fa3d2991292bfbcde",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modern-elevator-hall-door-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modern-elevator-hall-door-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "furniture-20-modern-elevator-hall-door-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-20-modern-elevator-hall-door-module",
+  "release_title": "모던 엘리베이터 홀 & 승강기 도어 모듈 (Modern Elevator Hall & Stainless Sliding Door Module) — 원본 23,935 tris · 2K PBR",
+  "published_at": "2026-12-20T14:18:10Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "furniture-20-modern-elevator-hall-door-module.glb",
+    "format": "GLB",
+    "bytes": 9441984,
+    "sha256": "ae97822ba68e94294d689552b86baa6cf5a33efee31a74a587200ce2e5e1c8f8",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-20-modern-elevator-hall-door-module/furniture-20-modern-elevator-hall-door-module.glb",
+    "description": "GLB 단일 파일 · 23,935 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "furniture-20-modern-elevator-hall-door-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 9502161,
+    "sha256": "5937d2d6ac3624074591524bb596785467db5ef8bdc446762d825056a428eb95",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-20-modern-elevator-hall-door-module/furniture-20-modern-elevator-hall-door-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "furniture-20-modern-elevator-hall-door-module.blend",
+    "format": "BLEND",
+    "bytes": 9221290,
+    "sha256": "a5138348465a9253a4702d3c2e390b2e8e44af8afc5595dd3ce948eb79c41140",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-20-modern-elevator-hall-door-module/furniture-20-modern-elevator-hall-door-module.blend",
+    "description": "Blender 5.0 · 23,935 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "furniture-20-modern-elevator-hall-door-module.fbx",
+    "format": "FBX",
+    "bytes": 857340,
+    "sha256": "5d6b8ca28ff5661bfc7c43cb6ec675de9cf11abb45e728b00d867b37464c6a04",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-20-modern-elevator-hall-door-module/furniture-20-modern-elevator-hall-door-module.fbx",
+    "description": "FBX · 23,935 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "furniture-20-modern-elevator-hall-door-module.obj",
+    "format": "OBJ",
+    "bytes": 1685447,
+    "sha256": "25be126a620f4d520f070ae60ac9c5c6e9869d9f262057d06128bb1d3313f233",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-20-modern-elevator-hall-door-module/furniture-20-modern-elevator-hall-door-module.obj",
+    "description": "Wavefront OBJ · 23,935 삼각형 · UV/노멀 · mtllib furniture-20-modern-elevator-hall-door-module.mtl"
+   },
+   {
+    "filename": "furniture-20-modern-elevator-hall-door-module.mtl",
+    "format": "MTL",
+    "bytes": 4712,
+    "sha256": "ad62893c34900f3d736f5b35f113afca36f14c2b9d31153402367d36a04c1250",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-20-modern-elevator-hall-door-module/furniture-20-modern-elevator-hall-door-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "furniture-20-modern-elevator-hall-door-module.stl",
+    "format": "STL",
+    "bytes": 1196834,
+    "sha256": "2a9d43bac458b82e981943a153488e787ca2ee0235e5e12cc60b8e908435ab9e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-20-modern-elevator-hall-door-module/furniture-20-modern-elevator-hall-door-module.stl",
+    "description": "STL 바이너리 · 23,935 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "furniture-20-modern-elevator-hall-door-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 9281815,
+    "sha256": "b18d298ed6c4383f9363d0f017d60c8ecec4d5d0a01e6d2a2125e3426796980c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-20-modern-elevator-hall-door-module/furniture-20-modern-elevator-hall-door-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "furniture-20-modern-elevator-hall-door-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 27728554,
+    "sha256": "10a6a5e3b0ec982e87034a0f8a9372d68c46ef1dc7cdec74dc73e04871601c97",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-20-modern-elevator-hall-door-module/furniture-20-modern-elevator-hall-door-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 93,
+ "updated_at": "2026-12-20T14:46:00Z"
+}

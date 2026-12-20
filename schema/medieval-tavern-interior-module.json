@@ -1,0 +1,553 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "medieval-tavern-interior-module",
+ "name": {
+  "ko": "중세 판타지 선술집 실내 모듈",
+  "en": "Medieval Fantasy Tavern Interior Module"
+ },
+ "category": {
+  "id": "furniture",
+  "ko": "가구",
+  "en": "Furniture"
+ },
+ "description": {
+  "ko": "중세 판타지 선술집 실내 모듈(Medieval Fantasy Tavern Interior Module) — Free 3D Model · Free 3D Asset. 4000 x 4000 x 3420 mm(그리드 2 m) 중세 판타지 선술집 실내 모듈입니다. 참나무 마루와 융단, 회벽·목재 반목(상부 회벽·하부 판벽·기둥·가새·천장 장대·대들보), 석조 벽난로(화덕·후드·상인방·선반·장작·불씨·불꽃·쇠집게), 긴 참나무 식탁과 벤치 2개(맥주잔·병·접시·빵·치즈), 철제 링 촛대 샹들리에(양초 6개), 오크통 2기와 작은 통 스탠드, 선반의 병·맥주잔, 납유리 창과 덧문·허브 화분, 3DF TAVERN 간판, 칠판 메뉴, 벽 촛대·건조 허브가 포함됩니다. -Y면이 열린 인테리어 모듈입니다. 크기 4.000 x 4.000 x 3.420 m · 삼각형 32,802개 · 오브젝트 232개 · 재질 28개 · PBR 텍스처 15세트(planks·workoak·walnut·plaster·castle_stone·granite·forgediron·iron·rope·straw·leather·twill·ceramic·terracotta·charred). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-21-medieval-tavern-interior-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 중세 판타지 게임·RPG 선술집 인테리어, VR 판타지 환경, 아키비즈 용도로 사용할 수 있습니다.",
+  "en": "Medieval Fantasy Tavern Interior Module — free 3D model from 3DFreeland. Category: Furniture. Dimensions: 4.000 × 4.000 × 3.420 m (X width × Y depth × Z height). Triangles: 32,802, 232 meshes. Materials: 25. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-tavern-interior-module"
+ },
+ "tags": [
+  "선술집",
+  "주점",
+  "여관",
+  "중세",
+  "판타지",
+  "벽난로",
+  "식탁",
+  "오크통",
+  "샹들리에",
+  "인테리어모듈",
+  "모듈형",
+  "Tavern",
+  "Medieval",
+  "Fantasy Interior",
+  "Fireplace",
+  "Inn",
+  "RPG Module",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"중세 판타지 선술집 실내 모듈 (Medieval Fantasy Tavern Interior Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-tavern-interior-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 4.0,
+   "y": 4.0,
+   "z": 3.42
+  },
+  "dimensions_mm": [
+   4000,
+   4000,
+   3420
+  ],
+  "polygons": {
+   "triangles": 32802,
+   "vertices": null,
+   "meshes": 232,
+   "materials": 28
+  },
+  "materials": {
+   "count": 28,
+   "pbr": true,
+   "texture_sets": [
+    "planks",
+    "workoak",
+    "walnut",
+    "plaster",
+    "castle_stone",
+    "granite",
+    "forgediron",
+    "iron",
+    "rope",
+    "straw",
+    "leather",
+    "twill",
+    "ceramic",
+    "terracotta",
+    "charred"
+   ],
+   "texture_sets_count": 15,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.42
+   ],
+   "position_mm": [
+    0,
+    0,
+    3420
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -2.0,
+    1.71
+   ],
+   "position_mm": [
+    0,
+    -2000,
+    1710
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    2.0,
+    1.71
+   ],
+   "position_mm": [
+    0,
+    2000,
+    1710
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -2.0,
+    0.0,
+    1.71
+   ],
+   "position_mm": [
+    -2000,
+    0,
+    1710
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    2.0,
+    0.0,
+    1.71
+   ],
+   "position_mm": [
+    2000,
+    0,
+    1710
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "fireplace_hearth",
+   "role": "anchor",
+   "position_m": [
+    0.0,
+    1.45,
+    0.12
+   ],
+   "position_mm": [
+    0,
+    1450,
+    120
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "fireplace",
+   "compatible": [
+    "fireplace"
+   ]
+  },
+  {
+   "name": "table_center",
+   "role": "anchor",
+   "position_m": [
+    0.0,
+    -0.25,
+    0.84
+   ],
+   "position_mm": [
+    0,
+    -250,
+    840
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "table",
+   "compatible": [
+    "table",
+    "seat"
+   ]
+  },
+  {
+   "name": "chandelier_ring",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    -0.25,
+    2.27
+   ],
+   "position_mm": [
+    0,
+    -250,
+    2270
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "light",
+    "fixture"
+   ]
+  },
+  {
+   "name": "tavern_entry",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    -2.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    -2000,
+    0
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entry",
+   "compatible": [
+    "entry",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "barrel_corner",
+   "role": "anchor",
+   "position_m": [
+    1.48,
+    0.9,
+    0.12
+   ],
+   "position_mm": [
+    1480,
+    900,
+    120
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "prop_spot",
+   "compatible": [
+    "prop_spot"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   4.0,
+   4.0
+  ],
+  "height_m": 3.42,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "fireplace_hearth",
+   "table_center",
+   "chandelier_ring",
+   "tavern_entry",
+   "barrel_corner"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "room"
+  ],
+  "tile_period_m": [
+   4.0,
+   4.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 4 m x 4 m 선술집 실내(개방면 -Y): 벽난로가 +Y 벽 중앙, 식탁·샹들리에 중심 (0,-0.25), 진입점 tavern_entry(0,-2.0).",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 4.0,
+   "y": 4.0,
+   "z": 3.42
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.71
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "furniture-21-medieval-tavern-interior-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.glb",
+   "bytes": 9613848,
+   "sha256": "58e65641638c413478d221d4d8832395a3e26d52cd84049e892c8568407434ad"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/medieval-tavern-interior-module/f-950b19833a7ab6392ef0505dce28a18855aa3c88aceb9966ea1b44f0100dd3f2",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-tavern-interior-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-tavern-interior-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "furniture-21-medieval-tavern-interior-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-21-medieval-tavern-interior-module",
+  "release_title": "중세 판타지 선술집 실내 모듈 (Medieval Fantasy Tavern Interior Module) — 원본 32,802 tris · 2K PBR",
+  "published_at": "2026-12-20T14:18:59Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "furniture-21-medieval-tavern-interior-module.glb",
+    "format": "GLB",
+    "bytes": 9613848,
+    "sha256": "58e65641638c413478d221d4d8832395a3e26d52cd84049e892c8568407434ad",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.glb",
+    "description": "GLB 단일 파일 · 32,802 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "furniture-21-medieval-tavern-interior-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 9872563,
+    "sha256": "12e90dbdfa3c17943c3512ece1c925887bb7a0656af81e22ffde7de7350ad1a3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "furniture-21-medieval-tavern-interior-module.blend",
+    "format": "BLEND",
+    "bytes": 8849141,
+    "sha256": "ea23ebe09182e532b0a45b1576f58984216cda0fc0511852351fa011c2155eaf",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.blend",
+    "description": "Blender 5.0 · 32,802 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "furniture-21-medieval-tavern-interior-module.fbx",
+    "format": "FBX",
+    "bytes": 1286172,
+    "sha256": "f24413174e93063c66124384a0153aede692ddbfe4478ec2c7cb2b5de96dcc76",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.fbx",
+    "description": "FBX · 32,802 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "furniture-21-medieval-tavern-interior-module.obj",
+    "format": "OBJ",
+    "bytes": 2687670,
+    "sha256": "cd8d6375e1039a1c8ce1a3932f88cba64b71fd65b99a804ed7e1a808998b58fd",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.obj",
+    "description": "Wavefront OBJ · 32,802 삼각형 · UV/노멀 · mtllib furniture-21-medieval-tavern-interior-module.mtl"
+   },
+   {
+    "filename": "furniture-21-medieval-tavern-interior-module.mtl",
+    "format": "MTL",
+    "bytes": 5205,
+    "sha256": "034df88efa285face25b62264776247ea9c98eb74610c95d600e155f4ed3188a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "furniture-21-medieval-tavern-interior-module.stl",
+    "format": "STL",
+    "bytes": 1640184,
+    "sha256": "f231784f90a143650c6dacdd0ecbfc1a1706c46f84b6dd99b6dc3ecf33c0e4b0",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module.stl",
+    "description": "STL 바이너리 · 32,802 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "furniture-21-medieval-tavern-interior-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 9596733,
+    "sha256": "539a892bc304361e380a1158b6d15a98ddaf369b1791b29061cd113ca3fe253e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "furniture-21-medieval-tavern-interior-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 27858323,
+    "sha256": "7c39d3b5efb5ed4c4487a1b8f877d95e4e532e475fa2d668dec2c1ef995f4c14",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-21-medieval-tavern-interior-module/furniture-21-medieval-tavern-interior-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 93,
+ "updated_at": "2026-12-20T14:46:00Z"
+}

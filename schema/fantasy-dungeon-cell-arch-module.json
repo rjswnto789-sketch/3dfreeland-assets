@@ -1,0 +1,577 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "fantasy-dungeon-cell-arch-module",
+ "name": {
+  "ko": "판타지 던전 석조 감방 & 아치 회랑 모듈",
+  "en": "Fantasy Dungeon Stone Cell & Arched Corridor Module"
+ },
+ "category": {
+  "id": "game-props",
+  "ko": "게임 소품",
+  "en": "Game Props"
+ },
+ "description": {
+  "ko": "판타지 던전 석조 감방 & 아치 회랑 모듈(Fantasy Dungeon Stone Cell & Arched Corridor Module) — Free 3D Model · Free 3D Asset. 8390 x 8110 x 5500 mm(그리드 4 m) 판타지 던전 석조 감방 & 아치 회랑 모듈입니다. 판석 바닥과 배수 그레이팅·물웅덩이, 반원 아치 회랑(볼트석 13개·종석·측벽석·회랑 내부·화로 불빛), 철창 감방 전면(창살 9개·가로대·자물쇠· CELL 03 명판)과 안쪽으로 활짝 열린 두꺼운 판재 문(철띠·리벳·고리손잡이·경첩), 모서리 석주, 후면 천장 슬래브와 리브, 사슬·수갑(천장 3개·벽면 2개), 철제 랜턴, 벽 횃불 2기, 짚 침구·양동이·의자·깨진 통·나무 상자·잔해·이끼가 포함됩니다. -Y·+X면이 열린 컷어웨이 모듈입니다. 크기 8.390 x 8.110 x 5.500 m · 삼각형 29,500개 · 오브젝트 218개 · 재질 20개 · PBR 텍스처 12세트(dungeon_stone·castle_stone·dungeon_flag·granite·forgediron·iron·workoak·planks·straw·rope·charred·pineneedle). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-02-fantasy-dungeon-cell-arch-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 판타지 던전·감옥 게임 레벨 모듈, 중세 성채 아키비즈, VR 던전 환경 용도로 사용할 수 있습니다.",
+  "en": "Fantasy Dungeon Stone Cell & Arched Corridor Module — free 3D model from 3DFreeland. Category: Game Props. Dimensions: 8.390 × 8.110 × 5.500 m (X width × Y depth × Z height). Triangles: 29,500, 218 meshes. Materials: 17. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/fantasy-dungeon-cell-arch-module"
+ },
+ "tags": [
+  "던전",
+  "감방",
+  "감옥",
+  "아치회랑",
+  "철창",
+  "횃불",
+  "사슬",
+  "수갑",
+  "석조",
+  "던전모듈",
+  "게임모듈",
+  "모듈형",
+  "Dungeon",
+  "Prison Cell",
+  "Arched Corridor",
+  "Iron Bars",
+  "Torch",
+  "Fantasy Game Module",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"판타지 던전 석조 감방 & 아치 회랑 모듈 (Fantasy Dungeon Stone Cell & Arched Corridor Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/fantasy-dungeon-cell-arch-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.39,
+   "y": 8.11,
+   "z": 5.5
+  },
+  "dimensions_mm": [
+   8390,
+   8110,
+   5500
+  ],
+  "polygons": {
+   "triangles": 29500,
+   "vertices": null,
+   "meshes": 218,
+   "materials": 20
+  },
+  "materials": {
+   "count": 20,
+   "pbr": true,
+   "texture_sets": [
+    "dungeon_stone",
+    "castle_stone",
+    "dungeon_flag",
+    "granite",
+    "forgediron",
+    "iron",
+    "workoak",
+    "planks",
+    "straw",
+    "rope",
+    "charred",
+    "pineneedle"
+   ],
+   "texture_sets_count": 12,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 4.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    5.5
+   ],
+   "position_mm": [
+    0,
+    0,
+    5500
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.055,
+    2.75
+   ],
+   "position_mm": [
+    0,
+    -4055,
+    2750
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.055,
+    2.75
+   ],
+   "position_mm": [
+    0,
+    4055,
+    2750
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.195,
+    0.0,
+    2.75
+   ],
+   "position_mm": [
+    -4195,
+    0,
+    2750
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.195,
+    0.0,
+    2.75
+   ],
+   "position_mm": [
+    4195,
+    0,
+    2750
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "corridor_arch_center",
+   "role": "connector",
+   "position_m": [
+    1.0,
+    3.77,
+    0.2
+   ],
+   "position_mm": [
+    1000,
+    3770,
+    200
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "corridor_arch",
+   "compatible": [
+    "corridor_arch",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "cell_gate_center",
+   "role": "connector",
+   "position_m": [
+    -3.7,
+    0.25,
+    1.3
+   ],
+   "position_mm": [
+    -3700,
+    250,
+    1300
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "cell_gate",
+   "compatible": [
+    "cell_gate"
+   ]
+  },
+  {
+   "name": "torch_mount_left",
+   "role": "mount",
+   "position_m": [
+    -3.52,
+    2.7,
+    2.55
+   ],
+   "position_mm": [
+    -3520,
+    2700,
+    2550
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "torch_mount",
+   "compatible": [
+    "torch",
+    "light"
+   ]
+  },
+  {
+   "name": "torch_mount_right",
+   "role": "mount",
+   "position_m": [
+    3.1,
+    3.55,
+    2.6
+   ],
+   "position_mm": [
+    3100,
+    3550,
+    2600
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "torch_mount",
+   "compatible": [
+    "torch",
+    "light"
+   ]
+  },
+  {
+   "name": "pillar_base",
+   "role": "anchor",
+   "position_m": [
+    -3.4,
+    3.3,
+    0.2
+   ],
+   "position_mm": [
+    -3400,
+    3300,
+    200
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "pillar",
+   "compatible": [
+    "pillar",
+    "prop_spot"
+   ]
+  },
+  {
+   "name": "lantern_hook",
+   "role": "mount",
+   "position_m": [
+    0.3,
+    1.5,
+    4.66
+   ],
+   "position_mm": [
+    300,
+    1500,
+    4660
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "lantern_hook",
+   "compatible": [
+    "lantern",
+    "light"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 4.0,
+  "footprint_m": [
+   8.0,
+   8.0
+  ],
+  "height_m": 5.5,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "corridor_arch_center",
+   "cell_gate_center",
+   "torch_mount_left",
+   "torch_mount_right",
+   "pillar_base",
+   "lantern_hook"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "corridor"
+  ],
+  "tile_period_m": [
+   8.0,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "4 m 그리드. 8 m x 8 m 컷어웨이(개방면 -Y·+X): 아치 회랑이 +Y 벽을 관통해 corridor_arch_center에서 다음 섹션과 연결됩니다. 감방 철창 중심 (-3.7, 0.25).",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.39,
+   "y": 8.11,
+   "z": 5.5
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   2.75
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 4.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "game-props-02-fantasy-dungeon-cell-arch-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.glb",
+   "bytes": 7549928,
+   "sha256": "dc5069dbe64f97acc87d19a00a817f61e5e72c7f63f3272cc7fca2e4b237570e"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/fantasy-dungeon-cell-arch-module/f-3764eb746d4f15b106dfd47439feed6e70b9c47f38f4290b3690eea0c066bdc3",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/fantasy-dungeon-cell-arch-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/fantasy-dungeon-cell-arch-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "game-props-02-fantasy-dungeon-cell-arch-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-02-fantasy-dungeon-cell-arch-module",
+  "release_title": "판타지 던전 석조 감방 & 아치 회랑 모듈 (Fantasy Dungeon Stone Cell & Arched Corridor Module) — 원본 29,500 tris · 2K PBR",
+  "published_at": "2026-12-20T14:19:40Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "game-props-02-fantasy-dungeon-cell-arch-module.glb",
+    "format": "GLB",
+    "bytes": 7549928,
+    "sha256": "dc5069dbe64f97acc87d19a00a817f61e5e72c7f63f3272cc7fca2e4b237570e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.glb",
+    "description": "GLB 단일 파일 · 29,500 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "game-props-02-fantasy-dungeon-cell-arch-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 9002537,
+    "sha256": "efd2374aea4a113db1991c9316a51b0ac2df188e72508044f90015ba33720f45",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "game-props-02-fantasy-dungeon-cell-arch-module.blend",
+    "format": "BLEND",
+    "bytes": 7096590,
+    "sha256": "7307060209f5859cf9c93cfe5ddb54bd778acae39a4c8718cb3dad46ba53ddde",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.blend",
+    "description": "Blender 5.0 · 29,500 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "game-props-02-fantasy-dungeon-cell-arch-module.fbx",
+    "format": "FBX",
+    "bytes": 1245068,
+    "sha256": "a26e19f1c073d99831ea73500f663e7c117f941665c215e02db413e63743c16b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.fbx",
+    "description": "FBX · 29,500 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "game-props-02-fantasy-dungeon-cell-arch-module.obj",
+    "format": "OBJ",
+    "bytes": 2557045,
+    "sha256": "157adb8aa35f8e0624e527be89fcf58494c3214d42b4eb54a6d943469d69eb8f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.obj",
+    "description": "Wavefront OBJ · 29,500 삼각형 · UV/노멀 · mtllib game-props-02-fantasy-dungeon-cell-arch-module.mtl"
+   },
+   {
+    "filename": "game-props-02-fantasy-dungeon-cell-arch-module.mtl",
+    "format": "MTL",
+    "bytes": 3639,
+    "sha256": "a3af7085992c545a15e5a385fd718972307a2b4d12b79c5d941bb2a1b024e124",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "game-props-02-fantasy-dungeon-cell-arch-module.stl",
+    "format": "STL",
+    "bytes": 1475084,
+    "sha256": "ed1cdee3f08811c28f8cff44ab6bb1c9d6f1e9eecd68aa49fda66b99f4b2638a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module.stl",
+    "description": "STL 바이너리 · 29,500 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "game-props-02-fantasy-dungeon-cell-arch-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 8755433,
+    "sha256": "32bcd6cf38c67a835620164aac07a3311c6e45346d20cae28e0ef21f582c6895",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "game-props-02-fantasy-dungeon-cell-arch-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 23667240,
+    "sha256": "b9cc8105ea4a2dcf765772228eaade8fe21c8c1af3bc91db2741687e91446e58",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-02-fantasy-dungeon-cell-arch-module/game-props-02-fantasy-dungeon-cell-arch-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 93,
+ "updated_at": "2026-12-20T14:46:00Z"
+}

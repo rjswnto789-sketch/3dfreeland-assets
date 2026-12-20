@@ -1,0 +1,573 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "elevated-road-viaduct-pier-module",
+ "name": {
+  "ko": "도시 고가도로 상판 & 교각 모듈",
+  "en": "Elevated Urban Road Viaduct Deck & Pier Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "도시 고가도로 상판 & 교각 모듈(Elevated Urban Road Viaduct Deck & Pier Module) — Free 3D Model · Free 3D Asset. 8200 x 8000 x 12292 mm(그리드 2 m) 도시 고가도로 상판 & 교각 모듈입니다. 케이슨 기초·모서리 챔퍼 교각 기둥(안전 스트라이프 밴드·PIER P-07 명판·4.5 m 높이제한·배수관·소화 라이저), 해머헤드 캡빔과 고무 받침, 4본 주형 거더, 상판 슬래브·캔틸레버, 2차선 아스팔트 포장(중앙 점선·백선·황선·진행 화살표·60 속도표기·신축이음), 양측 뉴저지식 방호벽과 강재 난간·차광판·시선유도 표지, LED 가로등 3기, 3DF EXPWY 안내 표지와 노선 표지, 상판 하부 조명·유틸리티 배관·배수 스커퍼가 포함됩니다. Y축 8 m 주기로 상판·교각을 이어 붙일 수 있습니다. 크기 8.200 x 8.000 x 12.292 m · 삼각형 17,502개 · 오브젝트 160개 · 재질 17개 · PBR 텍스처 9세트(formcrete·castcrete·asphalt·granite·steel_brushed·zinc·iron·powder_black·hazardstripe). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-39-elevated-road-viaduct-pier-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 도시 고가도로·교량 인프라 아키비즈, 교통 시뮬레이션, 게임·VR 도시 맵 용도로 사용할 수 있습니다.",
+  "en": "Elevated Urban Road Viaduct Deck & Pier Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.200 × 8.000 × 12.292 m (X width × Y depth × Z height). Triangles: 17,502, 160 meshes. Materials: 17. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/elevated-road-viaduct-pier-module"
+ },
+ "tags": [
+  "고가도로",
+  "교각",
+  "상판",
+  "교량",
+  "방호벽",
+  "가로등",
+  "도로모듈",
+  "고가교",
+  "도시인프라",
+  "아스팔트",
+  "모듈형",
+  "Viaduct",
+  "Elevated Road",
+  "Bridge Pier",
+  "Overpass",
+  "Highway Module",
+  "Modular Road",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"도시 고가도로 상판 & 교각 모듈 (Elevated Urban Road Viaduct Deck & Pier Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/elevated-road-viaduct-pier-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.2,
+   "y": 8.0,
+   "z": 12.292
+  },
+  "dimensions_mm": [
+   8200,
+   8000,
+   12292
+  ],
+  "polygons": {
+   "triangles": 17502,
+   "vertices": null,
+   "meshes": 160,
+   "materials": 17
+  },
+  "materials": {
+   "count": 17,
+   "pbr": true,
+   "texture_sets": [
+    "formcrete",
+    "castcrete",
+    "asphalt",
+    "granite",
+    "steel_brushed",
+    "zinc",
+    "iron",
+    "powder_black",
+    "hazardstripe"
+   ],
+   "texture_sets_count": 9,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    12.292
+   ],
+   "position_mm": [
+    0,
+    0,
+    12292
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    6.146
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    6146
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    6.146
+   ],
+   "position_mm": [
+    0,
+    4000,
+    6146
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.1,
+    0.0,
+    6.146
+   ],
+   "position_mm": [
+    -4100,
+    0,
+    6146
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.1,
+    0.0,
+    6.146
+   ],
+   "position_mm": [
+    4100,
+    0,
+    6146
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "road_end_south",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    -4.0,
+    7.31
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    7310
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "road_end",
+   "compatible": [
+    "road_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "road_end_north",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    4.0,
+    7.31
+   ],
+   "position_mm": [
+    0,
+    4000,
+    7310
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "road_end",
+   "compatible": [
+    "road_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "lane_center_west",
+   "role": "anchor",
+   "position_m": [
+    -1.75,
+    0.0,
+    7.31
+   ],
+   "position_mm": [
+    -1750,
+    0,
+    7310
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "lane_center",
+   "compatible": [
+    "lane_center",
+    "vehicle"
+   ]
+  },
+  {
+   "name": "lane_center_east",
+   "role": "anchor",
+   "position_m": [
+    1.75,
+    0.0,
+    7.31
+   ],
+   "position_mm": [
+    1750,
+    0,
+    7310
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "lane_center",
+   "compatible": [
+    "lane_center",
+    "vehicle"
+   ]
+  },
+  {
+   "name": "pier_foot",
+   "role": "anchor",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "pier_foot",
+   "compatible": [
+    "pier_foot",
+    "ground"
+   ]
+  },
+  {
+   "name": "pier_cap_top",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    0.0,
+    6.55
+   ],
+   "position_mm": [
+    0,
+    0,
+    6550
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "bridge_bearing",
+   "compatible": [
+    "bridge_bearing"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.0
+  ],
+  "height_m": 12.292,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "road_end_south",
+   "road_end_north",
+   "lane_center_west",
+   "lane_center_east",
+   "pier_foot",
+   "pier_cap_top"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "y"
+  ],
+  "tile_period_m": [
+   null,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 상판·교각 모듈: road_end_south/north에서 Y축 8 m 주기로 상판을 이어 붙입니다. 노면 z=7.31, 교각 중심 (0,0), 차도 폭 7.0 m.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.2,
+   "y": 8.0,
+   "z": 12.292
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   6.146
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-39-elevated-road-viaduct-pier-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.glb",
+   "bytes": 6620752,
+   "sha256": "a7f6bd82463fc47d9e8d9fbe134be32bdce936af5fe02d0c3bf4ae86dbc64a71"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/elevated-road-viaduct-pier-module/f-aa6f360c021f1ac1407a36d9f9f9a050137351d5976cb088f9f1028f9e711e33",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/elevated-road-viaduct-pier-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/elevated-road-viaduct-pier-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-39-elevated-road-viaduct-pier-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-39-elevated-road-viaduct-pier-module",
+  "release_title": "도시 고가도로 상판 & 교각 모듈 (Elevated Urban Road Viaduct Deck & Pier Module) — 원본 17,502 tris · 2K PBR",
+  "published_at": "2026-12-20T14:14:41Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-39-elevated-road-viaduct-pier-module.glb",
+    "format": "GLB",
+    "bytes": 6620752,
+    "sha256": "a7f6bd82463fc47d9e8d9fbe134be32bdce936af5fe02d0c3bf4ae86dbc64a71",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.glb",
+    "description": "GLB 단일 파일 · 17,502 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-39-elevated-road-viaduct-pier-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 6650037,
+    "sha256": "da05edd90cef8a6c6bd1badebf0eff13f7a52a59f0d24a897c1773c4d2b6ed80",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-39-elevated-road-viaduct-pier-module.blend",
+    "format": "BLEND",
+    "bytes": 6417846,
+    "sha256": "ca4fb8d18efb418757190c42960e8d0cfcb4cd1a723a5605f521946a4cb78f8c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.blend",
+    "description": "Blender 5.0 · 17,502 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-39-elevated-road-viaduct-pier-module.fbx",
+    "format": "FBX",
+    "bytes": 773372,
+    "sha256": "444698f1166662c51609e98d92cb2f1fa408b27d0ecf1f2758052ee5649d0a65",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.fbx",
+    "description": "FBX · 17,502 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-39-elevated-road-viaduct-pier-module.obj",
+    "format": "OBJ",
+    "bytes": 1312177,
+    "sha256": "18e829975bd06c40fd056a979f0ad85fb9a9a359e0511054bcc873c530f66f03",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.obj",
+    "description": "Wavefront OBJ · 17,502 삼각형 · UV/노멀 · mtllib arch-39-elevated-road-viaduct-pier-module.mtl"
+   },
+   {
+    "filename": "arch-39-elevated-road-viaduct-pier-module.mtl",
+    "format": "MTL",
+    "bytes": 3583,
+    "sha256": "486a19503d55816f22bbad93cb1790940ef97a3f8739e014b48b2caff206b436",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-39-elevated-road-viaduct-pier-module.stl",
+    "format": "STL",
+    "bytes": 875184,
+    "sha256": "73fe0c7161c99574796df582855f3ff856e1120106ae75ea2e2514771676dcfd",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module.stl",
+    "description": "STL 바이너리 · 17,502 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-39-elevated-road-viaduct-pier-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 6517977,
+    "sha256": "16a68eb306e78415c75858ec7d94b9f1826ef091592219583ebca5265362dab0",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-39-elevated-road-viaduct-pier-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 19321888,
+    "sha256": "c8b60a449d49823edfbbb175ad52ffb1910b77495e1f523838bcfcf139e0b5a6",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-39-elevated-road-viaduct-pier-module/arch-39-elevated-road-viaduct-pier-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 86,
+ "updated_at": "2026-12-20T14:46:00Z"
+}
