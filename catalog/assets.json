@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T17:59:50Z",
+  "updated_at": "2026-12-20T18:00:28Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -72964,6 +72964,451 @@
         ]
       },
       "updated_at": "2026-12-20T02:35:20Z"
+    },
+    {
+      "id": "cyberpunk-neon-alley-shopfront-module",
+      "index": 51,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "사이버펑크 네온 골목 상가 모듈",
+        "en": "Cyberpunk Neon Alley Shopfront Module"
+      },
+      "description": "사이버펑크 네온 골목 상가 모듈(Cyberpunk Neon Alley Shopfront Module) — Free 3D Model · Free 3D Asset. 8140 x 8220 x 10010 mm(그리드 2 m) 사이버펑크 네온 골목 상가 모듈입니다. 젖은 아스팔트 골목(차선 표시·중앙 배수 그레이트·물웅덩이 4개), 좌우 3층 상가 블록(오염된 패널 외벽·필라스터·층간 밴드·롤셔터 상점 4곳·진열창 화면·간판 박스·발광 네온관), 2·3층 창(불빛·유리·멀리언·선반)과 에어컨 실외기·배관·덕트, 수직 네온 간판 3기(양면), 골목을 가로지르는 홀로그램 광고판(ui_cyber), 가공 케이블 5조와 홍등 줄 6조, 비상계단 캣워크·계단·난간, 자판기 2기, 포장마차(카운터·스툴 4개·지붕·처마·메뉴판·냄비 3개·네온), 적재물·안전콘·스팀 벤트가 포함됩니다. Y축 8 m 주기로 골목을 이어 붙일 수 있습니다. 크기 8.140 x 8.220 x 10.010 m · 삼각형 25,816개 · 오브젝트 334개 · 재질 27개 · PBR 텍스처 12세트(asphalt·canvas_white·corrug·cyber_sign·cyber_wall·grate·hazardstripe·powder_black·scifi_floor·steel_brushed·ui_cyber·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-51-cyberpunk-neon-alley-shopfront-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 사이버펑크 도시·근미래 골목 게임 레벨 모듈, SF 영화풍 배경, VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "사이버펑크",
+        "네온",
+        "골목",
+        "상가",
+        "홍등",
+        "포장마차",
+        "자판기",
+        "홀로그램",
+        "롤셔터",
+        "간판",
+        "비상계단",
+        "야경",
+        "도시모듈",
+        "모듈형",
+        "Cyberpunk",
+        "Neon Alley",
+        "Shopfront",
+        "Hologram",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/cyberpunk-neon-alley-shopfront-module",
+      "previews": [],
+      "specs": {
+        "triangles": 25816,
+        "objects": 334,
+        "materials": 27,
+        "dimensions_mm": [
+          8140,
+          8220,
+          10010
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "asphalt",
+          "canvas_white",
+          "corrug",
+          "cyber_sign",
+          "cyber_wall",
+          "grate",
+          "hazardstripe",
+          "powder_black",
+          "scifi_floor",
+          "steel_brushed",
+          "ui_cyber",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-51-cyberpunk-neon-alley-shopfront-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-51-cyberpunk-neon-alley-shopfront-module",
+        "release_id": 490266712,
+        "title": "사이버펑크 네온 골목 상가 모듈 (Cyberpunk Neon Alley Shopfront Module) — 원본 25,816 tris · 2K PBR",
+        "published_at": "2026-12-20T18:00:04Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 25,816 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.glb",
+          "size": 6780868,
+          "sha256": "4ea683b4d751b174fc61030047042ee7baeefca9ddc747ef2ed60dc61b165110",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/42be082b-bffb-444e-b475-001ebfef0932?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A20Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A51%3A04Z&ske=2026-12-20T18%3A51%3A20Z&sks=b&skv=2018-11-09&sig=tAa6sq8EUqt1FGAyPrL5LOSZxc%2FLxGU7fpC3FlA4C%2F4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTkyNSwibmJmIjoxNzk3Nzg5NjI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0KPVTaKqvG40v84g2StZ3cG-ritWNqv0SWqZyskTbmE&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6780868,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:00:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-51-cyberpunk-neon-alley-shopfront-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module_gltf.zip",
+          "size": 6309606,
+          "sha256": "22ccc080489c233a15481e05cc292ec82300d4dd5e058decf1bd41d2109ab32f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/21148ecb-cf19-4877-8a5e-5c10ea56d888?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A41Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A41Z&ske=2026-12-20T18%3A50%3A41Z&sks=b&skv=2018-11-09&sig=J678bHWk7Rd6vOT0ma%2Bk%2F3B5TiCGTEnxw3GvJOjGctA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTkyNiwibmJmIjoxNzk3Nzg5NjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.EFPF5ofm1GdLOsXa8ZLsVJrvqzblwmBVXjnQDQ_B5YI&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6309606,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:00:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 25,816 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.blend",
+          "size": 5893150,
+          "sha256": "2d5a5c5bb1827755efbf1ecaf8cd220bfc47737c00715c412aacfcb45d04749b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2830136c-57c9-4a2f-b52a-f63c23972cf6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A54%3A15Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A53%3A44Z&ske=2026-12-20T18%3A54%3A15Z&sks=b&skv=2018-11-09&sig=5PCYehFXC6zSLP9k0aYJ0iY%2BKsFt7Jh5XEGUm%2B71NrY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTkyNiwibmJmIjoxNzk3Nzg5NjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.EFPF5ofm1GdLOsXa8ZLsVJrvqzblwmBVXjnQDQ_B5YI&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5893150,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:00:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 25,816 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.fbx",
+          "size": 1453020,
+          "sha256": "726d85cdfc02802b12efc9e2efb12fbfb7ae3e08a37dc67d1f6f21a54e993094",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d7a70f55-4b27-406f-a3e9-c2201d89222a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A34Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A48Z&ske=2026-12-20T18%3A51%3A34Z&sks=b&skv=2018-11-09&sig=LzjZ6oFLCge94hRQxSCOgcVVowtzZswjRDkk4tMMDgY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTkyNywibmJmIjoxNzk3Nzg5NjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.id4x7ExfUOrl4RoXanr0PR--M_SAjYHN0YtP_C9UcJs&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1453020,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:00:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 25,816 삼각형 · UV/노멀 · mtllib arch-51-cyberpunk-neon-alley-shopfront-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.obj",
+          "size": 2300586,
+          "sha256": "5fd8313049a76b6ea35c86c0bb1e8030a4d6f361b4dc6c8db3011330716ab441",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e65ad162-5ed8-4532-bb6c-a5fa183032d4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A35Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A49%3A45Z&ske=2026-12-20T18%3A50%3A35Z&sks=b&skv=2018-11-09&sig=dJUTRQiCpWbIUMk%2BmxxL%2B%2BbxewtcQDfmNdcYhu4ak%2BQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTkyNywibmJmIjoxNzk3Nzg5NjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.id4x7ExfUOrl4RoXanr0PR--M_SAjYHN0YtP_C9UcJs&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2300586,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:00:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.mtl",
+          "size": 5317,
+          "sha256": "192e5b91136177df2870203825e9648dbfc42d8a8e853b20f4d345e9f303fdb1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/89f42966-e82d-4706-8083-9594f2d85aba?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A15Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A49%3A53Z&ske=2026-12-20T18%3A50%3A15Z&sks=b&skv=2018-11-09&sig=Sl7q9HqFzen1CtRFIBreooTTSRx9iQ0Ga9MfeeQKjk8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTkyNywibmJmIjoxNzk3Nzg5NjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.id4x7ExfUOrl4RoXanr0PR--M_SAjYHN0YtP_C9UcJs&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 5317,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:00:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 25,816 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.stl",
+          "size": 1290884,
+          "sha256": "b3272c5be66c0b5b923dfd76e3ab561f5b7e7514e3028a4d0e5eda3685b35e3a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/72f39c2b-0588-4e68-88ae-dc9d991f9713?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A33Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A40Z&ske=2026-12-20T18%3A51%3A33Z&sks=b&skv=2018-11-09&sig=gonzCSnXpOO2vWSh9OHFW4o94A8kqkIgqpZe%2BbcHLGg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTkyNywibmJmIjoxNzk3Nzg5NjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.id4x7ExfUOrl4RoXanr0PR--M_SAjYHN0YtP_C9UcJs&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1290884,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:00:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-51-cyberpunk-neon-alley-shopfront-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module_textures_2k.zip",
+          "size": 6170276,
+          "sha256": "d6d36a8365a6650e12253eed99bea026f8d9a8eeac3fb4e81a89107e89180716",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9b1e47f3-4996-41ff-8b8e-f2e14d6a3f5c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A35Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A51%3A12Z&ske=2026-12-20T18%3A51%3A35Z&sks=b&skv=2018-11-09&sig=hs62Ln9%2BKZiOs%2FaRXsW%2B9LChWDj3j72fhwrGElUpVVQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTkyOCwibmJmIjoxNzk3Nzg5NjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZjRdN1zGM2tNmKYkZuYjcwS-rbaoMOxyUhJOuBrdI4Y&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6170276,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:00:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-51-cyberpunk-neon-alley-shopfront-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module_complete.zip",
+          "size": 18168065,
+          "sha256": "78f6c7527e88c98abd38ab38727634b32290ce4d8cdb8eeaf7ce34ac12148963",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7521a92-3f39-4827-a371-25b4820c3980?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A54%3A25Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A54%3A12Z&ske=2026-12-20T18%3A54%3A25Z&sks=b&skv=2018-11-09&sig=B5eECrW7WPhL2aS4trTch084X%2Bju4PIPCabgB1H64eE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MTQyOCwibmJmIjoxNzk3Nzg5NjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.l4WDOJ2Rfm9dB2GWJUJFUMsiPGAFyoWLpbhBfPuPM5s&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 18168065,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:00:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 25,816 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.glb",
+            "size": 6780868,
+            "sha256": "4ea683b4d751b174fc61030047042ee7baeefca9ddc747ef2ed60dc61b165110",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/42be082b-bffb-444e-b475-001ebfef0932?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A20Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A51%3A04Z&ske=2026-12-20T18%3A51%3A20Z&sks=b&skv=2018-11-09&sig=tAa6sq8EUqt1FGAyPrL5LOSZxc%2FLxGU7fpC3FlA4C%2F4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTkyNSwibmJmIjoxNzk3Nzg5NjI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0KPVTaKqvG40v84g2StZ3cG-ritWNqv0SWqZyskTbmE&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6780868,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:00:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-51-cyberpunk-neon-alley-shopfront-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module_gltf.zip",
+            "size": 6309606,
+            "sha256": "22ccc080489c233a15481e05cc292ec82300d4dd5e058decf1bd41d2109ab32f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/21148ecb-cf19-4877-8a5e-5c10ea56d888?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A41Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A41Z&ske=2026-12-20T18%3A50%3A41Z&sks=b&skv=2018-11-09&sig=J678bHWk7Rd6vOT0ma%2Bk%2F3B5TiCGTEnxw3GvJOjGctA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTkyNiwibmJmIjoxNzk3Nzg5NjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.EFPF5ofm1GdLOsXa8ZLsVJrvqzblwmBVXjnQDQ_B5YI&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6309606,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:00:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 25,816 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.blend",
+            "size": 5893150,
+            "sha256": "2d5a5c5bb1827755efbf1ecaf8cd220bfc47737c00715c412aacfcb45d04749b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2830136c-57c9-4a2f-b52a-f63c23972cf6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A54%3A15Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A53%3A44Z&ske=2026-12-20T18%3A54%3A15Z&sks=b&skv=2018-11-09&sig=5PCYehFXC6zSLP9k0aYJ0iY%2BKsFt7Jh5XEGUm%2B71NrY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTkyNiwibmJmIjoxNzk3Nzg5NjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.EFPF5ofm1GdLOsXa8ZLsVJrvqzblwmBVXjnQDQ_B5YI&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5893150,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:00:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 25,816 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.fbx",
+            "size": 1453020,
+            "sha256": "726d85cdfc02802b12efc9e2efb12fbfb7ae3e08a37dc67d1f6f21a54e993094",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d7a70f55-4b27-406f-a3e9-c2201d89222a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A34Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A48Z&ske=2026-12-20T18%3A51%3A34Z&sks=b&skv=2018-11-09&sig=LzjZ6oFLCge94hRQxSCOgcVVowtzZswjRDkk4tMMDgY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTkyNywibmJmIjoxNzk3Nzg5NjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.id4x7ExfUOrl4RoXanr0PR--M_SAjYHN0YtP_C9UcJs&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1453020,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:00:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 25,816 삼각형 · UV/노멀 · mtllib arch-51-cyberpunk-neon-alley-shopfront-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.obj",
+            "size": 2300586,
+            "sha256": "5fd8313049a76b6ea35c86c0bb1e8030a4d6f361b4dc6c8db3011330716ab441",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e65ad162-5ed8-4532-bb6c-a5fa183032d4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A35Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A49%3A45Z&ske=2026-12-20T18%3A50%3A35Z&sks=b&skv=2018-11-09&sig=dJUTRQiCpWbIUMk%2BmxxL%2B%2BbxewtcQDfmNdcYhu4ak%2BQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTkyNywibmJmIjoxNzk3Nzg5NjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.id4x7ExfUOrl4RoXanr0PR--M_SAjYHN0YtP_C9UcJs&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2300586,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:00:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.mtl",
+            "size": 5317,
+            "sha256": "192e5b91136177df2870203825e9648dbfc42d8a8e853b20f4d345e9f303fdb1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/89f42966-e82d-4706-8083-9594f2d85aba?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A15Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A49%3A53Z&ske=2026-12-20T18%3A50%3A15Z&sks=b&skv=2018-11-09&sig=Sl7q9HqFzen1CtRFIBreooTTSRx9iQ0Ga9MfeeQKjk8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTkyNywibmJmIjoxNzk3Nzg5NjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.id4x7ExfUOrl4RoXanr0PR--M_SAjYHN0YtP_C9UcJs&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 5317,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:00:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-51-cyberpunk-neon-alley-shopfront-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 25,816 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module.stl",
+            "size": 1290884,
+            "sha256": "b3272c5be66c0b5b923dfd76e3ab561f5b7e7514e3028a4d0e5eda3685b35e3a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/72f39c2b-0588-4e68-88ae-dc9d991f9713?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A33Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A40Z&ske=2026-12-20T18%3A51%3A33Z&sks=b&skv=2018-11-09&sig=gonzCSnXpOO2vWSh9OHFW4o94A8kqkIgqpZe%2BbcHLGg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTkyNywibmJmIjoxNzk3Nzg5NjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.id4x7ExfUOrl4RoXanr0PR--M_SAjYHN0YtP_C9UcJs&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1290884,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:00:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-51-cyberpunk-neon-alley-shopfront-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module_textures_2k.zip",
+            "size": 6170276,
+            "sha256": "d6d36a8365a6650e12253eed99bea026f8d9a8eeac3fb4e81a89107e89180716",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9b1e47f3-4996-41ff-8b8e-f2e14d6a3f5c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A35Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A51%3A12Z&ske=2026-12-20T18%3A51%3A35Z&sks=b&skv=2018-11-09&sig=hs62Ln9%2BKZiOs%2FaRXsW%2B9LChWDj3j72fhwrGElUpVVQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4OTkyOCwibmJmIjoxNzk3Nzg5NjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZjRdN1zGM2tNmKYkZuYjcwS-rbaoMOxyUhJOuBrdI4Y&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6170276,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:00:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-51-cyberpunk-neon-alley-shopfront-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-51-cyberpunk-neon-alley-shopfront-module/arch-51-cyberpunk-neon-alley-shopfront-module_complete.zip",
+            "size": 18168065,
+            "sha256": "78f6c7527e88c98abd38ab38727634b32290ce4d8cdb8eeaf7ce34ac12148963",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7521a92-3f39-4827-a371-25b4820c3980?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A54%3A25Z&rscd=attachment%3B+filename%3Darch-51-cyberpunk-neon-alley-shopfront-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A54%3A12Z&ske=2026-12-20T18%3A54%3A25Z&sks=b&skv=2018-11-09&sig=B5eECrW7WPhL2aS4trTch084X%2Bju4PIPCabgB1H64eE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MTQyOCwibmJmIjoxNzk3Nzg5NjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.l4WDOJ2Rfm9dB2GWJUJFUMsiPGAFyoWLpbhBfPuPM5s&response-content-disposition=attachment%3B%20filename%3Darch-51-cyberpunk-neon-alley-shopfront-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 18168065,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:00:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T18:00:28Z"
     },
     {
       "id": "mini-excavator-digger",
