@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T14:15:03Z",
+  "updated_at": "2026-12-20T14:15:42Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -49105,6 +49105,447 @@
         ]
       },
       "updated_at": "2026-12-19T22:51:18Z"
+    },
+    {
+      "id": "shipping-port-quay-container-module",
+      "index": 40,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "항만 컨테이너 부두 & 갠트리 크레인 모듈",
+        "en": "Shipping Port Container Quay & Gantry Crane Module"
+      },
+      "description": "항만 컨테이너 부두 & 갠트리 크레인 모듈(Shipping Port Container Quay & Gantry Crane Module) — Free 3D Model · Free 3D Asset. 12000 x 12430 x 13590 mm(그리드 4 m) 항만 컨테이너 부두 & 갠트리 크레인 모듈입니다. 승강된 콘크리트 부두(안전 황선·연석·고무 펜더 4기·계선주 4기·사다리·크레인 레일 2선), RTG 갠트리 크레인(보기·바퀴 8기·노란 포털 레그 4본·안전밴드·사이드/크로스 빔·호이스트 거더·트롤리·기계실 RTG-04·운전실·투광등·경광등·사다리), 와이어로 매단 20피트 컨테이너(스프레더·트위스트락), 적재 컨테이너 2단과 냉동기 유닛, 라바콘·팔레트 화물, 조명 마스트 2기, 3DF PORT BERTH 4 안내판이 포함됩니다. 크기 12.000 x 12.430 x 13.590 m · 삼각형 36,270개 · 오브젝트 423개 · 재질 24개 · PBR 텍스처 9세트(formcrete·castcrete·granite·steel_brushed·zinc·iron·powder_black·corrug·hazardstripe). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-40-shipping-port-quay-container-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 항만·물류 터미널 아키비즈, 산업 시뮬레이션, 게임·VR 항구 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "항만",
+        "부두",
+        "컨테이너",
+        "크레인",
+        "갠트리크레인",
+        "RTG",
+        "선착장",
+        "물류터미널",
+        "항구모듈",
+        "계선주",
+        "모듈형",
+        "Shipping Port",
+        "Container Terminal",
+        "Gantry Crane",
+        "Quay",
+        "Harbor",
+        "Logistics",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/shipping-port-quay-container-module",
+      "previews": [],
+      "specs": {
+        "triangles": 36270,
+        "objects": 423,
+        "materials": 24,
+        "dimensions_mm": [
+          12000,
+          12430,
+          13590
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "formcrete",
+          "castcrete",
+          "granite",
+          "steel_brushed",
+          "zinc",
+          "iron",
+          "powder_black",
+          "corrug",
+          "hazardstripe"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-40-shipping-port-quay-container-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-40-shipping-port-quay-container-module",
+        "release_id": 490085310,
+        "title": "항만 컨테이너 부두 & 갠트리 크레인 모듈 (Shipping Port Container Quay & Gantry Crane Module) — 원본 36,270 tris · 2K PBR",
+        "published_at": "2026-12-20T14:15:18Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-40-shipping-port-quay-container-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 36,270 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.glb",
+          "size": 7081280,
+          "sha256": "d9e65c57df2820295e2321b1ffd779fb37dc382865c8dcad0a6de4a781b1ed89",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bb346bc1-ee80-4a25-9bb8-090a7fdbd2a9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A56%3A21Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A55%3A40Z&ske=2026-12-20T14%3A56%3A21Z&sks=b&skv=2018-11-09&sig=nwjmJIbkRS3yj%2FJ6TXTg82PdKhHMSJSlkG%2BYVezn3Zw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQzOSwibmJmIjoxNzk3Nzc2MTM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.z4zxEFU9LA5xYfcBjWtd3kZTIsii51bWXOZ6eNkSIcw&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7081280,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:15:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-40-shipping-port-quay-container-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module_gltf.zip",
+          "size": 6141843,
+          "sha256": "ee089cbc4a1457092d453099ce06b479b02f4c2a42262acf6cf437e0d4f3d1da",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/19ef9f3b-4218-4a00-89d7-8fd16159a85e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A00%3A53Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A00%3A53Z&ske=2026-12-20T15%3A00%3A53Z&sks=b&skv=2018-11-09&sig=sdThhEioKcL6l3GZgUm9RpfX99Mmz51G4H1PL87lghI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQzOSwibmJmIjoxNzk3Nzc2MTM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.z4zxEFU9LA5xYfcBjWtd3kZTIsii51bWXOZ6eNkSIcw&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6141843,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:15:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-40-shipping-port-quay-container-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 36,270 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.blend",
+          "size": 6041806,
+          "sha256": "3ccf863b37c97515abce6cff175455b1231ee526031de50ec9f1567cd5d3f38e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2482cb02-88a4-4d15-8f71-c993dd264e64?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A52%3A08Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A51%3A25Z&ske=2026-12-20T14%3A52%3A08Z&sks=b&skv=2018-11-09&sig=FaSJ1KuqzAbC%2BudwQ2%2BdN9egd68RUtgBHUoy9eawOfk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ0MCwibmJmIjoxNzk3Nzc2MTQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nx4xbWM-CWnOIrcpdp9Z8I-RKrQTjZPsbcSgcmcgMSE&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6041806,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:15:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-40-shipping-port-quay-container-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 36,270 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.fbx",
+          "size": 1805148,
+          "sha256": "2a306b398538075862150353229d73491cc5ba0ae06e064ec5327092086e92a3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b6e4c21d-1087-47c2-89f1-0a28f5424312?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A03%3A16Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A03%3A02Z&ske=2026-12-20T15%3A03%3A16Z&sks=b&skv=2018-11-09&sig=J%2BXzr%2BQjUibQo6T0dV0ojrGhREi74MhuVRllthzokAU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ0MCwibmJmIjoxNzk3Nzc2MTQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nx4xbWM-CWnOIrcpdp9Z8I-RKrQTjZPsbcSgcmcgMSE&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1805148,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:15:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-40-shipping-port-quay-container-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 36,270 삼각형 · UV/노멀 · mtllib arch-40-shipping-port-quay-container-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.obj",
+          "size": 2913331,
+          "sha256": "d7aff16e89363fad85ef46f11144060c7e63b596b44c0948786ca006fc2fb382",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/efa20f17-a054-4c44-a877-ea4db6702032?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A05%3A58Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A05%3A15Z&ske=2026-12-20T15%3A05%3A58Z&sks=b&skv=2018-11-09&sig=i9esIbtaouFZjfjIXf2gCWZr8SIVmMfmE168%2B1gy8Tk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ0MCwibmJmIjoxNzk3Nzc2MTQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nx4xbWM-CWnOIrcpdp9Z8I-RKrQTjZPsbcSgcmcgMSE&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2913331,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:15:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-40-shipping-port-quay-container-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.mtl",
+          "size": 4633,
+          "sha256": "29bacc0ebb803a9d77d2065e7f3510c56e65949ea29fd0ed6fd67f0bfcdb7dc6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/397648ff-a191-46b5-9b67-b8256db517d0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A58%3A15Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A57%3A43Z&ske=2026-12-20T14%3A58%3A15Z&sks=b&skv=2018-11-09&sig=bAyQB7JtC8Op5mOM3NCJ8RH18Mu4uqKnJJlxKefDw7I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ0MCwibmJmIjoxNzk3Nzc2MTQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nx4xbWM-CWnOIrcpdp9Z8I-RKrQTjZPsbcSgcmcgMSE&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4633,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:15:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-40-shipping-port-quay-container-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 36,270 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.stl",
+          "size": 1813584,
+          "sha256": "d56c6f68e8474e4cbb9bf7eeabd8e05084fb2cbdf36405f30a4fc279c4bf08ce",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/52b91d10-5313-4630-9bce-c1d95132fbb8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A52%3A33Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A51%3A48Z&ske=2026-12-20T14%3A52%3A33Z&sks=b&skv=2018-11-09&sig=AU44dSCglZrUWl%2F63NmkyAQ309eATxXvldY5V8MAaFo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ0MSwibmJmIjoxNzk3Nzc2MTQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PRIESettzUagDuP8B9mcGCEWVvSbGN8gAKEc93Q0y2U&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1813584,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:15:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-40-shipping-port-quay-container-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module_textures_2k.zip",
+          "size": 5926757,
+          "sha256": "ddbbd355c71d39593e9769f4c544f7c479e6cf25350721fb96187c9583d97f70",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/56df5507-c1bd-4113-91a8-cb2b8a403694?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A54%3A46Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A54%3A34Z&ske=2026-12-20T14%3A54%3A46Z&sks=b&skv=2018-11-09&sig=NUaJmjxjP2gb8VsjZJb39OshwC%2BKkcyUCiNzFsrAiMY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ0MSwibmJmIjoxNzk3Nzc2MTQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PRIESettzUagDuP8B9mcGCEWVvSbGN8gAKEc93Q0y2U&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5926757,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:15:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-40-shipping-port-quay-container-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module_complete.zip",
+          "size": 18609098,
+          "sha256": "082991312798fb3be1c7e46a60c63e6d3b36c85ce67326f53365c6ac3c9ff641",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/054118a6-abb0-4890-a38f-4fa88f3df967?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A16%3A10Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A15%3A42Z&ske=2026-12-20T15%3A16%3A10Z&sks=b&skv=2018-11-09&sig=s5A3Ya8Rp85%2B5NT9WRfXwdHjYGDefjJuGwLT9TR83eo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3Nzk0MiwibmJmIjoxNzk3Nzc2MTQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fh_sm8DSDfHR00bw2R70aD0g5J2WaxhLTFsSj0uL-1g&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 18609098,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:15:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-40-shipping-port-quay-container-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 36,270 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.glb",
+            "size": 7081280,
+            "sha256": "d9e65c57df2820295e2321b1ffd779fb37dc382865c8dcad0a6de4a781b1ed89",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bb346bc1-ee80-4a25-9bb8-090a7fdbd2a9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A56%3A21Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A55%3A40Z&ske=2026-12-20T14%3A56%3A21Z&sks=b&skv=2018-11-09&sig=nwjmJIbkRS3yj%2FJ6TXTg82PdKhHMSJSlkG%2BYVezn3Zw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQzOSwibmJmIjoxNzk3Nzc2MTM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.z4zxEFU9LA5xYfcBjWtd3kZTIsii51bWXOZ6eNkSIcw&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7081280,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:15:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-40-shipping-port-quay-container-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module_gltf.zip",
+            "size": 6141843,
+            "sha256": "ee089cbc4a1457092d453099ce06b479b02f4c2a42262acf6cf437e0d4f3d1da",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/19ef9f3b-4218-4a00-89d7-8fd16159a85e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A00%3A53Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A00%3A53Z&ske=2026-12-20T15%3A00%3A53Z&sks=b&skv=2018-11-09&sig=sdThhEioKcL6l3GZgUm9RpfX99Mmz51G4H1PL87lghI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQzOSwibmJmIjoxNzk3Nzc2MTM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.z4zxEFU9LA5xYfcBjWtd3kZTIsii51bWXOZ6eNkSIcw&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6141843,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:15:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-40-shipping-port-quay-container-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 36,270 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.blend",
+            "size": 6041806,
+            "sha256": "3ccf863b37c97515abce6cff175455b1231ee526031de50ec9f1567cd5d3f38e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2482cb02-88a4-4d15-8f71-c993dd264e64?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A52%3A08Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A51%3A25Z&ske=2026-12-20T14%3A52%3A08Z&sks=b&skv=2018-11-09&sig=FaSJ1KuqzAbC%2BudwQ2%2BdN9egd68RUtgBHUoy9eawOfk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ0MCwibmJmIjoxNzk3Nzc2MTQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nx4xbWM-CWnOIrcpdp9Z8I-RKrQTjZPsbcSgcmcgMSE&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6041806,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:15:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-40-shipping-port-quay-container-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 36,270 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.fbx",
+            "size": 1805148,
+            "sha256": "2a306b398538075862150353229d73491cc5ba0ae06e064ec5327092086e92a3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b6e4c21d-1087-47c2-89f1-0a28f5424312?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A03%3A16Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A03%3A02Z&ske=2026-12-20T15%3A03%3A16Z&sks=b&skv=2018-11-09&sig=J%2BXzr%2BQjUibQo6T0dV0ojrGhREi74MhuVRllthzokAU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ0MCwibmJmIjoxNzk3Nzc2MTQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nx4xbWM-CWnOIrcpdp9Z8I-RKrQTjZPsbcSgcmcgMSE&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1805148,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:15:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-40-shipping-port-quay-container-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 36,270 삼각형 · UV/노멀 · mtllib arch-40-shipping-port-quay-container-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.obj",
+            "size": 2913331,
+            "sha256": "d7aff16e89363fad85ef46f11144060c7e63b596b44c0948786ca006fc2fb382",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/efa20f17-a054-4c44-a877-ea4db6702032?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A05%3A58Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A05%3A15Z&ske=2026-12-20T15%3A05%3A58Z&sks=b&skv=2018-11-09&sig=i9esIbtaouFZjfjIXf2gCWZr8SIVmMfmE168%2B1gy8Tk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ0MCwibmJmIjoxNzk3Nzc2MTQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nx4xbWM-CWnOIrcpdp9Z8I-RKrQTjZPsbcSgcmcgMSE&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2913331,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:15:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-40-shipping-port-quay-container-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.mtl",
+            "size": 4633,
+            "sha256": "29bacc0ebb803a9d77d2065e7f3510c56e65949ea29fd0ed6fd67f0bfcdb7dc6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/397648ff-a191-46b5-9b67-b8256db517d0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A58%3A15Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A57%3A43Z&ske=2026-12-20T14%3A58%3A15Z&sks=b&skv=2018-11-09&sig=bAyQB7JtC8Op5mOM3NCJ8RH18Mu4uqKnJJlxKefDw7I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ0MCwibmJmIjoxNzk3Nzc2MTQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nx4xbWM-CWnOIrcpdp9Z8I-RKrQTjZPsbcSgcmcgMSE&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4633,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:15:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-40-shipping-port-quay-container-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 36,270 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module.stl",
+            "size": 1813584,
+            "sha256": "d56c6f68e8474e4cbb9bf7eeabd8e05084fb2cbdf36405f30a4fc279c4bf08ce",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/52b91d10-5313-4630-9bce-c1d95132fbb8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A52%3A33Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A51%3A48Z&ske=2026-12-20T14%3A52%3A33Z&sks=b&skv=2018-11-09&sig=AU44dSCglZrUWl%2F63NmkyAQ309eATxXvldY5V8MAaFo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ0MSwibmJmIjoxNzk3Nzc2MTQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PRIESettzUagDuP8B9mcGCEWVvSbGN8gAKEc93Q0y2U&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1813584,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:15:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-40-shipping-port-quay-container-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module_textures_2k.zip",
+            "size": 5926757,
+            "sha256": "ddbbd355c71d39593e9769f4c544f7c479e6cf25350721fb96187c9583d97f70",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/56df5507-c1bd-4113-91a8-cb2b8a403694?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A54%3A46Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A54%3A34Z&ske=2026-12-20T14%3A54%3A46Z&sks=b&skv=2018-11-09&sig=NUaJmjxjP2gb8VsjZJb39OshwC%2BKkcyUCiNzFsrAiMY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ0MSwibmJmIjoxNzk3Nzc2MTQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PRIESettzUagDuP8B9mcGCEWVvSbGN8gAKEc93Q0y2U&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5926757,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:15:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-40-shipping-port-quay-container-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-40-shipping-port-quay-container-module/arch-40-shipping-port-quay-container-module_complete.zip",
+            "size": 18609098,
+            "sha256": "082991312798fb3be1c7e46a60c63e6d3b36c85ce67326f53365c6ac3c9ff641",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/054118a6-abb0-4890-a38f-4fa88f3df967?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A16%3A10Z&rscd=attachment%3B+filename%3Darch-40-shipping-port-quay-container-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A15%3A42Z&ske=2026-12-20T15%3A16%3A10Z&sks=b&skv=2018-11-09&sig=s5A3Ya8Rp85%2B5NT9WRfXwdHjYGDefjJuGwLT9TR83eo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3Nzk0MiwibmJmIjoxNzk3Nzc2MTQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fh_sm8DSDfHR00bw2R70aD0g5J2WaxhLTFsSj0uL-1g&response-content-disposition=attachment%3B%20filename%3Darch-40-shipping-port-quay-container-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 18609098,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:15:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T14:15:42Z"
     },
     {
       "id": "retro-arcade-cabinet-joystick",
