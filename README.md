@@ -249,20 +249,29 @@ const opt = await df.optimize('model.glb', { preset: 'web', output_path: 'model_
 
 ---
 
-## 9. 자동화 툴킷 & Blender 애드온
+## 9. 자동화 툴킷 & Blender · Godot 애드온
 
-반복 업무 자동화 CLI와 Blender N-패널 애드온을 함께 배포합니다. 코드 라이선스는 MIT([`LICENSE-CODE`](LICENSE-CODE)), 3D 에셋은 CC BY 4.0입니다.
+반복 업무 자동화 CLI와 Blender N-패널 애드온, Godot 4.x 에디터 플러그인을 함께 배포합니다. 코드 라이선스는 MIT([`LICENSE-CODE`](LICENSE-CODE)), 3D 에셋은 CC BY 4.0입니다.
 
 | 경로 | 설명 |
 | --- | --- |
 | [`tools/automation/`](tools/automation/) | 단일 CLI 파이프라인 `python3 -m tools.automation` — 표준 에셋 스키마·검증, 한/영 SEO·JSON-LD(`3DModel`+`ItemList`+`FAQPage`), `sitemap.xml`, Blogger HTML 패키지, Pinterest/X 배치 결과물(JSON·CSV·이미지), API 동기화, 미디어 헬퍼(tex2k·webp·webglb·p3lib) |
 | [`blender-addon/`](blender-addon/) | Blender 4.x / 5.0 애드온 — 3DFreeland N-패널에서 키워드·카테고리 검색(실시간 API + 오프라인 캐시), 썸네일·메타·삼각형·규격·CC BY 4.0 표시, 원클릭 GLB 임포트(씬 원점 또는 3D 커서, 바닥 Z=0 정렬) |
+| [`godot-addon/`](godot-addon/) | Godot 4.x 에디터 플러그인(`addons/3dfreeland/`) — 독에서 키워드(한/영)·카테고리·정렬 검색(실시간 API + `user://3dfreeland_cache/` 오프라인 캐시), 썸네일·삼각형·크기(m)·CC BY 4.0 표시, **원클릭 GLB 임포트**(크기/SHA-256 검증 → `res://assets/3dfreeland/<id>.glb` → 현재 3D 씬에 `Node3D` 홀더 배치, 바닥 y=0) |
 
 ### Blender 애드온 설치
 
 1. Releases에서 `3dfreeland_blender_addon.zip` (또는 `3dfreeland_blender_addon.py`) 내려받기 → <https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/tools-v1.0.0>
 2. Blender **Edit > Preferences > Add-ons > Install from Disk...**에서 선택 후 **3DFreeland Free 3D Assets** 활성화
 3. 3D 뷰포트 **N** 키 → **3DFreeland** 탭 → **카탈로그 새로고침** → 검색 → **원클릭 임포트 (GLB)**
+
+### Godot 애드온 설치
+
+1. Releases에서 `3dfreeland_godot_addon.zip` 내려받기 → <https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/godot-addon-v1.0.0>
+2. Godot 프로젝트 폴더에 zip을 풀면 `res://addons/3dfreeland/` 설치 → **프로젝트 > 프로젝트 설정 > 플러그인**에서 **3DFreeland Free 3D Assets** 활성화
+3. 에디터 오른쪽 **3DFreeland** 독 → 검색 → 에셋 선택 → **원클릭 임포트 (GLB → 씬 배치)** (3D 씬을 연 상태)
+
+검증: Godot 4.8-stable · 4.3-stable에서 기능 테스트 53/53 + 에디터 통합 테스트 9/9 통과(스크립트 오류 0). 자세한 내용은 [`godot-addon/addons/3dfreeland/README.md`](godot-addon/addons/3dfreeland/README.md).
 
 ### 자동화 툴킷 빠른 실행
 
@@ -274,4 +283,4 @@ python3 -m tools.automation pipeline --latest 10 --out dist/automation --dry-run
 python3 -m unittest tools.automation.tests.test_dryrun -v
 ```
 
-자세한 사용법은 [`tools/automation/README.md`](tools/automation/README.md), [`blender-addon/README.md`](blender-addon/README.md)를 보세요.
+자세한 사용법은 [`tools/automation/README.md`](tools/automation/README.md), [`blender-addon/README.md`](blender-addon/README.md), [`godot-addon/addons/3dfreeland/README.md`](godot-addon/addons/3dfreeland/README.md)를 보세요.
