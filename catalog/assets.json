@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T04:15:12Z",
+  "updated_at": "2026-12-20T04:15:58Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -17295,6 +17295,450 @@
         ]
       },
       "updated_at": "2026-12-19T12:50:49Z"
+    },
+    {
+      "id": "ev-fast-charging-canopy-station",
+      "index": 14,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "전기차 급속 충전소 캐노피 & DC 콤보 충전기",
+        "en": "EV DC Fast Charging Canopy Station with Dual Chargers and Solar Roof"
+      },
+      "description": "전기차 급속 충전소 캐노피 & DC 콤보 충전기(EV DC Fast Charging Canopy Station with Dual Chargers and Solar Roof) — Free 3D Model · Free 3D Asset. 6813 x 4532 x 3364 mm 전기차 급속 충전소 세트입니다. 화이트 캐노피(블랙 기둥 4개·틸 밴드·캐피털·기둥 LED·루프·틸 파사드 사인 '3DF CHARGE · EV FAST CHARGING · 180 kW'·다운라이트 6개·루프 태양광 패널 6장·다운파이프), 콘크리트 충전 아일랜드 위 DC 180 kW 충전기 2대(세로형 자체 발광 ui_evdc 화면·카드리더 LED링·비상정지·상태 LED바·냉각 루버·CCS/CHAdeMO 커넥터·루핑 케이블·홀스터), 방호 볼라드 4개와 휠스톱 2개, 1000 kVA 전원함과 볼라드, EV 안내 토템, 소화기함, CCTV 돔, 분리수거함이 포함됩니다. 크기 6.813 x 4.532 x 3.364 m · 삼각형 50,326개 · 오브젝트 223개 · 재질 25개 · PBR 텍스처 14세트(alu_brushed·anodized·castcrete·chrome·grille·hdpe·powder_black·powderw·rubber·solar_cell·steel_brushed·sticker·ui_evdc·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-14-ev-fast-charging-canopy-station · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 전기차 충전소·주차장·에너지 인프라 아키비즈, 지속가능 시각화, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "전기차충전소",
+        "급속충전기",
+        "EV충전",
+        "DC충전기",
+        "충전캐노피",
+        "태양광",
+        "친환경",
+        "주차장",
+        "아키비즈",
+        "에너지",
+        "EV Charging Station",
+        "DC Fast Charger",
+        "Charging Canopy",
+        "Solar Carport",
+        "Electric Vehicle",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/ev-fast-charging-canopy-station",
+      "previews": [],
+      "specs": {
+        "triangles": 50326,
+        "objects": 223,
+        "materials": 25,
+        "dimensions_mm": [
+          6813,
+          4532,
+          3364
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "castcrete",
+          "chrome",
+          "grille",
+          "hdpe",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "solar_cell",
+          "steel_brushed",
+          "sticker",
+          "ui_evdc",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-14-ev-fast-charging-canopy-station",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-14-ev-fast-charging-canopy-station",
+        "release_id": 489697834,
+        "title": "전기차 급속 충전소 캐노피 & DC 콤보 충전기 (EV DC Fast Charging Canopy Station with Dual Chargers and Solar Roof) — 원본 50,326 tris · 2K PBR",
+        "published_at": "2026-12-20T04:15:34Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-14-ev-fast-charging-canopy-station.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 50,326 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station.glb",
+          "size": 9685720,
+          "sha256": "7173dc806182ee54bde3a8309e0aff5dcf1b39ddfe79c195d47f0fbd8deb64ad",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f0d5691a-4576-44ac-854f-0d16ee8d1a38?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A07%3A05Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A06%3A48Z&ske=2026-12-20T05%3A07%3A05Z&sks=b&skv=2018-11-09&sig=7Y677FOY9%2Bksb2jJ9Bq23uiVFBVR7tZzspWe8hIxUgY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ1NSwibmJmIjoxNzk3NzQwMTU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.W0ImsxpaNga9J1F1vscT3PZKtNMH8IeHx_tSIHCI_Eo&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 9685720,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-14-ev-fast-charging-canopy-station_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station_gltf.zip",
+          "size": 8195737,
+          "sha256": "32a4259c70cc2f1ab0b1d2832b1806a941a657cda40a7f42ad9998a0228c73a0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2214abc8-b07f-4320-9079-d78ecfe257e6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A50%3A49Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A50%3A17Z&ske=2026-12-20T04%3A50%3A49Z&sks=b&skv=2018-11-09&sig=MGbuwTZIUzsQO6ht4CZWKGM%2BXz0IAth3bgXUyVifU68%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ1NSwibmJmIjoxNzk3NzQwMTU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.W0ImsxpaNga9J1F1vscT3PZKtNMH8IeHx_tSIHCI_Eo&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 8195737,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-14-ev-fast-charging-canopy-station.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 50,326 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station.blend",
+          "size": 7993618,
+          "sha256": "588fc3cf27e2c5896a2e9ec23afd26255fb77a1a0354582e147b0f477d31c7a2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a6376f70-c2b4-4dbf-bf3a-fbbce2fc826d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A00%3A07Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A59%3A34Z&ske=2026-12-20T05%3A00%3A07Z&sks=b&skv=2018-11-09&sig=Zqkg4UDnt0To37xz6268Xij4%2BmsFhuoF5N%2BfqenBzDU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ1NiwibmJmIjoxNzk3NzQwMTU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.loz_d3Vszi4vB52M5Yl6_zCjSdTduuf-6zI7s_wpP5g&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 7993618,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-14-ev-fast-charging-canopy-station.fbx",
+          "format": "FBX",
+          "description": "FBX · 50,326 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station.fbx",
+          "size": 1517052,
+          "sha256": "ec046fb7a57d80511ed5d4ab5f1ba3913195e0de6a73a9de8a55fb9cdb6bd63c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7b7dd12f-776a-49ed-b027-78e55f54a70d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A54%3A53Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A54%3A08Z&ske=2026-12-20T04%3A54%3A53Z&sks=b&skv=2018-11-09&sig=wh%2BFQh3NErlQ%2FstfpKRYhBLcmBfFzOpNa7ZhzX0yrj8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ1NiwibmJmIjoxNzk3NzQwMTU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.loz_d3Vszi4vB52M5Yl6_zCjSdTduuf-6zI7s_wpP5g&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1517052,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-14-ev-fast-charging-canopy-station.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 50,326 삼각형 · UV/노멀 · mtllib arch-14-ev-fast-charging-canopy-station.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station.obj",
+          "size": 3802905,
+          "sha256": "e4313ce2710973021e1cfcf6785d71868a62a7b6d321905b77ebf391213b1f5d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f1a56354-1351-4355-9022-def47dee6a09?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A51%3A22Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A50%3A28Z&ske=2026-12-20T04%3A51%3A22Z&sks=b&skv=2018-11-09&sig=i%2FPsK0fhKIvmooI6NkOXfsuvhO0mUNteFB5JdktSBuU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ1NiwibmJmIjoxNzk3NzQwMTU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.loz_d3Vszi4vB52M5Yl6_zCjSdTduuf-6zI7s_wpP5g&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3802905,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-14-ev-fast-charging-canopy-station.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station.mtl",
+          "size": 4891,
+          "sha256": "8d93f8074b574783976f4d8d85a844988485f36bf695848f5d4cc7d8d50b95f6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/37443a6f-a165-4d77-bc6f-ec18af4521da?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A58%3A05Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A57%3A12Z&ske=2026-12-20T04%3A58%3A05Z&sks=b&skv=2018-11-09&sig=v2pUeakoeHU2ka615mdyfixOKl%2Fg6u4%2FcTrAxQeMLv0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ1NywibmJmIjoxNzk3NzQwMTU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YuKI-EJPR4cwYlsBv06YI9DGYGsm-oc2RAPFggCeOi4&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4891,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-14-ev-fast-charging-canopy-station.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 50,326 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station.stl",
+          "size": 2516384,
+          "sha256": "c71fa39b31c2ed05c34e147caea41b766191ba00c452641eb4464cfa6ca13102",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/25747131-34ce-45f3-9271-41c587e5a538?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A49%3A40Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A49%3A03Z&ske=2026-12-20T04%3A49%3A40Z&sks=b&skv=2018-11-09&sig=7135LAJTaZDJbNDYLS1tYUnbuUJVBvvhfubsOIcByB8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ1NywibmJmIjoxNzk3NzQwMTU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YuKI-EJPR4cwYlsBv06YI9DGYGsm-oc2RAPFggCeOi4&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2516384,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-14-ev-fast-charging-canopy-station_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station_textures_2k.zip",
+          "size": 7788852,
+          "sha256": "1b3a0452f4e7900743e0e75018b912ee5e2dac3de3139a5962a9ad169d428918",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2db5901f-d02e-4812-bf1d-f0794ba264c6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A55%3A14Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A54%3A37Z&ske=2026-12-20T04%3A55%3A14Z&sks=b&skv=2018-11-09&sig=SJ9dKed6GMzb2ZTAhlP5u8ZNtLLSjy9JllrVuun9SEY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ1OCwibmJmIjoxNzk3NzQwMTU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mQNUhxryZeg7b8eA2OFZP6i-q64ix7XpukVvCItTaWE&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7788852,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-14-ev-fast-charging-canopy-station_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station_complete.zip",
+          "size": 24991198,
+          "sha256": "87365db44f98011f25a33d242ef7bf0b283889bd5a1e5a7b1affb35a63123c2e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/11489fbb-ca35-4f9a-8079-5a9dcec3ca34?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A09%3A09Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A08%3A12Z&ske=2026-12-20T05%3A09%3A09Z&sks=b&skv=2018-11-09&sig=SoALTpNt4HNx56QQPmn%2FjjdCNRk9NE0bduhh6HGqm2E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MTk1OCwibmJmIjoxNzk3NzQwMTU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.U9OrmFQ_Qx1pOFYRkEOGWC5-10KvDeVofyEUgsl4TtM&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 24991198,
+            "size_matches": true,
+            "checked_at": "2026-12-20T04:15:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-14-ev-fast-charging-canopy-station.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 50,326 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station.glb",
+            "size": 9685720,
+            "sha256": "7173dc806182ee54bde3a8309e0aff5dcf1b39ddfe79c195d47f0fbd8deb64ad",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f0d5691a-4576-44ac-854f-0d16ee8d1a38?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A07%3A05Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A06%3A48Z&ske=2026-12-20T05%3A07%3A05Z&sks=b&skv=2018-11-09&sig=7Y677FOY9%2Bksb2jJ9Bq23uiVFBVR7tZzspWe8hIxUgY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ1NSwibmJmIjoxNzk3NzQwMTU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.W0ImsxpaNga9J1F1vscT3PZKtNMH8IeHx_tSIHCI_Eo&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 9685720,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-14-ev-fast-charging-canopy-station_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station_gltf.zip",
+            "size": 8195737,
+            "sha256": "32a4259c70cc2f1ab0b1d2832b1806a941a657cda40a7f42ad9998a0228c73a0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2214abc8-b07f-4320-9079-d78ecfe257e6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A50%3A49Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A50%3A17Z&ske=2026-12-20T04%3A50%3A49Z&sks=b&skv=2018-11-09&sig=MGbuwTZIUzsQO6ht4CZWKGM%2BXz0IAth3bgXUyVifU68%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ1NSwibmJmIjoxNzk3NzQwMTU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.W0ImsxpaNga9J1F1vscT3PZKtNMH8IeHx_tSIHCI_Eo&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 8195737,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-14-ev-fast-charging-canopy-station.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 50,326 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station.blend",
+            "size": 7993618,
+            "sha256": "588fc3cf27e2c5896a2e9ec23afd26255fb77a1a0354582e147b0f477d31c7a2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a6376f70-c2b4-4dbf-bf3a-fbbce2fc826d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A00%3A07Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A59%3A34Z&ske=2026-12-20T05%3A00%3A07Z&sks=b&skv=2018-11-09&sig=Zqkg4UDnt0To37xz6268Xij4%2BmsFhuoF5N%2BfqenBzDU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ1NiwibmJmIjoxNzk3NzQwMTU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.loz_d3Vszi4vB52M5Yl6_zCjSdTduuf-6zI7s_wpP5g&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 7993618,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-14-ev-fast-charging-canopy-station.fbx",
+            "format": "FBX",
+            "description": "FBX · 50,326 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station.fbx",
+            "size": 1517052,
+            "sha256": "ec046fb7a57d80511ed5d4ab5f1ba3913195e0de6a73a9de8a55fb9cdb6bd63c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7b7dd12f-776a-49ed-b027-78e55f54a70d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A54%3A53Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A54%3A08Z&ske=2026-12-20T04%3A54%3A53Z&sks=b&skv=2018-11-09&sig=wh%2BFQh3NErlQ%2FstfpKRYhBLcmBfFzOpNa7ZhzX0yrj8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ1NiwibmJmIjoxNzk3NzQwMTU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.loz_d3Vszi4vB52M5Yl6_zCjSdTduuf-6zI7s_wpP5g&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1517052,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-14-ev-fast-charging-canopy-station.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 50,326 삼각형 · UV/노멀 · mtllib arch-14-ev-fast-charging-canopy-station.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station.obj",
+            "size": 3802905,
+            "sha256": "e4313ce2710973021e1cfcf6785d71868a62a7b6d321905b77ebf391213b1f5d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f1a56354-1351-4355-9022-def47dee6a09?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A51%3A22Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A50%3A28Z&ske=2026-12-20T04%3A51%3A22Z&sks=b&skv=2018-11-09&sig=i%2FPsK0fhKIvmooI6NkOXfsuvhO0mUNteFB5JdktSBuU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ1NiwibmJmIjoxNzk3NzQwMTU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.loz_d3Vszi4vB52M5Yl6_zCjSdTduuf-6zI7s_wpP5g&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3802905,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-14-ev-fast-charging-canopy-station.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station.mtl",
+            "size": 4891,
+            "sha256": "8d93f8074b574783976f4d8d85a844988485f36bf695848f5d4cc7d8d50b95f6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/37443a6f-a165-4d77-bc6f-ec18af4521da?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A58%3A05Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A57%3A12Z&ske=2026-12-20T04%3A58%3A05Z&sks=b&skv=2018-11-09&sig=v2pUeakoeHU2ka615mdyfixOKl%2Fg6u4%2FcTrAxQeMLv0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ1NywibmJmIjoxNzk3NzQwMTU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YuKI-EJPR4cwYlsBv06YI9DGYGsm-oc2RAPFggCeOi4&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4891,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-14-ev-fast-charging-canopy-station.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 50,326 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station.stl",
+            "size": 2516384,
+            "sha256": "c71fa39b31c2ed05c34e147caea41b766191ba00c452641eb4464cfa6ca13102",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/25747131-34ce-45f3-9271-41c587e5a538?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A49%3A40Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A49%3A03Z&ske=2026-12-20T04%3A49%3A40Z&sks=b&skv=2018-11-09&sig=7135LAJTaZDJbNDYLS1tYUnbuUJVBvvhfubsOIcByB8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ1NywibmJmIjoxNzk3NzQwMTU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YuKI-EJPR4cwYlsBv06YI9DGYGsm-oc2RAPFggCeOi4&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2516384,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-14-ev-fast-charging-canopy-station_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station_textures_2k.zip",
+            "size": 7788852,
+            "sha256": "1b3a0452f4e7900743e0e75018b912ee5e2dac3de3139a5962a9ad169d428918",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2db5901f-d02e-4812-bf1d-f0794ba264c6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T04%3A55%3A14Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T03%3A54%3A37Z&ske=2026-12-20T04%3A55%3A14Z&sks=b&skv=2018-11-09&sig=SJ9dKed6GMzb2ZTAhlP5u8ZNtLLSjy9JllrVuun9SEY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MDQ1OCwibmJmIjoxNzk3NzQwMTU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mQNUhxryZeg7b8eA2OFZP6i-q64ix7XpukVvCItTaWE&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7788852,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-14-ev-fast-charging-canopy-station_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-14-ev-fast-charging-canopy-station/arch-14-ev-fast-charging-canopy-station_complete.zip",
+            "size": 24991198,
+            "sha256": "87365db44f98011f25a33d242ef7bf0b283889bd5a1e5a7b1affb35a63123c2e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/11489fbb-ca35-4f9a-8079-5a9dcec3ca34?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T05%3A09%3A09Z&rscd=attachment%3B+filename%3Darch-14-ev-fast-charging-canopy-station_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T04%3A08%3A12Z&ske=2026-12-20T05%3A09%3A09Z&sks=b&skv=2018-11-09&sig=SoALTpNt4HNx56QQPmn%2FjjdCNRk9NE0bduhh6HGqm2E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc0MTk1OCwibmJmIjoxNzk3NzQwMTU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.U9OrmFQ_Qx1pOFYRkEOGWC5-10KvDeVofyEUgsl4TtM&response-content-disposition=attachment%3B%20filename%3Darch-14-ev-fast-charging-canopy-station_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 24991198,
+              "size_matches": true,
+              "checked_at": "2026-12-20T04:15:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T04:15:58Z"
     },
     {
       "id": "camping-folding-roll-table-lantern",
