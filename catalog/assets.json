@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T00:32:59Z",
+  "updated_at": "2026-12-20T00:33:42Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -28336,6 +28336,447 @@
         ]
       },
       "updated_at": "2026-12-20T00:32:23Z"
+    },
+    {
+      "id": "smart-recycling-sorting-station",
+      "index": 46,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "스마트 폐기물 분리수거 스테이션",
+        "en": "Smart Waste Sorting & Recycling Station"
+      },
+      "description": "스마트 폐기물 분리수거 스테이션(Smart Waste Sorting & Recycling Station) — Free 3D Model · Free 3D Asset. 2320 x 940 x 1602 mm 스마트 4분류 폐기물 분리수거 스테이션입니다. 컬러 코딩된 4개 도어(일반·캔·병·PET·종이)와 원형 스윙 플랩 투입구, 분류 라벨과 상태 LED 바·초음파 충전 센서, 중앙 스테인리스 키오스크의 자체 발광 충전량 화면(ui_recycle)·NFC 패드·카드 슬롯, LED 스트립과 경사형 태양광 패널이 있는 캐노피, 하부 루버 도어와 콘크리트 패드가 포함됩니다. 크기 2.320 x 0.940 x 1.602 m · 삼각형 30,626개 · 오브젝트 128개 · 재질 23개 · PBR 텍스처 13세트(alu_brushed·anodized·castcrete·chrome·grille·powder_black·powderw·rubber·solar_cell·steel_brushed·sticker·ui_recycle·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-46-smart-recycling-sorting-station · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 스마트시티·공원·캠퍼스·거리 아키비즈, 친환경 시설 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "분리수거",
+        "재활용",
+        "쓰레기통",
+        "스마트시티",
+        "키오스크",
+        "친환경",
+        "아키비즈",
+        "Recycling Station",
+        "Recycling Bin",
+        "Smart Bin",
+        "Waste Sorting",
+        "Kiosk",
+        "Solar",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/smart-recycling-sorting-station",
+      "previews": [],
+      "specs": {
+        "triangles": 30626,
+        "objects": 128,
+        "materials": 23,
+        "dimensions_mm": [
+          2320,
+          940,
+          1602
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "castcrete",
+          "chrome",
+          "grille",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "solar_cell",
+          "steel_brushed",
+          "sticker",
+          "ui_recycle",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-46-smart-recycling-sorting-station",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-46-smart-recycling-sorting-station",
+        "release_id": 489579880,
+        "title": "스마트 폐기물 분리수거 스테이션 (Smart Waste Sorting & Recycling Station) — 원본 30,626 tris · 2K PBR",
+        "published_at": "2026-12-20T00:33:19Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-46-smart-recycling-sorting-station.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 30,626 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station.glb",
+          "size": 7281484,
+          "sha256": "152a47c4cc8994512756662469418719c11d94d0a934d1db14b2efd3fcb95718",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d1925e91-b694-465d-a90a-2aa7448e4ccc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A16%3A00Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A15%3A26Z&ske=2026-12-20T01%3A16%3A00Z&sks=b&skv=2018-11-09&sig=F43DvWchLSC9ihYdnlXKctjcVCpCtr%2B6w5OeREL4U18%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzExOSwibmJmIjoxNzk3NzI2ODE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TvGqCxQENrCSJrgeZNKeRW6D4nQkRi6K6HBxBAnqdm0&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7281484,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:33:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-46-smart-recycling-sorting-station_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station_gltf.zip",
+          "size": 7405859,
+          "sha256": "379e5bdeaff7cc1b461d7df17d4704c3f4b9bba9e8d481169283eb9697dc7cae",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0cba7f9b-51f0-4a59-9ccb-fe94731ff012?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A15%3A37Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A15%3A36Z&ske=2026-12-20T01%3A15%3A37Z&sks=b&skv=2018-11-09&sig=dGboMSaFZdEEY%2BlNUWGgHKi7UznJ7Pt1wjny4vB9SlM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzExOSwibmJmIjoxNzk3NzI2ODE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TvGqCxQENrCSJrgeZNKeRW6D4nQkRi6K6HBxBAnqdm0&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7405859,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:33:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-46-smart-recycling-sorting-station.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 30,626 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station.blend",
+          "size": 6030260,
+          "sha256": "3eb06d676f877826b555dcfcbed7be8a0cc4c3ea82839e5e33fcf496c5f0ecf4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/51e3df95-f348-4578-a6a8-f16f80065b36?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A12%3A17Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A11%3A57Z&ske=2026-12-20T01%3A12%3A17Z&sks=b&skv=2018-11-09&sig=pWTFskOH3eOkpjYjnm0gpVJKiKK4na6Oou%2Ff3EFhU%2B4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzEyMCwibmJmIjoxNzk3NzI2ODIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VwVvClNmn4cLycHhCZBEQ5yGD242sx9UyS-Eim-lcEo&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6030260,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:33:39Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-46-smart-recycling-sorting-station.fbx",
+          "format": "FBX",
+          "description": "FBX · 30,626 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station.fbx",
+          "size": 917404,
+          "sha256": "8a4a098527c07df1f2e6a1d2cc72b993d98a79b102e295876905e52a5cd1fb84",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5d6904ad-d65d-4e10-b3bb-fe5d07969c17?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A15%3A41Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A15%3A09Z&ske=2026-12-20T01%3A15%3A41Z&sks=b&skv=2018-11-09&sig=aorba%2F0WXsILozZO6dEF7fXpocaGlu9AHDXdaGXUcUM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzEyMCwibmJmIjoxNzk3NzI2ODIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VwVvClNmn4cLycHhCZBEQ5yGD242sx9UyS-Eim-lcEo&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 917404,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:33:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-46-smart-recycling-sorting-station.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 30,626 삼각형 · UV/노멀 · mtllib props-46-smart-recycling-sorting-station.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station.obj",
+          "size": 2257720,
+          "sha256": "e182feecc3451fd170bcca6638b74bbcec2d321f415d4d3ba4713fcec99f5860",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9b69b737-8e33-4b13-839e-dd2f60dc6284?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A10%3A49Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A10%3A03Z&ske=2026-12-20T01%3A10%3A49Z&sks=b&skv=2018-11-09&sig=vqUNCmOeCnPZWITNxvh7wW%2Fzizo34twVKG2q3CHYYfY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzEyMCwibmJmIjoxNzk3NzI2ODIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VwVvClNmn4cLycHhCZBEQ5yGD242sx9UyS-Eim-lcEo&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2257720,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:33:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-46-smart-recycling-sorting-station.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station.mtl",
+          "size": 4357,
+          "sha256": "7d1eee27055d60cba9e477a217db5963e0d9fdee85fb0f7bfa60370f9eca4d18",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/95fc6b86-ee7e-420a-a86a-c29ff90d864b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A17%3A22Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A16%3A41Z&ske=2026-12-20T01%3A17%3A22Z&sks=b&skv=2018-11-09&sig=pD7P680Ed15cM7I6IYAcPUD0aSX4KeGdClIScL%2FoXkA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzEyMSwibmJmIjoxNzk3NzI2ODIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nwIvfk9HLe7VY07Mx3rTTRyuf9UjeFeSeg79fxjtgGw&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4357,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:33:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-46-smart-recycling-sorting-station.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 30,626 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station.stl",
+          "size": 1531384,
+          "sha256": "6ae93a7dc715ef9a2cac18caf9efa08f81557d5ae7c5cb18aeefbeccd096d80a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d75e30cf-5b65-4314-a2d3-6423c1228da1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A12%3A27Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A11%3A28Z&ske=2026-12-20T01%3A12%3A27Z&sks=b&skv=2018-11-09&sig=B11V9wdJkL7DaD2YjEpMSKZ6pR%2F4M6UbzQN0arzPHIY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzEyMSwibmJmIjoxNzk3NzI2ODIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nwIvfk9HLe7VY07Mx3rTTRyuf9UjeFeSeg79fxjtgGw&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1531384,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:33:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-46-smart-recycling-sorting-station_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station_textures_2k.zip",
+          "size": 7116029,
+          "sha256": "7a6dd44c45a94536f6ea50cafaf1f420a26d9b4c268916a54c5065458c32cdc1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a321d37d-f600-4456-9de1-ab84030fd535?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A20%3A58Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A20%3A30Z&ske=2026-12-20T01%3A20%3A58Z&sks=b&skv=2018-11-09&sig=cM%2FznCTzAQkavgaAV5K6yDmJqisZurnqSd0qnM%2FBT34%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzEyMSwibmJmIjoxNzk3NzI2ODIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nwIvfk9HLe7VY07Mx3rTTRyuf9UjeFeSeg79fxjtgGw&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7116029,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:33:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-46-smart-recycling-sorting-station_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station_complete.zip",
+          "size": 19797139,
+          "sha256": "7ed421b24c5f2768fa873ccc7071d66a599732117d266c844f555b8db4edb7a6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/04ecada9-eda1-4a7c-be1f-50a9e21bf3f7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A13%3A53Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A12%3A56Z&ske=2026-12-20T01%3A13%3A53Z&sks=b&skv=2018-11-09&sig=njFkbZrB8Dhw1hD0HbNPhRjB%2FP9NcHjuDwDUxFxVYQw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyODYyMiwibmJmIjoxNzk3NzI2ODIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.M0SSBSGlBoAAuTwJz4a9RwEQXh6a890hqaKvD4HCjjc&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 19797139,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:33:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-46-smart-recycling-sorting-station.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 30,626 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station.glb",
+            "size": 7281484,
+            "sha256": "152a47c4cc8994512756662469418719c11d94d0a934d1db14b2efd3fcb95718",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d1925e91-b694-465d-a90a-2aa7448e4ccc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A16%3A00Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A15%3A26Z&ske=2026-12-20T01%3A16%3A00Z&sks=b&skv=2018-11-09&sig=F43DvWchLSC9ihYdnlXKctjcVCpCtr%2B6w5OeREL4U18%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzExOSwibmJmIjoxNzk3NzI2ODE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TvGqCxQENrCSJrgeZNKeRW6D4nQkRi6K6HBxBAnqdm0&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7281484,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:33:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-46-smart-recycling-sorting-station_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station_gltf.zip",
+            "size": 7405859,
+            "sha256": "379e5bdeaff7cc1b461d7df17d4704c3f4b9bba9e8d481169283eb9697dc7cae",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0cba7f9b-51f0-4a59-9ccb-fe94731ff012?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A15%3A37Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A15%3A36Z&ske=2026-12-20T01%3A15%3A37Z&sks=b&skv=2018-11-09&sig=dGboMSaFZdEEY%2BlNUWGgHKi7UznJ7Pt1wjny4vB9SlM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzExOSwibmJmIjoxNzk3NzI2ODE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TvGqCxQENrCSJrgeZNKeRW6D4nQkRi6K6HBxBAnqdm0&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7405859,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:33:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-46-smart-recycling-sorting-station.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 30,626 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station.blend",
+            "size": 6030260,
+            "sha256": "3eb06d676f877826b555dcfcbed7be8a0cc4c3ea82839e5e33fcf496c5f0ecf4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/51e3df95-f348-4578-a6a8-f16f80065b36?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A12%3A17Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A11%3A57Z&ske=2026-12-20T01%3A12%3A17Z&sks=b&skv=2018-11-09&sig=pWTFskOH3eOkpjYjnm0gpVJKiKK4na6Oou%2Ff3EFhU%2B4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzEyMCwibmJmIjoxNzk3NzI2ODIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VwVvClNmn4cLycHhCZBEQ5yGD242sx9UyS-Eim-lcEo&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6030260,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:33:39Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-46-smart-recycling-sorting-station.fbx",
+            "format": "FBX",
+            "description": "FBX · 30,626 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station.fbx",
+            "size": 917404,
+            "sha256": "8a4a098527c07df1f2e6a1d2cc72b993d98a79b102e295876905e52a5cd1fb84",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5d6904ad-d65d-4e10-b3bb-fe5d07969c17?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A15%3A41Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A15%3A09Z&ske=2026-12-20T01%3A15%3A41Z&sks=b&skv=2018-11-09&sig=aorba%2F0WXsILozZO6dEF7fXpocaGlu9AHDXdaGXUcUM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzEyMCwibmJmIjoxNzk3NzI2ODIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VwVvClNmn4cLycHhCZBEQ5yGD242sx9UyS-Eim-lcEo&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 917404,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:33:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-46-smart-recycling-sorting-station.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 30,626 삼각형 · UV/노멀 · mtllib props-46-smart-recycling-sorting-station.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station.obj",
+            "size": 2257720,
+            "sha256": "e182feecc3451fd170bcca6638b74bbcec2d321f415d4d3ba4713fcec99f5860",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9b69b737-8e33-4b13-839e-dd2f60dc6284?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A10%3A49Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A10%3A03Z&ske=2026-12-20T01%3A10%3A49Z&sks=b&skv=2018-11-09&sig=vqUNCmOeCnPZWITNxvh7wW%2Fzizo34twVKG2q3CHYYfY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzEyMCwibmJmIjoxNzk3NzI2ODIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VwVvClNmn4cLycHhCZBEQ5yGD242sx9UyS-Eim-lcEo&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2257720,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:33:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-46-smart-recycling-sorting-station.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station.mtl",
+            "size": 4357,
+            "sha256": "7d1eee27055d60cba9e477a217db5963e0d9fdee85fb0f7bfa60370f9eca4d18",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/95fc6b86-ee7e-420a-a86a-c29ff90d864b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A17%3A22Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A16%3A41Z&ske=2026-12-20T01%3A17%3A22Z&sks=b&skv=2018-11-09&sig=pD7P680Ed15cM7I6IYAcPUD0aSX4KeGdClIScL%2FoXkA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzEyMSwibmJmIjoxNzk3NzI2ODIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nwIvfk9HLe7VY07Mx3rTTRyuf9UjeFeSeg79fxjtgGw&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4357,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:33:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-46-smart-recycling-sorting-station.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 30,626 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station.stl",
+            "size": 1531384,
+            "sha256": "6ae93a7dc715ef9a2cac18caf9efa08f81557d5ae7c5cb18aeefbeccd096d80a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d75e30cf-5b65-4314-a2d3-6423c1228da1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A12%3A27Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A11%3A28Z&ske=2026-12-20T01%3A12%3A27Z&sks=b&skv=2018-11-09&sig=B11V9wdJkL7DaD2YjEpMSKZ6pR%2F4M6UbzQN0arzPHIY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzEyMSwibmJmIjoxNzk3NzI2ODIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nwIvfk9HLe7VY07Mx3rTTRyuf9UjeFeSeg79fxjtgGw&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1531384,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:33:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-46-smart-recycling-sorting-station_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station_textures_2k.zip",
+            "size": 7116029,
+            "sha256": "7a6dd44c45a94536f6ea50cafaf1f420a26d9b4c268916a54c5065458c32cdc1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a321d37d-f600-4456-9de1-ab84030fd535?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A20%3A58Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A20%3A30Z&ske=2026-12-20T01%3A20%3A58Z&sks=b&skv=2018-11-09&sig=cM%2FznCTzAQkavgaAV5K6yDmJqisZurnqSd0qnM%2FBT34%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzEyMSwibmJmIjoxNzk3NzI2ODIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nwIvfk9HLe7VY07Mx3rTTRyuf9UjeFeSeg79fxjtgGw&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7116029,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:33:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-46-smart-recycling-sorting-station_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-46-smart-recycling-sorting-station/props-46-smart-recycling-sorting-station_complete.zip",
+            "size": 19797139,
+            "sha256": "7ed421b24c5f2768fa873ccc7071d66a599732117d266c844f555b8db4edb7a6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/04ecada9-eda1-4a7c-be1f-50a9e21bf3f7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A13%3A53Z&rscd=attachment%3B+filename%3Dprops-46-smart-recycling-sorting-station_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A12%3A56Z&ske=2026-12-20T01%3A13%3A53Z&sks=b&skv=2018-11-09&sig=njFkbZrB8Dhw1hD0HbNPhRjB%2FP9NcHjuDwDUxFxVYQw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyODYyMiwibmJmIjoxNzk3NzI2ODIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.M0SSBSGlBoAAuTwJz4a9RwEQXh6a890hqaKvD4HCjjc&response-content-disposition=attachment%3B%20filename%3Dprops-46-smart-recycling-sorting-station_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 19797139,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:33:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T00:33:42Z"
     }
   ]
 }
