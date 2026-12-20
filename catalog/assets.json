@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T00:36:03Z",
+  "updated_at": "2026-12-20T02:33:55Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -30535,6 +30535,448 @@
         ]
       },
       "updated_at": "2026-12-20T00:36:03Z"
+    },
+    {
+      "id": "hospital-icu-bed-patient-monitor",
+      "index": 50,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "병원용 ICU 전동 병상 & 환자 모니터",
+        "en": "Hospital ICU Electric Bed & Patient Vital-Signs Monitor Set"
+      },
+      "description": "병원용 ICU 전동 병상 & 환자 모니터(Hospital ICU Electric Bed & Patient Vital-Signs Monitor Set) — Free 3D Model · Free 3D Asset. 1746 x 2106 x 1982 mm 병원 ICU 전동 병상과 이동식 환자 모니터 스탠드 세트입니다. 화이트 분체도장 프레임과 4개 잠금 캐스터·브레이크 페달, 리프트 컬럼 4개와 파워 컨트롤 박스, 메이플 헤드·풋보드(HDPE 블루 캡·손잡이 홈·BED 12 라벨), 3단 매트리스(백레스트 24도 상승·실린더·힌지), 4분할 HDPE 사이드레일(그립 슬롯·스틸 브래킷·래치), 컨트롤 패널과 펜던트 리모컨, IV 폴과 생리식염수 백·드립챔버, 5성 캐스터 모니터 스탠드의 자체 발광 ICU 환자 모니터 화면(ui_icu)·파라미터 모듈·ECG/SpO2 케이블·바스켓 트레이가 포함됩니다. 크기 1.746 x 2.106 x 1.982 m · 삼각형 50,414개 · 오브젝트 243개 · 재질 22개 · PBR 텍스처 12세트(anodized·chrome·hdpe·linen·powderw·rubber·steel_brushed·sticker·twill·ui_icu·warn·whiteoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-50-hospital-icu-bed-patient-monitor · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 병원·ICU·의료기관 아키비즈, 의료 장비 시각화, 게임·VR 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "ICU병상",
+        "병원침대",
+        "전동병상",
+        "환자모니터",
+        "바이탈모니터",
+        "의료장비",
+        "IV폴",
+        "병원",
+        "아키비즈",
+        "Hospital Bed",
+        "ICU Bed",
+        "Patient Monitor",
+        "Vital Signs",
+        "Medical",
+        "IV Pole",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/hospital-icu-bed-patient-monitor",
+      "previews": [],
+      "specs": {
+        "triangles": 50414,
+        "objects": 243,
+        "materials": 22,
+        "dimensions_mm": [
+          1746,
+          2106,
+          1982
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "anodized",
+          "chrome",
+          "hdpe",
+          "linen",
+          "powderw",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "twill",
+          "ui_icu",
+          "warn",
+          "whiteoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-50-hospital-icu-bed-patient-monitor",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-50-hospital-icu-bed-patient-monitor",
+        "release_id": 489642971,
+        "title": "병원용 ICU 전동 병상 & 환자 모니터 (Hospital ICU Electric Bed & Patient Vital-Signs Monitor Set) — 원본 50,414 tris · 2K PBR",
+        "published_at": "2026-12-20T02:33:30Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-50-hospital-icu-bed-patient-monitor.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 50,414 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor.glb",
+          "size": 8085108,
+          "sha256": "f4f354cb698c2080482f41ef779afe55b6133adf09ebcab3b6258a62915bcb07",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3af7c06b-e8d0-4794-ace3-b824f0d033bb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A22%3A26Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A36Z&ske=2026-12-20T03%3A22%3A26Z&sks=b&skv=2018-11-09&sig=9GErFu8mRHsKo3mGVpgPlE%2BFDke0l56pFbYraj%2BRzs4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDMzMiwibmJmIjoxNzk3NzM0MDMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5U0_k7FzzyzXijI1TXVzlWVIW0-aMz1qWgRsc2PyR5A&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 8085108,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:33:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-50-hospital-icu-bed-patient-monitor_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor_gltf.zip",
+          "size": 7022045,
+          "sha256": "e4ccbca1fe1fa4f109a70a1505615a28de7ad4f99b0e900eba271ec240c12231",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/83b61ad0-2c1f-4b6d-b437-0e5d63ab9af1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A19%3A13Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A18%3A44Z&ske=2026-12-20T03%3A19%3A13Z&sks=b&skv=2018-11-09&sig=MtDTfJmA4gmf7Vg0K37fEgysgdliB3kfr52Rftwca6Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDMzMiwibmJmIjoxNzk3NzM0MDMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5U0_k7FzzyzXijI1TXVzlWVIW0-aMz1qWgRsc2PyR5A&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7022045,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:33:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-50-hospital-icu-bed-patient-monitor.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 50,414 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor.blend",
+          "size": 6972927,
+          "sha256": "2ed05090c9b3921070dfb540bae65b70617eb122609246ecf32fcac00435ccdc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d286b9bf-12e3-4fc8-96bb-f4724b845ff9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A43Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A08Z&ske=2026-12-20T03%3A21%3A43Z&sks=b&skv=2018-11-09&sig=abt3SF6zqyRfIxUk4pNu9bOvGUGVU9bzAR2HS8FlCHk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDMzMywibmJmIjoxNzk3NzM0MDMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-wDJyDGeocojYStC135JcEp5aqxPLPZ_dNN7BIftT_E&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6972927,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:33:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-50-hospital-icu-bed-patient-monitor.fbx",
+          "format": "FBX",
+          "description": "FBX · 50,414 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor.fbx",
+          "size": 1661196,
+          "sha256": "9aed2021c5fbc21758cd216c1b2dbf096977f32dad324ca1c698e671141c4b8b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dad280a6-39d9-4f88-a368-7ad31641ea61?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A28%3A00Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A27%3A45Z&ske=2026-12-20T03%3A28%3A00Z&sks=b&skv=2018-11-09&sig=G%2B4kTwJcIczNLjO0f2B9z9SKm2GcbEN9Bwo2WXpJ9lc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDMzMywibmJmIjoxNzk3NzM0MDMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-wDJyDGeocojYStC135JcEp5aqxPLPZ_dNN7BIftT_E&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1661196,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:33:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-50-hospital-icu-bed-patient-monitor.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 50,414 삼각형 · UV/노멀 · mtllib props-50-hospital-icu-bed-patient-monitor.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor.obj",
+          "size": 4390774,
+          "sha256": "d2fb634c262975a45cc0194446d9423a3dbbdfb7d76cbf15394d05b1bc2665fc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a732d5dd-c16b-469b-8300-144b59603df0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A40Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A20Z&ske=2026-12-20T03%3A21%3A40Z&sks=b&skv=2018-11-09&sig=fy48WNMvBnM738fcLdx4GaUtdXuGOkvzNQ45NCpUkQg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDMzMywibmJmIjoxNzk3NzM0MDMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-wDJyDGeocojYStC135JcEp5aqxPLPZ_dNN7BIftT_E&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4390774,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:33:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-50-hospital-icu-bed-patient-monitor.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor.mtl",
+          "size": 4680,
+          "sha256": "947dc59b57442b2d023ff588f7f860c81ecc9956bb9e4fefd28f5c20dcf2b154",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/21ba42a7-28ca-4ba5-b8c9-62dc9bc367b3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A27%3A56Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A27%3A00Z&ske=2026-12-20T03%3A27%3A56Z&sks=b&skv=2018-11-09&sig=jQfMf%2BJrainGEEwqg0JUjDcZRi4w%2FKqo4aRflR0NCds%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDMzNCwibmJmIjoxNzk3NzM0MDM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VtSiVSUxfjr0w4c1o5uhkfPuqBRuDERHyz7DSjqb4YM&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4680,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:33:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-50-hospital-icu-bed-patient-monitor.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 50,414 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor.stl",
+          "size": 2520784,
+          "sha256": "a6a8e4b2991e3ba04f81e9a8c0a82312e7bfbccf47fc13446c5d9facffe53b4d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/54204c32-2053-4380-994b-31973ee0859e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A19%3A35Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A19%3A14Z&ske=2026-12-20T03%3A19%3A35Z&sks=b&skv=2018-11-09&sig=DFp1pnhytNhACVEWhFgNkp1Rx6l4hrfAi2jdHfqPamA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDMzNCwibmJmIjoxNzk3NzM0MDM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VtSiVSUxfjr0w4c1o5uhkfPuqBRuDERHyz7DSjqb4YM&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2520784,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:33:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-50-hospital-icu-bed-patient-monitor_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor_textures_2k.zip",
+          "size": 6584293,
+          "sha256": "dbbea1429a80e70511265bf68d71032eee49c663b1b207addd9caedda18c878c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/acfdaaa8-7270-46a9-9a4f-4c4a30cc2eec?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A18%3A03Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A18%3A02Z&ske=2026-12-20T03%3A18%3A03Z&sks=b&skv=2018-11-09&sig=B%2F0lMbRCajRbfhdMhZH7LqUrJ%2FAUD2n81KcUUdJrU6I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDMzNCwibmJmIjoxNzk3NzM0MDM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VtSiVSUxfjr0w4c1o5uhkfPuqBRuDERHyz7DSjqb4YM&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6584293,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:33:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-50-hospital-icu-bed-patient-monitor_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor_complete.zip",
+          "size": 21945672,
+          "sha256": "cdc1016675e0150d7ea36a8a476c260a211c0c4f26f3f503f4dedab62ff065c3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b4e5493e-4681-4923-80b8-8c39d1f3e540?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A38Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A34Z&ske=2026-12-20T03%3A21%3A38Z&sks=b&skv=2018-11-09&sig=XVJhsn08Xjr4ZOJVlO9Bhl10jhKF0LR%2BWxQtKEIIosM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNTgzNSwibmJmIjoxNzk3NzM0MDM1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ikJ-ulcFIt7WRiNQ4BCho5SoPBHQnm5sUxD-bQ-R0js&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 21945672,
+            "size_matches": true,
+            "checked_at": "2026-12-20T02:33:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-50-hospital-icu-bed-patient-monitor.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 50,414 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor.glb",
+            "size": 8085108,
+            "sha256": "f4f354cb698c2080482f41ef779afe55b6133adf09ebcab3b6258a62915bcb07",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3af7c06b-e8d0-4794-ace3-b824f0d033bb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A22%3A26Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A36Z&ske=2026-12-20T03%3A22%3A26Z&sks=b&skv=2018-11-09&sig=9GErFu8mRHsKo3mGVpgPlE%2BFDke0l56pFbYraj%2BRzs4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDMzMiwibmJmIjoxNzk3NzM0MDMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5U0_k7FzzyzXijI1TXVzlWVIW0-aMz1qWgRsc2PyR5A&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 8085108,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:33:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-50-hospital-icu-bed-patient-monitor_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor_gltf.zip",
+            "size": 7022045,
+            "sha256": "e4ccbca1fe1fa4f109a70a1505615a28de7ad4f99b0e900eba271ec240c12231",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/83b61ad0-2c1f-4b6d-b437-0e5d63ab9af1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A19%3A13Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A18%3A44Z&ske=2026-12-20T03%3A19%3A13Z&sks=b&skv=2018-11-09&sig=MtDTfJmA4gmf7Vg0K37fEgysgdliB3kfr52Rftwca6Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDMzMiwibmJmIjoxNzk3NzM0MDMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5U0_k7FzzyzXijI1TXVzlWVIW0-aMz1qWgRsc2PyR5A&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7022045,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:33:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-50-hospital-icu-bed-patient-monitor.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 50,414 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor.blend",
+            "size": 6972927,
+            "sha256": "2ed05090c9b3921070dfb540bae65b70617eb122609246ecf32fcac00435ccdc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d286b9bf-12e3-4fc8-96bb-f4724b845ff9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A43Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A08Z&ske=2026-12-20T03%3A21%3A43Z&sks=b&skv=2018-11-09&sig=abt3SF6zqyRfIxUk4pNu9bOvGUGVU9bzAR2HS8FlCHk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDMzMywibmJmIjoxNzk3NzM0MDMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-wDJyDGeocojYStC135JcEp5aqxPLPZ_dNN7BIftT_E&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6972927,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:33:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-50-hospital-icu-bed-patient-monitor.fbx",
+            "format": "FBX",
+            "description": "FBX · 50,414 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor.fbx",
+            "size": 1661196,
+            "sha256": "9aed2021c5fbc21758cd216c1b2dbf096977f32dad324ca1c698e671141c4b8b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dad280a6-39d9-4f88-a368-7ad31641ea61?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A28%3A00Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A27%3A45Z&ske=2026-12-20T03%3A28%3A00Z&sks=b&skv=2018-11-09&sig=G%2B4kTwJcIczNLjO0f2B9z9SKm2GcbEN9Bwo2WXpJ9lc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDMzMywibmJmIjoxNzk3NzM0MDMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-wDJyDGeocojYStC135JcEp5aqxPLPZ_dNN7BIftT_E&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1661196,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:33:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-50-hospital-icu-bed-patient-monitor.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 50,414 삼각형 · UV/노멀 · mtllib props-50-hospital-icu-bed-patient-monitor.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor.obj",
+            "size": 4390774,
+            "sha256": "d2fb634c262975a45cc0194446d9423a3dbbdfb7d76cbf15394d05b1bc2665fc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a732d5dd-c16b-469b-8300-144b59603df0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A40Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A20Z&ske=2026-12-20T03%3A21%3A40Z&sks=b&skv=2018-11-09&sig=fy48WNMvBnM738fcLdx4GaUtdXuGOkvzNQ45NCpUkQg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDMzMywibmJmIjoxNzk3NzM0MDMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-wDJyDGeocojYStC135JcEp5aqxPLPZ_dNN7BIftT_E&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4390774,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:33:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-50-hospital-icu-bed-patient-monitor.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor.mtl",
+            "size": 4680,
+            "sha256": "947dc59b57442b2d023ff588f7f860c81ecc9956bb9e4fefd28f5c20dcf2b154",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/21ba42a7-28ca-4ba5-b8c9-62dc9bc367b3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A27%3A56Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A27%3A00Z&ske=2026-12-20T03%3A27%3A56Z&sks=b&skv=2018-11-09&sig=jQfMf%2BJrainGEEwqg0JUjDcZRi4w%2FKqo4aRflR0NCds%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDMzNCwibmJmIjoxNzk3NzM0MDM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VtSiVSUxfjr0w4c1o5uhkfPuqBRuDERHyz7DSjqb4YM&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4680,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:33:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-50-hospital-icu-bed-patient-monitor.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 50,414 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor.stl",
+            "size": 2520784,
+            "sha256": "a6a8e4b2991e3ba04f81e9a8c0a82312e7bfbccf47fc13446c5d9facffe53b4d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/54204c32-2053-4380-994b-31973ee0859e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A19%3A35Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A19%3A14Z&ske=2026-12-20T03%3A19%3A35Z&sks=b&skv=2018-11-09&sig=DFp1pnhytNhACVEWhFgNkp1Rx6l4hrfAi2jdHfqPamA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDMzNCwibmJmIjoxNzk3NzM0MDM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VtSiVSUxfjr0w4c1o5uhkfPuqBRuDERHyz7DSjqb4YM&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2520784,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:33:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-50-hospital-icu-bed-patient-monitor_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor_textures_2k.zip",
+            "size": 6584293,
+            "sha256": "dbbea1429a80e70511265bf68d71032eee49c663b1b207addd9caedda18c878c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/acfdaaa8-7270-46a9-9a4f-4c4a30cc2eec?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A18%3A03Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A18%3A02Z&ske=2026-12-20T03%3A18%3A03Z&sks=b&skv=2018-11-09&sig=B%2F0lMbRCajRbfhdMhZH7LqUrJ%2FAUD2n81KcUUdJrU6I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNDMzNCwibmJmIjoxNzk3NzM0MDM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VtSiVSUxfjr0w4c1o5uhkfPuqBRuDERHyz7DSjqb4YM&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6584293,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:33:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-50-hospital-icu-bed-patient-monitor_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-50-hospital-icu-bed-patient-monitor/props-50-hospital-icu-bed-patient-monitor_complete.zip",
+            "size": 21945672,
+            "sha256": "cdc1016675e0150d7ea36a8a476c260a211c0c4f26f3f503f4dedab62ff065c3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b4e5493e-4681-4923-80b8-8c39d1f3e540?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T03%3A21%3A38Z&rscd=attachment%3B+filename%3Dprops-50-hospital-icu-bed-patient-monitor_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T02%3A21%3A34Z&ske=2026-12-20T03%3A21%3A38Z&sks=b&skv=2018-11-09&sig=XVJhsn08Xjr4ZOJVlO9Bhl10jhKF0LR%2BWxQtKEIIosM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzczNTgzNSwibmJmIjoxNzk3NzM0MDM1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ikJ-ulcFIt7WRiNQ4BCho5SoPBHQnm5sUxD-bQ-R0js&response-content-disposition=attachment%3B%20filename%3Dprops-50-hospital-icu-bed-patient-monitor_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 21945672,
+              "size_matches": true,
+              "checked_at": "2026-12-20T02:33:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T02:33:55Z"
     }
   ]
 }
