@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T19:26:24Z",
+  "updated_at": "2026-12-20T19:27:08Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -46809,6 +46809,448 @@
         ]
       },
       "updated_at": "2026-12-20T08:43:48Z"
+    },
+    {
+      "id": "university-lecture-hall-tiered-module",
+      "index": 25,
+      "category": "furniture",
+      "category_ko": "가구",
+      "name": {
+        "ko": "대학교 강당 계단식 강의실 모듈",
+        "en": "University Lecture Hall Tiered Seating Module"
+      },
+      "description": "대학교 강당 계단식 강의실 모듈(University Lecture Hall Tiered Seating Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 5460 mm(그리드 2 m, -Y 개방) 대학교 강당 계단식 강의실 모듈입니다. 카펫 바닥과 5단 상승 관람석(단 전면 목재 마감·황색 단차 코), 행마다 이어지는 참나무 경사 필기 책상(강재 보·다리·가림판·노트북·노트)과 접이식 패브릭 좌석 55석(번호판·팔걸이), 좌측 통로 계단과 스테인리스 손잡이, 전방 강단(경사 상판·독서대·구즈넥 마이크·모니터·황동 문장·물병), 실험대와 스툴·유리 종·플라스크, 프로젝션 스크린과 강의 화면, 녹색 칠판 2면과 분필받침, 벽시계·스피커, 목재 슬랫 흡음 측벽, 천장 들보·선형 조명 9열·디퓨저가 포함됩니다. 크기 8.000 x 8.000 x 5.460 m · 삼각형 90,204개 · 오브젝트 846개 · 재질 24개 · PBR 텍스처 10세트(cinema_carpet·felt2·lecture_slat·officewall·plaster·powder_black·steel_brushed·walnut_veneer·whiteoak·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-25-university-lecture-hall-tiered-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 대학·강당·컨퍼런스 아키비즈, 캠퍼스 게임·VR, 교육 시뮬레이션 용도로 사용할 수 있습니다.",
+      "tags": [
+        "강의실",
+        "강당",
+        "계단식",
+        "대학교",
+        "좌석",
+        "책상",
+        "강단",
+        "프로젝션",
+        "칠판",
+        "흡음판",
+        "캠퍼스",
+        "모듈형",
+        "Lecture Hall",
+        "Auditorium",
+        "Tiered Seating",
+        "University",
+        "Classroom",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/university-lecture-hall-tiered-module",
+      "previews": [],
+      "specs": {
+        "triangles": 90204,
+        "objects": 846,
+        "materials": 24,
+        "dimensions_mm": [
+          8000,
+          8000,
+          5460
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "cinema_carpet",
+          "felt2",
+          "lecture_slat",
+          "officewall",
+          "plaster",
+          "powder_black",
+          "steel_brushed",
+          "walnut_veneer",
+          "whiteoak",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "furniture-25-university-lecture-hall-tiered-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-25-university-lecture-hall-tiered-module",
+        "release_id": 490332713,
+        "title": "대학교 강당 계단식 강의실 모듈 (University Lecture Hall Tiered Seating Module) — 원본 90,204 tris · 2K PBR",
+        "published_at": "2026-12-20T19:26:43Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "furniture-25-university-lecture-hall-tiered-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 90,204 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.glb",
+          "size": 10638164,
+          "sha256": "47e9f774faa6114294b757a177282259590f95ecd919df667934b17293418632",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/015d490d-5b2b-4008-bebd-95abdb5b2762?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A19%3A12Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A19%3A06Z&ske=2026-12-20T20%3A19%3A12Z&sks=b&skv=2018-11-09&sig=GvnjhKHlLBdNTfTqU0U%2FTSCaZdQLflwrjUnDNn6VnIY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NjYyNSwibmJmIjoxNzk3Nzk0ODI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TL3UjtdLGpL73MdBoxIxhuIln64y44H2pMEmGWRZA9U&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 10638164,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-25-university-lecture-hall-tiered-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module_gltf.zip",
+          "size": 7454615,
+          "sha256": "b52f78d61b2d0ea5feb6ee9367717d02200f274ee80444277ab10efb9415d2d6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ce6945df-1fb4-419d-915a-b1a1b6453de9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A16%3A14Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A15%3A31Z&ske=2026-12-20T20%3A16%3A14Z&sks=b&skv=2018-11-09&sig=gn1DKHN80nhFhtXd1VN5u989Ah9MCZ%2BKB76Yzbc7zLY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTEyNSwibmJmIjoxNzk3Nzk0ODI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uz0dJfLCpbT92DNdmony6TmZoGEmdmz0KmaAAB_395w&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7454615,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-25-university-lecture-hall-tiered-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 90,204 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.blend",
+          "size": 7774581,
+          "sha256": "cbae7355183f081635e61914ac311f5413d4034a06a8c7a562fa8c12c8be1d6c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/40cdf99a-4661-4946-bd04-970649aefb0a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A25%3A54Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A25%3A25Z&ske=2026-12-20T20%3A25%3A54Z&sks=b&skv=2018-11-09&sig=S1KcL0SuEy1Sn1gNUi2PrQ0k319cu6o3AFoJS5aQPXI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTEyNiwibmJmIjoxNzk3Nzk0ODI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MKWMmP95M85D0OhnxWO69AugBpd5DEEks9WeTy_pNaA&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 7774581,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-25-university-lecture-hall-tiered-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 90,204 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.fbx",
+          "size": 4124076,
+          "sha256": "300b6c930630efca26aaa42b014f87c9a35089b00b1aaa0fd52773a1e6672eef",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/008752be-2757-4066-a09a-484bc866d0bb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A18%3A33Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A17%3A59Z&ske=2026-12-20T20%3A18%3A33Z&sks=b&skv=2018-11-09&sig=5F98QrBXZ5toRDVKSB9FKevoupQ5WhuUR0Kp38aMaJg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTEyNiwibmJmIjoxNzk3Nzk0ODI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MKWMmP95M85D0OhnxWO69AugBpd5DEEks9WeTy_pNaA&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 4124076,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-25-university-lecture-hall-tiered-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 90,204 삼각형 · UV/노멀 · mtllib furniture-25-university-lecture-hall-tiered-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.obj",
+          "size": 8940892,
+          "sha256": "beed04270cb3982e525640601beb8dfdd0b3e193935bb76d257437b0dd5e516f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/00a4faad-5f56-4fed-8801-5bbc57a08756?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A12%3A18Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A15Z&ske=2026-12-20T20%3A12%3A18Z&sks=b&skv=2018-11-09&sig=hM2ojMbeDvpH7pF2PjIhI5vrfnMxReoYmgVvuN31QoA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTEyNywibmJmIjoxNzk3Nzk0ODI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UYT_TrzL4ozceiWyD8pqCPpoYs9xMsD1YM3VUjNqjXc&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 8940892,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-25-university-lecture-hall-tiered-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.mtl",
+          "size": 4890,
+          "sha256": "a3c330847f6fbf525c457199faf8d1c8ff6cbf7eb0b2ac48a1d0e1bf603f5be4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/918b7ba5-fddd-4a6b-9bf0-045fa1b04645?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A12%3A57Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A22Z&ske=2026-12-20T20%3A12%3A57Z&sks=b&skv=2018-11-09&sig=ogMrwLHS2GU8i3Y4FTrYftKLrs3nMx34O0LAKYNwwJE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTEyNywibmJmIjoxNzk3Nzk0ODI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UYT_TrzL4ozceiWyD8pqCPpoYs9xMsD1YM3VUjNqjXc&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4890,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-25-university-lecture-hall-tiered-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 90,204 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.stl",
+          "size": 4510284,
+          "sha256": "8ef8db37119ee90ed58551baec69d22d6c1d00554482eeffa2110641ebe0870d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f4dbe924-491c-4178-9ea4-5a2c3d103fb0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A26%3A30Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A26%3A11Z&ske=2026-12-20T20%3A26%3A30Z&sks=b&skv=2018-11-09&sig=24aR0Zo5gG8SU2%2FCigdTPe%2FILfY4rWG7%2FSy9W%2FQNOfk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTEyNywibmJmIjoxNzk3Nzk0ODI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UYT_TrzL4ozceiWyD8pqCPpoYs9xMsD1YM3VUjNqjXc&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 4510284,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-25-university-lecture-hall-tiered-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module_textures_2k.zip",
+          "size": 7055223,
+          "sha256": "738eb651fd015c2de862dabd01074676167df40d74ca101912d2d417b92a301e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/72ae4b2d-f1b6-4be0-b409-7572a2ad267d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A09%3A08Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A08%3A40Z&ske=2026-12-20T20%3A09%3A08Z&sks=b&skv=2018-11-09&sig=rAwzvTYqqUhgVt0WKPYSXW1dOjZd9rUOhhXqnf8qzKw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTEyOCwibmJmIjoxNzk3Nzk0ODI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dUMfNC2thfSQj9X7ly17z1ZCWY3zDol6rZGs1NGNtPU&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7055223,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "furniture-25-university-lecture-hall-tiered-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module_complete.zip",
+          "size": 25240233,
+          "sha256": "3fcaebadeded31b6204d692ddc5b8c065438f9161f3ac79ebc1fa6422e4d521c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bfbb52e1-f99e-464e-9930-59702c2b9b0d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A24%3A47Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A24%3A06Z&ske=2026-12-20T20%3A24%3A47Z&sks=b&skv=2018-11-09&sig=PYb8o6g8aABiUKTvz6XOw9UQ3cMsfK%2B6DJc1rbOWnbc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NjYyOCwibmJmIjoxNzk3Nzk0ODI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kBidgA36I4ub__iL4mIvY3VyY4hTfo0qmEhk4MxpH1U&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 25240233,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:08Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "furniture-25-university-lecture-hall-tiered-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 90,204 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.glb",
+            "size": 10638164,
+            "sha256": "47e9f774faa6114294b757a177282259590f95ecd919df667934b17293418632",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/015d490d-5b2b-4008-bebd-95abdb5b2762?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A19%3A12Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A19%3A06Z&ske=2026-12-20T20%3A19%3A12Z&sks=b&skv=2018-11-09&sig=GvnjhKHlLBdNTfTqU0U%2FTSCaZdQLflwrjUnDNn6VnIY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NjYyNSwibmJmIjoxNzk3Nzk0ODI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TL3UjtdLGpL73MdBoxIxhuIln64y44H2pMEmGWRZA9U&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 10638164,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "furniture-25-university-lecture-hall-tiered-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module_gltf.zip",
+            "size": 7454615,
+            "sha256": "b52f78d61b2d0ea5feb6ee9367717d02200f274ee80444277ab10efb9415d2d6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ce6945df-1fb4-419d-915a-b1a1b6453de9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A16%3A14Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A15%3A31Z&ske=2026-12-20T20%3A16%3A14Z&sks=b&skv=2018-11-09&sig=gn1DKHN80nhFhtXd1VN5u989Ah9MCZ%2BKB76Yzbc7zLY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTEyNSwibmJmIjoxNzk3Nzk0ODI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uz0dJfLCpbT92DNdmony6TmZoGEmdmz0KmaAAB_395w&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7454615,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "furniture-25-university-lecture-hall-tiered-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 90,204 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.blend",
+            "size": 7774581,
+            "sha256": "cbae7355183f081635e61914ac311f5413d4034a06a8c7a562fa8c12c8be1d6c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/40cdf99a-4661-4946-bd04-970649aefb0a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A25%3A54Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A25%3A25Z&ske=2026-12-20T20%3A25%3A54Z&sks=b&skv=2018-11-09&sig=S1KcL0SuEy1Sn1gNUi2PrQ0k319cu6o3AFoJS5aQPXI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTEyNiwibmJmIjoxNzk3Nzk0ODI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MKWMmP95M85D0OhnxWO69AugBpd5DEEks9WeTy_pNaA&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 7774581,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "furniture-25-university-lecture-hall-tiered-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 90,204 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.fbx",
+            "size": 4124076,
+            "sha256": "300b6c930630efca26aaa42b014f87c9a35089b00b1aaa0fd52773a1e6672eef",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/008752be-2757-4066-a09a-484bc866d0bb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A18%3A33Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A17%3A59Z&ske=2026-12-20T20%3A18%3A33Z&sks=b&skv=2018-11-09&sig=5F98QrBXZ5toRDVKSB9FKevoupQ5WhuUR0Kp38aMaJg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTEyNiwibmJmIjoxNzk3Nzk0ODI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MKWMmP95M85D0OhnxWO69AugBpd5DEEks9WeTy_pNaA&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 4124076,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "furniture-25-university-lecture-hall-tiered-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 90,204 삼각형 · UV/노멀 · mtllib furniture-25-university-lecture-hall-tiered-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.obj",
+            "size": 8940892,
+            "sha256": "beed04270cb3982e525640601beb8dfdd0b3e193935bb76d257437b0dd5e516f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/00a4faad-5f56-4fed-8801-5bbc57a08756?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A12%3A18Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A15Z&ske=2026-12-20T20%3A12%3A18Z&sks=b&skv=2018-11-09&sig=hM2ojMbeDvpH7pF2PjIhI5vrfnMxReoYmgVvuN31QoA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTEyNywibmJmIjoxNzk3Nzk0ODI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UYT_TrzL4ozceiWyD8pqCPpoYs9xMsD1YM3VUjNqjXc&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 8940892,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "furniture-25-university-lecture-hall-tiered-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.mtl",
+            "size": 4890,
+            "sha256": "a3c330847f6fbf525c457199faf8d1c8ff6cbf7eb0b2ac48a1d0e1bf603f5be4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/918b7ba5-fddd-4a6b-9bf0-045fa1b04645?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A12%3A57Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A22Z&ske=2026-12-20T20%3A12%3A57Z&sks=b&skv=2018-11-09&sig=ogMrwLHS2GU8i3Y4FTrYftKLrs3nMx34O0LAKYNwwJE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTEyNywibmJmIjoxNzk3Nzk0ODI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UYT_TrzL4ozceiWyD8pqCPpoYs9xMsD1YM3VUjNqjXc&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4890,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "furniture-25-university-lecture-hall-tiered-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 90,204 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module.stl",
+            "size": 4510284,
+            "sha256": "8ef8db37119ee90ed58551baec69d22d6c1d00554482eeffa2110641ebe0870d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f4dbe924-491c-4178-9ea4-5a2c3d103fb0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A26%3A30Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A26%3A11Z&ske=2026-12-20T20%3A26%3A30Z&sks=b&skv=2018-11-09&sig=24aR0Zo5gG8SU2%2FCigdTPe%2FILfY4rWG7%2FSy9W%2FQNOfk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTEyNywibmJmIjoxNzk3Nzk0ODI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UYT_TrzL4ozceiWyD8pqCPpoYs9xMsD1YM3VUjNqjXc&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 4510284,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "furniture-25-university-lecture-hall-tiered-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module_textures_2k.zip",
+            "size": 7055223,
+            "sha256": "738eb651fd015c2de862dabd01074676167df40d74ca101912d2d417b92a301e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/72ae4b2d-f1b6-4be0-b409-7572a2ad267d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A09%3A08Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A08%3A40Z&ske=2026-12-20T20%3A09%3A08Z&sks=b&skv=2018-11-09&sig=rAwzvTYqqUhgVt0WKPYSXW1dOjZd9rUOhhXqnf8qzKw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTEyOCwibmJmIjoxNzk3Nzk0ODI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.dUMfNC2thfSQj9X7ly17z1ZCWY3zDol6rZGs1NGNtPU&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7055223,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "furniture-25-university-lecture-hall-tiered-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-25-university-lecture-hall-tiered-module/furniture-25-university-lecture-hall-tiered-module_complete.zip",
+            "size": 25240233,
+            "sha256": "3fcaebadeded31b6204d692ddc5b8c065438f9161f3ac79ebc1fa6422e4d521c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bfbb52e1-f99e-464e-9930-59702c2b9b0d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A24%3A47Z&rscd=attachment%3B+filename%3Dfurniture-25-university-lecture-hall-tiered-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A24%3A06Z&ske=2026-12-20T20%3A24%3A47Z&sks=b&skv=2018-11-09&sig=PYb8o6g8aABiUKTvz6XOw9UQ3cMsfK%2B6DJc1rbOWnbc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NjYyOCwibmJmIjoxNzk3Nzk0ODI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kBidgA36I4ub__iL4mIvY3VyY4hTfo0qmEhk4MxpH1U&response-content-disposition=attachment%3B%20filename%3Dfurniture-25-university-lecture-hall-tiered-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 25240233,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:08Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T19:27:08Z"
     },
     {
       "id": "cnc-router-laser-engraver",
