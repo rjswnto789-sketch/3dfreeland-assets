@@ -96,6 +96,10 @@ class TestSceneEngine(unittest.TestCase):
             self.assertTrue(m['coordinate_system']['floor_plane'].startswith('y=0'))
             self.assertEqual(m['stats']['asset_count'], len(m['assets']))
             self.assertGreater(m['stats']['triangles_estimate'], 0)
+            tallest = max(a['height_m'] * a.get('scale', 1.0) for a in m['assets'])
+            self.assertGreaterEqual(m['stats']['bounds']['max'][1], tallest - 1e-3, 'bounds height covers assets')
+            half = max(max(a['footprint_m'][0], a['footprint_m'][1]) / 2.0 for a in m['assets'])
+            self.assertGreaterEqual(m['stats']['bounds']['max'][0] - m['stats']['bounds']['min'][0], half * 2 - 1e-3)
             self.assertIn('license', m)
             self.assertIn('CC BY 4.0', m['license'])
 

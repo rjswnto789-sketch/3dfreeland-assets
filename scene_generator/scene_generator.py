@@ -1115,9 +1115,24 @@ def generate_scene(prompt, options=None, catalog=None, pack_index=None, include_
     proc = _PROC_BUILDERS[plan['preset']](plan, state)
     env = _build_env(plan, preset)
 
-    xs = [a['position'][0] for a in placed_assets] + [p['pos'][0] for p in proc]
-    zs = [a['position'][2] for a in placed_assets] + [p['pos'][2] for p in proc]
-    ys = [p['pos'][1] + (p.get('height', p.get('size', [0, 0, 0])[1]) / 2.0) for p in proc]
+    xs, ys, zs = [], [], []
+    for a in placed_assets:
+        rr = max(a['footprint_m'][0], a['footprint_m'][1]) / 2.0
+        xs += [a['position'][0] - rr, a['position'][0] + rr]
+        zs += [a['position'][2] - rr, a['position'][2] + rr]
+        ys.append(a['position'][1] + a['height_m'] * a.get('scale', 1.0))
+    for p in proc:
+        if p.get('shape') == 'box':
+            hx, hy, hz = p['size'][0] / 2.0, p['size'][1] / 2.0, p['size'][2] / 2.0
+        else:
+            hx = hz = p.get('radius', 0.0)
+            hy = p.get('height', 0.0) / 2.0
+        ry = abs(float(p.get('rot_y') or 0.0)) % 180.0
+        if 45.0 < ry < 135.0:
+            hx, hz = hz, hx
+        xs += [p['pos'][0] - hx, p['pos'][0] + hx]
+        zs += [p['pos'][2] - hz, p['pos'][2] + hz]
+        ys.append(p['pos'][1] + hy)
     bounds = {
         'min': [r3(min(xs)), r3(min(0.0, min(ys))), r3(min(zs))],
         'max': [r3(max(xs)), r3(max(ys)), r3(max(zs))],

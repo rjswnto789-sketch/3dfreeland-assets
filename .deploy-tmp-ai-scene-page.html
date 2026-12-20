@@ -165,6 +165,7 @@ body:has(#df-sg) .post-outer-container{padding:0!important;border:0!important;ba
 <div class="sg-block" id="sg-view-block">
 <h2>2&#41; 3D 미리보기 <span style="font-size:14px;font-weight:600;color:#6b7b86" lang="en">Live Three.js preview</span></h2>
 <p>마우스 드래그로 회전, 휠로 확대·축소, 우클릭 드래그로 이동합니다. 마음에 들면 아래 버튼으로 <strong>GLB</strong>와 <strong>배치 매니페스트 JSON</strong>을 내려받으세요.</p>
+<p style="font-size:12.5px;color:#6b7b86">에셋 팩은 공개 CDN에서 불러오며, 처음 방문할 때는 에셋을 내려받느라 수십 초 걸릴 수 있습니다(브라우저 캐시 이후에는 빠르게 열립니다). 에셋 수를 8~12개로 줄이면 더 빠릅니다.</p>
 <div class="sg-viewer-wrap">
 <div class="sg-viewer" id="sg-viewer">
 <canvas id="sg-canvas" aria-label="3D 장면 미리보기"></canvas>
@@ -1157,9 +1158,23 @@ function generateScenePlan(prompt, catalog, options = {}) {
   const proc = PROC_BUILDERS[plan.preset](plan);
   const env = buildEnv(plan, preset);
 
-  const xs = placedAssets.map(a => a.position[0]).concat(proc.map(p => p.pos[0]));
-  const zs = placedAssets.map(a => a.position[2]).concat(proc.map(p => p.pos[2]));
-  const ys = proc.map(p => p.pos[1] + ((p.height !== undefined ? p.height : p.size[1]) / 2.0));
+  const xs = [], ys = [], zs = [];
+  for (const a of placedAssets) {
+    const rr = Math.max(a.footprint_m[0], a.footprint_m[1]) / 2.0;
+    xs.push(a.position[0] - rr, a.position[0] + rr);
+    zs.push(a.position[2] - rr, a.position[2] + rr);
+    ys.push(a.position[1] + a.height_m * (a.scale || 1.0));
+  }
+  for (const p of proc) {
+    let hx, hy, hz;
+    if (p.shape === 'box') { hx = p.size[0] / 2.0; hy = p.size[1] / 2.0; hz = p.size[2] / 2.0; }
+    else { hx = hz = (p.radius || 0.0); hy = (p.height || 0.0) / 2.0; }
+    const ry = Math.abs(p.rot_y || 0.0) % 180.0;
+    if (ry > 45.0 && ry < 135.0) { const tx = hx; hx = hz; hz = tx; }
+    xs.push(p.pos[0] - hx, p.pos[0] + hx);
+    zs.push(p.pos[2] - hz, p.pos[2] + hz);
+    ys.push(p.pos[1] + hy);
+  }
   const bounds = (xs.length && zs.length) ? {
     min: [r3(Math.min(...xs)), r3(Math.min(0.0, ...ys)), r3(Math.min(...zs))],
     max: [r3(Math.max(...xs)), r3(Math.max(...ys)), r3(Math.max(...zs))],
@@ -1437,7 +1452,7 @@ if (!window.__dfSceneGenInit) {
     if (state.cdnDown) {
       p = fromRaw();
     } else {
-      p = fetchWithTimeout(cdnUrl, 12000).then(okBuf).catch(function (e) {
+      p = fetchWithTimeout(cdnUrl, 15000, { cache: 'force-cache' }).then(okBuf).catch(function (e) {
         state.cdnFails++;
         if (state.cdnFails >= 4) state.cdnDown = true;
         return fromRaw();
@@ -1498,7 +1513,7 @@ if (!window.__dfSceneGenInit) {
         });
       }
       var workers = [];
-      for (var i = 0; i < Math.min(6, Math.max(1, total)); i++) workers.push(next());
+      for (var i = 0; i < Math.min(8, Math.max(1, total)); i++) workers.push(next());
       Promise.all(workers).then(function () { resolve(failures); });
     });
   }

@@ -907,9 +907,23 @@ export function generateScenePlan(prompt, catalog, options = {}) {
   const proc = PROC_BUILDERS[plan.preset](plan);
   const env = buildEnv(plan, preset);
 
-  const xs = placedAssets.map(a => a.position[0]).concat(proc.map(p => p.pos[0]));
-  const zs = placedAssets.map(a => a.position[2]).concat(proc.map(p => p.pos[2]));
-  const ys = proc.map(p => p.pos[1] + ((p.height !== undefined ? p.height : p.size[1]) / 2.0));
+  const xs = [], ys = [], zs = [];
+  for (const a of placedAssets) {
+    const rr = Math.max(a.footprint_m[0], a.footprint_m[1]) / 2.0;
+    xs.push(a.position[0] - rr, a.position[0] + rr);
+    zs.push(a.position[2] - rr, a.position[2] + rr);
+    ys.push(a.position[1] + a.height_m * (a.scale || 1.0));
+  }
+  for (const p of proc) {
+    let hx, hy, hz;
+    if (p.shape === 'box') { hx = p.size[0] / 2.0; hy = p.size[1] / 2.0; hz = p.size[2] / 2.0; }
+    else { hx = hz = (p.radius || 0.0); hy = (p.height || 0.0) / 2.0; }
+    const ry = Math.abs(p.rot_y || 0.0) % 180.0;
+    if (ry > 45.0 && ry < 135.0) { const tx = hx; hx = hz; hz = tx; }
+    xs.push(p.pos[0] - hx, p.pos[0] + hx);
+    zs.push(p.pos[2] - hz, p.pos[2] + hz);
+    ys.push(p.pos[1] + hy);
+  }
   const bounds = (xs.length && zs.length) ? {
     min: [r3(Math.min(...xs)), r3(Math.min(0.0, ...ys)), r3(Math.min(...zs))],
     max: [r3(Math.max(...xs)), r3(Math.max(...ys)), r3(Math.max(...zs))],
