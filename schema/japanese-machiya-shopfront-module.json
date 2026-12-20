@@ -1,0 +1,605 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "japanese-machiya-shopfront-module",
+ "name": {
+  "ko": "일본풍 목조 상점가(마치야) 외벽 모듈",
+  "en": "Japanese Machiya Wooden Shopfront Facade Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "일본풍 목조 상점가(마치야) 외벽 모듈(Japanese Machiya Wooden Shopfront Facade Module) — Free 3D Model · Free 3D Asset. 8510 x 5445 x 6460 mm(그리드 2 m) 일본풍 목조 상점가(마치야) 외벽 모듈입니다. 2층 마치야 파사드(삼나무 기둥·판벽·회벽·2층 격자 창·가로대), 기와 팔작지붕(용마루·오니가와라·박공벽·서까래·처마), 1층 히사시 차양 지붕과 구리 홈통, 격자(고시) 쇼윈도 2면(유리·진열 선반·찻통·도자기 항아리·간접조명·명패), 격자 슬라이딩 현관문과 남색 노렌(茶匠 문양), 금박 목간판(3DF TEA · 茶匠), 세로 간판(茶匠抹茶), 종이 등롱 2기, 입간판(본일의 차·말차·OPEN), 석등, 원목 벤치, 대나무 화분, 디딤돌·기단, 구리 낙수관이 포함됩니다. X축 8 m 주기로 상점가를 이어 붙일 수 있습니다. 크기 8.510 x 5.445 x 6.460 m · 삼각형 39,516개 · 오브젝트 333개 · 재질 24개 · PBR 텍스처 14세트(brass_brushed·ceramic·clay_brick·copper·giwa·granite·iron·leaf·machiya_plaster·machiya_wood·noren·planks·powder_black·rope). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-47-japanese-machiya-shopfront-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 일본 전통 상점가·거리 아키비즈, 게임·VR 에도/마치야 배경 용도로 사용할 수 있습니다.",
+  "en": "Japanese Machiya Wooden Shopfront Facade Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.510 × 5.445 × 6.460 m (X width × Y depth × Z height). Triangles: 39,516, 333 meshes. Materials: 23. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/japanese-machiya-shopfront-module"
+ },
+ "tags": [
+  "일본",
+  "마치야",
+  "상점가",
+  "목조건물",
+  "격자창",
+  "노렌",
+  "등롱",
+  "기와지붕",
+  "차양",
+  "외벽모듈",
+  "일식",
+  "모듈형",
+  "Machiya",
+  "Japanese Shopfront",
+  "Wooden Facade",
+  "Kawara Roof",
+  "Noren",
+  "Edo Street",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"일본풍 목조 상점가(마치야) 외벽 모듈 (Japanese Machiya Wooden Shopfront Facade Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/japanese-machiya-shopfront-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.51,
+   "y": 5.445,
+   "z": 6.46
+  },
+  "dimensions_mm": [
+   8510,
+   5445,
+   6460
+  ],
+  "polygons": {
+   "triangles": 39516,
+   "vertices": null,
+   "meshes": 333,
+   "materials": 24
+  },
+  "materials": {
+   "count": 24,
+   "pbr": true,
+   "texture_sets": [
+    "brass_brushed",
+    "ceramic",
+    "clay_brick",
+    "copper",
+    "giwa",
+    "granite",
+    "iron",
+    "leaf",
+    "machiya_plaster",
+    "machiya_wood",
+    "noren",
+    "planks",
+    "powder_black",
+    "rope"
+   ],
+   "texture_sets_count": 14,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    6.46
+   ],
+   "position_mm": [
+    0,
+    0,
+    6460
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -2.7225,
+    3.23
+   ],
+   "position_mm": [
+    0,
+    -2722,
+    3230
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    2.7225,
+    3.23
+   ],
+   "position_mm": [
+    0,
+    2722,
+    3230
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.255,
+    0.0,
+    3.23
+   ],
+   "position_mm": [
+    -4255,
+    0,
+    3230
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.255,
+    0.0,
+    3.23
+   ],
+   "position_mm": [
+    4255,
+    0,
+    3230
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "facade_end_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    -2.0,
+    0.0
+   ],
+   "position_mm": [
+    -4000,
+    -2000,
+    0
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "facade_end",
+   "compatible": [
+    "facade_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "facade_end_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    -2.0,
+    0.0
+   ],
+   "position_mm": [
+    4000,
+    -2000,
+    0
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "facade_end",
+   "compatible": [
+    "facade_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "entrance_door",
+   "role": "front",
+   "position_m": [
+    -0.6,
+    -2.0,
+    0.0
+   ],
+   "position_mm": [
+    -600,
+    -2000,
+    0
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "door_entry",
+   "compatible": [
+    "entrance",
+    "passenger_flow"
+   ]
+  },
+  {
+   "name": "shop_window_left",
+   "role": "front",
+   "position_m": [
+    -2.4,
+    -2.0,
+    1.2
+   ],
+   "position_mm": [
+    -2400,
+    -2000,
+    1200
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "shopfront_window",
+   "compatible": [
+    "display",
+    "signage"
+   ]
+  },
+  {
+   "name": "shop_window_right",
+   "role": "front",
+   "position_m": [
+    1.6,
+    -2.0,
+    1.2
+   ],
+   "position_mm": [
+    1600,
+    -2000,
+    1200
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "shopfront_window",
+   "compatible": [
+    "display",
+    "signage"
+   ]
+  },
+  {
+   "name": "signboard_mount",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    -2.05,
+    2.75
+   ],
+   "position_mm": [
+    0,
+    -2050,
+    2750
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "sign_mount",
+   "compatible": [
+    "signage",
+    "noren"
+   ]
+  },
+  {
+   "name": "roof_ridge_mount",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    0.0,
+    6.46
+   ],
+   "position_mm": [
+    0,
+    0,
+    6460
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "roof_mount",
+   "compatible": [
+    "roof_equipment",
+    "signage"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.51,
+   5.445
+  ],
+  "height_m": 6.46,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "facade_end_west",
+   "facade_end_east",
+   "entrance_door",
+   "shop_window_left",
+   "shop_window_right",
+   "signboard_mount",
+   "roof_ridge_mount"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 4 m 마치야 파사드 타일: facade_end_west/east에서 X축 8 m 주기로 상점가 외벽을 이어 붙입니다. 파사드 평면 y=-2.0(정면 -Y), 1층 처마 z=3.05, 주지붕 처마 z=4.52, 용마루 z=6.12.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.51,
+   "y": 5.445,
+   "z": 6.46
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   3.23
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-47-japanese-machiya-shopfront-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-47-japanese-machiya-shopfront-module/arch-47-japanese-machiya-shopfront-module.glb",
+   "bytes": 8205680,
+   "sha256": "9bbcc8b85f59790ea9110fb55b2e51f8657b6b4e4af6abc2f75fce16f96990bf"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/japanese-machiya-shopfront-module/f-293e260fcc14d1517c42c1037448f6c839e7c728d4cf4e5f632e345f49bbfc95",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/japanese-machiya-shopfront-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/japanese-machiya-shopfront-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-47-japanese-machiya-shopfront-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-47-japanese-machiya-shopfront-module",
+  "release_title": "일본풍 목조 상점가(마치야) 외벽 모듈 (Japanese Machiya Wooden Shopfront Facade Module) — 원본 39,516 tris · 2K PBR",
+  "published_at": "2026-12-20T16:26:38Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-47-japanese-machiya-shopfront-module.glb",
+    "format": "GLB",
+    "bytes": 8205680,
+    "sha256": "9bbcc8b85f59790ea9110fb55b2e51f8657b6b4e4af6abc2f75fce16f96990bf",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-47-japanese-machiya-shopfront-module/arch-47-japanese-machiya-shopfront-module.glb",
+    "description": "GLB 단일 파일 · 39,516 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-47-japanese-machiya-shopfront-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 7936401,
+    "sha256": "b1af0dc52ec08f8cd115730d75dbcfea3d16f404df182728acf64b0003154964",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-47-japanese-machiya-shopfront-module/arch-47-japanese-machiya-shopfront-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-47-japanese-machiya-shopfront-module.blend",
+    "format": "BLEND",
+    "bytes": 7026313,
+    "sha256": "7bf3ab7ae7d1908385ae213ece5c9e6cd06fa66470bc085d2ae76650204f5938",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-47-japanese-machiya-shopfront-module/arch-47-japanese-machiya-shopfront-module.blend",
+    "description": "Blender 5.0 · 39,516 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-47-japanese-machiya-shopfront-module.fbx",
+    "format": "FBX",
+    "bytes": 1771052,
+    "sha256": "9ef5df81fddc331d98afc7ad439d8fc393fe632b896c2e38459d6c69c2eb4464",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-47-japanese-machiya-shopfront-module/arch-47-japanese-machiya-shopfront-module.fbx",
+    "description": "FBX · 39,516 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-47-japanese-machiya-shopfront-module.obj",
+    "format": "OBJ",
+    "bytes": 3585489,
+    "sha256": "4f12087b5a667b4e9ac630626abee07a3d3f9607b272be15492a650c80e7dda9",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-47-japanese-machiya-shopfront-module/arch-47-japanese-machiya-shopfront-module.obj",
+    "description": "Wavefront OBJ · 39,516 삼각형 · UV/노멀 · mtllib arch-47-japanese-machiya-shopfront-module.mtl"
+   },
+   {
+    "filename": "arch-47-japanese-machiya-shopfront-module.mtl",
+    "format": "MTL",
+    "bytes": 4959,
+    "sha256": "128e2c6ff175e29be2f3ca47ce7bec04b1fbac2be2a49b0fdcf9d3074796e77d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-47-japanese-machiya-shopfront-module/arch-47-japanese-machiya-shopfront-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-47-japanese-machiya-shopfront-module.stl",
+    "format": "STL",
+    "bytes": 1975884,
+    "sha256": "d0033a4d70f6b1a3b887dc9be4a5ee5e79f72507e6b3ff5a1e6b6abf761ef117",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-47-japanese-machiya-shopfront-module/arch-47-japanese-machiya-shopfront-module.stl",
+    "description": "STL 바이너리 · 39,516 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-47-japanese-machiya-shopfront-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 7647509,
+    "sha256": "2fbc41d5cd0f4250ff27edf0ac4732ae169467227633b7bc2033253b5c6658da",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-47-japanese-machiya-shopfront-module/arch-47-japanese-machiya-shopfront-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-47-japanese-machiya-shopfront-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 22549520,
+    "sha256": "379b231cbe2e562b44e6f8ab1e69e1370edde140f7ceea23821620fff3a5599e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-47-japanese-machiya-shopfront-module/arch-47-japanese-machiya-shopfront-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 93,
+ "updated_at": "2026-12-20T16:47:39Z"
+}

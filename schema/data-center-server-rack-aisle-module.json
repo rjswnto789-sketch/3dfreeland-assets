@@ -1,0 +1,600 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "data-center-server-rack-aisle-module",
+ "name": {
+  "ko": "데이터센터 서버 랙 통로 모듈",
+  "en": "Data Center Server Rack Aisle Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "데이터센터 서버 랙 통로 모듈(Data Center Server Rack Aisle Module) — Free 3D Model · Free 3D Asset. 4000 x 8000 x 3190 mm(그리드 2 m) 데이터센터 서버 랙 통로 모듈입니다. 이중 바닥(부동 바닥 타일 줄눈·타공 냉복도 타일·출입구 안전띠), 서버 랙 10대(타공 전면 도어·서버 유닛·상태 LED·토르 스위치·PDU·번호판 R-A01~R-B05), 항온항습기 CRAC-1·CRAC-2(루버 그릴·표시기·상태등), 냉복도 격벽(유리 천장·프레임·LED 배튼 4기·억제 노즐·양단 유리 자동문·출입 리더기·COLD AISLE A 표지), 강철 포털 프레임 3기, 사다리 케이블 트레이 2선과 청·황·청록·백 케이블 번들, 버스웨이, 관제 모니터(ui_dc), EPO 비상 정지반이 포함됩니다. Y축 8 m 주기로 냉복도와 랙 열을 이어 붙일 수 있습니다. 크기 4.000 x 8.000 x 3.190 m · 삼각형 51,974개 · 오브젝트 797개 · 재질 22개 · PBR 텍스처 10세트(alu_brushed·dc_floor·dc_rack·grate·hazardstripe·mesh·powder_black·scifi_panel·steel_brushed·ui_dc). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-48-data-center-server-rack-aisle-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 데이터센터·전산실 아키비즈, IT 인프라 시뮬레이션, 게임·VR 서버룸 모듈 용도로 사용할 수 있습니다.",
+  "en": "Data Center Server Rack Aisle Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 4.000 × 8.000 × 3.190 m (X width × Y depth × Z height). Triangles: 51,974, 797 meshes. Materials: 21. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/data-center-server-rack-aisle-module"
+ },
+ "tags": [
+  "데이터센터",
+  "서버랙",
+  "전산실",
+  "냉복도",
+  "랙모듈",
+  "CRAC",
+  "케이블트레이",
+  "이중바닥",
+  "격벽",
+  "관제모니터",
+  "모듈형",
+  "Data Center",
+  "Server Rack",
+  "Cold Aisle",
+  "Rack Module",
+  "CRAC Unit",
+  "IT Infrastructure",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"데이터센터 서버 랙 통로 모듈 (Data Center Server Rack Aisle Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/data-center-server-rack-aisle-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 4.0,
+   "y": 8.0,
+   "z": 3.19
+  },
+  "dimensions_mm": [
+   4000,
+   8000,
+   3190
+  ],
+  "polygons": {
+   "triangles": 51974,
+   "vertices": null,
+   "meshes": 797,
+   "materials": 22
+  },
+  "materials": {
+   "count": 22,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "dc_floor",
+    "dc_rack",
+    "grate",
+    "hazardstripe",
+    "mesh",
+    "powder_black",
+    "scifi_panel",
+    "steel_brushed",
+    "ui_dc"
+   ],
+   "texture_sets_count": 10,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.19
+   ],
+   "position_mm": [
+    0,
+    0,
+    3190
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    1.595
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    1595
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    1.595
+   ],
+   "position_mm": [
+    0,
+    4000,
+    1595
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -2.0,
+    0.0,
+    1.595
+   ],
+   "position_mm": [
+    -2000,
+    0,
+    1595
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    2.0,
+    0.0,
+    1.595
+   ],
+   "position_mm": [
+    2000,
+    0,
+    1595
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "aisle_entry_south",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.35
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    350
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "aisle_end",
+   "compatible": [
+    "aisle_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "aisle_end_north",
+   "role": "connector",
+   "position_m": [
+    0.0,
+    4.0,
+    0.35
+   ],
+   "position_mm": [
+    0,
+    4000,
+    350
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "aisle_end",
+   "compatible": [
+    "aisle_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "rack_row_west_slot",
+   "role": "connector",
+   "position_m": [
+    -1.35,
+    0.0,
+    0.35
+   ],
+   "position_mm": [
+    -1350,
+    0,
+    350
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "rack_slot",
+   "compatible": [
+    "rack",
+    "crac"
+   ]
+  },
+  {
+   "name": "rack_row_east_slot",
+   "role": "connector",
+   "position_m": [
+    1.35,
+    0.0,
+    0.35
+   ],
+   "position_mm": [
+    1350,
+    0,
+    350
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "rack_slot",
+   "compatible": [
+    "rack",
+    "crac"
+   ]
+  },
+  {
+   "name": "cold_aisle_floor",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.35
+   ],
+   "position_mm": [
+    0,
+    0,
+    350
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "raised_floor",
+   "compatible": [
+    "perforated_tile",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "cable_tray_mount",
+   "role": "ceiling",
+   "position_m": [
+    1.35,
+    0.0,
+    2.7
+   ],
+   "position_mm": [
+    1350,
+    0,
+    2700
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "overhead_tray",
+   "compatible": [
+    "cable_tray",
+    "busway"
+   ]
+  },
+  {
+   "name": "containment_top",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    0.0,
+    3.15
+   ],
+   "position_mm": [
+    0,
+    0,
+    3150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling_mount",
+   "compatible": [
+    "containment",
+    "signage"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   4.0,
+   8.0
+  ],
+  "height_m": 3.19,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "aisle_entry_south",
+   "aisle_end_north",
+   "rack_row_west_slot",
+   "rack_row_east_slot",
+   "cold_aisle_floor",
+   "cable_tray_mount",
+   "containment_top"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "y"
+  ],
+  "tile_period_m": [
+   null,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 4 m x 8 m 냉복도 모듈(냉복도 축 = Y, -Y 입구 개방): 이중 바닥 z=0.35, 복도 폭 1.6 m(x -0.8~0.8), 랙 열 중심 x=±1.35, 격벽 유리 천장 z=2.62, cable tray z=2.70, 상단 z=3.15. aisle_entry_south / aisle_end_north에서 Y축 8 m 주기로 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 4.0,
+   "y": 8.0,
+   "z": 3.19
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.595
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-48-data-center-server-rack-aisle-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.glb",
+   "bytes": 7692340,
+   "sha256": "8f0811d7e36ca90ca8d9af07ecebf2e92b7a64875ba3a75df9ed525b626c8640"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/data-center-server-rack-aisle-module/f-337968cc7e0c0884d329db0ba1fa72d2a93bfda4337b5c8169197ebe03bb90d4",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/data-center-server-rack-aisle-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/data-center-server-rack-aisle-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-48-data-center-server-rack-aisle-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-48-data-center-server-rack-aisle-module",
+  "release_title": "데이터센터 서버 랙 통로 모듈 (Data Center Server Rack Aisle Module) — 원본 51,974 tris · 2K PBR",
+  "published_at": "2026-12-20T16:25:02Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-48-data-center-server-rack-aisle-module.glb",
+    "format": "GLB",
+    "bytes": 7692340,
+    "sha256": "8f0811d7e36ca90ca8d9af07ecebf2e92b7a64875ba3a75df9ed525b626c8640",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.glb",
+    "description": "GLB 단일 파일 · 51,974 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-48-data-center-server-rack-aisle-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 5461985,
+    "sha256": "ba2dd1facc847f2409103a322b8b072c709fa8002e5b605f82d80e15c2925964",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-48-data-center-server-rack-aisle-module.blend",
+    "format": "BLEND",
+    "bytes": 5452222,
+    "sha256": "fb8a7482a5c73f8ae35fcb79ed053c2042ccacc57bbefe6b686e9509ec49b9d8",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.blend",
+    "description": "Blender 5.0 · 51,974 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-48-data-center-server-rack-aisle-module.fbx",
+    "format": "FBX",
+    "bytes": 2960636,
+    "sha256": "4032d20b771bf7c13b8d3a50177fafefec76bc608351d3d337c172af8fbfd1f3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.fbx",
+    "description": "FBX · 51,974 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-48-data-center-server-rack-aisle-module.obj",
+    "format": "OBJ",
+    "bytes": 4287110,
+    "sha256": "8f1b3edb0fb5b66f390fdcb2603c58f334fe0abbcb6777770d100d2e46d37c35",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.obj",
+    "description": "Wavefront OBJ · 51,974 삼각형 · UV/노멀 · mtllib arch-48-data-center-server-rack-aisle-module.mtl"
+   },
+   {
+    "filename": "arch-48-data-center-server-rack-aisle-module.mtl",
+    "format": "MTL",
+    "bytes": 4385,
+    "sha256": "edd4ba314469189e3caab36fcfdfedda198177a6ae98d5a6faa33f75fb7f90bf",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-48-data-center-server-rack-aisle-module.stl",
+    "format": "STL",
+    "bytes": 2598784,
+    "sha256": "7fdd7dcf7dd33b5d32b01d7912dd3673f0058a3d6794466ae96b37055f6803f5",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module.stl",
+    "description": "STL 바이너리 · 51,974 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-48-data-center-server-rack-aisle-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 5215886,
+    "sha256": "6efa2eba9825d131fd7b337e8e5e47cabd9c4ce833352cb5e8854a9b0433b05b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-48-data-center-server-rack-aisle-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 17057990,
+    "sha256": "e0634c73f7f64ca755b85544714f22ecf31a5e35bff4b6e7fa5056306fef8f57",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-48-data-center-server-rack-aisle-module/arch-48-data-center-server-rack-aisle-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 94,
+ "updated_at": "2026-12-20T16:47:39Z"
+}

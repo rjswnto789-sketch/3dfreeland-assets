@@ -1,0 +1,583 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "airport-jet-bridge-gate-module",
+ "name": {
+  "ko": "공항 탑승교(제트브리지) & 게이트 라운지 모듈",
+  "en": "Airport Jet Bridge & Boarding Gate Lounge Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "공항 탑승교(제트브리지) & 게이트 라운지 모듈(Airport Jet Bridge & Boarding Gate Lounge Module) — Free 3D Model · Free 3D Asset. 12225 x 12095 x 5810 mm(그리드 4 m) 공항 탑승교 & 게이트 라운지 모듈입니다. 테라조 라운지 바닥과 카펫, 전고 커튼월 유리 외벽(멀리언·트랜섬·출입문), 터미널 지붕 캐노피(골판 밑판·차양빔·청색띠)와 GATE 12 · 3DF AIRPORT 표지, 항공사 좌석 3열(6석·헤드레스트·팔걸이), 플랜터 관목, 항공편 안내 토템(ui_boarding), 탑승 데스크(2모니터·키보드·스캐너·의자·스탠션 벨트), 셀프 탑승 게이트, 수하물 카트와 캐리어, 분리수거함, 천장 LED등, 배면 벽 GATE 12 표기·벽면 모니터·직원문, 에이프런(주기장 번호 12·유도선·안전구역·지상전원함·라바콘), 로툰다와 고정·슬라이드 탑승교 통로(리브·창문·에어컨), 카브(벨로즈 캐노피·경광등·J-12 표지·바퀴 바기·유압 램·서비스 계단)가 포함됩니다. 크기 12.225 x 12.095 x 5.810 m · 삼각형 80,966개 · 오브젝트 518개 · 재질 31개 · PBR 텍스처 16세트(alu_brushed·chrome·cinema_carpet·corrug·formcrete·hazardstripe·jetbridge_panel·leaf·officewall·powder_black·steel_brushed·terrazzo·twill·ui_boarding·workoak·zinc). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-45-airport-jet-bridge-gate-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 공항 여객터미널 아키비즈, 항공 교통 시뮬레이션, 게임·VR 공항 환경 용도로 사용할 수 있습니다.",
+  "en": "Airport Jet Bridge & Boarding Gate Lounge Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 12.225 × 12.095 × 5.810 m (X width × Y depth × Z height). Triangles: 80,966, 518 meshes. Materials: 30. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/airport-jet-bridge-gate-module"
+ },
+ "tags": [
+  "공항",
+  "탑승교",
+  "제트브리지",
+  "게이트",
+  "탑승구",
+  "라운지",
+  "탑승데스크",
+  "셀프탑승",
+  "에이프런",
+  "카브",
+  "공항모듈",
+  "모듈형",
+  "Airport",
+  "Jet Bridge",
+  "Boarding Gate",
+  "Terminal",
+  "Gate Lounge",
+  "Aircraft Stand",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"공항 탑승교(제트브리지) & 게이트 라운지 모듈 (Airport Jet Bridge & Boarding Gate Lounge Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/airport-jet-bridge-gate-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 12.225,
+   "y": 12.095,
+   "z": 5.81
+  },
+  "dimensions_mm": [
+   12225,
+   12095,
+   5810
+  ],
+  "polygons": {
+   "triangles": 80966,
+   "vertices": null,
+   "meshes": 518,
+   "materials": 31
+  },
+  "materials": {
+   "count": 31,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "chrome",
+    "cinema_carpet",
+    "corrug",
+    "formcrete",
+    "hazardstripe",
+    "jetbridge_panel",
+    "leaf",
+    "officewall",
+    "powder_black",
+    "steel_brushed",
+    "terrazzo",
+    "twill",
+    "ui_boarding",
+    "workoak",
+    "zinc"
+   ],
+   "texture_sets_count": 16,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 4.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    5.81
+   ],
+   "position_mm": [
+    0,
+    0,
+    5810
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -6.0475,
+    2.905
+   ],
+   "position_mm": [
+    0,
+    -6048,
+    2905
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    6.0475,
+    2.905
+   ],
+   "position_mm": [
+    0,
+    6048,
+    2905
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -6.1125,
+    0.0,
+    2.905
+   ],
+   "position_mm": [
+    -6112,
+    0,
+    2905
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    6.1125,
+    0.0,
+    2.905
+   ],
+   "position_mm": [
+    6112,
+    0,
+    2905
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "apron_stand_12",
+   "role": "base",
+   "position_m": [
+    0.0,
+    -3.0,
+    0.12
+   ],
+   "position_mm": [
+    0,
+    -3000,
+    120
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "aircraft_stand",
+   "compatible": [
+    "aircraft",
+    "stand_marking"
+   ]
+  },
+  {
+   "name": "jetbridge_rotunda_mount",
+   "role": "connector",
+   "position_m": [
+    2.8,
+    0.0,
+    0.35
+   ],
+   "position_mm": [
+    2800,
+    0,
+    350
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "jetbridge_mount",
+   "compatible": [
+    "jet_bridge",
+    "rotunda"
+   ]
+  },
+  {
+   "name": "gate_entrance",
+   "role": "front",
+   "position_m": [
+    -2.6,
+    -0.6,
+    0.35
+   ],
+   "position_mm": [
+    -2600,
+    -600,
+    350
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "gate_entry",
+   "compatible": [
+    "gate_portal",
+    "passenger_flow"
+   ]
+  },
+  {
+   "name": "lounge_floor",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.8,
+    0.35
+   ],
+   "position_mm": [
+    0,
+    800,
+    350
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop_floor",
+   "compatible": [
+    "prop_floor",
+    "seating",
+    "fixture"
+   ]
+  },
+  {
+   "name": "apron_edge_south",
+   "role": "connector",
+   "position_m": [
+    -3.0,
+    -6.0,
+    0.12
+   ],
+   "position_mm": [
+    -3000,
+    -6000,
+    120
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "apron_edge",
+   "compatible": [
+    "module_edge",
+    "apron_tile"
+   ]
+  },
+  {
+   "name": "roof_mount",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    0.0,
+    5.81
+   ],
+   "position_mm": [
+    0,
+    0,
+    5810
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "roof_mount",
+   "compatible": [
+    "roof_equipment",
+    "signage"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 4.0,
+  "footprint_m": [
+   12.225,
+   12.095
+  ],
+  "height_m": 5.81,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "apron_stand_12",
+   "jetbridge_rotunda_mount",
+   "gate_entrance",
+   "lounge_floor",
+   "apron_edge_south",
+   "roof_mount"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "apron"
+  ],
+  "tile_period_m": [
+   12.0,
+   12.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "4 m 그리드. 12 m x 12 m 게이트 라운지·탑승교 모듈: 라운지 바닥 z=0.35, 에이프런 z=0.12, 파사드 평면 y=-0.6, 로툰다 중심 x=2.8 m(jetbridge_rotunda_mount), 주기장 12 표기, 지붕 상면 z=5.45.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 12.225,
+   "y": 12.095,
+   "z": 5.81
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   2.905
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 4.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-45-airport-jet-bridge-gate-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.glb",
+   "bytes": 11035308,
+   "sha256": "e6990127a296ad3bd35fa1c14c28f880a2900da73859055c82d58e96cd7747fd"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/airport-jet-bridge-gate-module/f-401863af6f27cd172a8beff9004849beb2cf1c15f29bfd9c48b36b63f17d0709",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/airport-jet-bridge-gate-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/airport-jet-bridge-gate-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-45-airport-jet-bridge-gate-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-45-airport-jet-bridge-gate-module",
+  "release_title": "공항 탑승교(제트브리지) & 게이트 라운지 모듈 (Airport Jet Bridge & Boarding Gate Lounge Module) — 원본 80,966 tris · 2K PBR",
+  "published_at": "2026-12-20T16:21:59Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-45-airport-jet-bridge-gate-module.glb",
+    "format": "GLB",
+    "bytes": 11035308,
+    "sha256": "e6990127a296ad3bd35fa1c14c28f880a2900da73859055c82d58e96cd7747fd",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.glb",
+    "description": "GLB 단일 파일 · 80,966 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-45-airport-jet-bridge-gate-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 9128633,
+    "sha256": "96ad336ff4039a7ad742817de79d77017f44ed9c68b8d40f71f82f5fb2d142ce",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-45-airport-jet-bridge-gate-module.blend",
+    "format": "BLEND",
+    "bytes": 8852579,
+    "sha256": "0e1628b3a12c6ecb1524ae5fe18e5060543719825555ff4b865cf57ea744f3c7",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.blend",
+    "description": "Blender 5.0 · 80,966 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-45-airport-jet-bridge-gate-module.fbx",
+    "format": "FBX",
+    "bytes": 2846460,
+    "sha256": "d7fcfcefa52293c8f5f0dfb9b4b06b57759ade0e246327dd8b576de093b5f3c3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.fbx",
+    "description": "FBX · 80,966 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-45-airport-jet-bridge-gate-module.obj",
+    "format": "OBJ",
+    "bytes": 6769999,
+    "sha256": "0fee53c6a9fb375ed4dfa5a6cdb431034a820b9098fdda86f7ecec6cee5ce3e4",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.obj",
+    "description": "Wavefront OBJ · 80,966 삼각형 · UV/노멀 · mtllib arch-45-airport-jet-bridge-gate-module.mtl"
+   },
+   {
+    "filename": "arch-45-airport-jet-bridge-gate-module.mtl",
+    "format": "MTL",
+    "bytes": 6374,
+    "sha256": "ec12dbf7a42f147b812b8ec56e6cc1aa623b69c2e7bbfe94c6418aadacaf9b37",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-45-airport-jet-bridge-gate-module.stl",
+    "format": "STL",
+    "bytes": 4048384,
+    "sha256": "d0d7fcb9a8a8ecf4c6f75614e9e8c0ca938d18be4355f559c01f4c9badea7230",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module.stl",
+    "description": "STL 바이너리 · 80,966 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-45-airport-jet-bridge-gate-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 8701529,
+    "sha256": "0c570f4c5656f2e792536da75993cb62f5a1744afc5eb22f84dffa55fe6ba12e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-45-airport-jet-bridge-gate-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 28254577,
+    "sha256": "cd467fc79b945b37fd4b813816477cc44358f2b64015e65ac9f030b4705b36ed",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-45-airport-jet-bridge-gate-module/arch-45-airport-jet-bridge-gate-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 97,
+ "updated_at": "2026-12-20T16:47:39Z"
+}

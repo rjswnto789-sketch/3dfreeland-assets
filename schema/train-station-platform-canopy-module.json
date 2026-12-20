@@ -1,0 +1,605 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "train-station-platform-canopy-module",
+ "name": {
+  "ko": "기차역 승강장 & 캐노피 모듈",
+  "en": "Railway Station Platform & Steel Canopy Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "기차역 승강장 & 캐노피 모듈(Railway Station Platform & Steel Canopy Module) — Free 3D Model · Free 3D Asset. 8000 x 8070 x 4846 mm(그리드 2 m) 기차역 승강장 & 캐노피 모듈입니다. 화강암 승강장 데크(z 0.55 m)와 노란 점자 유도블록·안전선·노즈, 콘크리트 기초·도상 자갈·콘크리트 침목 13개·클립·볼트·2개 런닝 레일(궤간 1435 mm·이음판)·케이블 트로프, 스틸 파이프 캐노피 기둥 2본(기초·앵커볼트·안전밴드·가셋), 주형·서까래·트러스 사재, 골판 밑판과 아연 상판·차양빔·홈통·청색띠, 천창 유리 4면, LED 배튼등 8기·다운라이트, 역명판(3DF CENTRAL·승강장 2), LED 출발안내 전광판(ui_station), 시계, 원목 벤치 2개, 음료 자판기, 분리수거함, 비상통화기, 강화유리 바람막이와 노선 안내도가 포함됩니다. Y축 8 m 주기로 승강장과 선로를 이어 붙일 수 있습니다. 크기 8.000 x 8.070 x 4.846 m · 삼각형 42,360개 · 오브젝트 399개 · 재질 46개 · PBR 텍스처 13세트(castcrete·corrug·formcrete·gravel·hazardstripe·iron·powder_black·station_floor·steel_brushed·tactile_paving·ui_station·workoak·zinc). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-43-train-station-platform-canopy-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 철도역·기차역 아키비즈, 교통 시뮬레이션, 게임·VR 역 플랫폼 모듈 용도로 사용할 수 있습니다.",
+  "en": "Railway Station Platform & Steel Canopy Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.000 × 8.070 × 4.846 m (X width × Y depth × Z height). Triangles: 42,360, 399 meshes. Materials: 44. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/train-station-platform-canopy-module"
+ },
+ "tags": [
+  "기차역",
+  "승강장",
+  "캐노피",
+  "철도역",
+  "역플랫폼",
+  "점자블록",
+  "안전선",
+  "선로",
+  "레일",
+  "침목",
+  "전광판",
+  "자판기",
+  "벤치",
+  "역모듈",
+  "모듈형",
+  "Train Station",
+  "Platform",
+  "Railway Canopy",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"기차역 승강장 & 캐노피 모듈 (Railway Station Platform & Steel Canopy Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/train-station-platform-canopy-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.07,
+   "z": 4.846
+  },
+  "dimensions_mm": [
+   8000,
+   8070,
+   4846
+  ],
+  "polygons": {
+   "triangles": 42360,
+   "vertices": null,
+   "meshes": 399,
+   "materials": 46
+  },
+  "materials": {
+   "count": 46,
+   "pbr": true,
+   "texture_sets": [
+    "castcrete",
+    "corrug",
+    "formcrete",
+    "gravel",
+    "hazardstripe",
+    "iron",
+    "powder_black",
+    "station_floor",
+    "steel_brushed",
+    "tactile_paving",
+    "ui_station",
+    "workoak",
+    "zinc"
+   ],
+   "texture_sets_count": 13,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    4.846
+   ],
+   "position_mm": [
+    0,
+    0,
+    4846
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.035,
+    2.423
+   ],
+   "position_mm": [
+    0,
+    -4035,
+    2423
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.035,
+    2.423
+   ],
+   "position_mm": [
+    0,
+    4035,
+    2423
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    2.423
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    2423
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    2.423
+   ],
+   "position_mm": [
+    4000,
+    0,
+    2423
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "platform_end_south",
+   "role": "connector",
+   "position_m": [
+    -1.2,
+    -4.0,
+    0.55
+   ],
+   "position_mm": [
+    -1200,
+    -4000,
+    550
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "platform_tile",
+   "compatible": [
+    "platform_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "platform_end_north",
+   "role": "connector",
+   "position_m": [
+    -1.2,
+    4.0,
+    0.55
+   ],
+   "position_mm": [
+    -1200,
+    4000,
+    550
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "platform_tile",
+   "compatible": [
+    "platform_tile",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "rail_end_south",
+   "role": "connector",
+   "position_m": [
+    2.9,
+    -4.035,
+    0.0
+   ],
+   "position_mm": [
+    2900,
+    -4035,
+    0
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "rail_track",
+   "compatible": [
+    "rail_track",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "rail_end_north",
+   "role": "connector",
+   "position_m": [
+    2.9,
+    4.035,
+    0.0
+   ],
+   "position_mm": [
+    2900,
+    4035,
+    0
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "rail_track",
+   "compatible": [
+    "rail_track",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "platform_deck",
+   "role": "base",
+   "position_m": [
+    -1.2,
+    0.0,
+    0.55
+   ],
+   "position_mm": [
+    -1200,
+    0,
+    550
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop_floor",
+   "compatible": [
+    "prop_floor",
+    "bench",
+    "fixture"
+   ]
+  },
+  {
+   "name": "departure_board_mount",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    -0.5,
+    3.35
+   ],
+   "position_mm": [
+    0,
+    -500,
+    3350
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "sign_mount",
+   "compatible": [
+    "signage",
+    "display"
+   ]
+  },
+  {
+   "name": "canopy_roof_mount",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    0.0,
+    4.846
+   ],
+   "position_mm": [
+    0,
+    0,
+    4846
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "roof_mount",
+   "compatible": [
+    "roof_equipment",
+    "signage"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.07
+  ],
+  "height_m": 4.846,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "platform_end_south",
+   "platform_end_north",
+   "rail_end_south",
+   "rail_end_north",
+   "platform_deck",
+   "departure_board_mount",
+   "canopy_roof_mount"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "y"
+  ],
+  "tile_period_m": [
+   null,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 승강장·선로 모듈: platform_end_south/north(승강장 데크 z=0.55)와 rail_end_south/north(궤간 1435 mm, 레일 중심 x=2.9 m)에서 Y축 8 m 주기로 승강장과 선로를 이어 붙입니다. 캐노피 상면 z=4.85.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.07,
+   "z": 4.846
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   2.423
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-43-train-station-platform-canopy-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-43-train-station-platform-canopy-module/arch-43-train-station-platform-canopy-module.glb",
+   "bytes": 8646732,
+   "sha256": "5998592113652bfa89ff665abd389e258e62a913a7b3c0c03406c3498ba4804f"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/train-station-platform-canopy-module/f-90525b2c8e9b4d517099c7c662e6d31236b5edb679111c002b9941784a7f71e3",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/train-station-platform-canopy-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/train-station-platform-canopy-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-43-train-station-platform-canopy-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-43-train-station-platform-canopy-module",
+  "release_title": "기차역 승강장 & 캐노피 모듈 (Railway Station Platform & Steel Canopy Module) — 원본 42,360 tris · 2K PBR",
+  "published_at": "2026-12-20T16:20:30Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-43-train-station-platform-canopy-module.glb",
+    "format": "GLB",
+    "bytes": 8646732,
+    "sha256": "5998592113652bfa89ff665abd389e258e62a913a7b3c0c03406c3498ba4804f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-43-train-station-platform-canopy-module/arch-43-train-station-platform-canopy-module.glb",
+    "description": "GLB 단일 파일 · 42,360 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-43-train-station-platform-canopy-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 7756004,
+    "sha256": "97644830f6bee752d73d83330e4572e75952ebc7cfa39b93c193263369ea8793",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-43-train-station-platform-canopy-module/arch-43-train-station-platform-canopy-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-43-train-station-platform-canopy-module.blend",
+    "format": "BLEND",
+    "bytes": 7605747,
+    "sha256": "2a499afd4c7cff043fd2a24613b6b3aefdd00a0078b55d3a25773f603e0696c9",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-43-train-station-platform-canopy-module/arch-43-train-station-platform-canopy-module.blend",
+    "description": "Blender 5.0 · 42,360 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-43-train-station-platform-canopy-module.fbx",
+    "format": "FBX",
+    "bytes": 1883308,
+    "sha256": "020749976a67cbd54026039e4a20a1a9c24b52597608325870cab1ef2daca2ab",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-43-train-station-platform-canopy-module/arch-43-train-station-platform-canopy-module.fbx",
+    "description": "FBX · 42,360 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-43-train-station-platform-canopy-module.obj",
+    "format": "OBJ",
+    "bytes": 3378257,
+    "sha256": "25e366fbb95afb3ca9945f9ae217f4fb7cdb615e50479f9387d4881e2d410678",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-43-train-station-platform-canopy-module/arch-43-train-station-platform-canopy-module.obj",
+    "description": "Wavefront OBJ · 42,360 삼각형 · UV/노멀 · mtllib arch-43-train-station-platform-canopy-module.mtl"
+   },
+   {
+    "filename": "arch-43-train-station-platform-canopy-module.mtl",
+    "format": "MTL",
+    "bytes": 8812,
+    "sha256": "8b76a8d284be06b1bc8fe42d92da8b82458e8d90f6bf5af5138f5b331552c173",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-43-train-station-platform-canopy-module/arch-43-train-station-platform-canopy-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-43-train-station-platform-canopy-module.stl",
+    "format": "STL",
+    "bytes": 2118084,
+    "sha256": "ef4825fa32414265f65527281284c821844c7cc181f3b192a128a58390f3a279",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-43-train-station-platform-canopy-module/arch-43-train-station-platform-canopy-module.stl",
+    "description": "STL 바이너리 · 42,360 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-43-train-station-platform-canopy-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 7483786,
+    "sha256": "048d65584cbf57edf16497eab46bd0738d1d0fe406e2cee33297d1e1be61a3db",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-43-train-station-platform-canopy-module/arch-43-train-station-platform-canopy-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-43-train-station-platform-canopy-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 23234241,
+    "sha256": "586ce436d318f0a51f481240ee24fdb99c7aabb2104df6e6b1191dd735ab7d22",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-43-train-station-platform-canopy-module/arch-43-train-station-platform-canopy-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 93,
+ "updated_at": "2026-12-20T16:47:39Z"
+}

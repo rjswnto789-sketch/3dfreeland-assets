@@ -1,0 +1,606 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "mall-atrium-escalator-module",
+ "name": {
+  "ko": "쇼핑몰 아트리움 에스컬레이터 모듈",
+  "en": "Shopping Mall Atrium & Escalator Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "쇼핑몰 아트리움 에스컬레이터 모듈(Shopping Mall Atrium & Escalator Module) — Free 3D Model · Free 3D Asset. 8560 x 8300 x 9265 mm(그리드 2 m) 쇼핑몰 아트리움 에스컬레이터 모듈입니다. 대리석 바닥(흑대리석 테두리·브라스 메달리온), L자 2층 갤러리(트래버틴 파시아·유리 난간·LED 코브·바닥 인레이), 에스컬레이터 2기(오르내림·리브 스텝·노란 단차선·강화유리 난간·고무 핸드레일·뉴엘·콤 플레이트·방향등), 1층 매장 6곳(3DF FASHION·BEAUTY·MODA·CAFE 3DF·BOOKS·OPTICAL — 쇼윈도·간판·진열 선반·상품·마네킹·카페 테이블), 2층 매장 6곳(3DF CINEMA·GAME ZONE·ARCADE·FOOD COURT·TOYS·KIDS)과 영화 포스터, 강철 트러스 유리 스카이돔, 대형 현수 디지털 배너(ui_mall 양면), 펜던트 링 조명 3기, 플랜터·관목·화분 나무, 벤치, 안내 키오스크가 포함됩니다. 크기 8.560 x 8.300 x 9.265 m · 삼각형 59,840개 · 오브젝트 581개 · 재질 30개 · PBR 텍스처 15세트(alu_brushed·brass_brushed·cinema_carpet·granite·leaf·marble·officewall·plaster·powder_black·steel_brushed·terrazzo·travertine·tread·ui_mall·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-46-mall-atrium-escalator-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 쇼핑몰·복합문화시설 아트리움 아키비즈, 게임·VR 몰 인테리어 용도로 사용할 수 있습니다.",
+  "en": "Shopping Mall Atrium & Escalator Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.560 × 8.300 × 9.265 m (X width × Y depth × Z height). Triangles: 59,840, 581 meshes. Materials: 28. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/mall-atrium-escalator-module"
+ },
+ "tags": [
+  "쇼핑몰",
+  "아트리움",
+  "에스컬레이터",
+  "몰",
+  "갤러리",
+  "매장",
+  "스카이돔",
+  "유리난간",
+  "배너",
+  "플랜터",
+  "몰모듈",
+  "모듈형",
+  "Shopping Mall",
+  "Atrium",
+  "Escalator",
+  "Mall Interior",
+  "Skylight",
+  "Storefront",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"쇼핑몰 아트리움 에스컬레이터 모듈 (Shopping Mall Atrium & Escalator Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/mall-atrium-escalator-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.56,
+   "y": 8.3,
+   "z": 9.265
+  },
+  "dimensions_mm": [
+   8560,
+   8300,
+   9265
+  ],
+  "polygons": {
+   "triangles": 59840,
+   "vertices": null,
+   "meshes": 581,
+   "materials": 30
+  },
+  "materials": {
+   "count": 30,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "brass_brushed",
+    "cinema_carpet",
+    "granite",
+    "leaf",
+    "marble",
+    "officewall",
+    "plaster",
+    "powder_black",
+    "steel_brushed",
+    "terrazzo",
+    "travertine",
+    "tread",
+    "ui_mall",
+    "workoak"
+   ],
+   "texture_sets_count": 15,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    9.265
+   ],
+   "position_mm": [
+    0,
+    0,
+    9265
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.15,
+    4.6325
+   ],
+   "position_mm": [
+    0,
+    -4150,
+    4632
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.15,
+    4.6325
+   ],
+   "position_mm": [
+    0,
+    4150,
+    4632
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.28,
+    0.0,
+    4.6325
+   ],
+   "position_mm": [
+    -4280,
+    0,
+    4632
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.28,
+    0.0,
+    4.6325
+   ],
+   "position_mm": [
+    4280,
+    0,
+    4632
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "escalator_bottom_landing",
+   "role": "base",
+   "position_m": [
+    0.0,
+    -1.8,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -1800,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "floor_level",
+   "compatible": [
+    "prop_floor",
+    "retail"
+   ]
+  },
+  {
+   "name": "escalator_top_landing",
+   "role": "base",
+   "position_m": [
+    0.0,
+    1.2,
+    3.6
+   ],
+   "position_mm": [
+    0,
+    1200,
+    3600
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "floor_level",
+   "compatible": [
+    "prop_floor",
+    "gallery"
+   ]
+  },
+  {
+   "name": "gallery_edge_x",
+   "role": "connector",
+   "position_m": [
+    2.2,
+    0.0,
+    3.6
+   ],
+   "position_mm": [
+    2200,
+    0,
+    3600
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "gallery_edge",
+   "compatible": [
+    "railing",
+    "storefront"
+   ]
+  },
+  {
+   "name": "shopfront_slot",
+   "role": "front",
+   "position_m": [
+    -2.8,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -2800,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "storefront_slot",
+   "compatible": [
+    "storefront",
+    "signage"
+   ]
+  },
+  {
+   "name": "banner_hang_point",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    0.0,
+    6.8
+   ],
+   "position_mm": [
+    0,
+    0,
+    6800
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "hanging_sign",
+   "compatible": [
+    "banner",
+    "signage"
+   ]
+  },
+  {
+   "name": "kiosk_slot",
+   "role": "base",
+   "position_m": [
+    1.2,
+    -3.0,
+    0.15
+   ],
+   "position_mm": [
+    1200,
+    -3000,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop_floor",
+   "compatible": [
+    "prop_floor",
+    "kiosk"
+   ]
+  },
+  {
+   "name": "skylight_roof_mount",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    0.0,
+    9.265
+   ],
+   "position_mm": [
+    0,
+    0,
+    9265
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "roof_mount",
+   "compatible": [
+    "roof_equipment",
+    "lighting"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.56,
+   8.3
+  ],
+  "height_m": 9.265,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "escalator_bottom_landing",
+   "escalator_top_landing",
+   "gallery_edge_x",
+   "shopfront_slot",
+   "banner_hang_point",
+   "kiosk_slot",
+   "skylight_roof_mount"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [
+   "atrium"
+  ],
+  "tile_period_m": [
+   8.0,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 아트리움: 1층 z=0.15, 2층 갤러리 z=3.60(갤러리 내부 모서리 x=2.2 m / y=2.4 m), 스카이돔 상면 z=9.265. 에스컬레이터 2기가 1층과 2층을 연결합니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.56,
+   "y": 8.3,
+   "z": 9.265
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   4.6325
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-46-mall-atrium-escalator-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-46-mall-atrium-escalator-module/arch-46-mall-atrium-escalator-module.glb",
+   "bytes": 9559644,
+   "sha256": "363294ce4df5d4d66ca8dc565950478d0b38c7f25c1261acc31e0030007a9f8c"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/mall-atrium-escalator-module/f-edda7958a8ec3f683433062d3265a6046ceda8430acf8b033846ba0ae3c83152",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/mall-atrium-escalator-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/mall-atrium-escalator-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-46-mall-atrium-escalator-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-46-mall-atrium-escalator-module",
+  "release_title": "쇼핑몰 아트리움 에스컬레이터 모듈 (Shopping Mall Atrium & Escalator Module) — 원본 59,840 tris · 2K PBR",
+  "published_at": "2026-12-20T16:23:26Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-46-mall-atrium-escalator-module.glb",
+    "format": "GLB",
+    "bytes": 9559644,
+    "sha256": "363294ce4df5d4d66ca8dc565950478d0b38c7f25c1261acc31e0030007a9f8c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-46-mall-atrium-escalator-module/arch-46-mall-atrium-escalator-module.glb",
+    "description": "GLB 단일 파일 · 59,840 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-46-mall-atrium-escalator-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 9219778,
+    "sha256": "d5428c11b05890654d85648db4d4a75154f60ef68a109c0efa5a263d70326677",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-46-mall-atrium-escalator-module/arch-46-mall-atrium-escalator-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-46-mall-atrium-escalator-module.blend",
+    "format": "BLEND",
+    "bytes": 7898644,
+    "sha256": "170d63c6a90f852114557ef84e6597e771e754bd98cdd0ee3609b9cf915bcea2",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-46-mall-atrium-escalator-module/arch-46-mall-atrium-escalator-module.blend",
+    "description": "Blender 5.0 · 59,840 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-46-mall-atrium-escalator-module.fbx",
+    "format": "FBX",
+    "bytes": 2652204,
+    "sha256": "8348dcab6b7f7d3c234270d6fde503a48ada7d86ff3df9da2c7a0b70721d684a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-46-mall-atrium-escalator-module/arch-46-mall-atrium-escalator-module.fbx",
+    "description": "FBX · 59,840 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-46-mall-atrium-escalator-module.obj",
+    "format": "OBJ",
+    "bytes": 5030022,
+    "sha256": "3c62aa6a7055bf6f6d0283e9edb4766d5f76757d2ce983d5db535b27047b84ae",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-46-mall-atrium-escalator-module/arch-46-mall-atrium-escalator-module.obj",
+    "description": "Wavefront OBJ · 59,840 삼각형 · UV/노멀 · mtllib arch-46-mall-atrium-escalator-module.mtl"
+   },
+   {
+    "filename": "arch-46-mall-atrium-escalator-module.mtl",
+    "format": "MTL",
+    "bytes": 5824,
+    "sha256": "1a2caf811636f920921ec390771a96d09748ebf9970c285dc7c36fa543bea5ce",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-46-mall-atrium-escalator-module/arch-46-mall-atrium-escalator-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-46-mall-atrium-escalator-module.stl",
+    "format": "STL",
+    "bytes": 2992084,
+    "sha256": "d3c49611438cbedc5ab95a48d11a18e566ba6fceedd6dd72ea0a464ac9ab95d8",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-46-mall-atrium-escalator-module/arch-46-mall-atrium-escalator-module.stl",
+    "description": "STL 바이너리 · 59,840 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-46-mall-atrium-escalator-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 8921856,
+    "sha256": "39e69abae08c0f84d0e47e159608136bcb416382166a15dcbbb985d86ee7e1e9",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-46-mall-atrium-escalator-module/arch-46-mall-atrium-escalator-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-46-mall-atrium-escalator-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 25942919,
+    "sha256": "5e834a756bbba2176b34c332412c2378029e161e003e6fc4e8d3aca20343d626",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-46-mall-atrium-escalator-module/arch-46-mall-atrium-escalator-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 97,
+ "updated_at": "2026-12-20T16:47:39Z"
+}

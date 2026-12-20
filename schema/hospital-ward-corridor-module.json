@@ -1,0 +1,577 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "hospital-ward-corridor-module",
+ "name": {
+  "ko": "병원 병동 복도 & 간호 스테이션 모듈",
+  "en": "Hospital Ward Corridor & Nurse Station Module"
+ },
+ "category": {
+  "id": "furniture",
+  "ko": "가구",
+  "en": "Furniture"
+ },
+ "description": {
+  "ko": "병원 병동 복도 & 간호 스테이션 모듈(Hospital Ward Corridor & Nurse Station Module) — Free 3D Model · Free 3D Asset. 8004 x 4000 x 3090 mm(그리드 2 m) 병원 병동 복도 & 간호 스테이션 모듈입니다. 비닐 타일 바닥과 청록 유도선·출입 매트, 벽 패널·알루미늄 범퍼레일·스테인리스 손잡이, 병실문 301(슬라이딩)과 302(양개 스윙·관찰창·보호판·번호판), 간호 스테이션(하부장·원목 상판·상부장·간접조명·전면 패널 표기), 환자 모니터 2대(ui_nurse)·키보드·마우스·전화기·차트 바인더·스탠드 램프·화분·스툴·벽시계, 의료가스 패널(O2·VAC·AIR), 손소독제 디스펜서·장갑함·게시판, 화재경보기·소화기, 천장 LED 패널 3기·환기 그릴·스프링클러·연기감지기·CCTV, 복도 현수판·비상구 사인, 대기 벤치, 손소독 스탠드, 분리수거함, 링거 스탠드, 휠체어가 포함됩니다. -Y면이 열린 인테리어 모듈입니다. 크기 8.004 x 4.000 x 3.090 m · 삼각형 41,746개 · 오브젝트 251개 · 재질 23개 · PBR 텍스처 12세트(alu_brushed·hospital_floor·hospital_wall·lab_panel·leaf·officewall·powder_black·steel_brushed·terracotta·twill·ui_nurse·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-22-hospital-ward-corridor-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 병원·의료시설 아키비즈, 게임·VR 병원 복도 모듈, 의료 시뮬레이션 용도로 사용할 수 있습니다.",
+  "en": "Hospital Ward Corridor & Nurse Station Module — free 3D model from 3DFreeland. Category: Furniture. Dimensions: 8.004 × 4.000 × 3.090 m (X width × Y depth × Z height). Triangles: 41,746, 251 meshes. Materials: 23. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/hospital-ward-corridor-module"
+ },
+ "tags": [
+  "병원",
+  "병동",
+  "복도",
+  "간호스테이션",
+  "병실문",
+  "환자모니터",
+  "휠체어",
+  "의료가스",
+  "손잡이",
+  "인테리어모듈",
+  "모듈형",
+  "Hospital",
+  "Ward Corridor",
+  "Nurse Station",
+  "Hospital Module",
+  "Clinic Interior",
+  "Wheelchair",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"병원 병동 복도 & 간호 스테이션 모듈 (Hospital Ward Corridor & Nurse Station Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/hospital-ward-corridor-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.004,
+   "y": 4.0,
+   "z": 3.09
+  },
+  "dimensions_mm": [
+   8004,
+   4000,
+   3090
+  ],
+  "polygons": {
+   "triangles": 41746,
+   "vertices": null,
+   "meshes": 251,
+   "materials": 23
+  },
+  "materials": {
+   "count": 23,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "hospital_floor",
+    "hospital_wall",
+    "lab_panel",
+    "leaf",
+    "officewall",
+    "powder_black",
+    "steel_brushed",
+    "terracotta",
+    "twill",
+    "ui_nurse",
+    "workoak"
+   ],
+   "texture_sets_count": 12,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.09
+   ],
+   "position_mm": [
+    0,
+    0,
+    3090
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -2.0,
+    1.545
+   ],
+   "position_mm": [
+    0,
+    -2000,
+    1545
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    2.0,
+    1.545
+   ],
+   "position_mm": [
+    0,
+    2000,
+    1545
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.002,
+    0.0,
+    1.545
+   ],
+   "position_mm": [
+    -4002,
+    0,
+    1545
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.002,
+    0.0,
+    1.545
+   ],
+   "position_mm": [
+    4002,
+    0,
+    1545
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "corridor_end_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.1
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    100
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "corridor_end",
+   "compatible": [
+    "corridor_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "corridor_end_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.1
+   ],
+   "position_mm": [
+    4000,
+    0,
+    100
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "corridor_end",
+   "compatible": [
+    "corridor_end",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "nurse_station_counter",
+   "role": "front",
+   "position_m": [
+    -0.55,
+    0.9,
+    1.0
+   ],
+   "position_mm": [
+    -550,
+    900,
+    1000
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "service_counter",
+   "compatible": [
+    "nurse_station",
+    "monitor"
+   ]
+  },
+  {
+   "name": "ward_door_301",
+   "role": "front",
+   "position_m": [
+    -2.3,
+    1.85,
+    0.1
+   ],
+   "position_mm": [
+    -2300,
+    1850,
+    100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "door_slot",
+   "compatible": [
+    "ward_door",
+    "room_entry"
+   ]
+  },
+  {
+   "name": "ward_door_302",
+   "role": "front",
+   "position_m": [
+    2.2,
+    1.85,
+    0.1
+   ],
+   "position_mm": [
+    2200,
+    1850,
+    100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "door_slot",
+   "compatible": [
+    "ward_door",
+    "room_entry"
+   ]
+  },
+  {
+   "name": "ceiling_light_mount",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    3000
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "ceiling_mount",
+   "compatible": [
+    "light",
+    "fixture"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.004,
+   4.0
+  ],
+  "height_m": 3.09,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "corridor_end_west",
+   "corridor_end_east",
+   "nurse_station_counter",
+   "ward_door_301",
+   "ward_door_302",
+   "ceiling_light_mount"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 4 m 병동 복도(개방면 -Y): corridor_end_west/east에서 X축 8 m 주기로 복도를 이어 붙입니다. 바닥 z=0.10, 천장 하면 z=3.0, 간호 스테이션 중심 x=-0.55.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.004,
+   "y": 4.0,
+   "z": 3.09
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.545
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "furniture-22-hospital-ward-corridor-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.glb",
+   "bytes": 6529704,
+   "sha256": "a22d13662651d40f33aa49b4afda37f1bee523d26c25583bf3493269bbc768a3"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/hospital-ward-corridor-module/f-267a21be5668297ca1b024f0a52605b1ca7a564d2879cad1a74b32067510c7ce",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/hospital-ward-corridor-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/hospital-ward-corridor-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "furniture-22-hospital-ward-corridor-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/furniture-22-hospital-ward-corridor-module",
+  "release_title": "병원 병동 복도 & 간호 스테이션 모듈 (Hospital Ward Corridor & Nurse Station Module) — 원본 41,746 tris · 2K PBR",
+  "published_at": "2026-12-20T16:22:41Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "furniture-22-hospital-ward-corridor-module.glb",
+    "format": "GLB",
+    "bytes": 6529704,
+    "sha256": "a22d13662651d40f33aa49b4afda37f1bee523d26c25583bf3493269bbc768a3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.glb",
+    "description": "GLB 단일 파일 · 41,746 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "furniture-22-hospital-ward-corridor-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 5296657,
+    "sha256": "2af3e89278f71f9408a14c9324e4dfb91078ef8c80389c39efa0d0d380be8cc4",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "furniture-22-hospital-ward-corridor-module.blend",
+    "format": "BLEND",
+    "bytes": 5302968,
+    "sha256": "ed080547797deaa53d4540d9d90992570e5bfefc1eb3db0f81fe33c0f6796101",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.blend",
+    "description": "Blender 5.0 · 41,746 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "furniture-22-hospital-ward-corridor-module.fbx",
+    "format": "FBX",
+    "bytes": 1404828,
+    "sha256": "5c44577e9c914772d23c43e8aaac0e71c267a9b84a68b17c0b021915b43179e3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.fbx",
+    "description": "FBX · 41,746 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "furniture-22-hospital-ward-corridor-module.obj",
+    "format": "OBJ",
+    "bytes": 3067429,
+    "sha256": "a4407841df604376d5abe274afa1a7570b671c6252a9a65debabd45b716754bf",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.obj",
+    "description": "Wavefront OBJ · 41,746 삼각형 · UV/노멀 · mtllib furniture-22-hospital-ward-corridor-module.mtl"
+   },
+   {
+    "filename": "furniture-22-hospital-ward-corridor-module.mtl",
+    "format": "MTL",
+    "bytes": 4843,
+    "sha256": "3b7904aaa034237796b34b38025370cba2702661d8141bdc773ffc5d8738814a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "furniture-22-hospital-ward-corridor-module.stl",
+    "format": "STL",
+    "bytes": 2087384,
+    "sha256": "95cba23b858517126b6bd0618f45c5ff32cc141d276257e752157c5829b72218",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module.stl",
+    "description": "STL 바이너리 · 41,746 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "furniture-22-hospital-ward-corridor-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 4936947,
+    "sha256": "50c66ac5410e6a565a80cbb971718b8ec67449df63adad0a8bb86e4bf41dce86",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "furniture-22-hospital-ward-corridor-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 16619174,
+    "sha256": "5c13ac2210589a3be3533cb82a99b7d424e2efd045505749e21af94e2ccb5cca",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/furniture-22-hospital-ward-corridor-module/furniture-22-hospital-ward-corridor-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 93,
+ "updated_at": "2026-12-20T16:47:39Z"
+}
