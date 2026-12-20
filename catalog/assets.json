@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T18:03:44Z",
+  "updated_at": "2026-12-20T18:04:19Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -14534,6 +14534,448 @@
         ]
       },
       "updated_at": "2026-12-20T18:03:08Z"
+    },
+    {
+      "id": "greek-marble-temple-stair-module",
+      "index": 4,
+      "category": "game-props",
+      "category_ko": "게임 소품",
+      "name": {
+        "ko": "고대 그리스 대리석 신전 계단 모듈",
+        "en": "Ancient Greek Marble Temple Stair Module"
+      },
+      "description": "고대 그리스 대리석 신전 계단 모듈(Ancient Greek Marble Temple Stair Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 6838 mm(그리드 2 m) 고대 그리스 대리석 신전 계단 모듈입니다. 대리석 광장 포장(뫼안다 테두리·암석 패널), 3단 크레피도마 기단과 스틸로바테 뫼안다 띠, 중앙 6단 대계단(노징·측벽·뫼안다 부조·끝돌·구슬), 도리스 석주 2본(주좌·기단·홈 18개 주신·목링·에키누스·아바쿠스), 엔타블라튜어(아키트레이브·테니아·뫼안다 프리즈·트리글리프 5개·파손 프리즈·코니스·박공 스텁·낙하 블록), 대리석 난간벽 2기, 청동 삼각대 화로 2기(불꽃·불씨), 제단(기단·몸체·상판·붉은 천·제물 그릇 3개), 월계수 화병 2기, 쓰러진 기둥 드럼·파손 블록·석재 벤치가 포함됩니다. 정면은 -Y 방향입니다. 크기 8.000 x 8.000 x 6.838 m · 삼각형 15,108개 · 오브젝트 154개 · 재질 15개 · PBR 텍스처 9세트(brass_brushed·greek_marble·leaf·leaf_dark·linen·marble_white·meander·patina·terracotta). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-04-greek-marble-temple-stair-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 고대 그리스·신전 게임 레벨 모듈, 판타지 유적 아키비즈, VR 역사 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "그리스",
+        "신전",
+        "대리석",
+        "계단",
+        "도리스",
+        "석주",
+        "기둥",
+        "뫼안다",
+        "화로",
+        "제단",
+        "유적",
+        "게임모듈",
+        "모듈형",
+        "Greek Temple",
+        "Marble",
+        "Doric Column",
+        "Meander",
+        "Ancient Ruins",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/greek-marble-temple-stair-module",
+      "previews": [],
+      "specs": {
+        "triangles": 15108,
+        "objects": 154,
+        "materials": 15,
+        "dimensions_mm": [
+          8000,
+          8000,
+          6838
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "brass_brushed",
+          "greek_marble",
+          "leaf",
+          "leaf_dark",
+          "linen",
+          "marble_white",
+          "meander",
+          "patina",
+          "terracotta"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "game-props-04-greek-marble-temple-stair-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-04-greek-marble-temple-stair-module",
+        "release_id": 490269857,
+        "title": "고대 그리스 대리석 신전 계단 모듈 (Ancient Greek Marble Temple Stair Module) — 원본 15,108 tris · 2K PBR",
+        "published_at": "2026-12-20T18:03:57Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "game-props-04-greek-marble-temple-stair-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 15,108 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.glb",
+          "size": 4853328,
+          "sha256": "5b3afe3abafb90fe06a52ee254bba5f623ef6fd3820e5e2b1b7404b4b21685aa",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/11b8a512-d1fb-446f-89e6-e7e7d9e59e6c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A21Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A46Z&ske=2026-12-20T18%3A51%3A21Z&sks=b&skv=2018-11-09&sig=%2B5Rl%2F7RWkEv8YtkhEVFDePTgnmFPyGdIP51EXhfYzUA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE1NiwibmJmIjoxNzk3Nzg5ODU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Q2Ov3qcdfLiW8slfGKL3K-fPFfRjZdyk4y6Hh_v9bM4&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 4853328,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-04-greek-marble-temple-stair-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module_gltf.zip",
+          "size": 4372368,
+          "sha256": "a31005d67cff32621171a925175fbfe8ef993875eca17614d9a4373d599f4939",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7eeb755-5ab6-4a46-9ff2-f9a0a7632e26?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A25Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A51%3A10Z&ske=2026-12-20T18%3A51%3A25Z&sks=b&skv=2018-11-09&sig=ewU4ApqV%2BHT69nWeJmnL4N6JJuaGWm%2FH2fzEUcU9UjE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE1NywibmJmIjoxNzk3Nzg5ODU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6tC4ooNJoO2hQd2Rbp34eY23QDYsBsBd--8KNxFsDCk&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4372368,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-04-greek-marble-temple-stair-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 15,108 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.blend",
+          "size": 4380392,
+          "sha256": "d43c1d8c855e46e4b71cc63db53b320011ca3aee967f5da23007a40f3fdfc2b0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2b6325b4-fc61-4c83-bde1-9d87789754f8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A55%3A13Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A54%3A14Z&ske=2026-12-20T18%3A55%3A13Z&sks=b&skv=2018-11-09&sig=fj15cD9QL8S68ovJNZqUNedZ%2FcUsrOMXuoXSwhxj2r0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE1NywibmJmIjoxNzk3Nzg5ODU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6tC4ooNJoO2hQd2Rbp34eY23QDYsBsBd--8KNxFsDCk&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4380392,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:17Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-04-greek-marble-temple-stair-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 15,108 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.fbx",
+          "size": 776732,
+          "sha256": "5ef96ac6be2236a7d23662478756d8eeeda51aad26d22ed389354a09a30aef3c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0cbcf528-814b-4484-843d-1324ef2b354b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A28Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A55Z&ske=2026-12-20T18%3A51%3A28Z&sks=b&skv=2018-11-09&sig=126HU5VU5NyIoq9hzgnK9JVmczfmnlnZ3Eqj%2FRry1x0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE1NywibmJmIjoxNzk3Nzg5ODU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6tC4ooNJoO2hQd2Rbp34eY23QDYsBsBd--8KNxFsDCk&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 776732,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:17Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-04-greek-marble-temple-stair-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 15,108 삼각형 · UV/노멀 · mtllib game-props-04-greek-marble-temple-stair-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.obj",
+          "size": 1345007,
+          "sha256": "78cab419c8c34ba7ae905a90852235c0127abe734324e117a43ef1424d604d27",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3ffb5a5c-8360-4996-9c38-6faadf1681ef?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A54Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A50Z&ske=2026-12-20T18%3A50%3A54Z&sks=b&skv=2018-11-09&sig=zjsQs659%2F3sFuzVJaz1tILZdvawddNy%2BBk6jgSdVLq4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE1OCwibmJmIjoxNzk3Nzg5ODU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.avfPVF2XMPe5Vb1A8aPI3EJOMz5o2HEnKqgp2bxd6iw&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 1345007,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:17Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-04-greek-marble-temple-stair-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.mtl",
+          "size": 2966,
+          "sha256": "bd9b4232abc6a81de828957e301f63b1ee0fdaf9752a5dca473a67e397825abc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8546583f-456c-4dd3-9711-aeda70cd63e1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A52%3A22Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A51%3A37Z&ske=2026-12-20T18%3A52%3A22Z&sks=b&skv=2018-11-09&sig=LSf0bGS%2FxGf0C2TCz6vDTipLFn7SDKaj43dv5g5JJbs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE1OCwibmJmIjoxNzk3Nzg5ODU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.avfPVF2XMPe5Vb1A8aPI3EJOMz5o2HEnKqgp2bxd6iw&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 2966,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:18Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-04-greek-marble-temple-stair-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 15,108 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.stl",
+          "size": 755484,
+          "sha256": "a7a587cd3a049a69e0742f6a6d8c54c05e25726d85000a583421a49f140afcb7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a96ee4f5-a10c-4ab0-b38e-b4155b5a36b4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A53%3A54Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A53%3A41Z&ske=2026-12-20T18%3A53%3A54Z&sks=b&skv=2018-11-09&sig=NBK3e1t3lyxCUkgl%2B%2FELrFHMgdgUeq8p4DAt9kiMr50%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE1OCwibmJmIjoxNzk3Nzg5ODU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.avfPVF2XMPe5Vb1A8aPI3EJOMz5o2HEnKqgp2bxd6iw&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 755484,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:18Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-04-greek-marble-temple-stair-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module_textures_2k.zip",
+          "size": 4238432,
+          "sha256": "38673607f230f4f4dcfffd2c862669b8b1b2c348a84a6f1a7de0e04b698d82ad",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8afd93ce-040f-498a-9357-a493362dc7f8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A03Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A50Z&ske=2026-12-20T18%3A51%3A03Z&sks=b&skv=2018-11-09&sig=YiTmUmSQ3l5eB1IyQZisZdsuxIrUQFS2Ev9uGZNnzFA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE1OSwibmJmIjoxNzk3Nzg5ODU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.eLBxRnUDvwQIMfaKHGWAkzNnBFwBwv6VLBZbdhALxPw&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4238432,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:18Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-04-greek-marble-temple-stair-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module_complete.zip",
+          "size": 13151548,
+          "sha256": "188e01d2f93df2154ef6e9b87188080554cd40433351220bc3c265eb1eb1c658",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1a2dbb13-7fa1-4900-9e92-c27234eb6a8a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A26Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A44Z&ske=2026-12-20T18%3A51%3A26Z&sks=b&skv=2018-11-09&sig=DGUFi6foLT0JtXaIdgGc4psqYPU6T5OBE17X6GHS7XA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MTY1OSwibmJmIjoxNzk3Nzg5ODU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bL9t2-rj0Sd356QtH8puhImRrS3D_kE0Ah4HleRrkKQ&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 13151548,
+            "size_matches": true,
+            "checked_at": "2026-12-20T18:04:19Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "game-props-04-greek-marble-temple-stair-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 15,108 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.glb",
+            "size": 4853328,
+            "sha256": "5b3afe3abafb90fe06a52ee254bba5f623ef6fd3820e5e2b1b7404b4b21685aa",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/11b8a512-d1fb-446f-89e6-e7e7d9e59e6c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A21Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A46Z&ske=2026-12-20T18%3A51%3A21Z&sks=b&skv=2018-11-09&sig=%2B5Rl%2F7RWkEv8YtkhEVFDePTgnmFPyGdIP51EXhfYzUA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE1NiwibmJmIjoxNzk3Nzg5ODU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Q2Ov3qcdfLiW8slfGKL3K-fPFfRjZdyk4y6Hh_v9bM4&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 4853328,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "game-props-04-greek-marble-temple-stair-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module_gltf.zip",
+            "size": 4372368,
+            "sha256": "a31005d67cff32621171a925175fbfe8ef993875eca17614d9a4373d599f4939",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7eeb755-5ab6-4a46-9ff2-f9a0a7632e26?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A25Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A51%3A10Z&ske=2026-12-20T18%3A51%3A25Z&sks=b&skv=2018-11-09&sig=ewU4ApqV%2BHT69nWeJmnL4N6JJuaGWm%2FH2fzEUcU9UjE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE1NywibmJmIjoxNzk3Nzg5ODU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6tC4ooNJoO2hQd2Rbp34eY23QDYsBsBd--8KNxFsDCk&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4372368,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "game-props-04-greek-marble-temple-stair-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 15,108 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.blend",
+            "size": 4380392,
+            "sha256": "d43c1d8c855e46e4b71cc63db53b320011ca3aee967f5da23007a40f3fdfc2b0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2b6325b4-fc61-4c83-bde1-9d87789754f8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A55%3A13Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A54%3A14Z&ske=2026-12-20T18%3A55%3A13Z&sks=b&skv=2018-11-09&sig=fj15cD9QL8S68ovJNZqUNedZ%2FcUsrOMXuoXSwhxj2r0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE1NywibmJmIjoxNzk3Nzg5ODU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6tC4ooNJoO2hQd2Rbp34eY23QDYsBsBd--8KNxFsDCk&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4380392,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:17Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "game-props-04-greek-marble-temple-stair-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 15,108 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.fbx",
+            "size": 776732,
+            "sha256": "5ef96ac6be2236a7d23662478756d8eeeda51aad26d22ed389354a09a30aef3c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0cbcf528-814b-4484-843d-1324ef2b354b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A28Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A55Z&ske=2026-12-20T18%3A51%3A28Z&sks=b&skv=2018-11-09&sig=126HU5VU5NyIoq9hzgnK9JVmczfmnlnZ3Eqj%2FRry1x0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE1NywibmJmIjoxNzk3Nzg5ODU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6tC4ooNJoO2hQd2Rbp34eY23QDYsBsBd--8KNxFsDCk&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 776732,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:17Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "game-props-04-greek-marble-temple-stair-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 15,108 삼각형 · UV/노멀 · mtllib game-props-04-greek-marble-temple-stair-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.obj",
+            "size": 1345007,
+            "sha256": "78cab419c8c34ba7ae905a90852235c0127abe734324e117a43ef1424d604d27",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3ffb5a5c-8360-4996-9c38-6faadf1681ef?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A50%3A54Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A50Z&ske=2026-12-20T18%3A50%3A54Z&sks=b&skv=2018-11-09&sig=zjsQs659%2F3sFuzVJaz1tILZdvawddNy%2BBk6jgSdVLq4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE1OCwibmJmIjoxNzk3Nzg5ODU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.avfPVF2XMPe5Vb1A8aPI3EJOMz5o2HEnKqgp2bxd6iw&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 1345007,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:17Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "game-props-04-greek-marble-temple-stair-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.mtl",
+            "size": 2966,
+            "sha256": "bd9b4232abc6a81de828957e301f63b1ee0fdaf9752a5dca473a67e397825abc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8546583f-456c-4dd3-9711-aeda70cd63e1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A52%3A22Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A51%3A37Z&ske=2026-12-20T18%3A52%3A22Z&sks=b&skv=2018-11-09&sig=LSf0bGS%2FxGf0C2TCz6vDTipLFn7SDKaj43dv5g5JJbs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE1OCwibmJmIjoxNzk3Nzg5ODU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.avfPVF2XMPe5Vb1A8aPI3EJOMz5o2HEnKqgp2bxd6iw&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 2966,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:18Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "game-props-04-greek-marble-temple-stair-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 15,108 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module.stl",
+            "size": 755484,
+            "sha256": "a7a587cd3a049a69e0742f6a6d8c54c05e25726d85000a583421a49f140afcb7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a96ee4f5-a10c-4ab0-b38e-b4155b5a36b4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A53%3A54Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A53%3A41Z&ske=2026-12-20T18%3A53%3A54Z&sks=b&skv=2018-11-09&sig=NBK3e1t3lyxCUkgl%2B%2FELrFHMgdgUeq8p4DAt9kiMr50%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE1OCwibmJmIjoxNzk3Nzg5ODU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.avfPVF2XMPe5Vb1A8aPI3EJOMz5o2HEnKqgp2bxd6iw&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 755484,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:18Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "game-props-04-greek-marble-temple-stair-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module_textures_2k.zip",
+            "size": 4238432,
+            "sha256": "38673607f230f4f4dcfffd2c862669b8b1b2c348a84a6f1a7de0e04b698d82ad",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8afd93ce-040f-498a-9357-a493362dc7f8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A03Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A50Z&ske=2026-12-20T18%3A51%3A03Z&sks=b&skv=2018-11-09&sig=YiTmUmSQ3l5eB1IyQZisZdsuxIrUQFS2Ev9uGZNnzFA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MDE1OSwibmJmIjoxNzk3Nzg5ODU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.eLBxRnUDvwQIMfaKHGWAkzNnBFwBwv6VLBZbdhALxPw&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4238432,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:18Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "game-props-04-greek-marble-temple-stair-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-04-greek-marble-temple-stair-module/game-props-04-greek-marble-temple-stair-module_complete.zip",
+            "size": 13151548,
+            "sha256": "188e01d2f93df2154ef6e9b87188080554cd40433351220bc3c265eb1eb1c658",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1a2dbb13-7fa1-4900-9e92-c27234eb6a8a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T18%3A51%3A26Z&rscd=attachment%3B+filename%3Dgame-props-04-greek-marble-temple-stair-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T17%3A50%3A44Z&ske=2026-12-20T18%3A51%3A26Z&sks=b&skv=2018-11-09&sig=DGUFi6foLT0JtXaIdgGc4psqYPU6T5OBE17X6GHS7XA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5MTY1OSwibmJmIjoxNzk3Nzg5ODU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bL9t2-rj0Sd356QtH8puhImRrS3D_kE0Ah4HleRrkKQ&response-content-disposition=attachment%3B%20filename%3Dgame-props-04-greek-marble-temple-stair-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 13151548,
+              "size_matches": true,
+              "checked_at": "2026-12-20T18:04:19Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T18:04:19Z"
     },
     {
       "id": "solid-oak-dining-chair",
