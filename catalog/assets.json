@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T14:15:42Z",
+  "updated_at": "2026-12-20T14:16:17Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -49986,6 +49986,446 @@
         ]
       },
       "updated_at": "2026-12-19T22:52:33Z"
+    },
+    {
+      "id": "underground-parking-garage-bay-module",
+      "index": 41,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "실내 주차장 & EV 충전 베이 모듈",
+        "en": "Underground Parking Garage Bay & EV Charging Module"
+      },
+      "description": "실내 주차장 & EV 충전 베이 모듈(Underground Parking Garage Bay & EV Charging Module) — Free 3D Model · Free 3D Asset. 8000 x 8145 x 3200 mm(그리드 2 m) 실내 주차장 & EV 충전 베이 모듈입니다. 에폭시 바닥과 일반 주차 베이 2면·EV 충전 베이(녹색 도장·EV CHARGING ONLY), 베이 번호 12·13·EV, 진행 화살표·출구 표기, 휠스토퍼 3기, 안전 스트라이프 밴드 기둥 4본(C-11~C-21 번호판), 와플 천장 보·가장자리 보, LED 배튼 4기, 스프링클러 주관·헤드, 케이블 트레이, 급기 덕트·그릴, 2.1 m 높이제한 표지, EXIT 사인, 기둥 부착 EV 충전기(화면·RFID·상태등·케이블·홀스터)와 보호 볼라드, 소화기함, 비상 통화함, 후면 벽체 B1 표기·다도 밴드, 배수 그레이팅이 포함됩니다. 크기 8.000 x 8.145 x 3.200 m · 삼각형 22,038개 · 오브젝트 190개 · 재질 19개 · PBR 텍스처 9세트(epoxy_floor·formcrete·castcrete·steel_brushed·zinc·iron·powder_black·hazardstripe·ui_evcharger). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-41-underground-parking-garage-bay-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 지하 주차장·EV 충전소 아키비즈, 게임·VR 실내 주차장 모듈 용도로 사용할 수 있습니다.",
+      "tags": [
+        "주차장",
+        "지하주차장",
+        "주차베이",
+        "EV충전기",
+        "전기차충전",
+        "주차모듈",
+        "기둥",
+        "배수그레이팅",
+        "스프링클러",
+        "모듈형",
+        "Parking Garage",
+        "EV Charger",
+        "Parking Bay",
+        "Underground Parking",
+        "Car Park Module",
+        "Urban",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/underground-parking-garage-bay-module",
+      "previews": [],
+      "specs": {
+        "triangles": 22038,
+        "objects": 190,
+        "materials": 19,
+        "dimensions_mm": [
+          8000,
+          8145,
+          3200
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "epoxy_floor",
+          "formcrete",
+          "castcrete",
+          "steel_brushed",
+          "zinc",
+          "iron",
+          "powder_black",
+          "hazardstripe",
+          "ui_evcharger"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-41-underground-parking-garage-bay-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-41-underground-parking-garage-bay-module",
+        "release_id": 490085851,
+        "title": "실내 주차장 & EV 충전 베이 모듈 (Underground Parking Garage Bay & EV Charging Module) — 원본 22,038 tris · 2K PBR",
+        "published_at": "2026-12-20T14:15:55Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-41-underground-parking-garage-bay-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 22,038 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.glb",
+          "size": 4987864,
+          "sha256": "55a9b84129fdc8d5203bf58949dbd58049b83ac6cd60f4030c4383b7f26cbc1c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/204c342f-3774-4323-8e7e-addc4efd8b93?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A49%3A26Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A49%3A15Z&ske=2026-12-20T14%3A49%3A26Z&sks=b&skv=2018-11-09&sig=0R2Ky2MqmtLFv0Vls19JDPCM2gD4IWYlZ7u1OZYZX3o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ3NCwibmJmIjoxNzk3Nzc2MTc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.s6lZQXHK2x1HRCgJHkolKaN4qfZypuSSRy_UbO6TquE&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 4987864,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:16:13Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-41-underground-parking-garage-bay-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module_gltf.zip",
+          "size": 4533669,
+          "sha256": "2820f5bf80d365f4518f44422b0c17a62cffd5437c46141cb628e786243a7ab6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b2541111-91b4-4936-b561-a8f435382a28?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A00%3A11Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A59%3A51Z&ske=2026-12-20T15%3A00%3A11Z&sks=b&skv=2018-11-09&sig=%2FAD2wTSCpGFlfY9e4QBMD2juGL%2F8aL5VTuaLYjDPpww%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ3NCwibmJmIjoxNzk3Nzc2MTc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.s6lZQXHK2x1HRCgJHkolKaN4qfZypuSSRy_UbO6TquE&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4533669,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:16:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-41-underground-parking-garage-bay-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 22,038 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.blend",
+          "size": 4447155,
+          "sha256": "8350c8581cc1fb332def91f6a36dc2466d1d5171120d23c2386a601fbd62e2ba",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/299c56ea-b468-40d3-84e3-6c15b8551dab?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A56%3A14Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A55%3A37Z&ske=2026-12-20T14%3A56%3A14Z&sks=b&skv=2018-11-09&sig=xrEnTLw2dauqP4PdHvISATr7Prx2m0JMLzJZ3nYFEA8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ3NSwibmJmIjoxNzk3Nzc2MTc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fFU_9HuCA5rQM-rl-uMjYb_3OifsFII_xE9raEReBqM&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4447155,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:16:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-41-underground-parking-garage-bay-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 22,038 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.fbx",
+          "size": 887948,
+          "sha256": "79d8e8260b2c39690991af26407ba9e5a0b313125d5808a703ce1cf830f58ae7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/23445484-ff55-40c3-8b73-83cdc923ba63?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A03%3A33Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A03%3A15Z&ske=2026-12-20T15%3A03%3A33Z&sks=b&skv=2018-11-09&sig=PmJqsJGXqdIlXFyrKvfZnnY6oYJRorMhPmxfKJe4IRA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ3NSwibmJmIjoxNzk3Nzc2MTc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fFU_9HuCA5rQM-rl-uMjYb_3OifsFII_xE9raEReBqM&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 887948,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:16:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-41-underground-parking-garage-bay-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 22,038 삼각형 · UV/노멀 · mtllib arch-41-underground-parking-garage-bay-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.obj",
+          "size": 1524534,
+          "sha256": "ad6fea05cbeb1404812ab4ff724f93b603e4db0fa40be6eb772d7c7825917e54",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6e98b0e6-a894-49be-b264-fc6576fb6eb4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A57%3A37Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A56%3A42Z&ske=2026-12-20T14%3A57%3A37Z&sks=b&skv=2018-11-09&sig=u16N0x9wAb2NlH9UsEO8HfnIVxmkLdgiNmnhLJCV3x4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ3NSwibmJmIjoxNzk3Nzc2MTc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fFU_9HuCA5rQM-rl-uMjYb_3OifsFII_xE9raEReBqM&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 1524534,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:16:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-41-underground-parking-garage-bay-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.mtl",
+          "size": 3912,
+          "sha256": "06c9a067601043321d9cdec331e06b247a835ec84fed1d1d860c6806c0379731",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/48d1e199-3955-40e1-8d1f-8239e30d7dca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A11%3A13Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A10%3A22Z&ske=2026-12-20T15%3A11%3A13Z&sks=b&skv=2018-11-09&sig=nfoeWJ1RFrHnW%2FbkpXT1XPmMEhYRnN1eMyr0JmBlPjo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ3NiwibmJmIjoxNzk3Nzc2MTc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.akNvfCTBh8dZzJ3KosWQP12PQVbGPcd4SR6RZxEaC9A&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3912,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:16:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-41-underground-parking-garage-bay-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 22,038 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.stl",
+          "size": 1101984,
+          "sha256": "cff930d317e4e6c2b7b1217ad4263cbc1d709d9739372f3de7c2d421843599b0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/554edce7-0be0-4af5-96b3-88cef4f5a218?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A53%3A37Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A53%3A04Z&ske=2026-12-20T14%3A53%3A37Z&sks=b&skv=2018-11-09&sig=bJ7YaGtrDJS51Bxe78DdSnJw22QG%2FUVFvHIL%2Fsbjf6E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ3NiwibmJmIjoxNzk3Nzc2MTc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.akNvfCTBh8dZzJ3KosWQP12PQVbGPcd4SR6RZxEaC9A&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1101984,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:16:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-41-underground-parking-garage-bay-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module_textures_2k.zip",
+          "size": 4358328,
+          "sha256": "9befe831ba497959cf6092d974bdaa74674f2242a15ef0727d2f8efae75d0566",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1e53a46e-242b-44f1-bd35-9bcddb6c30e3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A01%3A11Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A01%3A00Z&ske=2026-12-20T15%3A01%3A11Z&sks=b&skv=2018-11-09&sig=pTAK%2F%2FLdY8DfMmHi6qS8B5l5RTIOQsO4HTGbrwe9M14%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ3NiwibmJmIjoxNzk3Nzc2MTc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.akNvfCTBh8dZzJ3KosWQP12PQVbGPcd4SR6RZxEaC9A&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4358328,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:16:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-41-underground-parking-garage-bay-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module_complete.zip",
+          "size": 13522362,
+          "sha256": "4b22b11e5a9dd7f366a3a63c83609bc81ee742480e5f634fc0d8a5ecd9961239",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dd8ea525-fbd1-493f-9e48-4b314b46cdf8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A16%3A49Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A16%3A12Z&ske=2026-12-20T15%3A16%3A49Z&sks=b&skv=2018-11-09&sig=ZOyfC5EU9SmjUU%2B8yW428EFHJcTumKpVck8Oxllp2a4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3Nzk3NiwibmJmIjoxNzk3Nzc2MTc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.e3QCOr3QvoWvYTSmuX4cfHc-0qCxIzpfLF-18Lg0X4g&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 13522362,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:16:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-41-underground-parking-garage-bay-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 22,038 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.glb",
+            "size": 4987864,
+            "sha256": "55a9b84129fdc8d5203bf58949dbd58049b83ac6cd60f4030c4383b7f26cbc1c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/204c342f-3774-4323-8e7e-addc4efd8b93?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A49%3A26Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A49%3A15Z&ske=2026-12-20T14%3A49%3A26Z&sks=b&skv=2018-11-09&sig=0R2Ky2MqmtLFv0Vls19JDPCM2gD4IWYlZ7u1OZYZX3o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ3NCwibmJmIjoxNzk3Nzc2MTc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.s6lZQXHK2x1HRCgJHkolKaN4qfZypuSSRy_UbO6TquE&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 4987864,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:16:13Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-41-underground-parking-garage-bay-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module_gltf.zip",
+            "size": 4533669,
+            "sha256": "2820f5bf80d365f4518f44422b0c17a62cffd5437c46141cb628e786243a7ab6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b2541111-91b4-4936-b561-a8f435382a28?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A00%3A11Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A59%3A51Z&ske=2026-12-20T15%3A00%3A11Z&sks=b&skv=2018-11-09&sig=%2FAD2wTSCpGFlfY9e4QBMD2juGL%2F8aL5VTuaLYjDPpww%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ3NCwibmJmIjoxNzk3Nzc2MTc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.s6lZQXHK2x1HRCgJHkolKaN4qfZypuSSRy_UbO6TquE&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4533669,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:16:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-41-underground-parking-garage-bay-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 22,038 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.blend",
+            "size": 4447155,
+            "sha256": "8350c8581cc1fb332def91f6a36dc2466d1d5171120d23c2386a601fbd62e2ba",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/299c56ea-b468-40d3-84e3-6c15b8551dab?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A56%3A14Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A55%3A37Z&ske=2026-12-20T14%3A56%3A14Z&sks=b&skv=2018-11-09&sig=xrEnTLw2dauqP4PdHvISATr7Prx2m0JMLzJZ3nYFEA8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ3NSwibmJmIjoxNzk3Nzc2MTc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fFU_9HuCA5rQM-rl-uMjYb_3OifsFII_xE9raEReBqM&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4447155,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:16:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-41-underground-parking-garage-bay-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 22,038 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.fbx",
+            "size": 887948,
+            "sha256": "79d8e8260b2c39690991af26407ba9e5a0b313125d5808a703ce1cf830f58ae7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/23445484-ff55-40c3-8b73-83cdc923ba63?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A03%3A33Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A03%3A15Z&ske=2026-12-20T15%3A03%3A33Z&sks=b&skv=2018-11-09&sig=PmJqsJGXqdIlXFyrKvfZnnY6oYJRorMhPmxfKJe4IRA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ3NSwibmJmIjoxNzk3Nzc2MTc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fFU_9HuCA5rQM-rl-uMjYb_3OifsFII_xE9raEReBqM&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 887948,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:16:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-41-underground-parking-garage-bay-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 22,038 삼각형 · UV/노멀 · mtllib arch-41-underground-parking-garage-bay-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.obj",
+            "size": 1524534,
+            "sha256": "ad6fea05cbeb1404812ab4ff724f93b603e4db0fa40be6eb772d7c7825917e54",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6e98b0e6-a894-49be-b264-fc6576fb6eb4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A57%3A37Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A56%3A42Z&ske=2026-12-20T14%3A57%3A37Z&sks=b&skv=2018-11-09&sig=u16N0x9wAb2NlH9UsEO8HfnIVxmkLdgiNmnhLJCV3x4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ3NSwibmJmIjoxNzk3Nzc2MTc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fFU_9HuCA5rQM-rl-uMjYb_3OifsFII_xE9raEReBqM&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 1524534,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:16:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-41-underground-parking-garage-bay-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.mtl",
+            "size": 3912,
+            "sha256": "06c9a067601043321d9cdec331e06b247a835ec84fed1d1d860c6806c0379731",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/48d1e199-3955-40e1-8d1f-8239e30d7dca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A11%3A13Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A10%3A22Z&ske=2026-12-20T15%3A11%3A13Z&sks=b&skv=2018-11-09&sig=nfoeWJ1RFrHnW%2FbkpXT1XPmMEhYRnN1eMyr0JmBlPjo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ3NiwibmJmIjoxNzk3Nzc2MTc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.akNvfCTBh8dZzJ3KosWQP12PQVbGPcd4SR6RZxEaC9A&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3912,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:16:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-41-underground-parking-garage-bay-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 22,038 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module.stl",
+            "size": 1101984,
+            "sha256": "cff930d317e4e6c2b7b1217ad4263cbc1d709d9739372f3de7c2d421843599b0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/554edce7-0be0-4af5-96b3-88cef4f5a218?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A53%3A37Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A53%3A04Z&ske=2026-12-20T14%3A53%3A37Z&sks=b&skv=2018-11-09&sig=bJ7YaGtrDJS51Bxe78DdSnJw22QG%2FUVFvHIL%2Fsbjf6E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ3NiwibmJmIjoxNzk3Nzc2MTc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.akNvfCTBh8dZzJ3KosWQP12PQVbGPcd4SR6RZxEaC9A&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1101984,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:16:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-41-underground-parking-garage-bay-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module_textures_2k.zip",
+            "size": 4358328,
+            "sha256": "9befe831ba497959cf6092d974bdaa74674f2242a15ef0727d2f8efae75d0566",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1e53a46e-242b-44f1-bd35-9bcddb6c30e3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A01%3A11Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A01%3A00Z&ske=2026-12-20T15%3A01%3A11Z&sks=b&skv=2018-11-09&sig=pTAK%2F%2FLdY8DfMmHi6qS8B5l5RTIOQsO4HTGbrwe9M14%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjQ3NiwibmJmIjoxNzk3Nzc2MTc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.akNvfCTBh8dZzJ3KosWQP12PQVbGPcd4SR6RZxEaC9A&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4358328,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:16:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-41-underground-parking-garage-bay-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-41-underground-parking-garage-bay-module/arch-41-underground-parking-garage-bay-module_complete.zip",
+            "size": 13522362,
+            "sha256": "4b22b11e5a9dd7f366a3a63c83609bc81ee742480e5f634fc0d8a5ecd9961239",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dd8ea525-fbd1-493f-9e48-4b314b46cdf8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A16%3A49Z&rscd=attachment%3B+filename%3Darch-41-underground-parking-garage-bay-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A16%3A12Z&ske=2026-12-20T15%3A16%3A49Z&sks=b&skv=2018-11-09&sig=ZOyfC5EU9SmjUU%2B8yW428EFHJcTumKpVck8Oxllp2a4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3Nzk3NiwibmJmIjoxNzk3Nzc2MTc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.e3QCOr3QvoWvYTSmuX4cfHc-0qCxIzpfLF-18Lg0X4g&response-content-disposition=attachment%3B%20filename%3Darch-41-underground-parking-garage-bay-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 13522362,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:16:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T14:16:17Z"
     },
     {
       "id": "electric-forklift-reach-truck",
