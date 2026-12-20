@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T14:16:17Z",
+  "updated_at": "2026-12-20T14:17:02Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -50869,6 +50869,451 @@
         ]
       },
       "updated_at": "2026-12-20T00:30:32Z"
+    },
+    {
+      "id": "farm-pasture-fence-gate-module",
+      "index": 42,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "농장 목초지 울타리 & 게이트 모듈",
+        "en": "Farm Pasture Post-and-Rail Fence & Gate Module"
+      },
+      "description": "농장 목초지 울타리 & 게이트 모듈(Farm Pasture Post-and-Rail Fence & Gate Module) — Free 3D Model · Free 3D Asset. 8121 x 8197 x 1961 mm(그리드 2 m) 농장 목초지 울타리 & 게이트 모듈입니다. 잔디 지반 타일과 흙길, 흰색 3단 포스트앤레일 목책(+X·-Y 변·가새·기둥캡·볼트), 2.5 m 5단 농장 게이트(활짝 열린 상태·경첩·래치·체인·3DF PASTURE 표찰)와 게이트 기둥, 원형 건초 베일(결속끈), 아연 급수조(수면·플로트 밸브·물꼬), 사료통, 3DF PASTURE 원목 표지판, 들꽃 군락 8곳, 목초 풀숲, 화강암 바위가 포함됩니다. +X·-Y 변 울타리로 사방 타일링이 가능합니다. 크기 8.121 x 8.197 x 1.890 m · 삼각형 26,900개 · 오브젝트 265개 · 재질 21개 · PBR 텍스처 12세트(turf·soil·whitewash_wood·workoak·planks·zinc·iron·straw·rope·granite·leaf·leaf_dark). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-42-farm-pasture-fence-gate-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 농장·목초지 아키비즈, 자연 지형 모듈, 게임·VR 농촌 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "농장",
+        "목초지",
+        "울타리",
+        "목책",
+        "게이트",
+        "농장문",
+        "건초",
+        "급수조",
+        "잔디",
+        "흙길",
+        "들꽃",
+        "모듈형",
+        "Farm",
+        "Pasture",
+        "Fence",
+        "Farm Gate",
+        "Hay Bale",
+        "Rural Module",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/farm-pasture-fence-gate-module",
+      "previews": [],
+      "specs": {
+        "triangles": 26900,
+        "objects": 265,
+        "materials": 21,
+        "dimensions_mm": [
+          8121,
+          8197,
+          1890
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "turf",
+          "soil",
+          "whitewash_wood",
+          "workoak",
+          "planks",
+          "zinc",
+          "iron",
+          "straw",
+          "rope",
+          "granite",
+          "leaf",
+          "leaf_dark"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-42-farm-pasture-fence-gate-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-42-farm-pasture-fence-gate-module",
+        "release_id": 490086489,
+        "title": "농장 목초지 울타리 & 게이트 모듈 (Farm Pasture Post-and-Rail Fence & Gate Module) — 원본 26,900 tris · 2K PBR",
+        "published_at": "2026-12-20T14:16:37Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-42-farm-pasture-fence-gate-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 26,900 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module.glb",
+          "size": 9031100,
+          "sha256": "d7b5431c3e1d3d7eba5aafb05ab02e6659d46f216e9332f30e92917fe81a11c3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4f2d7e4d-cbed-4491-b9f7-f813a0397cca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A57%3A29Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A56%3A37Z&ske=2026-12-20T14%3A57%3A29Z&sks=b&skv=2018-11-09&sig=LrCvHfbveSPEfXiWtaw3T8yyDxiLvowksN2XtcCafdg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjUxOSwibmJmIjoxNzk3Nzc2MjE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uGzNxQh70-IQptXNWh-6d0ecY8jzOrwOj7M_vZ5w6Fo&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 9031100,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:16:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-42-farm-pasture-fence-gate-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module_gltf.zip",
+          "size": 8863509,
+          "sha256": "e9a56e1cd3a7c027fd531593e38f69415c65fbdb953ad467f778ceb817231957",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/89dc1e8e-2886-43bb-803a-8ab485137250?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A09%3A47Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A09%3A04Z&ske=2026-12-20T15%3A09%3A47Z&sks=b&skv=2018-11-09&sig=JvMtVKRvNa7dWwW9R0gY5TXaKwhcTlI9PB7MsnznbQk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjUyMCwibmJmIjoxNzk3Nzc2MjIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.g94gz8FqWJuMrMDv7sFoe8bsT8KpnifOHogWWPSv9TQ&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 8863509,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:16:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-42-farm-pasture-fence-gate-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 26,900 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module.blend",
+          "size": 8703984,
+          "sha256": "fe97cca9b8a223b3149a706cebccd1fb8e6314b9434988abf1555d491c2ed5ca",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/96578251-5769-4bb4-9d44-6e0a6e403d85?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A13%3A04Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A12%3A27Z&ske=2026-12-20T15%3A13%3A04Z&sks=b&skv=2018-11-09&sig=kRvDx2UlQQRs49nUhtqj%2FwvW6reziPAbzxX1KrFElmQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjUyMCwibmJmIjoxNzk3Nzc2MjIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.g94gz8FqWJuMrMDv7sFoe8bsT8KpnifOHogWWPSv9TQ&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 8703984,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:17:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-42-farm-pasture-fence-gate-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 26,900 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module.fbx",
+          "size": 1338812,
+          "sha256": "2de539bb03ea04861f5b0b4fcdb12ea2e01101171647b3fc2824af5d4ca161c5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3ac3828a-11e4-4a23-ab47-43d74a76e14e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A15%3A55Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A15%3A51Z&ske=2026-12-20T15%3A15%3A55Z&sks=b&skv=2018-11-09&sig=6NEMds6yj2ohp7radRuHEJ9OQQZ96Dcrc6%2F9f%2FuDFM0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjUyMCwibmJmIjoxNzk3Nzc2MjIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.g94gz8FqWJuMrMDv7sFoe8bsT8KpnifOHogWWPSv9TQ&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1338812,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:17:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-42-farm-pasture-fence-gate-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 26,900 삼각형 · UV/노멀 · mtllib arch-42-farm-pasture-fence-gate-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module.obj",
+          "size": 2379215,
+          "sha256": "964cd5fe812feebe172155bd858140558fb94f28f2ff0bf2eaf0b1cb3a85551d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/059128b5-847c-48dc-833c-cd1a22e282cd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A58%3A57Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A58%3A04Z&ske=2026-12-20T14%3A58%3A57Z&sks=b&skv=2018-11-09&sig=v%2FQRnYaDb3pQj%2BwZu4uc0ezuyY627Ct4o4qrk6fKhkA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjUyMSwibmJmIjoxNzk3Nzc2MjIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.U4H6DRR4oxkG6mjRBbqibrVVx6b4Gie16CQhTCCaECI&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2379215,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:17:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-42-farm-pasture-fence-gate-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module.mtl",
+          "size": 4215,
+          "sha256": "2405231d7dd5c6a134ade198abf42dab29da67fe2a1cecd514858461028f6119",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6b2e5d32-b32a-473e-a366-c18c93ff9f7c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A13%3A38Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A12%3A53Z&ske=2026-12-20T15%3A13%3A38Z&sks=b&skv=2018-11-09&sig=vSXmdpV6FxaZ1BZ820SjKWPw8WyTjTX3gDGB9m7RYLg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjUyMSwibmJmIjoxNzk3Nzc2MjIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.U4H6DRR4oxkG6mjRBbqibrVVx6b4Gie16CQhTCCaECI&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4215,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:17:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-42-farm-pasture-fence-gate-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 26,900 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module.stl",
+          "size": 1345084,
+          "sha256": "80128914b25efd59ef7f1426914ac31b4e45cb735e794ec52efa8bcf94919987",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/88d1e38f-e901-457c-9b1f-cd4d222691e0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A52%3A40Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A52%3A10Z&ske=2026-12-20T14%3A52%3A40Z&sks=b&skv=2018-11-09&sig=LAaEJFrDnuPZ1lWCho9ams06GvNP9P2gaUfZJqpOOwg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjUyMSwibmJmIjoxNzk3Nzc2MjIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.U4H6DRR4oxkG6mjRBbqibrVVx6b4Gie16CQhTCCaECI&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1345084,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:17:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-42-farm-pasture-fence-gate-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module_textures_2k.zip",
+          "size": 8587478,
+          "sha256": "f00f180fa67f1052d760cc793c0f512f2fa84a1e7aa01dfd2fd3c70723ddd950",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6986ed76-38b1-4b2c-b495-cc37263a558c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A00%3A59Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A00%3A04Z&ske=2026-12-20T15%3A00%3A59Z&sks=b&skv=2018-11-09&sig=WO8QazJfp%2FQTx8V9dR%2FFFdZotOlXTJS0LtwbQ3LDuqw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjUyMiwibmJmIjoxNzk3Nzc2MjIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Zr-UkDpWRDw4jNeFJdOzSD_EqK576h-jk8HUQnwHhoY&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 8587478,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:17:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-42-farm-pasture-fence-gate-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module_complete.zip",
+          "size": 26598944,
+          "sha256": "bfea870157a596e83643d22da32a404585fd65d077bb3f02fde6c39eeb075443",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7424018d-6f71-4b65-ab8c-5b9dd59afe34?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A06%3A47Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A05%3A50Z&ske=2026-12-20T15%3A06%3A47Z&sks=b&skv=2018-11-09&sig=Y3gBdjWPvNhhAJmBXqIYsbgq6FOvSY3UcNOJlTm2egc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3ODAyMiwibmJmIjoxNzk3Nzc2MjIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HTywC3B3plCAPfPj4o_zW6_43InEkLn72D43qVtHUx8&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 26598944,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:17:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-42-farm-pasture-fence-gate-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 26,900 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module.glb",
+            "size": 9031100,
+            "sha256": "d7b5431c3e1d3d7eba5aafb05ab02e6659d46f216e9332f30e92917fe81a11c3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4f2d7e4d-cbed-4491-b9f7-f813a0397cca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A57%3A29Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A56%3A37Z&ske=2026-12-20T14%3A57%3A29Z&sks=b&skv=2018-11-09&sig=LrCvHfbveSPEfXiWtaw3T8yyDxiLvowksN2XtcCafdg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjUxOSwibmJmIjoxNzk3Nzc2MjE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uGzNxQh70-IQptXNWh-6d0ecY8jzOrwOj7M_vZ5w6Fo&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 9031100,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:16:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-42-farm-pasture-fence-gate-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module_gltf.zip",
+            "size": 8863509,
+            "sha256": "e9a56e1cd3a7c027fd531593e38f69415c65fbdb953ad467f778ceb817231957",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/89dc1e8e-2886-43bb-803a-8ab485137250?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A09%3A47Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A09%3A04Z&ske=2026-12-20T15%3A09%3A47Z&sks=b&skv=2018-11-09&sig=JvMtVKRvNa7dWwW9R0gY5TXaKwhcTlI9PB7MsnznbQk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjUyMCwibmJmIjoxNzk3Nzc2MjIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.g94gz8FqWJuMrMDv7sFoe8bsT8KpnifOHogWWPSv9TQ&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 8863509,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:16:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-42-farm-pasture-fence-gate-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 26,900 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module.blend",
+            "size": 8703984,
+            "sha256": "fe97cca9b8a223b3149a706cebccd1fb8e6314b9434988abf1555d491c2ed5ca",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/96578251-5769-4bb4-9d44-6e0a6e403d85?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A13%3A04Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A12%3A27Z&ske=2026-12-20T15%3A13%3A04Z&sks=b&skv=2018-11-09&sig=kRvDx2UlQQRs49nUhtqj%2FwvW6reziPAbzxX1KrFElmQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjUyMCwibmJmIjoxNzk3Nzc2MjIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.g94gz8FqWJuMrMDv7sFoe8bsT8KpnifOHogWWPSv9TQ&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 8703984,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:17:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-42-farm-pasture-fence-gate-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 26,900 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module.fbx",
+            "size": 1338812,
+            "sha256": "2de539bb03ea04861f5b0b4fcdb12ea2e01101171647b3fc2824af5d4ca161c5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3ac3828a-11e4-4a23-ab47-43d74a76e14e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A15%3A55Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A15%3A51Z&ske=2026-12-20T15%3A15%3A55Z&sks=b&skv=2018-11-09&sig=6NEMds6yj2ohp7radRuHEJ9OQQZ96Dcrc6%2F9f%2FuDFM0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjUyMCwibmJmIjoxNzk3Nzc2MjIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.g94gz8FqWJuMrMDv7sFoe8bsT8KpnifOHogWWPSv9TQ&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1338812,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:17:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-42-farm-pasture-fence-gate-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 26,900 삼각형 · UV/노멀 · mtllib arch-42-farm-pasture-fence-gate-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module.obj",
+            "size": 2379215,
+            "sha256": "964cd5fe812feebe172155bd858140558fb94f28f2ff0bf2eaf0b1cb3a85551d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/059128b5-847c-48dc-833c-cd1a22e282cd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A58%3A57Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A58%3A04Z&ske=2026-12-20T14%3A58%3A57Z&sks=b&skv=2018-11-09&sig=v%2FQRnYaDb3pQj%2BwZu4uc0ezuyY627Ct4o4qrk6fKhkA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjUyMSwibmJmIjoxNzk3Nzc2MjIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.U4H6DRR4oxkG6mjRBbqibrVVx6b4Gie16CQhTCCaECI&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2379215,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:17:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-42-farm-pasture-fence-gate-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module.mtl",
+            "size": 4215,
+            "sha256": "2405231d7dd5c6a134ade198abf42dab29da67fe2a1cecd514858461028f6119",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6b2e5d32-b32a-473e-a366-c18c93ff9f7c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A13%3A38Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A12%3A53Z&ske=2026-12-20T15%3A13%3A38Z&sks=b&skv=2018-11-09&sig=vSXmdpV6FxaZ1BZ820SjKWPw8WyTjTX3gDGB9m7RYLg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjUyMSwibmJmIjoxNzk3Nzc2MjIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.U4H6DRR4oxkG6mjRBbqibrVVx6b4Gie16CQhTCCaECI&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4215,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:17:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-42-farm-pasture-fence-gate-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 26,900 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module.stl",
+            "size": 1345084,
+            "sha256": "80128914b25efd59ef7f1426914ac31b4e45cb735e794ec52efa8bcf94919987",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/88d1e38f-e901-457c-9b1f-cd4d222691e0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A52%3A40Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A52%3A10Z&ske=2026-12-20T14%3A52%3A40Z&sks=b&skv=2018-11-09&sig=LAaEJFrDnuPZ1lWCho9ams06GvNP9P2gaUfZJqpOOwg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjUyMSwibmJmIjoxNzk3Nzc2MjIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.U4H6DRR4oxkG6mjRBbqibrVVx6b4Gie16CQhTCCaECI&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1345084,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:17:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-42-farm-pasture-fence-gate-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module_textures_2k.zip",
+            "size": 8587478,
+            "sha256": "f00f180fa67f1052d760cc793c0f512f2fa84a1e7aa01dfd2fd3c70723ddd950",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6986ed76-38b1-4b2c-b495-cc37263a558c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A00%3A59Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A00%3A04Z&ske=2026-12-20T15%3A00%3A59Z&sks=b&skv=2018-11-09&sig=WO8QazJfp%2FQTx8V9dR%2FFFdZotOlXTJS0LtwbQ3LDuqw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjUyMiwibmJmIjoxNzk3Nzc2MjIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Zr-UkDpWRDw4jNeFJdOzSD_EqK576h-jk8HUQnwHhoY&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 8587478,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:17:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-42-farm-pasture-fence-gate-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-42-farm-pasture-fence-gate-module/arch-42-farm-pasture-fence-gate-module_complete.zip",
+            "size": 26598944,
+            "sha256": "bfea870157a596e83643d22da32a404585fd65d077bb3f02fde6c39eeb075443",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7424018d-6f71-4b65-ab8c-5b9dd59afe34?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A06%3A47Z&rscd=attachment%3B+filename%3Darch-42-farm-pasture-fence-gate-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A05%3A50Z&ske=2026-12-20T15%3A06%3A47Z&sks=b&skv=2018-11-09&sig=Y3gBdjWPvNhhAJmBXqIYsbgq6FOvSY3UcNOJlTm2egc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3ODAyMiwibmJmIjoxNzk3Nzc2MjIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HTywC3B3plCAPfPj4o_zW6_43InEkLn72D43qVtHUx8&response-content-disposition=attachment%3B%20filename%3Darch-42-farm-pasture-fence-gate-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 26598944,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:17:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T14:17:02Z"
     },
     {
       "id": "two-group-espresso-machine",
