@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T14:17:02Z",
+  "updated_at": "2026-12-20T14:17:53Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -7597,6 +7597,452 @@
         ]
       },
       "updated_at": "2026-12-19T14:19:28Z"
+    },
+    {
+      "id": "cliff-rock-terrain-tile",
+      "index": 3,
+      "category": "nature",
+      "category_ko": "자연",
+      "name": {
+        "ko": "절벽 암반 지형 타일",
+        "en": "Stratified Cliff Rock Terrain Tile with Pines & Climbing Rope"
+      },
+      "description": "절벽 암반 지형 타일(Stratified Cliff Rock Terrain Tile with Pines & Climbing Rope) — Free 3D Model · Free 3D Asset. 12163 x 12567 x 12271 mm(그리드 4 m) 절벽 암반 지형 타일입니다. 7.2 m 높이의 잔디 암반 상부 평원(+Y)과 7개 층리 밴드로 쌓인 절벽면(선반·이끼 쿠션·풀잎·틈), 절벽면에 박힌 대형 바위 6개, 기단 사력 지반과 자갈 패치, 사력 바위 11개·작은 돌 16개, 상부 한국 적송 3그루, 관목·들꽃·목초 풀숲, 피톤과 카라비너로 고정된 등반 로프, 3DF CLIFF ROUTE A 원목 표지판이 포함됩니다. X축 12 m 주기로 절벽 라인을 이어 붙일 수 있습니다. 크기 12.163 x 12.567 x 12.271 m · 삼각형 75,178개 · 오브젝트 355개 · 재질 18개 · PBR 텍스처 13세트(cliff_strata·mossrock·granite·turf·soil·gravel·pineneedle·pinebark·leaf·leaf_dark·workoak·rope·iron). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/nature-03-cliff-rock-terrain-tile · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 산악·절벽 지형 타일 아키비즈, 오픈월드 게임 지형 모듈, VR 자연 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "절벽",
+        "암반",
+        "층리",
+        "지형타일",
+        "소나무",
+        "적송",
+        "등반로프",
+        "바위",
+        "자연모듈",
+        "산악",
+        "이끼",
+        "모듈형",
+        "Cliff",
+        "Rock Terrain",
+        "Terrain Tile",
+        "Strata",
+        "Pine Tree",
+        "Mountain Module",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/cliff-rock-terrain-tile",
+      "previews": [],
+      "specs": {
+        "triangles": 75178,
+        "objects": 355,
+        "materials": 18,
+        "dimensions_mm": [
+          12163,
+          12567,
+          12271
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "cliff_strata",
+          "mossrock",
+          "granite",
+          "turf",
+          "soil",
+          "gravel",
+          "pineneedle",
+          "pinebark",
+          "leaf",
+          "leaf_dark",
+          "workoak",
+          "rope",
+          "iron"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "nature-03-cliff-rock-terrain-tile",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/nature-03-cliff-rock-terrain-tile",
+        "release_id": 490087175,
+        "title": "절벽 암반 지형 타일 (Stratified Cliff Rock Terrain Tile with Pines & Climbing Rope) — 원본 75,178 tris · 2K PBR",
+        "published_at": "2026-12-20T14:17:24Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "nature-03-cliff-rock-terrain-tile.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 75,178 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile.glb",
+          "size": 13823400,
+          "sha256": "59d377c6ce047b3cda5bcda4c348a7e43fc2f8c68494655d5397e3af02be598f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4b1dba76-302e-4429-b9e4-e8ca1e1236b4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A54%3A10Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A53%3A39Z&ske=2026-12-20T14%3A54%3A10Z&sks=b&skv=2018-11-09&sig=O5u3s%2B%2BDnTXBB31XzDnjQzX0U%2FdcuTBOTyBslzTIr9I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3ODA3MSwibmJmIjoxNzk3Nzc2MjcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.40Azt0DOR1U1AfPsobiyZmGkZXxlVzhgvPDQco4pNnI&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 13823400,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:17:50Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-03-cliff-rock-terrain-tile_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile_gltf.zip",
+          "size": 13473045,
+          "sha256": "6838ff2eb2acce8c436499e926ca1e5d5ecbc699751b7d4c838fb3f14d408f18",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7e892f62-defa-408f-9905-97def60a31fc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A09%3A06Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A08%3A55Z&ske=2026-12-20T15%3A09%3A06Z&sks=b&skv=2018-11-09&sig=4D%2Bwq3hXvwzVZtOCxpysrb36lZmy45bFY3YtXgTbTW4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3ODA3MSwibmJmIjoxNzk3Nzc2MjcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.40Azt0DOR1U1AfPsobiyZmGkZXxlVzhgvPDQco4pNnI&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 13473045,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:17:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-03-cliff-rock-terrain-tile.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 75,178 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile.blend",
+          "size": 12868839,
+          "sha256": "d8112f51a1802242165f14a3e23ca0b5f48af2a0af2f77b530dab7ca5f458f22",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9076858d-5662-4cc4-ae24-0be3893e11b6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A10%3A24Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A09%3A44Z&ske=2026-12-20T15%3A10%3A24Z&sks=b&skv=2018-11-09&sig=KFQiltioroV%2B4wgnUFHvBWXl9H4J4a0jxwvqhkycWw0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3ODA3MSwibmJmIjoxNzk3Nzc2MjcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.40Azt0DOR1U1AfPsobiyZmGkZXxlVzhgvPDQco4pNnI&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 12868839,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:17:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-03-cliff-rock-terrain-tile.fbx",
+          "format": "FBX",
+          "description": "FBX · 75,178 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile.fbx",
+          "size": 3667740,
+          "sha256": "c2723101b6d6129d745134849e9be3d389f49ec8918e3befda811ab1d31a95c9",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/638b1d7c-9b2a-4716-92d3-0486b42c2f2e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A54%3A49Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A54%3A11Z&ske=2026-12-20T14%3A54%3A49Z&sks=b&skv=2018-11-09&sig=f5E7u29cuDArVUakHhbYy%2BWuPdUEkMiyCwAcb5%2BytB8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjU3MiwibmJmIjoxNzk3Nzc2MjcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O5gJRMAkjEwHzrrrZ3h8udPmwFoKWIt_wOhLScSlCco&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 3667740,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:17:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-03-cliff-rock-terrain-tile.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 75,178 삼각형 · UV/노멀 · mtllib nature-03-cliff-rock-terrain-tile.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile.obj",
+          "size": 9033050,
+          "sha256": "5043b01bb9643df09a7da367546f66a034ff3450f65a67e4e07594a3e7e396af",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/74dd970b-c008-401c-9193-01c4352c3a80?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A59%3A36Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A59%3A32Z&ske=2026-12-20T14%3A59%3A36Z&sks=b&skv=2018-11-09&sig=lkGhAHa%2FBq4mHJYq0o106Ypd3J%2FoyQ8qyCjaI0QTyZ0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjU3MiwibmJmIjoxNzk3Nzc2MjcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O5gJRMAkjEwHzrrrZ3h8udPmwFoKWIt_wOhLScSlCco&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 9033050,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:17:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-03-cliff-rock-terrain-tile.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile.mtl",
+          "size": 3976,
+          "sha256": "8cf2e18b0a8b97aff7da3e7d97212e1c901f788c6bf107fc72f1d3b6809895b4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e920e0f1-07f5-4dd5-ba34-675c28972f55?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A10%3A52Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A10%3A37Z&ske=2026-12-20T15%3A10%3A52Z&sks=b&skv=2018-11-09&sig=6MOS10OdjrLIK696arVxvo1so2OthU1I23%2BvQfkauKA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjU3MiwibmJmIjoxNzk3Nzc2MjcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O5gJRMAkjEwHzrrrZ3h8udPmwFoKWIt_wOhLScSlCco&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3976,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:17:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-03-cliff-rock-terrain-tile.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 75,178 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile.stl",
+          "size": 3758984,
+          "sha256": "5d41632f396da78ed29b25807989ad38d27a3214c6fb77926de75d2d803d4808",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e695a17a-0b05-439d-afa3-93aaf0b70cee?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A52%3A44Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A51%3A51Z&ske=2026-12-20T14%3A52%3A44Z&sks=b&skv=2018-11-09&sig=4BqiWrbWDyqYy1yXo2nuavlEJ%2FSk2eLn5hZvQpWmPUk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjU3MywibmJmIjoxNzk3Nzc2MjczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5ou1m21xbYj7IAqX7_h82iUChR_BNy8jNLxcmT8f-cM&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3758984,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:17:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-03-cliff-rock-terrain-tile_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile_textures_2k.zip",
+          "size": 11742782,
+          "sha256": "dc91b7623b3e2459f5f36c1feb4a3eace16144daa285b55f10c8b36a88306b51",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/aa996acc-fbc6-4db7-8fc3-9177996a1daa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A09%3A41Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A09%3A37Z&ske=2026-12-20T15%3A09%3A41Z&sks=b&skv=2018-11-09&sig=em2O1C1FZ9fA3UsQyPpzw91AaLb3tIbc6xBfnNw%2FOKo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3ODA3MywibmJmIjoxNzk3Nzc2MjczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jVV5aAKd8PyGIT5JkuejexIxLyBiOZM1adtQoCSCDSA&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 11742782,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:17:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "nature-03-cliff-rock-terrain-tile_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile_complete.zip",
+          "size": 44687867,
+          "sha256": "ddeab83d5f576731d5fed650eddb5b585dd4895bd897c1166fa105bdbbc1682c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/67559284-9f07-40f5-922d-9f2351a839d7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A57%3A07Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A57%3A04Z&ske=2026-12-20T14%3A57%3A07Z&sks=b&skv=2018-11-09&sig=brCzGVDLa3uixlQk8581jaDpwAPSTf0K5VwOcbg3ZFE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3ODA3MywibmJmIjoxNzk3Nzc2MjczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jVV5aAKd8PyGIT5JkuejexIxLyBiOZM1adtQoCSCDSA&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 44687867,
+            "size_matches": true,
+            "checked_at": "2026-12-20T14:17:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "nature-03-cliff-rock-terrain-tile.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 75,178 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile.glb",
+            "size": 13823400,
+            "sha256": "59d377c6ce047b3cda5bcda4c348a7e43fc2f8c68494655d5397e3af02be598f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4b1dba76-302e-4429-b9e4-e8ca1e1236b4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A54%3A10Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A53%3A39Z&ske=2026-12-20T14%3A54%3A10Z&sks=b&skv=2018-11-09&sig=O5u3s%2B%2BDnTXBB31XzDnjQzX0U%2FdcuTBOTyBslzTIr9I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3ODA3MSwibmJmIjoxNzk3Nzc2MjcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.40Azt0DOR1U1AfPsobiyZmGkZXxlVzhgvPDQco4pNnI&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 13823400,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:17:50Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "nature-03-cliff-rock-terrain-tile_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile_gltf.zip",
+            "size": 13473045,
+            "sha256": "6838ff2eb2acce8c436499e926ca1e5d5ecbc699751b7d4c838fb3f14d408f18",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7e892f62-defa-408f-9905-97def60a31fc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A09%3A06Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A08%3A55Z&ske=2026-12-20T15%3A09%3A06Z&sks=b&skv=2018-11-09&sig=4D%2Bwq3hXvwzVZtOCxpysrb36lZmy45bFY3YtXgTbTW4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3ODA3MSwibmJmIjoxNzk3Nzc2MjcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.40Azt0DOR1U1AfPsobiyZmGkZXxlVzhgvPDQco4pNnI&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 13473045,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:17:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "nature-03-cliff-rock-terrain-tile.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 75,178 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile.blend",
+            "size": 12868839,
+            "sha256": "d8112f51a1802242165f14a3e23ca0b5f48af2a0af2f77b530dab7ca5f458f22",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9076858d-5662-4cc4-ae24-0be3893e11b6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A10%3A24Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A09%3A44Z&ske=2026-12-20T15%3A10%3A24Z&sks=b&skv=2018-11-09&sig=KFQiltioroV%2B4wgnUFHvBWXl9H4J4a0jxwvqhkycWw0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3ODA3MSwibmJmIjoxNzk3Nzc2MjcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.40Azt0DOR1U1AfPsobiyZmGkZXxlVzhgvPDQco4pNnI&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 12868839,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:17:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "nature-03-cliff-rock-terrain-tile.fbx",
+            "format": "FBX",
+            "description": "FBX · 75,178 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile.fbx",
+            "size": 3667740,
+            "sha256": "c2723101b6d6129d745134849e9be3d389f49ec8918e3befda811ab1d31a95c9",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/638b1d7c-9b2a-4716-92d3-0486b42c2f2e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A54%3A49Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A54%3A11Z&ske=2026-12-20T14%3A54%3A49Z&sks=b&skv=2018-11-09&sig=f5E7u29cuDArVUakHhbYy%2BWuPdUEkMiyCwAcb5%2BytB8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjU3MiwibmJmIjoxNzk3Nzc2MjcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O5gJRMAkjEwHzrrrZ3h8udPmwFoKWIt_wOhLScSlCco&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 3667740,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:17:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "nature-03-cliff-rock-terrain-tile.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 75,178 삼각형 · UV/노멀 · mtllib nature-03-cliff-rock-terrain-tile.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile.obj",
+            "size": 9033050,
+            "sha256": "5043b01bb9643df09a7da367546f66a034ff3450f65a67e4e07594a3e7e396af",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/74dd970b-c008-401c-9193-01c4352c3a80?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A59%3A36Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A59%3A32Z&ske=2026-12-20T14%3A59%3A36Z&sks=b&skv=2018-11-09&sig=lkGhAHa%2FBq4mHJYq0o106Ypd3J%2FoyQ8qyCjaI0QTyZ0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjU3MiwibmJmIjoxNzk3Nzc2MjcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O5gJRMAkjEwHzrrrZ3h8udPmwFoKWIt_wOhLScSlCco&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 9033050,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:17:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "nature-03-cliff-rock-terrain-tile.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile.mtl",
+            "size": 3976,
+            "sha256": "8cf2e18b0a8b97aff7da3e7d97212e1c901f788c6bf107fc72f1d3b6809895b4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e920e0f1-07f5-4dd5-ba34-675c28972f55?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A10%3A52Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A10%3A37Z&ske=2026-12-20T15%3A10%3A52Z&sks=b&skv=2018-11-09&sig=6MOS10OdjrLIK696arVxvo1so2OthU1I23%2BvQfkauKA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjU3MiwibmJmIjoxNzk3Nzc2MjcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O5gJRMAkjEwHzrrrZ3h8udPmwFoKWIt_wOhLScSlCco&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3976,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:17:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "nature-03-cliff-rock-terrain-tile.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 75,178 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile.stl",
+            "size": 3758984,
+            "sha256": "5d41632f396da78ed29b25807989ad38d27a3214c6fb77926de75d2d803d4808",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e695a17a-0b05-439d-afa3-93aaf0b70cee?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A52%3A44Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A51%3A51Z&ske=2026-12-20T14%3A52%3A44Z&sks=b&skv=2018-11-09&sig=4BqiWrbWDyqYy1yXo2nuavlEJ%2FSk2eLn5hZvQpWmPUk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3NjU3MywibmJmIjoxNzk3Nzc2MjczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5ou1m21xbYj7IAqX7_h82iUChR_BNy8jNLxcmT8f-cM&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3758984,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:17:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "nature-03-cliff-rock-terrain-tile_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile_textures_2k.zip",
+            "size": 11742782,
+            "sha256": "dc91b7623b3e2459f5f36c1feb4a3eace16144daa285b55f10c8b36a88306b51",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/aa996acc-fbc6-4db7-8fc3-9177996a1daa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T15%3A09%3A41Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T14%3A09%3A37Z&ske=2026-12-20T15%3A09%3A41Z&sks=b&skv=2018-11-09&sig=em2O1C1FZ9fA3UsQyPpzw91AaLb3tIbc6xBfnNw%2FOKo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3ODA3MywibmJmIjoxNzk3Nzc2MjczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jVV5aAKd8PyGIT5JkuejexIxLyBiOZM1adtQoCSCDSA&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 11742782,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:17:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "nature-03-cliff-rock-terrain-tile_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/nature-03-cliff-rock-terrain-tile/nature-03-cliff-rock-terrain-tile_complete.zip",
+            "size": 44687867,
+            "sha256": "ddeab83d5f576731d5fed650eddb5b585dd4895bd897c1166fa105bdbbc1682c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/67559284-9f07-40f5-922d-9f2351a839d7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T14%3A57%3A07Z&rscd=attachment%3B+filename%3Dnature-03-cliff-rock-terrain-tile_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T13%3A57%3A04Z&ske=2026-12-20T14%3A57%3A07Z&sks=b&skv=2018-11-09&sig=brCzGVDLa3uixlQk8581jaDpwAPSTf0K5VwOcbg3ZFE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3ODA3MywibmJmIjoxNzk3Nzc2MjczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jVV5aAKd8PyGIT5JkuejexIxLyBiOZM1adtQoCSCDSA&response-content-disposition=attachment%3B%20filename%3Dnature-03-cliff-rock-terrain-tile_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 44687867,
+              "size_matches": true,
+              "checked_at": "2026-12-20T14:17:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T14:17:53Z"
     },
     {
       "id": "ergonomic-mesh-office-chair",
