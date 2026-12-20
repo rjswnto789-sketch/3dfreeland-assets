@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:31:10Z",
+  "updated_at": "2026-12-20T12:31:48Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -1749,6 +1749,446 @@
         ]
       },
       "updated_at": "2026-12-20T12:30:28Z"
+    },
+    {
+      "id": "medieval-stone-castle-wall-tower-module",
+      "index": 1,
+      "category": "game-props",
+      "category_ko": "게임 소품",
+      "name": {
+        "ko": "중세 석재 성벽 & 망루 코너 모듈",
+        "en": "Medieval Stone Castle Wall & Watchtower Corner Module"
+      },
+      "description": "중세 석재 성벽 & 망루 코너 모듈(Medieval Stone Castle Wall & Watchtower Corner Module) — Free 3D Model · Free 3D Asset. 12815 x 13002 x 12120 mm(그리드 4 m) 중세 석재 성벽 & 망루 코너 모듈입니다. 1.1 m 두께 아실러 석재 성벽 2면(경사 기단·상단 테·순찰로·외/내측 총안벽·메를론 총안·부벽·화살구멍·배수로), 3.6 m 정사각 망루(모서리 번갈아 장석·버팀돌·4면 총안·옥상 데크·깃대와 3DF 적색 깃발), 외벽의 아치형 오크 성문(문설주·아치 보강석·판재·철띠·링손잡이·낙하식 창살·횃불 2기), 벽면 3DF CASTLE 깃발과 방패 트로피, 술통 2개·목상자·여분 석재, 성벽 담쟁이 잎이 포함됩니다. +X·+Y 두 방향으로 성벽을 이어 붙일 수 있습니다. 크기 12.815 x 13.002 x 12.120 m · 삼각형 25,430개 · 오브젝트 282개 · 재질 13개 · PBR 텍스처 7세트(castle_stone·granite·workoak·planks·iron·steel_brushed·rope). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-01-medieval-stone-castle-wall-tower-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 중세 판타지 게임 성벽 모듈, 성채 아키비즈, VR 판타지 월드 조립 용도로 사용할 수 있습니다.",
+      "tags": [
+        "성벽",
+        "망루",
+        "성",
+        "중세",
+        "석재",
+        "탑",
+        "성문",
+        "총안",
+        "부벽",
+        "화살구멍",
+        "모듈형",
+        "게임모듈",
+        "Castle",
+        "Castle Wall",
+        "Watchtower",
+        "Medieval",
+        "Stone Wall",
+        "Fortress",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-stone-castle-wall-tower-module",
+      "previews": [],
+      "specs": {
+        "triangles": 25430,
+        "objects": 282,
+        "materials": 13,
+        "dimensions_mm": [
+          12815,
+          13002,
+          12120
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "castle_stone",
+          "granite",
+          "workoak",
+          "planks",
+          "iron",
+          "steel_brushed",
+          "rope"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "game-props-01-medieval-stone-castle-wall-tower-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-01-medieval-stone-castle-wall-tower-module",
+        "release_id": 490005219,
+        "title": "중세 석재 성벽 & 망루 코너 모듈 (Medieval Stone Castle Wall & Watchtower Corner Module) — 원본 25,430 tris · 2K PBR",
+        "published_at": "2026-12-20T12:31:28Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "game-props-01-medieval-stone-castle-wall-tower-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 25,430 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.glb",
+          "size": 4406668,
+          "sha256": "06e4bda09ecc7efb01a9caff0843438ebd7ca6983f334618264b418b01d05136",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b9504352-2d17-45db-994a-2b52ab29f11f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A15%3A30Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A15%3A19Z&ske=2026-12-20T13%3A15%3A30Z&sks=b&skv=2018-11-09&sig=EZt3AuGGAUzd%2By18gC9FMq5%2FFRq4gk8yA593A4qFSNo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDIwNSwibmJmIjoxNzk3NzY5OTA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.zL1iq3l6-Zvm3EhraKzSyMsIfTGqNKHxk2_6-GZYGMA&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 4406668,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:31:45Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-01-medieval-stone-castle-wall-tower-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module_gltf.zip",
+          "size": 4527654,
+          "sha256": "7826681ff9b127196bd43a601434c5fbe2494b72040ff015e772ea7a3377ddbe",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/387220ca-f88a-45a2-b9a0-030f15709485?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A30%3A22Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A29%3A25Z&ske=2026-12-20T13%3A30%3A22Z&sks=b&skv=2018-11-09&sig=iNym8ttG0SCS6vD2THM%2FNJ2ceeSyuCVHC8XTzcSyRKM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDIwNSwibmJmIjoxNzk3NzY5OTA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.zL1iq3l6-Zvm3EhraKzSyMsIfTGqNKHxk2_6-GZYGMA&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4527654,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:31:45Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-01-medieval-stone-castle-wall-tower-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 25,430 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.blend",
+          "size": 3682737,
+          "sha256": "b297835d32dfbf22822179b741165c61409ae82c5608221cb211728ce4907a9e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4b60c28a-ccc9-4835-882e-ea30b96ebcb8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A11%3A34Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A10%3A53Z&ske=2026-12-20T13%3A11%3A34Z&sks=b&skv=2018-11-09&sig=DPAZ5lQOeNFxbte3%2FqAQHr26MzVRaf4IJ40Q56Wo%2B9s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDIwNiwibmJmIjoxNzk3NzY5OTA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.i_X-rT4CiX3N32cpUW6zzYEeprtD8DjSTTAGOkUJzE0&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 3682737,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:31:45Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-01-medieval-stone-castle-wall-tower-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 25,430 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.fbx",
+          "size": 1338988,
+          "sha256": "094d0db67ba8be1b7756dc8555d357615a8c1cf476aaef01378ced6529ae7616",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/17ab596c-7fa7-4494-bea2-eddee7207bfd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A30%3A12Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A29%3A58Z&ske=2026-12-20T13%3A30%3A12Z&sks=b&skv=2018-11-09&sig=sylkAzXihRIjW3k%2FjrXrdzbuETZ4DU4Zq21FdAi5Sy0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDIwNiwibmJmIjoxNzk3NzY5OTA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.i_X-rT4CiX3N32cpUW6zzYEeprtD8DjSTTAGOkUJzE0&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1338988,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:31:46Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-01-medieval-stone-castle-wall-tower-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 25,430 삼각형 · UV/노멀 · mtllib game-props-01-medieval-stone-castle-wall-tower-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.obj",
+          "size": 2395895,
+          "sha256": "2542c39080c9b6c3ad9869f7ca52fd081108d5f3a1d2a0e7dce39db672f66737",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a20f01ea-c1eb-4d06-bc2f-41f8c1624115?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A31%3A00Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A30%3A54Z&ske=2026-12-20T13%3A31%3A00Z&sks=b&skv=2018-11-09&sig=1fy6dYEgY7lRPBaQuLO%2BjT1YYykNkmuwWZL1s85x1V4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDIwNywibmJmIjoxNzk3NzY5OTA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NhOTawFdkYnUR1LoqOSAySquBVlv48GvnRy-_Lsw3us&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2395895,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:31:46Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-01-medieval-stone-castle-wall-tower-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.mtl",
+          "size": 2621,
+          "sha256": "1afd3f4382243695cbaff67deb5fb8b96fa665df29eb8d51aad4a990264af740",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3bd3e27b-f68b-4dc6-8ddd-67dd137eca12?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A06%3A31Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A06%3A02Z&ske=2026-12-20T13%3A06%3A31Z&sks=b&skv=2018-11-09&sig=HhlgbObW2i5PPxU4U8HzTvAXzuKjS0STnsf8bb7ZRkE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDIwNywibmJmIjoxNzk3NzY5OTA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NhOTawFdkYnUR1LoqOSAySquBVlv48GvnRy-_Lsw3us&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 2621,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:31:47Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-01-medieval-stone-castle-wall-tower-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 25,430 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.stl",
+          "size": 1271584,
+          "sha256": "823f31b4ee21fbb54878c19a86405fbf1da08e160527b291676348dedf0b3dff",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2888af0a-8e8e-4163-b1d2-cced4946b610?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A30%3A31Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A29%3A35Z&ske=2026-12-20T13%3A30%3A31Z&sks=b&skv=2018-11-09&sig=0BpRH2pmsTl2J6YUm5YEGaEchgKwYqwWzvHpdB1I8xg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDIwNywibmJmIjoxNzk3NzY5OTA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NhOTawFdkYnUR1LoqOSAySquBVlv48GvnRy-_Lsw3us&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1271584,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:31:47Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-01-medieval-stone-castle-wall-tower-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module_textures_2k.zip",
+          "size": 4410571,
+          "sha256": "68b06c3d070886bf1424047d2bdc22110f08899e5b845c7cd61a877bd80d7e07",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3249f809-58e3-48e7-825d-0a92629f88ca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A31%3A37Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A30%3A52Z&ske=2026-12-20T13%3A31%3A37Z&sks=b&skv=2018-11-09&sig=Zy1xrEP%2F7pLxtTU5eAKWD8BeYgcrDsmAtBaOj2NYmOk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDIwNywibmJmIjoxNzk3NzY5OTA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NhOTawFdkYnUR1LoqOSAySquBVlv48GvnRy-_Lsw3us&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4410571,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:31:47Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-01-medieval-stone-castle-wall-tower-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module_complete.zip",
+          "size": 12255772,
+          "sha256": "1c4995266dd492c2d24dbb89d0cf59c6aa86dfe017b761919fa9625164b06f8c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/64c75406-fe07-4ae8-bb9f-bf98fb56d965?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A32%3A04Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A31%3A35Z&ske=2026-12-20T13%3A32%3A04Z&sks=b&skv=2018-11-09&sig=lt4B11wWpIa5NpHkqzI46Vqw%2BciZWvAQp6BQ7nBMsT0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MTcwOCwibmJmIjoxNzk3NzY5OTA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.e47_WQL9CX725xbz81fm6dWaANhxpJdRVUPvRL97o5U&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 12255772,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:31:47Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "game-props-01-medieval-stone-castle-wall-tower-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 25,430 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.glb",
+            "size": 4406668,
+            "sha256": "06e4bda09ecc7efb01a9caff0843438ebd7ca6983f334618264b418b01d05136",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b9504352-2d17-45db-994a-2b52ab29f11f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A15%3A30Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A15%3A19Z&ske=2026-12-20T13%3A15%3A30Z&sks=b&skv=2018-11-09&sig=EZt3AuGGAUzd%2By18gC9FMq5%2FFRq4gk8yA593A4qFSNo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDIwNSwibmJmIjoxNzk3NzY5OTA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.zL1iq3l6-Zvm3EhraKzSyMsIfTGqNKHxk2_6-GZYGMA&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 4406668,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:31:45Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "game-props-01-medieval-stone-castle-wall-tower-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module_gltf.zip",
+            "size": 4527654,
+            "sha256": "7826681ff9b127196bd43a601434c5fbe2494b72040ff015e772ea7a3377ddbe",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/387220ca-f88a-45a2-b9a0-030f15709485?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A30%3A22Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A29%3A25Z&ske=2026-12-20T13%3A30%3A22Z&sks=b&skv=2018-11-09&sig=iNym8ttG0SCS6vD2THM%2FNJ2ceeSyuCVHC8XTzcSyRKM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDIwNSwibmJmIjoxNzk3NzY5OTA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.zL1iq3l6-Zvm3EhraKzSyMsIfTGqNKHxk2_6-GZYGMA&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4527654,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:31:45Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "game-props-01-medieval-stone-castle-wall-tower-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 25,430 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.blend",
+            "size": 3682737,
+            "sha256": "b297835d32dfbf22822179b741165c61409ae82c5608221cb211728ce4907a9e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4b60c28a-ccc9-4835-882e-ea30b96ebcb8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A11%3A34Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A10%3A53Z&ske=2026-12-20T13%3A11%3A34Z&sks=b&skv=2018-11-09&sig=DPAZ5lQOeNFxbte3%2FqAQHr26MzVRaf4IJ40Q56Wo%2B9s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDIwNiwibmJmIjoxNzk3NzY5OTA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.i_X-rT4CiX3N32cpUW6zzYEeprtD8DjSTTAGOkUJzE0&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 3682737,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:31:45Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "game-props-01-medieval-stone-castle-wall-tower-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 25,430 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.fbx",
+            "size": 1338988,
+            "sha256": "094d0db67ba8be1b7756dc8555d357615a8c1cf476aaef01378ced6529ae7616",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/17ab596c-7fa7-4494-bea2-eddee7207bfd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A30%3A12Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A29%3A58Z&ske=2026-12-20T13%3A30%3A12Z&sks=b&skv=2018-11-09&sig=sylkAzXihRIjW3k%2FjrXrdzbuETZ4DU4Zq21FdAi5Sy0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDIwNiwibmJmIjoxNzk3NzY5OTA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.i_X-rT4CiX3N32cpUW6zzYEeprtD8DjSTTAGOkUJzE0&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1338988,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:31:46Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "game-props-01-medieval-stone-castle-wall-tower-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 25,430 삼각형 · UV/노멀 · mtllib game-props-01-medieval-stone-castle-wall-tower-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.obj",
+            "size": 2395895,
+            "sha256": "2542c39080c9b6c3ad9869f7ca52fd081108d5f3a1d2a0e7dce39db672f66737",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a20f01ea-c1eb-4d06-bc2f-41f8c1624115?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A31%3A00Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A30%3A54Z&ske=2026-12-20T13%3A31%3A00Z&sks=b&skv=2018-11-09&sig=1fy6dYEgY7lRPBaQuLO%2BjT1YYykNkmuwWZL1s85x1V4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDIwNywibmJmIjoxNzk3NzY5OTA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NhOTawFdkYnUR1LoqOSAySquBVlv48GvnRy-_Lsw3us&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2395895,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:31:46Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "game-props-01-medieval-stone-castle-wall-tower-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.mtl",
+            "size": 2621,
+            "sha256": "1afd3f4382243695cbaff67deb5fb8b96fa665df29eb8d51aad4a990264af740",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3bd3e27b-f68b-4dc6-8ddd-67dd137eca12?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A06%3A31Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A06%3A02Z&ske=2026-12-20T13%3A06%3A31Z&sks=b&skv=2018-11-09&sig=HhlgbObW2i5PPxU4U8HzTvAXzuKjS0STnsf8bb7ZRkE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDIwNywibmJmIjoxNzk3NzY5OTA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NhOTawFdkYnUR1LoqOSAySquBVlv48GvnRy-_Lsw3us&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 2621,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:31:47Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "game-props-01-medieval-stone-castle-wall-tower-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 25,430 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module.stl",
+            "size": 1271584,
+            "sha256": "823f31b4ee21fbb54878c19a86405fbf1da08e160527b291676348dedf0b3dff",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2888af0a-8e8e-4163-b1d2-cced4946b610?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A30%3A31Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A29%3A35Z&ske=2026-12-20T13%3A30%3A31Z&sks=b&skv=2018-11-09&sig=0BpRH2pmsTl2J6YUm5YEGaEchgKwYqwWzvHpdB1I8xg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDIwNywibmJmIjoxNzk3NzY5OTA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NhOTawFdkYnUR1LoqOSAySquBVlv48GvnRy-_Lsw3us&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1271584,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:31:47Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "game-props-01-medieval-stone-castle-wall-tower-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module_textures_2k.zip",
+            "size": 4410571,
+            "sha256": "68b06c3d070886bf1424047d2bdc22110f08899e5b845c7cd61a877bd80d7e07",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3249f809-58e3-48e7-825d-0a92629f88ca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A31%3A37Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A30%3A52Z&ske=2026-12-20T13%3A31%3A37Z&sks=b&skv=2018-11-09&sig=Zy1xrEP%2F7pLxtTU5eAKWD8BeYgcrDsmAtBaOj2NYmOk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDIwNywibmJmIjoxNzk3NzY5OTA3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NhOTawFdkYnUR1LoqOSAySquBVlv48GvnRy-_Lsw3us&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4410571,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:31:47Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "game-props-01-medieval-stone-castle-wall-tower-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-01-medieval-stone-castle-wall-tower-module/game-props-01-medieval-stone-castle-wall-tower-module_complete.zip",
+            "size": 12255772,
+            "sha256": "1c4995266dd492c2d24dbb89d0cf59c6aa86dfe017b761919fa9625164b06f8c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/64c75406-fe07-4ae8-bb9f-bf98fb56d965?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A32%3A04Z&rscd=attachment%3B+filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A31%3A35Z&ske=2026-12-20T13%3A32%3A04Z&sks=b&skv=2018-11-09&sig=lt4B11wWpIa5NpHkqzI46Vqw%2BciZWvAQp6BQ7nBMsT0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MTcwOCwibmJmIjoxNzk3NzY5OTA4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.e47_WQL9CX725xbz81fm6dWaANhxpJdRVUPvRL97o5U&response-content-disposition=attachment%3B%20filename%3Dgame-props-01-medieval-stone-castle-wall-tower-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 12255772,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:31:47Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T12:31:48Z"
     },
     {
       "id": "modern-fullgrain-leather-sofa",
