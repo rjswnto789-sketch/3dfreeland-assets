@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:28:28Z",
+  "updated_at": "2026-12-20T12:29:07Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -38133,6 +38133,447 @@
         ]
       },
       "updated_at": "2026-12-19T22:47:31Z"
+    },
+    {
+      "id": "road-intersection-crosswalk-signal-module",
+      "index": 35,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "도로 사거리 교차로 & 횡단보도 신호등 모듈",
+        "en": "Four-Way Road Intersection with Crosswalks & Traffic Signals Module"
+      },
+      "description": "도로 사거리 교차로 & 횡단보도 신호등 모듈(Four-Way Road Intersection with Crosswalks & Traffic Signals Module) — Free 3D Model · Free 3D Asset. 16000 x 16000 x 6796 mm(그리드 4 m) 도로 사거리 교차로 모듈입니다. 6.4 m 차도가 십자로 만나는 교차로, 모서리가 둥근(golden radius 1.8 m) 4개 보도블록 코너와 곡선 연석·점자블록, 4방향 제브라 횡단보도(각 11줄)·정지선·진행방향 화살표·중앙 이중황선, 4면 차량신호등(4구 LED 헤드·바이저·암 4.2 m·점검문), 보행신호등 4기, 3DF AVE 도로명판, 가로등 2기, 맨홀 4기, 배수 그레이팅 4기, 코너 볼라드 12기, 설비함이 포함됩니다. 4 m 그리드로 어느 방향에서도 도로 모듈과 맞물립니다. 크기 16.000 x 16.000 x 6.796 m · 삼각형 31,376개 · 오브젝트 320개 · 재질 20개 · PBR 텍스처 8세트(asphalt·paver·granite·formcrete·steel_brushed·powder_black·zinc·iron). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-35-road-intersection-crosswalk-signal-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 도심 교차로·교통 인프라 아키비즈, 스마트시티 시뮬레이션, 게임·VR 도시 맵 용도로 사용할 수 있습니다.",
+      "tags": [
+        "교차로",
+        "사거리",
+        "횡단보도",
+        "신호등",
+        "교차로모듈",
+        "도로모듈",
+        "보도블록",
+        "정지선",
+        "점자블록",
+        "보행신호",
+        "가로등",
+        "도시",
+        "Intersection",
+        "Crosswalk",
+        "Traffic Light",
+        "Signal",
+        "Road Module",
+        "Zebra Crossing",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/road-intersection-crosswalk-signal-module",
+      "previews": [],
+      "specs": {
+        "triangles": 31376,
+        "objects": 320,
+        "materials": 20,
+        "dimensions_mm": [
+          16000,
+          16000,
+          6796
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "asphalt",
+          "paver",
+          "granite",
+          "formcrete",
+          "steel_brushed",
+          "powder_black",
+          "zinc",
+          "iron"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-35-road-intersection-crosswalk-signal-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-35-road-intersection-crosswalk-signal-module",
+        "release_id": 490003191,
+        "title": "도로 사거리 교차로 & 횡단보도 신호등 모듈 (Four-Way Road Intersection with Crosswalks & Traffic Signals Module) — 원본 31,376 tris · 2K PBR",
+        "published_at": "2026-12-20T12:28:45Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-35-road-intersection-crosswalk-signal-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 31,376 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.glb",
+          "size": 6011624,
+          "sha256": "04fe59e5efa65612aeceb8ee10b99dc1fc025a20a3f766b2740a857c7fb349c1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7e626d7d-fd1e-4a5b-86fa-94f1ee0043b9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A07%3A33Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A07%3A31Z&ske=2026-12-20T13%3A07%3A33Z&sks=b&skv=2018-11-09&sig=Ar51nE%2B39EamKStyvCPSDoOO%2BjMUo2NSUCQdimgCda8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDA0NCwibmJmIjoxNzk3NzY5NzQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Gvxv4fB6kTLPWqmNw3SpC8TKRUxMn95hynae_mJY4EQ&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6011624,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:29:04Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-35-road-intersection-crosswalk-signal-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module_gltf.zip",
+          "size": 5522400,
+          "sha256": "41b4243c49da44452a4561fc270b6da80729278c03cb8b4d165a91047e8d983c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/00de5df9-6fe2-427c-b947-f14b9a65ffaa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A21%3A44Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A21%3A43Z&ske=2026-12-20T13%3A21%3A44Z&sks=b&skv=2018-11-09&sig=PX04kGcSpKVXF29NxQcJZz7gd3Y0f2tnQhlVkdzu73I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDA0NCwibmJmIjoxNzk3NzY5NzQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Gvxv4fB6kTLPWqmNw3SpC8TKRUxMn95hynae_mJY4EQ&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5522400,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:29:04Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-35-road-intersection-crosswalk-signal-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 31,376 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.blend",
+          "size": 5386658,
+          "sha256": "fadc1427a16ca584f71dbe55f8ab4ced12acf38981e515a0c9d05ef7087fd62a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d81c4b10-ca62-4f65-96f8-59817fe6afc7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A25%3A54Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A25%3A18Z&ske=2026-12-20T13%3A25%3A54Z&sks=b&skv=2018-11-09&sig=0%2Fgs%2Ffiup22YnfqFcu1wxJk%2FQ7%2BQPCH2j%2Fkkkoia1Ic%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDA0NSwibmJmIjoxNzk3NzY5NzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2rffnzwYLQehQEpFdalXzuGgb5ZJ1BEo9mZlr0dtV5s&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5386658,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:29:04Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-35-road-intersection-crosswalk-signal-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 31,376 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.fbx",
+          "size": 1382460,
+          "sha256": "bf6c68cf31d000a1e1350b208d15167dfef2bb7ffaebb05ada287fc36407b6a8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ca521aab-5e41-448e-be61-d865143090f1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A04%3A12Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A03%3A37Z&ske=2026-12-20T13%3A04%3A12Z&sks=b&skv=2018-11-09&sig=9faziotcNzbwY9fR9nrkuc%2BamFs%2F%2BHKZjYY28IZVTLk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDA0NSwibmJmIjoxNzk3NzY5NzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2rffnzwYLQehQEpFdalXzuGgb5ZJ1BEo9mZlr0dtV5s&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1382460,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:29:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-35-road-intersection-crosswalk-signal-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 31,376 삼각형 · UV/노멀 · mtllib arch-35-road-intersection-crosswalk-signal-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.obj",
+          "size": 2455067,
+          "sha256": "37aae45dafb0fcbbcc63039e2d1e8dcde18a17b79697097f9b428cdd4b85a81c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dd3e6232-f15c-4a22-b4f2-f8732a6a09a7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A16%3A39Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A15%3A58Z&ske=2026-12-20T13%3A16%3A39Z&sks=b&skv=2018-11-09&sig=OhTNXk%2BufC3hlecJtsSC5kV4%2F%2FizBex0oy7tpgvxQVU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDA0NSwibmJmIjoxNzk3NzY5NzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2rffnzwYLQehQEpFdalXzuGgb5ZJ1BEo9mZlr0dtV5s&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2455067,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:29:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-35-road-intersection-crosswalk-signal-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.mtl",
+          "size": 3935,
+          "sha256": "14ecea74b76b2fbd2fc57dd3cd9a655789aadb11524eaf70d5a4c09de497c65d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/07362f5e-653d-4d33-9c6c-7520df34bfe1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A13%3A28Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A13%3A05Z&ske=2026-12-20T13%3A13%3A28Z&sks=b&skv=2018-11-09&sig=gfvv0uhW9Ao6hBnam%2FikNqvi2c9pWLK9SRsdMlhxnSk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDA0NiwibmJmIjoxNzk3NzY5NzQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qiyrdA5vwgcMNPG7BtMlm7oTLq5XObbc8BbJuHipMxU&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3935,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:29:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-35-road-intersection-crosswalk-signal-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 31,376 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.stl",
+          "size": 1568884,
+          "sha256": "8c96fdcea9b44079654815074271b94a9de230578354ebd8051830c7c2e16fba",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/085cb441-443c-4626-ae9f-8dfa01e409b7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A11%3A03Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A10%3A37Z&ske=2026-12-20T13%3A11%3A03Z&sks=b&skv=2018-11-09&sig=TC1R8t%2BApUMUmNbmVEkmfcyUjqM9d95%2B%2BAXvFaq8Pec%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDA0NiwibmJmIjoxNzk3NzY5NzQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qiyrdA5vwgcMNPG7BtMlm7oTLq5XObbc8BbJuHipMxU&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1568884,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:29:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-35-road-intersection-crosswalk-signal-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module_textures_2k.zip",
+          "size": 5358662,
+          "sha256": "0c5a74fde98d9fef1b04550b0b591703284790aa8f161e98a7ee60c50a47718a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/095c07ae-49ef-4a4e-aa17-b58e63c38635?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A24%3A19Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A23%3A40Z&ske=2026-12-20T13%3A24%3A19Z&sks=b&skv=2018-11-09&sig=ov%2B8m%2F83HcbTuqT9tDmAU863wg4xolKRUv1FvNG12X8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDA0NiwibmJmIjoxNzk3NzY5NzQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qiyrdA5vwgcMNPG7BtMlm7oTLq5XObbc8BbJuHipMxU&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5358662,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:29:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-35-road-intersection-crosswalk-signal-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module_complete.zip",
+          "size": 16614854,
+          "sha256": "f3054cb49221baedbc40b559f47f92ee46dcf30412a08b799b60320ae9e2bca5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/531a1c4d-9da2-4ab3-8540-0574d2a4ddde?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A03%3A07Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A02%3A25Z&ske=2026-12-20T13%3A03%3A07Z&sks=b&skv=2018-11-09&sig=QdJU52EIGbxgUJDC6Ze5X0WKxvmBN9KwVFFM%2BEle0Kc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MTU0NywibmJmIjoxNzk3NzY5NzQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.n3hCkVHlJEYeVgUfG1BGOoHfbpeEMApZiieRQH-4HlE&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 16614854,
+            "size_matches": true,
+            "checked_at": "2026-12-20T12:29:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-35-road-intersection-crosswalk-signal-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 31,376 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.glb",
+            "size": 6011624,
+            "sha256": "04fe59e5efa65612aeceb8ee10b99dc1fc025a20a3f766b2740a857c7fb349c1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7e626d7d-fd1e-4a5b-86fa-94f1ee0043b9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A07%3A33Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A07%3A31Z&ske=2026-12-20T13%3A07%3A33Z&sks=b&skv=2018-11-09&sig=Ar51nE%2B39EamKStyvCPSDoOO%2BjMUo2NSUCQdimgCda8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDA0NCwibmJmIjoxNzk3NzY5NzQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Gvxv4fB6kTLPWqmNw3SpC8TKRUxMn95hynae_mJY4EQ&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6011624,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:29:04Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-35-road-intersection-crosswalk-signal-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module_gltf.zip",
+            "size": 5522400,
+            "sha256": "41b4243c49da44452a4561fc270b6da80729278c03cb8b4d165a91047e8d983c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/00de5df9-6fe2-427c-b947-f14b9a65ffaa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A21%3A44Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A21%3A43Z&ske=2026-12-20T13%3A21%3A44Z&sks=b&skv=2018-11-09&sig=PX04kGcSpKVXF29NxQcJZz7gd3Y0f2tnQhlVkdzu73I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDA0NCwibmJmIjoxNzk3NzY5NzQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Gvxv4fB6kTLPWqmNw3SpC8TKRUxMn95hynae_mJY4EQ&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5522400,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:29:04Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-35-road-intersection-crosswalk-signal-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 31,376 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.blend",
+            "size": 5386658,
+            "sha256": "fadc1427a16ca584f71dbe55f8ab4ced12acf38981e515a0c9d05ef7087fd62a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d81c4b10-ca62-4f65-96f8-59817fe6afc7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A25%3A54Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A25%3A18Z&ske=2026-12-20T13%3A25%3A54Z&sks=b&skv=2018-11-09&sig=0%2Fgs%2Ffiup22YnfqFcu1wxJk%2FQ7%2BQPCH2j%2Fkkkoia1Ic%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDA0NSwibmJmIjoxNzk3NzY5NzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2rffnzwYLQehQEpFdalXzuGgb5ZJ1BEo9mZlr0dtV5s&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5386658,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:29:04Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-35-road-intersection-crosswalk-signal-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 31,376 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.fbx",
+            "size": 1382460,
+            "sha256": "bf6c68cf31d000a1e1350b208d15167dfef2bb7ffaebb05ada287fc36407b6a8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ca521aab-5e41-448e-be61-d865143090f1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A04%3A12Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A03%3A37Z&ske=2026-12-20T13%3A04%3A12Z&sks=b&skv=2018-11-09&sig=9faziotcNzbwY9fR9nrkuc%2BamFs%2F%2BHKZjYY28IZVTLk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDA0NSwibmJmIjoxNzk3NzY5NzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2rffnzwYLQehQEpFdalXzuGgb5ZJ1BEo9mZlr0dtV5s&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1382460,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:29:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-35-road-intersection-crosswalk-signal-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 31,376 삼각형 · UV/노멀 · mtllib arch-35-road-intersection-crosswalk-signal-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.obj",
+            "size": 2455067,
+            "sha256": "37aae45dafb0fcbbcc63039e2d1e8dcde18a17b79697097f9b428cdd4b85a81c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dd3e6232-f15c-4a22-b4f2-f8732a6a09a7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A16%3A39Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A15%3A58Z&ske=2026-12-20T13%3A16%3A39Z&sks=b&skv=2018-11-09&sig=OhTNXk%2BufC3hlecJtsSC5kV4%2F%2FizBex0oy7tpgvxQVU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDA0NSwibmJmIjoxNzk3NzY5NzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2rffnzwYLQehQEpFdalXzuGgb5ZJ1BEo9mZlr0dtV5s&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2455067,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:29:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-35-road-intersection-crosswalk-signal-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.mtl",
+            "size": 3935,
+            "sha256": "14ecea74b76b2fbd2fc57dd3cd9a655789aadb11524eaf70d5a4c09de497c65d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/07362f5e-653d-4d33-9c6c-7520df34bfe1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A13%3A28Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A13%3A05Z&ske=2026-12-20T13%3A13%3A28Z&sks=b&skv=2018-11-09&sig=gfvv0uhW9Ao6hBnam%2FikNqvi2c9pWLK9SRsdMlhxnSk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDA0NiwibmJmIjoxNzk3NzY5NzQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qiyrdA5vwgcMNPG7BtMlm7oTLq5XObbc8BbJuHipMxU&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3935,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:29:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-35-road-intersection-crosswalk-signal-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 31,376 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module.stl",
+            "size": 1568884,
+            "sha256": "8c96fdcea9b44079654815074271b94a9de230578354ebd8051830c7c2e16fba",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/085cb441-443c-4626-ae9f-8dfa01e409b7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A11%3A03Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A10%3A37Z&ske=2026-12-20T13%3A11%3A03Z&sks=b&skv=2018-11-09&sig=TC1R8t%2BApUMUmNbmVEkmfcyUjqM9d95%2B%2BAXvFaq8Pec%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDA0NiwibmJmIjoxNzk3NzY5NzQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qiyrdA5vwgcMNPG7BtMlm7oTLq5XObbc8BbJuHipMxU&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1568884,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:29:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-35-road-intersection-crosswalk-signal-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module_textures_2k.zip",
+            "size": 5358662,
+            "sha256": "0c5a74fde98d9fef1b04550b0b591703284790aa8f161e98a7ee60c50a47718a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/095c07ae-49ef-4a4e-aa17-b58e63c38635?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A24%3A19Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A23%3A40Z&ske=2026-12-20T13%3A24%3A19Z&sks=b&skv=2018-11-09&sig=ov%2B8m%2F83HcbTuqT9tDmAU863wg4xolKRUv1FvNG12X8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MDA0NiwibmJmIjoxNzk3NzY5NzQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qiyrdA5vwgcMNPG7BtMlm7oTLq5XObbc8BbJuHipMxU&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5358662,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:29:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-35-road-intersection-crosswalk-signal-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-35-road-intersection-crosswalk-signal-module/arch-35-road-intersection-crosswalk-signal-module_complete.zip",
+            "size": 16614854,
+            "sha256": "f3054cb49221baedbc40b559f47f92ee46dcf30412a08b799b60320ae9e2bca5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/531a1c4d-9da2-4ab3-8540-0574d2a4ddde?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T13%3A03%3A07Z&rscd=attachment%3B+filename%3Darch-35-road-intersection-crosswalk-signal-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T12%3A02%3A25Z&ske=2026-12-20T13%3A03%3A07Z&sks=b&skv=2018-11-09&sig=QdJU52EIGbxgUJDC6Ze5X0WKxvmBN9KwVFFM%2BEle0Kc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc3MTU0NywibmJmIjoxNzk3NzY5NzQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.n3hCkVHlJEYeVgUfG1BGOoHfbpeEMApZiieRQH-4HlE&response-content-disposition=attachment%3B%20filename%3Darch-35-road-intersection-crosswalk-signal-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 16614854,
+              "size_matches": true,
+              "checked_at": "2026-12-20T12:29:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T12:29:07Z"
     },
     {
       "id": "commercial-ice-maker-machine",
