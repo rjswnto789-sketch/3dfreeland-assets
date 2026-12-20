@@ -1,6 +1,9 @@
 # 3DFreeland MCP server — Python stdlib-only image (no pip install needed)
 FROM python:3.12-slim
 
+# MCP Registry ownership verification (must match server.json "name")
+LABEL io.modelcontextprotocol.server.name="io.github.rjswnto789-sketch/3dfreeland-assets"
+
 WORKDIR /app
 COPY mcp/python/3dfreeland_mcp_server.py /app/3dfreeland_mcp_server.py
 

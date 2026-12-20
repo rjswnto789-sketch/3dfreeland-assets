@@ -142,7 +142,11 @@ https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modern-fabric-3se
 
 ## 7. MCP 서버 · SDK · AI 연결 (v2.0.0)
 
+[![3DFreeland MCP server on Glama](https://glama.ai/mcp/servers/rjswnto789-sketch/3dfreeland-assets/badges/score.svg)](https://glama.ai/mcp/servers/rjswnto789-sketch/3dfreeland-assets)
+
 3DFreeland 무료 3D 에셋 274종을 AI 에이전트가 **검색 → 바로 사용 → 일괄 다운로드 → 포맷 변환 → 최적화 → 복구 → 라이선스 표기**까지 처리하도록 만든 의존성 0 MCP 서버와 SDK입니다. 모든 다운로드 URL은 로그인 없이 열립니다.
+
+- Glama MCP 서버 목록: <https://glama.ai/mcp/servers/rjswnto789-sketch/3dfreeland-assets> — 도구 목록·품질 점수를 브라우저에서 확인하고 [MCP Inspector](https://glama.ai/mcp/inspector)로 온라인 테스트할 수 있습니다.
 
 ### 7.1 MCP 도구 8종
 

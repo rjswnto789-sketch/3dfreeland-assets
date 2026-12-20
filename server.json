@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rjswnto789-sketch/3dfreeland-assets",
+  "title": "3DFreeland AI Agent Asset Network",
+  "description": "Free 3D assets (274 CC BY 4.0 models): search, ready downloads, convert/optimize/repair GLB/OBJ/STL, license credit.",
+  "version": "2.0.0",
+  "websiteUrl": "https://rjswnto789-sketch.github.io/3dfreeland-assets/",
+  "repository": {
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/rjswnto789-sketch/3dfreeland-mcp:2.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "DF_ASSETS_URL",
+          "description": "Assets data URL (default: GitHub raw api/v1/assets.json) or local path inside the container",
+          "isRequired": false,
+          "default": "https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json"
+        }
+      ]
+    }
+  ]
+}
