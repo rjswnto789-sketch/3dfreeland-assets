@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>3DFreeland MCP · 무료 3D 에셋 274종 AI 연결</title>
+<meta name="description" content="3DFreeland 무료 3D 에셋 274종(CC BY 4.0)을 ChatGPT·Claude·Gemini·Cursor·Codex·Copilot·Windsurf·Cline·Roo Code에 연결하는 오픈 MCP 서버 + Python/JS SDK. 무료·로그인 없음." />
+<style>
+  :root { --bg:#0e1015; --panel:#161a24; --line:#262c3c; --text:#e9ecf3; --muted:#9aa4b8; --acc:#5b8cff; --ok:#39d98a; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family: 'Pretendard', system-ui, -apple-system, 'Segoe UI', sans-serif; line-height:1.55; }
+  a { color: var(--acc); text-decoration:none; } a:hover { text-decoration:underline; }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 20px; }
+  header { padding:64px 0 36px; border-bottom:1px solid var(--line); background: radial-gradient(900px 300px at 15% -10%, rgba(91,140,255,.22), transparent); }
+  h1 { font-size: 40px; margin:0 0 10px; letter-spacing:-.5px; }
+  .lead { color:var(--muted); font-size:18px; max-width:760px; margin:0 0 22px; }
+  .badges { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:20px; }
+  .badge { font-size:12.5px; padding:4px 10px; border:1px solid var(--line); border-radius:999px; background:var(--panel); color:var(--muted); }
+  .badge b { color:var(--ok); font-weight:600; }
+  .btns { display:flex; gap:10px; flex-wrap:wrap; }
+  .btn { display:inline-block; padding:11px 18px; border-radius:9px; background:var(--acc); color:#fff; font-weight:700; font-size:14.5px; }
+  .btn.ghost { background:transparent; border:1px solid var(--line); color:var(--text); }
+  section { padding:42px 0; border-bottom:1px solid var(--line); }
+  h2 { font-size:24px; margin:0 0 16px; }
+  h3 { font-size:16px; margin:22px 0 8px; }
+  p { color:#cfd5e2; }
+  table { width:100%; border-collapse:collapse; margin:10px 0 4px; font-size:14px; }
+  th, td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); font-weight:600; }
+  code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:12.6px; }
+  code { background:#10131b; border:1px solid var(--line); padding:1px 5px; border-radius:5px; color:#d6e0ff; }
+  pre { background:#0a0c12; border:1px solid var(--line); border-radius:10px; padding:14px 15px; overflow:auto; margin:8px 0 0; }
+  pre code { border:0; background:transparent; padding:0; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:14px; margin-top:12px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px 16px 14px; }
+  .card h3 { margin:0 0 8px; font-size:15px; }
+  .card small { color:var(--muted); }
+  .tools { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:10px; }
+  .tool { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:12px 13px; }
+  .tool b { font-family:ui-monospace,monospace; font-size:13px; color:#bcd0ff; }
+  .tool p { margin:5px 0 0; font-size:13px; color:var(--muted); }
+  footer { padding:30px 0 50px; color:var(--muted); font-size:13px; }
+  .copy { float:right; font-size:11px; padding:2px 8px; cursor:pointer; border:1px solid var(--line); background:#121620; color:var(--muted); border-radius:6px; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  @media (max-width:800px){ .two { grid-template-columns:1fr; } h1 { font-size:30px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="badges">
+      <span class="badge">MCP <b>2025-06-18</b></span>
+      <span class="badge">도구 <b>8개</b></span>
+      <span class="badge">에셋 <b>274종 · CC BY 4.0</b></span>
+      <span class="badge">의존성 <b>0</b></span>
+      <span class="badge">비용 <b>0원</b></span>
+    </div>
+    <h1>3DFreeland MCP</h1>
+    <p class="lead">무료 3D 에셋 274종을 ChatGPT · Claude · Gemini · Cursor · Codex · GitHub Copilot · Windsurf · Cline · Roo Code가 <b>검색 · 바로 다운로드 · 포맷 변환 · 최적화 · 복구 · 라이선스 표기</b>까지 직접 처리하게 하는 오픈 MCP 서버 + Python/JS SDK입니다. 로그인·API 키 없이 지금 바로 붙입니다.</p>
+    <div class="btns">
+      <a class="btn" href="#install">1분 설치</a>
+      <a class="btn ghost" href="openapi.json">OpenAPI 3.1</a>
+      <a class="btn ghost" href="https://github.com/rjswnto789-sketch/3dfreeland-assets">GitHub 저장소</a>
+      <a class="btn ghost" href="https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html">3DFreeland 사이트</a>
+    </div>
+  </div>
+</header>
+
+<section id="install">
+  <div class="wrap">
+    <h2>1분 설치</h2>
+    <div class="two">
+      <div class="card">
+        <h3>① 서버 내려받기 (Python 3.9+, 단일 파일 · 추가 패키지 0)</h3>
+        <pre><button class="copy" onclick="cp(this)">복사</button><code>curl -fsSL -o 3dfreeland_mcp_server.py \
+  https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/3dfreeland_mcp_server.py
+python3 3dfreeland_mcp_server.py doctor</code></pre>
+      </div>
+      <div class="card">
+        <h3>② Node 18+ (npx, 의존성 0)</h3>
+        <pre><button class="copy" onclick="cp(this)">복사</button><code>npx -y github:rjswnto789-sketch/3dfreeland-assets
+# HTTP 모드 (Streamable HTTP /mcp + REST /api/v1/* + SSE /sse)
+npx -y github:rjswnto789-sketch/3dfreeland-assets --http --port 8787</code></pre>
+      </div>
+    </div>
+
+    <h3>Claude Desktop · Cursor · Cline · Windsurf · Roo Code · Gemini CLI 공통 설정</h3>
+    <pre><button class="copy" onclick="cp(this)">복사</button><code>{
+  "mcpServers": {
+    "3dfreeland-assets": {
+      "command": "python3",
+      "args": ["/absolute/path/to/3dfreeland_mcp_server.py"]
+    }
+  }
+}</code></pre>
+    <p><small>서비스별 파일 위치·복사용 설정은 <a href="https://github.com/rjswnto789-sketch/3dfreeland-assets/tree/main/ai-configs">ai-configs/</a> 에 있습니다 (Claude Desktop/Code, Cursor, VS Code Copilot, Windsurf, Cline, Roo Code, Codex <code>config.toml</code>, Gemini <code>settings.json</code>, ChatGPT Actions).</small></p>
+
+    <h3>Codex CLI (<code>~/.codex/config.toml</code>)</h3>
+    <pre><button class="copy" onclick="cp(this)">복사</button><code>[mcp_servers."3dfreeland-assets"]
+command = "python3"
+args = ["/absolute/path/to/3dfreeland_mcp_server.py"]</code></pre>
+
+    <h3>Claude Code 한 줄</h3>
+    <pre><button class="copy" onclick="cp(this)">복사</button><code>claude mcp add 3dfreeland-assets -- npx -y github:rjswnto789-sketch/3dfreeland-assets</code></pre>
+
+    <h3>ChatGPT (Custom GPT Actions)</h3>
+    <p>무료 Cloudflare Worker(<code>mcp/worker</code>) 또는 Vercel(<code>serverless/vercel</code>)을 배포한 뒤, Custom GPT → Actions에서 <code>https://&lt;배포주소&gt;/openapi.json</code> 을 Import 하세요. 설정 방법은 <a href="https://github.com/rjswnto789-sketch/3dfreeland-assets/blob/main/ai-configs/chatgpt/README.md">ai-configs/chatgpt</a>.</p>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap">
+    <h2>MCP 도구 8종</h2>
+    <div class="tools">
+      <div class="tool"><b>search_3d_assets</b><p>한/영 자연어 + 카테고리·라이선스·포맷·모듈 규격·삼각형 상한 필터. 실패 시 철자 교정·유사 대체 모델 자동 제안. 저토큰 간결 응답.</p></div>
+      <div class="tool"><b>get_3d_asset</b><p>상세 메타·규격(치수 m, 축/원점, 삼각형·재질·2K 텍스처)·라이선스·Release 파일별 직링크·SHA-256.</p></div>
+      <div class="tool"><b>get_ready_to_use_asset</b><p>검색 → 최적 포맷 → 직링크 → three.js·Blender·trimesh 스니펫 → CC BY 4.0 출처 표기를 1회 호출로.</p></div>
+      <div class="tool"><b>batch_get_3d_assets</b><p>여러 에셋 일괄 조회 + 다운로드 매니페스트(파일 수·총 용량·SHA-256). 없는 id는 대체 id 제안.</p></div>
+      <div class="tool"><b>convert_3d_model</b><p>GLB↔OBJ↔STL 실제 변환. Y-up↔Z-up 자동, OBJ는 MTL 동반, STL은 Z-up 미터.</p></div>
+      <div class="tool"><b>optimize_3d_model</b><p>용도별 프리셋(mobile-game 1.5만·web 3만·vr-ar 4.5만·pc-game 8만·archviz 50%·render 70%·3d-printing 용접). GLB 텍스처·재질 보존.</p></div>
+      <div class="tool"><b>repair_3d_model</b><p>퇴화 삼각형 제거·UV 심 보존 용접·누락 노멀 재계산·감김 보정·바닥 z=0·XY 정렬, 전후 진단 리포트.</p></div>
+      <div class="tool"><b>check_3d_license</b><p>CC BY 4.0 상업 이용/재배포/개작 판정 + plain·HTML·Markdown·짧은 크레딧 자동 생성. 비상업 에셋 경고.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="sdk">
+  <div class="wrap">
+    <h2>SDK · REST · 예제</h2>
+    <div class="two">
+      <div class="card">
+        <h3>Python SDK</h3>
+        <pre><button class="copy" onclick="cp(this)">복사</button><code>pip install "git+https://github.com/rjswnto789-sketch/3dfreeland-assets.git#subdirectory=sdk/python"
+
+from dfreeland import Client
+df = Client()
+ready = df.ready("웹 three.js에 넣을 소파", usecase="web")
+print(ready.download_url)
+print(ready.usage_snippets["threejs"])</code></pre>
+      </div>
+      <div class="card">
+        <h3>JavaScript / TypeScript SDK</h3>
+        <pre><button class="copy" onclick="cp(this)">복사</button><code>import { Client } from './sdk/js/index.mjs';
+const df = new Client();
+const ready = await df.ready('웹 three.js에 넣을 소파', { usecase: 'web' });
+console.log(ready.download_url, ready.usage_snippets.threejs);
+// 로컬 변환·최적화·복구
+await df.optimize('model.glb', { preset: 'web', output_path: 'model_web.glb' });</code></pre>
+      </div>
+    </div>
+    <h3>엔드포인트</h3>
+    <table>
+      <tr><th>종류</th><th>주소</th></tr>
+      <tr><td>정적 에셋 데이터</td><td><a href="https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json">api/v1/assets.json</a> (CORS *)</td></tr>
+      <tr><td>MCP 매니페스트</td><td><a href="https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/mcp-manifest.json">api/v1/mcp-manifest.json</a></td></tr>
+      <tr><td>OpenAPI 3.1</td><td><a href="openapi.json">openapi.json</a> · <a href="https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/openapi/openapi.json">raw</a></td></tr>
+      <tr><td>MCP Streamable HTTP</td><td><code>POST http://127.0.0.1:8787/mcp</code> (로컬 <code>--http</code>)</td></tr>
+      <tr><td>REST</td><td><code>/api/v1/search?q=</code> · <code>/api/v1/ready?q=</code> · <code>/api/v1/assets/{id}</code> · <code>/api/v1/license/{id}</code> · <code>POST /api/v1/batch</code></td></tr>
+      <tr><td>AI 연결 설정</td><td><a href="https://github.com/rjswnto789-sketch/3dfreeland-assets/tree/main/ai-configs">ai-configs/</a> · <a href="https://github.com/rjswnto789-sketch/3dfreeland-assets/tree/main/examples">examples/</a></td></tr>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>라이선스</b> — 3D 에셋: CC BY 4.0 (출처 표시 시 상업 이용·재배포·개작 가능, <a href="https://github.com/rjswnto789-sketch/3dfreeland-assets/blob/main/LICENSE-ASSETS.md">LICENSE-ASSETS.md</a>) · 서버·SDK 코드: MIT. 제작·저작자 최건주 (3DFreeland).</p>
+    <p>"3DFreeland 무료 3D 에셋" by 최건주 (3DFreeland) — CC BY 4.0 · <a href="https://hanpan-rest-arcade.blogspot.com/">블로그</a> · <a href="https://github.com/rjswnto789-sketch/3dfreeland-assets">GitHub</a></p>
+  </div>
+</footer>
+<script>
+function cp(btn){
+  const t = btn.parentElement.querySelector('code').innerText;
+  navigator.clipboard.writeText(t).then(()=>{ const o=btn.innerText; btn.innerText='복사됨!'; setTimeout(()=>btn.innerText=o,1200); });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "3dfreeland-mcp",
+  "version": "2.0.0",
+  "description": "3DFreeland MCP server (stdio + Streamable HTTP/SSE) — 8 tools for free 3D asset search, ready-to-use downloads, CC BY 4.0 licensing, and GLB/OBJ/STL convert/optimize/repair. Zero dependencies, Node 18+.",
+  "type": "module",
+  "bin": {
+    "3dfreeland-mcp": "./mcp/node/server.mjs",
+    "3dfreeland": "./sdk/js/cli.mjs"
+  },
+  "files": ["mcp/node/", "sdk/js/", "api/v1/assets.json", "openapi/", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node mcp/node/server.mjs",
+    "http": "node mcp/node/server.mjs --http --port 8787",
+    "test": "node --test mcp/node/test/*.test.mjs sdk/js/test/*.test.mjs",
+    "sync": "python3 scripts/sync_core.py"
+  },
+  "keywords": ["mcp", "modelcontextprotocol", "3d", "glb", "stl", "obj", "assets", "ai-agent", "3dfreeland"],
+  "license": "MIT",
+  "author": "최건주 (3DFreeland)",
+  "homepage": "https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html",
+  "repository": { "type": "git", "url": "git+https://github.com/rjswnto789-sketch/3dfreeland-assets.git" }
+}

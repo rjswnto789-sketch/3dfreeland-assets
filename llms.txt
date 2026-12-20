@@ -4,8 +4,11 @@
 
 ## API 엔드포인트
 - [assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json): 에셋 274종 전체 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100), 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game, pc-game, web, vr-ar, archviz, render, 3d-printing), 비로그인 직링크 다운로드 URL (HTTP 200, CORS `*`)
-- [mcp-manifest.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/mcp-manifest.json): MCP(Model Context Protocol) 도구 정의 4종 — `search_3d_assets`, `get_asset_spec`, `recommend_by_usecase`, `get_download_links` + 서버 설치·설정 안내
-- [3dfreeland_mcp_server.py](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/3dfreeland_mcp_server.py): 위 4개 도구를 구현한 stdio MCP 서버 (Python 3 표준 라이브러리만, `python3 3dfreeland_mcp_server.py`)
+- [mcp-manifest.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/mcp-manifest.json): MCP 도구 정의 8종 — `search_3d_assets`, `get_3d_asset`, `get_ready_to_use_asset`, `batch_get_3d_assets`, `convert_3d_model`, `optimize_3d_model`, `repair_3d_model`, `check_3d_license` + 전송(stdio·Streamable HTTP·SSE)·설치 안내
+- [3dfreeland_mcp_server.py](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/3dfreeland_mcp_server.py): 위 8개 도구를 구현한 MCP 서버 v2 (Python 3.9+ 표준 라이브러리만, stdio + `--http` Streamable HTTP/SSE/REST)
+- [openapi.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/openapi/openapi.json): OpenAPI 3.1.0 명세 (ChatGPT Custom GPT Actions·REST 클라이언트용)
+- [SDK] Python `sdk/python` (`from dfreeland import Client`) · JavaScript/TypeScript `sdk/js` (`import { Client } from "3dfreeland"`) — 검색·바로쓰기·다운로드·변환·최적화·복구 내장
+- [AI 연결 설정](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/ai-configs): Claude Desktop/Code, Cursor, VS Code Copilot, Windsurf, Cline, Roo Code, Codex, Gemini, ChatGPT 설정 파일
 - [catalog/assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/catalog/assets.json): GitHub Releases 원본 7종 포맷 패키지 카탈로그 (120종, SHA-256·직링크)
 - [Live 3DFreeland 사이트](https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site): 사람이 보는 에셋 페이지 · 각 에셋 페이지 `https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/{id}`
 
@@ -27,12 +30,21 @@ EOF
 ```
 
 ## MCP 도구
-- `search_3d_assets` — 자연어 쿼리(한/영)에서 용도·삼각형 상한(`5만 트라이 이하` → 50000)·라이선스(`CC BY`)를 해석해 검색·랭킹
-- `get_asset_spec` — id로 치수·삼각형·품질 점수·포맷·라이선스 등 전체 스펙 조회
-- `recommend_by_usecase` — mobile-game / pc-game / web / vr-ar / archviz / render / 3d-printing 중 선택한 용도 적합도 순 추천
-- `get_download_links` — `/model/{id}` 페이지, 웹 GLB 직링크, GitHub Releases 원본 7종 포맷 파일별 직링크·SHA-256
+- `search_3d_assets` — 한/영 자연어 검색 + 카테고리·라이선스·포맷·모듈규격 필터 + 실패 시 유사 대체 제안 (저토큰)
+- `get_3d_asset` — id로 상세 메타·규격(축·원점·치수)·라이선스·파일별 직링크·SHA-256
+- `get_ready_to_use_asset` — 검색→최적 포맷→직링크→three.js/Blender/trimesh 사용 스니펫→출처 표기 1회 반환
+- `batch_get_3d_assets` — 여러 에셋 일괄 조회·다운로드 매니페스트(SHA-256, 총 용량)
+- `convert_3d_model` — GLB↔OBJ↔STL 실제 변환 (Y-up↔Z-up 자동, MTL 동반)
+- `optimize_3d_model` — 용도별 프리셋(mobile-game/web/vr-ar/pc-game/archviz/render/3d-printing) 폴리곤 최적화, GLB 텍스처 보존
+- `repair_3d_model` — 퇴화 삼각형·중복 버텍스·노멀·감김·바닥 z=0 진단·복구
+- `check_3d_license` — CC BY 4.0 상업 이용 판정 + plain/HTML/Markdown 출처 표기 자동 생성
 
-`claude_desktop_config.json` 예: `{"mcpServers": {"3dfreeland-assets": {"command": "python3", "args": ["/절대경로/3dfreeland_mcp_server.py"]}}}`
+MCP 서버 (도구 8종, 의존성 0):
+- Python 단일 파일: `curl -fsSL -o 3dfreeland_mcp_server.py https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/3dfreeland_mcp_server.py && python3 3dfreeland_mcp_server.py` (stdio) · `--http --port 8787` (Streamable HTTP `/mcp`, SSE `/sse`, REST `/api/v1/*`)
+- Node: `npx -y github:rjswnto789-sketch/3dfreeland-assets` (stdio) · `--http --port 8787`
+- pip: `pip install "git+https://github.com/rjswnto789-sketch/3dfreeland-assets.git#subdirectory=sdk/python"` → `3dfreeland` CLI / `from dfreeland import Client`
+- Claude Desktop 예: `{"mcpServers": {"3dfreeland-assets": {"command": "python3", "args": ["/절대경로/3dfreeland_mcp_server.py"]}}}`
+- 다른 AI 설정 파일: `https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/ai-configs` · OpenAPI 3.1: `https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/openapi/openapi.json` · 설치 문서: `https://rjswnto789-sketch.github.io/3dfreeland-assets/`
 
 ## 에셋 데이터 요약
 - 전체 274종 · GitHub Releases 원본 7종 포맷 패키지 120종 · 치수 공개 274종

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>3DFreeland — three.js 예제 뷰어</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0f1115; color: #e8eaf0; font-family: system-ui, -apple-system, 'Pretendard', sans-serif; }
+  #app { display: flex; height: 100%; }
+  #side { width: 330px; max-width: 42vw; padding: 14px; box-sizing: border-box; overflow: auto; background: #161922; }
+  #view { flex: 1; position: relative; }
+  canvas { display: block; }
+  h1 { font-size: 16px; margin: 0 0 10px; }
+  input, button, select { width: 100%; padding: 8px; margin-bottom: 8px; border-radius: 6px; border: 1px solid #2c3140; background: #0f1115; color: #e8eaf0; box-sizing: border-box; }
+  button { background: #4f7cff; border: 0; cursor: pointer; font-weight: 600; }
+  .item { padding: 8px; border-radius: 6px; border: 1px solid #232838; margin-bottom: 6px; cursor: pointer; }
+  .item:hover { border-color: #4f7cff; }
+  .item small { color: #98a2b3; display: block; margin-top: 2px; }
+  #credits { position: absolute; left: 12px; bottom: 10px; right: 12px; font-size: 12px; color: #c7ccd8; background: rgba(15,17,21,.72); padding: 8px 10px; border-radius: 8px; }
+  #credits a { color: #8fb0ff; }
+  #status { color: #98a2b3; font-size: 12px; margin: 6px 0; }
+</style>
+<script type="importmap">
+{ "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="app">
+  <aside id="side">
+    <h1>3DFreeland 무료 3D 에셋</h1>
+    <input id="q" placeholder="검색: 소파, 등대, 와인장, 의자…" />
+    <select id="uc">
+      <option value="">용도 전체</option>
+      <option value="web">웹 / WebGL</option>
+      <option value="archviz">건축 시각화</option>
+      <option value="render">렌더링</option>
+      <option value="mobile-game">모바일 게임</option>
+      <option value="vr-ar">VR / AR</option>
+    </select>
+    <button id="go">검색</button>
+    <div id="status"></div>
+    <div id="list"></div>
+  </aside>
+  <div id="view"><div id="credits">에셋을 선택하세요</div></div>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const DATA_URL = 'https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json';
+const view = document.getElementById('view');
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+view.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x0f1115);
+const camera = new THREE.PerspectiveCamera(45, 1, 0.01, 2000);
+camera.position.set(3, 2.2, 4);
+const controls = new OrbitControls(camera, renderer.domElement);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x333344, 1.1));
+const dir = new THREE.DirectionalLight(0xffffff, 2.2); dir.position.set(5, 9, 6); dir.castShadow = true; scene.add(dir);
+const grid = new THREE.GridHelper(20, 20, 0x2c3140, 0x1b2030); scene.add(grid);
+function resize() { const w = view.clientWidth, h = view.clientHeight; renderer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+addEventListener('resize', resize); resize();
+(function loop() { requestAnimationFrame(loop); controls.update(); renderer.render(scene, camera); })();
+
+let data = null, current = null;
+const loader = new GLTFLoader();
+const $q = document.getElementById('q'), $uc = document.getElementById('uc'), $list = document.getElementById('list'), $status = document.getElementById('status'), $credits = document.getElementById('credits');
+
+function frame(obj) {
+  const box = new THREE.Box3().setFromObject(obj); const size = box.getSize(new THREE.Vector3()); const center = box.getCenter(new THREE.Vector3());
+  const maxDim = Math.max(size.x, size.y, size.z) || 1;
+  controls.target.copy(center);
+  camera.position.copy(center).add(new THREE.Vector3(maxDim * 1.15, maxDim * 0.85, maxDim * 1.35));
+  camera.near = maxDim / 200; camera.far = maxDim * 100; camera.updateProjectionMatrix();
+  grid.position.y = box.min.y; controls.update();
+}
+
+function loadAsset(a) {
+  $status.textContent = '로딩 중: ' + a.titles.ko + '…';
+  current = a;
+  const url = a.download.web_glb_url;
+  if (!url) { $status.textContent = '웹 GLB가 없는 에셋입니다.'; return; }
+  // Attribution (CC BY 4.0) — required when you use the asset
+  const lic = a.license || {};
+  $credits.innerHTML = `"<b>${a.titles.ko}</b>" by ${a.author || '최건주 (3DFreeland)'} — <a href="${lic.url || 'https://creativecommons.org/licenses/by/4.0/'}" target="_blank" rel="noopener">${lic.id || 'CC BY 4.0'}</a> · <a href="${a.download.page_url}" target="_blank" rel="noopener">원본 페이지</a> · 삼각형 ${Number(a.specs.triangles || 0).toLocaleString()}개 · 크기 ${a.specs.dimensions_m ? `${a.specs.dimensions_m.x}×${a.specs.dimensions_m.y}×${a.specs.dimensions_m.z} m` : 'n/a'}`;
+  loader.load(url, (gltf) => {
+    if (current !== a) return;
+    if (window.__model) { scene.remove(window.__model); }
+    const root = gltf.scene;
+    root.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+    scene.add(root); window.__model = root; frame(root);
+    $status.textContent = '완료 — 드래그: 회전 · 휠: 확대 · 우클릭 드래그: 이동';
+  }, (e) => { $status.textContent = '다운로드 중… ' + (e.total ? Math.round(e.loaded / e.total * 100) + '%' : ''); },
+  (err) => { $status.textContent = '로드 실패: ' + (err.message || err); });
+}
+
+function renderList(items) {
+  $list.innerHTML = '';
+  for (const a of items) {
+    const d = document.createElement('div'); d.className = 'item';
+    d.innerHTML = `<b>${a.titles.ko}</b><small>${a.titles.en}</small><small>${Number(a.specs.triangles || 0).toLocaleString()} tris · 품질 ${a.quality?.score ?? '-'} · ${a.license?.id || 'CC BY 4.0'}</small>`;
+    d.onclick = () => loadAsset(a);
+    $list.appendChild(d);
+  }
+}
+
+function runSearch() {
+  if (!data) return;
+  const q = $q.value.trim().toLowerCase(); const uc = $uc.value;
+  const words = q.split(/\s+/).filter(Boolean);
+  let hits = data.assets.filter((a) => {
+    if (uc && !(a.usecases || []).includes(uc)) return false;
+    if (!words.length) return true;
+    const hay = (a.titles.ko + ' ' + a.titles.en + ' ' + (a.tags || []).join(' ')).toLowerCase();
+    return words.some((w) => hay.includes(w));
+  });
+  hits.sort((x, y) => (y.quality?.score || 0) - (x.quality?.score || 0));
+  hits = hits.slice(0, 40);
+  $status.textContent = `${hits.length}개 표시 (품질순) — 클릭하면 three.js로 로드`;
+  renderList(hits);
+}
+
+document.getElementById('go').onclick = runSearch;
+$q.addEventListener('keydown', (e) => { if (e.key === 'Enter') runSearch(); });
+$uc.onchange = runSearch;
+
+fetch(DATA_URL).then((r) => r.json()).then((d) => {
+  data = d;
+  const params = new URLSearchParams(location.search);
+  const q0 = params.get('q') || ''; $q.value = q0;
+  runSearch();
+  const id = params.get('id');
+  if (id) { const a = data.assets.find((x) => x.id === id); if (a) loadAsset(a); }
+}).catch((e) => { $status.textContent = '데이터 로드 실패: ' + e.message; });
+</script>
+</body>
+</html>

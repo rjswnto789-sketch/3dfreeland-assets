@@ -1,0 +1,14 @@
+# 3DFreeland MCP server — Python stdlib-only image (no pip install needed)
+FROM python:3.12-slim
+
+WORKDIR /app
+COPY mcp/python/3dfreeland_mcp_server.py /app/3dfreeland_mcp_server.py
+
+ENV DF_ASSETS_URL=https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json \
+    DF_OUTPUT_DIR=/data
+VOLUME ["/data"]
+EXPOSE 8787
+
+# stdio (MCP clients):  docker run --rm -i 3dfreeland-mcp
+# HTTP (REST + MCP):    docker run --rm -p 8787:8787 3dfreeland-mcp --http --host 0.0.0.0 --port 8787
+ENTRYPOINT ["python3", "/app/3dfreeland_mcp_server.py"]

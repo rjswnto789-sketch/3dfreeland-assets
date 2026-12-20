@@ -2,7 +2,8 @@
 
 [3DFreeland](https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site)에서 공개하는 **무료 3D 에셋의 원본 고밀도 패키지**를 GitHub Releases로 배포하고, 메타데이터·SHA-256·다운로드 직링크를 한 곳에 정리한 카탈로그 저장소입니다.
 
-- **라이선스**: 모든 에셋 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (출처 표시 시 상업 이용·재배포·개작 가능)
+- **라이선스**: 모든 에셋 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (출처 표시 시 상업 이용·재배포·개작 가능) — [`LICENSE`](LICENSE) · [`LICENSE-ASSETS.md`](LICENSE-ASSETS.md)
+- **MCP 서버·SDK**: [`mcp/`](mcp) · [`sdk/`](sdk) · [`openapi/openapi.json`](openapi/openapi.json) — 코드 라이선스 MIT ([`LICENSE-CODE`](LICENSE-CODE))
 - **제작·저작자**: 최건주 (3DFreeland)
 - **원본 품질**: 웹 미리보기용으로 폴리곤이나 텍스처를 낮추지 않습니다. Release에는 원본 고밀도 지오메트리와 2K PBR 텍스처를 그대로 담습니다.
 
@@ -137,22 +138,107 @@ https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modern-fabric-3se
 
 ---
 
-## 3. AI Agent Asset Network API (`api/v1` · `llms.txt`)
+---
 
-AI 에이전트가 3DFreeland의 무료 3D 에셋을 자연어로 검색·조회·추천받아 로그인 없이 다운로드할 수 있도록 정리한 공개 정적 JSON API입니다. GitHub raw가 `access-control-allow-origin: *`를 반환해 브라우저에서 바로 fetch할 수 있습니다.
+## 7. MCP 서버 · SDK · AI 연결 (v2.0.0)
 
-| 파일 | 설명 |
-| --- | --- |
-| [`api/v1/assets.json`](api/v1/assets.json) | 에셋 194종 통합 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100)와 세부 산정, 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game·pc-game·web·vr-ar·archviz·render·3d-printing), 비로그인 직링크 다운로드 URL(GitHub Releases + `/model/{id}`) |
-| [`api/v1/mcp-manifest.json`](api/v1/mcp-manifest.json) | MCP(Model Context Protocol) 도구 정의 — `search_3d_assets`, `get_asset_spec`, `recommend_by_usecase`, `get_download_links` + 서버 설정 안내 |
-| [`api/v1/3dfreeland_mcp_server.py`](api/v1/3dfreeland_mcp_server.py) | 위 도구 4종을 구현한 stdio MCP 서버 (Python 3.8+ 표준 라이브러리만) |
-| [`llms.txt`](llms.txt) | AI 에이전트·크롤러용 안내 문서 |
+3DFreeland 무료 3D 에셋 274종을 AI 에이전트가 **검색 → 바로 사용 → 일괄 다운로드 → 포맷 변환 → 최적화 → 복구 → 라이선스 표기**까지 처리하도록 만든 의존성 0 MCP 서버와 SDK입니다. 모든 다운로드 URL은 로그인 없이 열립니다.
+
+### 7.1 MCP 도구 8종
+
+| # | 도구 | 설명 |
+| --- | --- | --- |
+| 1 | `search_3d_assets` | 한/영 자연어 검색 + 카테고리·라이선스·포맷·모듈 규격(`web`·`threejs`·`unity`·`unreal`·`godot`·`blender`·`archviz`·`mobile`·`vr`·`3d-printing`·`pbr-2k`·`rigged`)·삼각형 상한(`5만 트라이 이하` 자동 인식) 필터. 검색 실패 시 철자 교정(`did_you_mean`)과 유사 대체 모델(`suggestions`)을 자동 제안. 저토큰 간결 응답 |
+| 2 | `get_3d_asset` | 상세 메타·규격(치수 m, 축·원점, 삼각형·정점·메시·재질, 2K PBR 텍스처)·라이선스·Release 파일별 직링크·SHA-256·미리보기·출처 표기 |
+| 3 | `get_ready_to_use_asset` | 검색 → 최적 포맷 선택 → 직접 다운로드 URL → three.js·Blender·trimesh·curl 사용 스니펫 → CC BY 4.0 출처 표기를 **1회 호출**로 |
+| 4 | `batch_get_3d_assets` | 여러 id(또는 query 상위 N개) 일괄 조회 + 다운로드 매니페스트(파일 수·총 바이트·SHA-256) |
+| 5 | `convert_3d_model` | GLB↔OBJ↔STL 실제 변환 (GLB Y-up ↔ OBJ/STL Z-up 자동, OBJ는 MTL 동반). 로컬 파일·URL·`asset_id` 입력 |
+| 6 | `optimize_3d_model` | 용도별 프리셋(`mobile-game` 1.5만 · `web` 3만 · `vr-ar` 4.5만 · `pc-game` 8만 · `archviz` 50퍼센트 · `render` 70퍼센트 · `3d-printing` 용접만) 또는 `ratio`/`target_triangles`. 버텍스 클러스터링 디시메이션 + 연속 격자 해상도 탐색, **GLB 재질·텍스처 이미지 보존** |
+| 7 | `repair_3d_model` | 진단(삼각형·정점·z_min·watertight·경계/비매니폴드 엣지·퇴화 삼각형·노멀·감김)과 복구(퇴화 제거·UV 심 보존 용접·누락/0벡터 노멀 재계산·감김 보정·바닥 z=0·XY 정렬) |
+| 8 | `check_3d_license` | CC BY 4.0 상업 이용·재배포·개작 판정, 의무·금지 사항, plain/HTML/Markdown/짧은 크레딧·개작 고지 문구 자동 생성. 비상업 에셋 경고 |
+
+### 7.2 실행 방법 (Python / Node / Docker)
 
 ```bash
-# 전체 요약
-curl -fsSL https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json \
-  | python3 -c "import json,sys; d=json.load(sys.stdin); print(d['counts']); [print(a['id'], a['specs']['dimensions_m'], a['quality']['score'], a['download']['web_glb_url'] or a['download']['page_url']) for a in d['assets'][:5]]"
+# Python 단일 파일 · stdio (추가 패키지 0, Python 3.9+)
+curl -fsSL -o 3dfreeland_mcp_server.py https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/3dfreeland_mcp_server.py
+python3 3dfreeland_mcp_server.py                      # stdio MCP
+python3 3dfreeland_mcp_server.py --http --port 8787   # Streamable HTTP POST /mcp + SSE /sse + REST /api/v1/*
+
+# Node 18+ (의존성 0) — npx로 바로 실행
+npx -y github:rjswnto789-sketch/3dfreeland-assets
+npx -y github:rjswnto789-sketch/3dfreeland-assets --http --port 8787
+
+# pip SDK + CLI
+pip install "git+https://github.com/rjswnto789-sketch/3dfreeland-assets.git#subdirectory=sdk/python"
+3dfreeland search "모바일 게임 주방 가전 5만 트라이 이하"
+3dfreeland ready "웹 three.js에 넣을 소파" --usecase web
+3dfreeland repair model.glb -o model_fixed.glb
+
+# Docker
+docker build -f mcp/Dockerfile -t 3dfreeland-mcp .
+docker run --rm -i 3dfreeland-mcp                              # stdio
+docker run --rm -p 8787:8787 3dfreeland-mcp --http --host 0.0.0.0 --port 8787
 ```
 
+### 7.3 저장소 구성
+
+| 경로 | 내용 |
+| --- | --- |
+| [`mcp/python/3dfreeland_mcp_server.py`](mcp/python/3dfreeland_mcp_server.py) | MCP 서버 v2 원본 (Python 표준 라이브러리만, stdio + `--http` Streamable HTTP/SSE/REST + CLI) |
+| [`mcp/node/server.mjs`](mcp/node/server.mjs) | Node MCP 서버 (stdio + HTTP/SSE/REST, 의존성 0) |
+| [`mcp/worker/`](mcp/worker) | Cloudflare Workers 무료 원격 MCP (Streamable HTTP `/mcp`, REST, OpenAPI) |
+| [`sdk/python/`](sdk/python) | Python SDK `dfreeland` (`Client.search/get/ready/batch/license/convert/optimize/repair/download`, `3dfreeland` CLI) |
+| [`sdk/js/`](sdk/js) | JavaScript/TypeScript SDK `3dfreeland` (`index.mjs`, `index.d.ts`, `geometry.mjs`, `cli.mjs`) |
+| [`openapi/openapi.json`](openapi/openapi.json) | OpenAPI 3.1.0 (REST + `/mcp`, ChatGPT Custom GPT Actions용) |
+| [`ai-configs/`](ai-configs) | Claude Desktop/Code, Cursor, VS Code Copilot, Windsurf, Cline, Roo Code, Codex, Gemini, ChatGPT, 원격 HTTP 설정 + 설치 가이드 |
+| [`examples/`](examples) | Python/JS 퀵스타트, three.js 뷰어, Blender 임포트 스크립트 |
+| [`serverless/`](serverless) | Vercel Edge · HuggingFace Docker Space 무료 배포 구성 |
+| [`docs/`](docs) | GitHub Pages 문서 — <https://rjswnto789-sketch.github.io/3dfreeland-assets/> |
+| [`scripts/`](scripts) | `sync_core.py` (단일 원본 동기화) · `build_manifest.py` · `build_openapi.py` |
+| [`api/v1/mcp-manifest.json`](api/v1/mcp-manifest.json) | 도구 8종 JSON Schema + 전송·설치·엔드포인트 매니페스트 |
+| [`llms.txt`](llms.txt) | AI 에이전트·크롤러용 안내 |
+
+### 7.4 빠른 사용 (SDK)
+
+```python
+from dfreeland import Client            # pip install ...#subdirectory=sdk/python
+df = Client()                           # GitHub raw assets.json (또는 DF_ASSETS_URL 로컬 경로)
+hit = df.search("모바일 게임 주방 가전 5만 트라이 이하 CC BY", limit=3)
+ready = df.ready("웹 three.js에 넣을 소파", usecase="web")
+print(ready.download_url, ready.usage_snippets["threejs"])
+fixed = df.repair("model.glb", output_path="model_fixed.glb")
+```
+
+```js
+import { Client } from './sdk/js/index.mjs';   // Node 18+
+const df = new Client();
+const ready = await df.ready('웹 three.js에 넣을 소파', { usecase: 'web' });
+const opt = await df.optimize('model.glb', { preset: 'web', output_path: 'model_web.glb' });
+```
+
+### 7.5 무료 원격 호스팅
+
+로컬 stdio/HTTP 서버는 로그인 없이 바로 동작합니다. 공개 URL이 필요할 때는 모두 무료인 아래 구성을 제공합니다 (배포는 각 서비스 계정 로그인만 필요).
+
+- Cloudflare Workers: `npx wrangler login && npx wrangler deploy --config mcp/worker/wrangler.toml` → `https://3dfreeland-mcp.<subdomain>.workers.dev/mcp`
+- Vercel Edge: `cd serverless/vercel && npx vercel login && npx vercel --prod`
+- HuggingFace Docker Space: `serverless/huggingface-space/README.md`
+- GitHub Pages(정적 문서·OpenAPI): `/docs` — 배포됨
+
+### 7.6 라이선스
+
+- 3D 에셋: CC BY 4.0 — [`LICENSE`](LICENSE) · [`LICENSE-ASSETS.md`](LICENSE-ASSETS.md) (비상업 특수 라이선스 에셋 포함 안내)
+- MCP 서버·SDK·문서 코드: MIT — [`LICENSE-CODE`](LICENSE-CODE)
+- 출처 표기는 `check_3d_license(asset_id=...)` 또는 `df.license(asset_id)`가 생성한 문구를 그대로 쓰면 됩니다.
+
+---
+
+## 8. AI Agent Asset Network API (`api/v1` · `llms.txt`)
+
+[`api/v1/assets.json`](api/v1/assets.json) 은 에셋 274종 통합 데이터(id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수, 포맷, 라이선스, 용도 태그, 비로그인 직링크)입니다. 정적 JSON은 CORS `*`로 브라우저에서 바로 fetch할 수 있습니다.
+
+- MCP 매니페스트: [`api/v1/mcp-manifest.json`](api/v1/mcp-manifest.json) (v2.0.0 · 도구 8종 · 전송·설치·엔드포인트)
+- 서버 단일 파일: [`api/v1/3dfreeland_mcp_server.py`](api/v1/3dfreeland_mcp_server.py) (= `mcp/python/3dfreeland_mcp_server.py`)
 - 사람이 쓰는 페이지: <https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html>
 - 데이터 출처: `catalog/assets.json`(GitHub Releases 원본 패키지) + 라이브 3DFreeland 사이트 `/api/assets` 메타데이터, 치수는 실제 GLB POSITION bounds 실측

@@ -1,0 +1,24 @@
+{
+  "name": "3dfreeland",
+  "version": "2.0.0",
+  "description": "3DFreeland free 3D asset network SDK — search, ready-to-use downloads, CC BY 4.0 attribution, and local GLB/OBJ/STL convert/optimize/repair. Zero dependencies.",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": { "types": "./index.d.ts", "import": "./index.mjs" },
+    "./core": "./core.mjs",
+    "./geometry": "./geometry.mjs"
+  },
+  "bin": { "3dfreeland": "./cli.mjs" },
+  "files": ["index.mjs", "index.d.ts", "core.mjs", "geometry.mjs", "cli.mjs", "README.md"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": ["3d", "assets", "mcp", "glb", "obj", "stl", "cc-by-4.0", "ai-agent", "3dfreeland"],
+  "license": "MIT",
+  "author": "최건주 (3DFreeland)",
+  "homepage": "https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html",
+  "repository": { "type": "git", "url": "git+https://github.com/rjswnto789-sketch/3dfreeland-assets.git", "directory": "sdk/js" }
+}

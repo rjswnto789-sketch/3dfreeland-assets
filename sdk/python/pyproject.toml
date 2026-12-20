@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "3dfreeland"
+version = "2.0.0"
+description = "3DFreeland free 3D asset network SDK — search, ready-to-use download, CC BY 4.0 attribution, and local GLB/OBJ/STL convert/optimize/repair. Standard library only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "최건주 (3DFreeland)" }]
+keywords = ["3d", "mcp", "glb", "obj", "stl", "assets", "ai-agent", "cc-by-4.0"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Multimedia :: Graphics :: 3D Modeling",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html"
+Repository = "https://github.com/rjswnto789-sketch/3dfreeland-assets"
+
+[project.scripts]
+3dfreeland = "dfreeland.cli:main"
+
+[tool.setuptools]
+packages = ["dfreeland"]
