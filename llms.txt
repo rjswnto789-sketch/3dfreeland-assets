@@ -1,9 +1,9 @@
 # 3DFreeland AI Agent Asset Network
 
-> 3DFreeland(3D 프리랜드)가 공개하는 무료 3D 에셋 244종을 AI 에이전트가 자연어로 검색·조회·추천받아 로그인 없이 다운로드받을 수 있게 정리한 공개 정적 JSON API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 출처 표시(3DFreeland · 최건주) 시 상업 이용·개작이 가능합니다. 사람이 쓰는 페이지: https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html
+> 3DFreeland(3D 프리랜드)가 공개하는 무료 3D 에셋 254종을 AI 에이전트가 자연어로 검색·조회·추천받아 로그인 없이 다운로드받을 수 있게 정리한 공개 정적 JSON API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 출처 표시(3DFreeland · 최건주) 시 상업 이용·개작이 가능합니다. 사람이 쓰는 페이지: https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html
 
 ## API 엔드포인트
-- [assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json): 에셋 244종 전체 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100), 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game, pc-game, web, vr-ar, archviz, render, 3d-printing), 비로그인 직링크 다운로드 URL (HTTP 200, CORS `*`)
+- [assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json): 에셋 254종 전체 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100), 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game, pc-game, web, vr-ar, archviz, render, 3d-printing), 비로그인 직링크 다운로드 URL (HTTP 200, CORS `*`)
 - [mcp-manifest.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/mcp-manifest.json): MCP(Model Context Protocol) 도구 정의 4종 — `search_3d_assets`, `get_asset_spec`, `recommend_by_usecase`, `get_download_links` + 서버 설치·설정 안내
 - [3dfreeland_mcp_server.py](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/3dfreeland_mcp_server.py): 위 4개 도구를 구현한 stdio MCP 서버 (Python 3 표준 라이브러리만, `python3 3dfreeland_mcp_server.py`)
 - [catalog/assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/catalog/assets.json): GitHub Releases 원본 7종 포맷 패키지 카탈로그 (70종, SHA-256·직링크)
@@ -35,21 +35,21 @@ EOF
 `claude_desktop_config.json` 예: `{"mcpServers": {"3dfreeland-assets": {"command": "python3", "args": ["/절대경로/3dfreeland_mcp_server.py"]}}}`
 
 ## 에셋 데이터 요약
-- 전체 244종 · GitHub Releases 원본 7종 포맷 패키지 90종 · 치수 공개 244종
-- 카테고리: 소품 92, 건축 37, 가구 33, 건축·도시 21, SF 20, 게임 소품 20, 자연 20, 캐릭터·동물 1
-- 용도별 태그: mobile-game 103, pc-game 234, web 198, vr-ar 233, archviz 204, render 215, 3d-printing 90
+- 전체 254종 · GitHub Releases 원본 7종 포맷 패키지 100종 · 치수 공개 254종
+- 카테고리: 가구 34, 소품 98, 건축 40, 건축·도시 21, SF 20, 게임 소품 20, 자연 20, 캐릭터·동물 1
+- 용도별 태그: mobile-game 109, pc-game 244, web 208, vr-ar 243, archviz 214, render 225, 3d-printing 100
 - 품질 점수: PBR 텍스처(30) + 메시 밀도(25) + 텍스처 해상도(20) + 완성도(25) = 0~100점
 - 실제 치수: GLB POSITION bounds 실측 227종, 설명 표기 4종, 커뮤니티 스펙 3종
 
 ## 대표 에셋 (품질 점수 상위)
+- `wine-cellar-cabinet-oak` — 대형 원목 와인 셀러 & 진열장 / Large Oak Wine Cellar Cabinet & Glass-Door Wine Display · 가구 · 116,974 tris · 품질 97 · 2.50×0.81×2.73 m · CC BY 4.0
 - `charcoal-bbq-grill-cart` — 숯불 바비큐 그릴 / Charcoal BBQ Grill Cart · 소품 · 115,710 tris · 품질 97 · 1.40×0.70×1.24 m · CC BY 4.0
+- `greenhouse-hydroponic-rack` — 스마트 온실 하우스 & 수경재배 랙 / Smart Greenhouse with Hydroponic Growing Racks & Nutrient Tank · 건축 · 99,282 tris · 품질 97 · 5.20×3.61×2.85 m · CC BY 4.0
 - `dome-glamping-tent-deck` — 야외 돔 글램핑 텐트 & 원목 데크 / Outdoor Dome Glamping Tent & Timber Deck · 건축 · 76,028 tris · 품질 97 · 5.20×5.18×2.15 m · CC BY 4.0
 - `camper-caravan-trailer-compact` — 캠핑용 소형 카라반 트레일러 & 어닝 / Compact Camper Caravan Trailer with Canvas Awning · 소품 · 69,392 tris · 품질 97 · 6.17×4.88×2.73 m · CC BY 4.0
+- `bakery-deck-oven-fermenter` — 상업용 베이커리 데크 오븐 & 발효기 / Commercial Bakery Deck Oven & Dough Proofer Set · 소품 · 63,428 tris · 품질 97 · 3.90×1.84×2.20 m · CC BY 4.0
 - `gas-station-fuel-pump-canopy` — 주유소 셀프 주유기 & 캐노피 세트 / Self-Service Gas Station Fuel Pump Dispensers with Canopy and Price Pylon · 건축 · 61,792 tris · 품질 97 · 7.64×4.84×3.90 m · CC BY 4.0
 - `bakery-cafe-display-counter` — 카페·베이커리 진열 카운터 & 페이스트리 쇼케이스 / Cafe & Bakery Display Counter with Pastry Showcase · 소품 · 60,064 tris · 품질 97 · 2.41×0.91×1.51 m · CC BY 4.0
-- `hospital-icu-bed-patient-monitor` — 병원용 ICU 전동 병상 & 환자 모니터 / Hospital ICU Electric Bed & Patient Vital-Signs Monitor Set · 소품 · 50,414 tris · 품질 97 · 1.75×2.11×1.98 m · CC BY 4.0
-- `ev-fast-charging-canopy-station` — 전기차 급속 충전소 캐노피 & DC 콤보 충전기 / EV DC Fast Charging Canopy Station with Dual Chargers and Solar Roof · 건축 · 50,326 tris · 품질 97 · 6.81×4.53×3.36 m · CC BY 4.0
-- `ergonomic-mesh-office-chair` — 에르고노믹 메쉬 사무용 의자 / Ergonomic Mesh Office Chair · 가구 · 117,968 tris · 품질 95 · 0.69×0.65×1.17 m · CC BY 4.0
 
 ## 라이선스 · 출처 표시
 - CC BY 4.0: 출처 표시(3DFreeland · 최건주, https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html) 시 상업 이용·재배포·개작 가능
