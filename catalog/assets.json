@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T19:25:42Z",
+  "updated_at": "2026-12-20T19:26:24Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -85495,6 +85495,450 @@
         ]
       },
       "updated_at": "2026-12-20T04:11:57Z"
+    },
+    {
+      "id": "fire-station-engine-bay-module",
+      "index": 57,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "소방서 차고·출동 게이트 모듈",
+        "en": "Fire Station Engine Bay Module"
+      },
+      "description": "소방서 차고·출동 게이트 모듈(Fire Station Engine Bay Module) — Free 3D Model · Free 3D Asset. 8070 x 8250 x 7320 mm(그리드 2 m, X축 8 m 타일) 소방서 차고·출동 게이트 모듈입니다. 적벽돌 2베이 차고(전면 교각·콘크리트 상인방·프리즈·패러펫 코핑·기단), 롤업 출동 게이트 2기(3.1 x 3.6 m 개구부·강재 가이드·권상함·부분 상승 알루미늄 슬랫·고무 하단바·조작함·BAY 번호판·외부 조명), FIRE STATION 입체 글씨와 119 엠블럼, 경광등 2기·경종, 노면 도색 유도선·안전 스트라이프·배수 트렌치 그레이트·볼라드, 차고 내부(호스릴 함 2기·DISPATCH 상황판·방열복 장비함 2기와 방열복·헬멧·장화, 호스 건조대와 코일 호스, 공기호흡기 거치대 5통, 내부문·작업대·공구 보드), 옥상 환기관·냉난방기·안테나 마스트가 포함됩니다. 크기 8.070 x 8.250 x 7.320 m · 삼각형 28,474개 · 오브젝트 255개 · 재질 28개 · PBR 텍스처 12세트(alu_brushed·brass_brushed·castcrete·fire_brick·granite·grate·hazardstripe·powder_black·rubber·steel_brushed·treadplate·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-57-fire-station-engine-bay-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 소방서·공공 안전 시설 아키비즈, 도시 게임·VR 차고, 응급 서비스 시뮬레이션 용도로 사용할 수 있습니다.",
+      "tags": [
+        "소방서",
+        "차고",
+        "출동게이트",
+        "롤업셔터",
+        "적벽돌",
+        "방열복",
+        "호스릴",
+        "경광등",
+        "소방차고",
+        "119",
+        "안전",
+        "모듈형",
+        "Fire Station",
+        "Engine Bay",
+        "Roll-up Door",
+        "Firefighter",
+        "Garage",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/fire-station-engine-bay-module",
+      "previews": [],
+      "specs": {
+        "triangles": 28474,
+        "objects": 255,
+        "materials": 28,
+        "dimensions_mm": [
+          8070,
+          8250,
+          7320
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "brass_brushed",
+          "castcrete",
+          "fire_brick",
+          "granite",
+          "grate",
+          "hazardstripe",
+          "powder_black",
+          "rubber",
+          "steel_brushed",
+          "treadplate",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-57-fire-station-engine-bay-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-57-fire-station-engine-bay-module",
+        "release_id": 490332214,
+        "title": "소방서 차고·출동 게이트 모듈 (Fire Station Engine Bay Module) — 원본 28,474 tris · 2K PBR",
+        "published_at": "2026-12-20T19:26:00Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-57-fire-station-engine-bay-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 28,474 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module.glb",
+          "size": 8093072,
+          "sha256": "c43b8a4a6fd2c133baf1bb13f6e2b07348f3a9e1b0884c67adbe211a24be69dd",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/34dcc0f5-050a-4925-a40a-e5280b653428?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A13%3A25Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A13%3A09Z&ske=2026-12-20T20%3A13%3A25Z&sks=b&skv=2018-11-09&sig=N8i57Xt94blrVHyWTequ3YsT%2FE5kx7g3ubuTnZd8sqM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA4MSwibmJmIjoxNzk3Nzk0NzgxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.EEfmrhuuCpC47mUrWK7dQ7Y7UaI7SuoMxDy_BuWKyyc&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 8093072,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:26:20Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-57-fire-station-engine-bay-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module_gltf.zip",
+          "size": 7564052,
+          "sha256": "0ffd4c64fc6ab9a687c97140aab56245d68ea9023fabbc501d523fab579077af",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2352b038-41ed-4b36-a246-1ce5dcae5df8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A13%3A03Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A27Z&ske=2026-12-20T20%3A13%3A03Z&sks=b&skv=2018-11-09&sig=Bdab8C71XYY1gTPAUaCBcQSuhboptVNl%2FwFXx2MtRBg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA4MSwibmJmIjoxNzk3Nzk0NzgxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.EEfmrhuuCpC47mUrWK7dQ7Y7UaI7SuoMxDy_BuWKyyc&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7564052,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:26:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-57-fire-station-engine-bay-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 28,474 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module.blend",
+          "size": 7330845,
+          "sha256": "491b31bd410af65a585dca7abd5a60ece3ca392612e2f40f0a71226d2ece3a33",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/67300db3-c10b-4678-b457-1594bdebfe23?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A04%3A34Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A04%3A18Z&ske=2026-12-20T20%3A04%3A34Z&sks=b&skv=2018-11-09&sig=WVjCb10ObT4sMhCZp1DmoSpldpPMiEHZk6gSRCsifWw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA4MSwibmJmIjoxNzk3Nzk0NzgxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.EEfmrhuuCpC47mUrWK7dQ7Y7UaI7SuoMxDy_BuWKyyc&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 7330845,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:26:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-57-fire-station-engine-bay-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 28,474 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module.fbx",
+          "size": 1237404,
+          "sha256": "14e06c48bff77b9df3897d595324e59cd6966389cc107af31614b2ab434e523a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e5613cb5-4433-4884-9f62-5ecf98dc9abf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A13%3A36Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A57Z&ske=2026-12-20T20%3A13%3A36Z&sks=b&skv=2018-11-09&sig=RN59MiZATQngQi2V2J1cJdi22olVmAgbqs85e0OQRH4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA4MiwibmJmIjoxNzk3Nzk0NzgyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YsM7apBCd9iQGYrpkTR-LYmiqaBCLXrHnFUpWv-XNgU&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1237404,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:26:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-57-fire-station-engine-bay-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 28,474 삼각형 · UV/노멀 · mtllib arch-57-fire-station-engine-bay-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module.obj",
+          "size": 2334209,
+          "sha256": "e6ec43af15b7a36075941520a55a0bae7f606e685e7c1b72f93f1a2e0ee69aa8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/df1248a3-9f19-4196-af22-e7ded8b243f1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A04%3A10Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A03%3A55Z&ske=2026-12-20T20%3A04%3A10Z&sks=b&skv=2018-11-09&sig=odrgxVvG0js90HnExoyjf%2Bgq%2FCY5YisieBOFdG1VU8w%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA4MiwibmJmIjoxNzk3Nzk0NzgyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YsM7apBCd9iQGYrpkTR-LYmiqaBCLXrHnFUpWv-XNgU&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2334209,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:26:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-57-fire-station-engine-bay-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module.mtl",
+          "size": 5523,
+          "sha256": "14f03f48f155ab6f7c596b2e5448a7eb47549c35f5be29dee183c955189a41a1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/aac77b6b-42d8-46c3-a30c-82dc623dd3ca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A13%3A22Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A43Z&ske=2026-12-20T20%3A13%3A22Z&sks=b&skv=2018-11-09&sig=h%2FbjJvl5LQk3n5meEX2VGAhtGpnttjxQhSkUXkjCn9E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA4MiwibmJmIjoxNzk3Nzk0NzgyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YsM7apBCd9iQGYrpkTR-LYmiqaBCLXrHnFUpWv-XNgU&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 5523,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:26:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-57-fire-station-engine-bay-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 28,474 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module.stl",
+          "size": 1423784,
+          "sha256": "11e22940ab66b1564673e5974d6e1ae3c7f2a201912822432ff57d77a7547e4f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c48f119b-da6a-4023-9dca-f89caed92763?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A12%3A50Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A50Z&ske=2026-12-20T20%3A12%3A50Z&sks=b&skv=2018-11-09&sig=MAmXVlYRJ80srIDVH3CIGlmBfkug0R3A%2FKbP0trqsWc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA4MywibmJmIjoxNzk3Nzk0NzgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mQL0iK0CXts-BUND4Mf21lFoVwzupC-fTJIS70g9PkE&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1423784,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:26:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-57-fire-station-engine-bay-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module_textures_2k.zip",
+          "size": 7398891,
+          "sha256": "19dabfe9680e7e3c65edab98003cc3a7263c150b653e85dc8275525e506c8b6d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e6a3deac-819b-47e0-9ab4-38deaa0f32b7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A16%3A57Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A16%3A30Z&ske=2026-12-20T20%3A16%3A57Z&sks=b&skv=2018-11-09&sig=YpCNeF1z6oZ0LYsdn4eyVc0O0J75Fvk2kMXvUoj0EM0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA4MywibmJmIjoxNzk3Nzk0NzgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mQL0iK0CXts-BUND4Mf21lFoVwzupC-fTJIS70g9PkE&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7398891,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:26:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-57-fire-station-engine-bay-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module_complete.zip",
+          "size": 22244941,
+          "sha256": "d6502cd76b04b5057a883f616ff0037b36fb6df76b0936d6ffbc03c75765b3e9",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8619062f-f553-4928-a20e-fe890ca3667c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A02%3A26Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A02%3A19Z&ske=2026-12-20T20%3A02%3A26Z&sks=b&skv=2018-11-09&sig=N5wGW8YdZ7kEreqkbV0VcUQ4Dn5HvOE%2FtXj%2FyzWwQSE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NjU4MywibmJmIjoxNzk3Nzk0NzgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IqoAqZEpbl0YoUFO1UVD6M4MVVT81V28446fGCmCJa8&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 22244941,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:26:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-57-fire-station-engine-bay-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 28,474 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module.glb",
+            "size": 8093072,
+            "sha256": "c43b8a4a6fd2c133baf1bb13f6e2b07348f3a9e1b0884c67adbe211a24be69dd",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/34dcc0f5-050a-4925-a40a-e5280b653428?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A13%3A25Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A13%3A09Z&ske=2026-12-20T20%3A13%3A25Z&sks=b&skv=2018-11-09&sig=N8i57Xt94blrVHyWTequ3YsT%2FE5kx7g3ubuTnZd8sqM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA4MSwibmJmIjoxNzk3Nzk0NzgxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.EEfmrhuuCpC47mUrWK7dQ7Y7UaI7SuoMxDy_BuWKyyc&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 8093072,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:26:20Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-57-fire-station-engine-bay-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module_gltf.zip",
+            "size": 7564052,
+            "sha256": "0ffd4c64fc6ab9a687c97140aab56245d68ea9023fabbc501d523fab579077af",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2352b038-41ed-4b36-a246-1ce5dcae5df8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A13%3A03Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A27Z&ske=2026-12-20T20%3A13%3A03Z&sks=b&skv=2018-11-09&sig=Bdab8C71XYY1gTPAUaCBcQSuhboptVNl%2FwFXx2MtRBg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA4MSwibmJmIjoxNzk3Nzk0NzgxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.EEfmrhuuCpC47mUrWK7dQ7Y7UaI7SuoMxDy_BuWKyyc&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7564052,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:26:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-57-fire-station-engine-bay-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 28,474 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module.blend",
+            "size": 7330845,
+            "sha256": "491b31bd410af65a585dca7abd5a60ece3ca392612e2f40f0a71226d2ece3a33",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/67300db3-c10b-4678-b457-1594bdebfe23?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A04%3A34Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A04%3A18Z&ske=2026-12-20T20%3A04%3A34Z&sks=b&skv=2018-11-09&sig=WVjCb10ObT4sMhCZp1DmoSpldpPMiEHZk6gSRCsifWw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA4MSwibmJmIjoxNzk3Nzk0NzgxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.EEfmrhuuCpC47mUrWK7dQ7Y7UaI7SuoMxDy_BuWKyyc&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 7330845,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:26:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-57-fire-station-engine-bay-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 28,474 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module.fbx",
+            "size": 1237404,
+            "sha256": "14e06c48bff77b9df3897d595324e59cd6966389cc107af31614b2ab434e523a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e5613cb5-4433-4884-9f62-5ecf98dc9abf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A13%3A36Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A57Z&ske=2026-12-20T20%3A13%3A36Z&sks=b&skv=2018-11-09&sig=RN59MiZATQngQi2V2J1cJdi22olVmAgbqs85e0OQRH4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA4MiwibmJmIjoxNzk3Nzk0NzgyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YsM7apBCd9iQGYrpkTR-LYmiqaBCLXrHnFUpWv-XNgU&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1237404,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:26:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-57-fire-station-engine-bay-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 28,474 삼각형 · UV/노멀 · mtllib arch-57-fire-station-engine-bay-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module.obj",
+            "size": 2334209,
+            "sha256": "e6ec43af15b7a36075941520a55a0bae7f606e685e7c1b72f93f1a2e0ee69aa8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/df1248a3-9f19-4196-af22-e7ded8b243f1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A04%3A10Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A03%3A55Z&ske=2026-12-20T20%3A04%3A10Z&sks=b&skv=2018-11-09&sig=odrgxVvG0js90HnExoyjf%2Bgq%2FCY5YisieBOFdG1VU8w%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA4MiwibmJmIjoxNzk3Nzk0NzgyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YsM7apBCd9iQGYrpkTR-LYmiqaBCLXrHnFUpWv-XNgU&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2334209,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:26:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-57-fire-station-engine-bay-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module.mtl",
+            "size": 5523,
+            "sha256": "14f03f48f155ab6f7c596b2e5448a7eb47549c35f5be29dee183c955189a41a1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/aac77b6b-42d8-46c3-a30c-82dc623dd3ca?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A13%3A22Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A43Z&ske=2026-12-20T20%3A13%3A22Z&sks=b&skv=2018-11-09&sig=h%2FbjJvl5LQk3n5meEX2VGAhtGpnttjxQhSkUXkjCn9E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA4MiwibmJmIjoxNzk3Nzk0NzgyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YsM7apBCd9iQGYrpkTR-LYmiqaBCLXrHnFUpWv-XNgU&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 5523,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:26:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-57-fire-station-engine-bay-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 28,474 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module.stl",
+            "size": 1423784,
+            "sha256": "11e22940ab66b1564673e5974d6e1ae3c7f2a201912822432ff57d77a7547e4f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c48f119b-da6a-4023-9dca-f89caed92763?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A12%3A50Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A12%3A50Z&ske=2026-12-20T20%3A12%3A50Z&sks=b&skv=2018-11-09&sig=MAmXVlYRJ80srIDVH3CIGlmBfkug0R3A%2FKbP0trqsWc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA4MywibmJmIjoxNzk3Nzk0NzgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mQL0iK0CXts-BUND4Mf21lFoVwzupC-fTJIS70g9PkE&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1423784,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:26:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-57-fire-station-engine-bay-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module_textures_2k.zip",
+            "size": 7398891,
+            "sha256": "19dabfe9680e7e3c65edab98003cc3a7263c150b653e85dc8275525e506c8b6d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e6a3deac-819b-47e0-9ab4-38deaa0f32b7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A16%3A57Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A16%3A30Z&ske=2026-12-20T20%3A16%3A57Z&sks=b&skv=2018-11-09&sig=YpCNeF1z6oZ0LYsdn4eyVc0O0J75Fvk2kMXvUoj0EM0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTA4MywibmJmIjoxNzk3Nzk0NzgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mQL0iK0CXts-BUND4Mf21lFoVwzupC-fTJIS70g9PkE&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7398891,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:26:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-57-fire-station-engine-bay-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-57-fire-station-engine-bay-module/arch-57-fire-station-engine-bay-module_complete.zip",
+            "size": 22244941,
+            "sha256": "d6502cd76b04b5057a883f616ff0037b36fb6df76b0936d6ffbc03c75765b3e9",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8619062f-f553-4928-a20e-fe890ca3667c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A02%3A26Z&rscd=attachment%3B+filename%3Darch-57-fire-station-engine-bay-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A02%3A19Z&ske=2026-12-20T20%3A02%3A26Z&sks=b&skv=2018-11-09&sig=N5wGW8YdZ7kEreqkbV0VcUQ4Dn5HvOE%2FtXj%2FyzWwQSE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NjU4MywibmJmIjoxNzk3Nzk0NzgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.IqoAqZEpbl0YoUFO1UVD6M4MVVT81V28446fGCmCJa8&response-content-disposition=attachment%3B%20filename%3Darch-57-fire-station-engine-bay-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 22244941,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:26:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T19:26:24Z"
     },
     {
       "id": "camper-caravan-trailer-compact",
