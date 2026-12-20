@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T00:32:23Z",
+  "updated_at": "2026-12-20T00:32:59Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -9909,6 +9909,444 @@
         ]
       },
       "updated_at": "2026-12-19T11:17:43Z"
+    },
+    {
+      "id": "park-drinking-fountain",
+      "index": 8,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "공원 음수대 & 식수 분수대",
+        "en": "Park Drinking Fountain & Bottle Filler Station"
+      },
+      "description": "공원 음수대 & 식수 분수대(Park Drinking Fountain & Bottle Filler Station) — Free 3D Model · Free 3D Asset. 1576 x 980 x 1262 mm 공원용 음수대·식수 분수대입니다. 노출 콘크리트 패드와 화강암 기둥, 브러시드 스테인리스 트로프와 분지 2개(크롬 림·물 표면), 크롬 버블러 2개와 푸시 버튼 밸브(LED), 중앙 보틀필러 타워(거위목 탭·보틀 선반·센서), 하단 견공 물그릇, 후면 스테인리스 그랩 레일 아치, 동판 명판과 미끄럼 주의 라벨이 포함됩니다. 크기 1.576 x 0.980 x 1.262 m · 삼각형 40,612개 · 오브젝트 87개 · 재질 15개 · PBR 텍스처 10세트(anodized·castcrete·chrome·granite·grille·powder_black·rubber·steel_brushed·sticker·warn). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-08-park-drinking-fountain · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 공원·광장·수변 휴게시설 아키비즈, 조경 시각화, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "음수대",
+        "식수대",
+        "분수대",
+        "공원",
+        "정수기",
+        "스테인리스",
+        "조경",
+        "아키비즈",
+        "Drinking Fountain",
+        "Water Fountain",
+        "Park",
+        "Bottle Filler",
+        "Outdoor",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/park-drinking-fountain",
+      "previews": [],
+      "specs": {
+        "triangles": 40612,
+        "objects": 87,
+        "materials": 15,
+        "dimensions_mm": [
+          1576,
+          980,
+          1262
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "anodized",
+          "castcrete",
+          "chrome",
+          "granite",
+          "grille",
+          "powder_black",
+          "rubber",
+          "steel_brushed",
+          "sticker",
+          "warn"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-08-park-drinking-fountain",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-08-park-drinking-fountain",
+        "release_id": 489579438,
+        "title": "공원 음수대 & 식수 분수대 (Park Drinking Fountain & Bottle Filler Station) — 원본 40,612 tris · 2K PBR",
+        "published_at": "2026-12-20T00:32:37Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-08-park-drinking-fountain.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 40,612 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain.glb",
+          "size": 6767128,
+          "sha256": "44e3354b59bd6072c9b6da88c82b94c0550afb8345b189ef528052194f53126e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/afb4aea0-7fc0-4566-877d-5819bd041b9d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A15%3A41Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A15%3A21Z&ske=2026-12-20T01%3A15%3A41Z&sks=b&skv=2018-11-09&sig=eHojX%2FUpnIEse%2FQ%2BaXFUMMKlKi3%2BO7QjK%2BxfGkRYhIM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzA3NiwibmJmIjoxNzk3NzI2Nzc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lEBkiYJlE1E-sKuVh-naZymK4Pqm6b-y2h9LMxIPa5w&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6767128,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:32:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-08-park-drinking-fountain_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain_gltf.zip",
+          "size": 6529723,
+          "sha256": "30236df3c97cfb5966ddcff36c45388559faab14e1d271be9dfa8c3cb4c609d3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6f5bd4da-1100-45a3-9af9-cea568db02fa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A26%3A26Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A26%3A16Z&ske=2026-12-20T01%3A26%3A26Z&sks=b&skv=2018-11-09&sig=lJ0hVa0C6hHgZZEW%2FqZhgSRqx%2FpwKSjp7fk3dv9bJ%2BY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzA3NiwibmJmIjoxNzk3NzI2Nzc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lEBkiYJlE1E-sKuVh-naZymK4Pqm6b-y2h9LMxIPa5w&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6529723,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:32:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-08-park-drinking-fountain.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 40,612 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain.blend",
+          "size": 6089935,
+          "sha256": "90ff7d25d7a5f39a1cec9d3cb2636cc60de81ba025179f9339bfaf07c8983d3b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e99b9c8a-5563-4da8-9874-194f624360f8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A13%3A29Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A13%3A18Z&ske=2026-12-20T01%3A13%3A29Z&sks=b&skv=2018-11-09&sig=xFAWKjhglVBJ06fTy4izvUbUPy1TbALUqXScSAdyKfg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzA3NiwibmJmIjoxNzk3NzI2Nzc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lEBkiYJlE1E-sKuVh-naZymK4Pqm6b-y2h9LMxIPa5w&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6089935,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:32:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-08-park-drinking-fountain.fbx",
+          "format": "FBX",
+          "description": "FBX · 40,612 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain.fbx",
+          "size": 980508,
+          "sha256": "23046f6f94ffc873dd8ac98417c7a6caa2b62363fb775f750da6d94f4ca23551",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dafa3f1e-7259-467b-b875-9f12ff93ff92?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A15%3A13Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A14%3A48Z&ske=2026-12-20T01%3A15%3A13Z&sks=b&skv=2018-11-09&sig=s2XgEQYydF2bhCyNYhfxEAFibJFtDbFTdbOYDucl7B0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzA3NywibmJmIjoxNzk3NzI2Nzc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PsGNuij4hifoh4-R5YdfZZUAbY4Hdns7h2vER-DjXh0&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 980508,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:32:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-08-park-drinking-fountain.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 40,612 삼각형 · UV/노멀 · mtllib arch-08-park-drinking-fountain.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain.obj",
+          "size": 3065411,
+          "sha256": "782b4e89be8960f7d9cff00afe01f1d05b5c767b9cd98d690ab914bdd40deb00",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/df28848e-ee15-413f-8457-dd8a7011054e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A14%3A08Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A14%3A02Z&ske=2026-12-20T01%3A14%3A08Z&sks=b&skv=2018-11-09&sig=SymZiym%2FAjN4CBiJv%2FdL5ynAxGQktdyyZ07cT2oL3V8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzA3NywibmJmIjoxNzk3NzI2Nzc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PsGNuij4hifoh4-R5YdfZZUAbY4Hdns7h2vER-DjXh0&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3065411,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:32:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-08-park-drinking-fountain.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain.mtl",
+          "size": 3093,
+          "sha256": "96217fcec25e9ed0b6912a2d9943d7337836711d09a349488d10c6c5a5a788f4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b24ec444-9629-4c1e-ac94-6981e87c79bc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A06%3A01Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A05%3A06Z&ske=2026-12-20T01%3A06%3A01Z&sks=b&skv=2018-11-09&sig=4QiIK1FC9O3%2F%2By5mzJwlACdC%2FFUPgZzIw0hh4cDibFk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzA3NywibmJmIjoxNzk3NzI2Nzc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PsGNuij4hifoh4-R5YdfZZUAbY4Hdns7h2vER-DjXh0&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3093,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:32:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-08-park-drinking-fountain.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 40,612 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain.stl",
+          "size": 2030684,
+          "sha256": "0a4815b7096ab1825a3726c96ae95cbf032d69654ead7f178e54ea5580f3d33b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a50799d9-667b-4478-bad0-62c9746ebce7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A11%3A12Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A10%3A18Z&ske=2026-12-20T01%3A11%3A12Z&sks=b&skv=2018-11-09&sig=OMRj4SwSsDvhlnNua%2Fmv8IanqweIxrwcQ5thXXqXMyk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzA3OCwibmJmIjoxNzk3NzI2Nzc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7W91PGHpu4UyOKvb_20d2HsZKsA69yzOurK_lxFd-Lk&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2030684,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:32:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-08-park-drinking-fountain_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain_textures_2k.zip",
+          "size": 6111281,
+          "sha256": "4f29691b09f859cac5e56937980e86473e460048f390b51ec95eaebe1f50af65",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e86c6478-8727-4df1-a116-52858305ec3d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A15%3A49Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A15%3A44Z&ske=2026-12-20T01%3A15%3A49Z&sks=b&skv=2018-11-09&sig=hX4AoiE9GB0SFjpaH86J0HVVAiBsAPANkmIlHGmvTbA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzA3OCwibmJmIjoxNzk3NzI2Nzc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7W91PGHpu4UyOKvb_20d2HsZKsA69yzOurK_lxFd-Lk&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6111281,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:32:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-08-park-drinking-fountain_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain_complete.zip",
+          "size": 19451026,
+          "sha256": "a05c1cc0703fe06e7bb2d036eae6611ce569550c088a39fe0027d9e69bafb89b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1dda5bff-4492-4798-a10f-6c610d69b867?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A16%3A41Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A16%3A27Z&ske=2026-12-20T01%3A16%3A41Z&sks=b&skv=2018-11-09&sig=7%2BTNowD%2FitXilj%2FzKPSF3yd%2F0MoQHdMaxt0oXGAU6aY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyODU3OCwibmJmIjoxNzk3NzI2Nzc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mWI9nvPqa6aP_GjxIO7DomX05xiLuLIAb2F0zfb4Lwk&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 19451026,
+            "size_matches": true,
+            "checked_at": "2026-12-20T00:32:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-08-park-drinking-fountain.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 40,612 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain.glb",
+            "size": 6767128,
+            "sha256": "44e3354b59bd6072c9b6da88c82b94c0550afb8345b189ef528052194f53126e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/afb4aea0-7fc0-4566-877d-5819bd041b9d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A15%3A41Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A15%3A21Z&ske=2026-12-20T01%3A15%3A41Z&sks=b&skv=2018-11-09&sig=eHojX%2FUpnIEse%2FQ%2BaXFUMMKlKi3%2BO7QjK%2BxfGkRYhIM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzA3NiwibmJmIjoxNzk3NzI2Nzc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lEBkiYJlE1E-sKuVh-naZymK4Pqm6b-y2h9LMxIPa5w&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6767128,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:32:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-08-park-drinking-fountain_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain_gltf.zip",
+            "size": 6529723,
+            "sha256": "30236df3c97cfb5966ddcff36c45388559faab14e1d271be9dfa8c3cb4c609d3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6f5bd4da-1100-45a3-9af9-cea568db02fa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A26%3A26Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A26%3A16Z&ske=2026-12-20T01%3A26%3A26Z&sks=b&skv=2018-11-09&sig=lJ0hVa0C6hHgZZEW%2FqZhgSRqx%2FpwKSjp7fk3dv9bJ%2BY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzA3NiwibmJmIjoxNzk3NzI2Nzc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lEBkiYJlE1E-sKuVh-naZymK4Pqm6b-y2h9LMxIPa5w&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6529723,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:32:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-08-park-drinking-fountain.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 40,612 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain.blend",
+            "size": 6089935,
+            "sha256": "90ff7d25d7a5f39a1cec9d3cb2636cc60de81ba025179f9339bfaf07c8983d3b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e99b9c8a-5563-4da8-9874-194f624360f8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A13%3A29Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A13%3A18Z&ske=2026-12-20T01%3A13%3A29Z&sks=b&skv=2018-11-09&sig=xFAWKjhglVBJ06fTy4izvUbUPy1TbALUqXScSAdyKfg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzA3NiwibmJmIjoxNzk3NzI2Nzc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lEBkiYJlE1E-sKuVh-naZymK4Pqm6b-y2h9LMxIPa5w&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6089935,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:32:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-08-park-drinking-fountain.fbx",
+            "format": "FBX",
+            "description": "FBX · 40,612 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain.fbx",
+            "size": 980508,
+            "sha256": "23046f6f94ffc873dd8ac98417c7a6caa2b62363fb775f750da6d94f4ca23551",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dafa3f1e-7259-467b-b875-9f12ff93ff92?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A15%3A13Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A14%3A48Z&ske=2026-12-20T01%3A15%3A13Z&sks=b&skv=2018-11-09&sig=s2XgEQYydF2bhCyNYhfxEAFibJFtDbFTdbOYDucl7B0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzA3NywibmJmIjoxNzk3NzI2Nzc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PsGNuij4hifoh4-R5YdfZZUAbY4Hdns7h2vER-DjXh0&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 980508,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:32:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-08-park-drinking-fountain.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 40,612 삼각형 · UV/노멀 · mtllib arch-08-park-drinking-fountain.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain.obj",
+            "size": 3065411,
+            "sha256": "782b4e89be8960f7d9cff00afe01f1d05b5c767b9cd98d690ab914bdd40deb00",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/df28848e-ee15-413f-8457-dd8a7011054e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A14%3A08Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A14%3A02Z&ske=2026-12-20T01%3A14%3A08Z&sks=b&skv=2018-11-09&sig=SymZiym%2FAjN4CBiJv%2FdL5ynAxGQktdyyZ07cT2oL3V8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzA3NywibmJmIjoxNzk3NzI2Nzc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PsGNuij4hifoh4-R5YdfZZUAbY4Hdns7h2vER-DjXh0&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3065411,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:32:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-08-park-drinking-fountain.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain.mtl",
+            "size": 3093,
+            "sha256": "96217fcec25e9ed0b6912a2d9943d7337836711d09a349488d10c6c5a5a788f4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b24ec444-9629-4c1e-ac94-6981e87c79bc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A06%3A01Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A05%3A06Z&ske=2026-12-20T01%3A06%3A01Z&sks=b&skv=2018-11-09&sig=4QiIK1FC9O3%2F%2By5mzJwlACdC%2FFUPgZzIw0hh4cDibFk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzA3NywibmJmIjoxNzk3NzI2Nzc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PsGNuij4hifoh4-R5YdfZZUAbY4Hdns7h2vER-DjXh0&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3093,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:32:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-08-park-drinking-fountain.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 40,612 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain.stl",
+            "size": 2030684,
+            "sha256": "0a4815b7096ab1825a3726c96ae95cbf032d69654ead7f178e54ea5580f3d33b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a50799d9-667b-4478-bad0-62c9746ebce7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A11%3A12Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A10%3A18Z&ske=2026-12-20T01%3A11%3A12Z&sks=b&skv=2018-11-09&sig=OMRj4SwSsDvhlnNua%2Fmv8IanqweIxrwcQ5thXXqXMyk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzA3OCwibmJmIjoxNzk3NzI2Nzc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7W91PGHpu4UyOKvb_20d2HsZKsA69yzOurK_lxFd-Lk&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2030684,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:32:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-08-park-drinking-fountain_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain_textures_2k.zip",
+            "size": 6111281,
+            "sha256": "4f29691b09f859cac5e56937980e86473e460048f390b51ec95eaebe1f50af65",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e86c6478-8727-4df1-a116-52858305ec3d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A15%3A49Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A15%3A44Z&ske=2026-12-20T01%3A15%3A49Z&sks=b&skv=2018-11-09&sig=hX4AoiE9GB0SFjpaH86J0HVVAiBsAPANkmIlHGmvTbA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyNzA3OCwibmJmIjoxNzk3NzI2Nzc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7W91PGHpu4UyOKvb_20d2HsZKsA69yzOurK_lxFd-Lk&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6111281,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:32:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-08-park-drinking-fountain_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-08-park-drinking-fountain/arch-08-park-drinking-fountain_complete.zip",
+            "size": 19451026,
+            "sha256": "a05c1cc0703fe06e7bb2d036eae6611ce569550c088a39fe0027d9e69bafb89b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1dda5bff-4492-4798-a10f-6c610d69b867?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T01%3A16%3A41Z&rscd=attachment%3B+filename%3Darch-08-park-drinking-fountain_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T00%3A16%3A27Z&ske=2026-12-20T01%3A16%3A41Z&sks=b&skv=2018-11-09&sig=7%2BTNowD%2FitXilj%2FzKPSF3yd%2F0MoQHdMaxt0oXGAU6aY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzcyODU3OCwibmJmIjoxNzk3NzI2Nzc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mWI9nvPqa6aP_GjxIO7DomX05xiLuLIAb2F0zfb4Lwk&response-content-disposition=attachment%3B%20filename%3Darch-08-park-drinking-fountain_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 19451026,
+              "size_matches": true,
+              "checked_at": "2026-12-20T00:32:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T00:32:59Z"
     },
     {
       "id": "five-tier-oak-library-shelf",
