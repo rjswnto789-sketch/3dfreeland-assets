@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T19:27:08Z",
+  "updated_at": "2026-12-20T19:27:43Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -86828,6 +86828,446 @@
         ]
       },
       "updated_at": "2026-12-20T04:12:45Z"
+    },
+    {
+      "id": "underground-sewer-arch-culvert-module",
+      "index": 58,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "지하 하수도·아치 수로 모듈",
+        "en": "Underground Sewer Arch Culvert Module"
+      },
+      "description": "지하 하수도·아치 수로 모듈(Underground Sewer Arch Culvert Module) — Free 3D Model · Free 3D Asset. 8000 x 4600 x 3982 mm(그리드 2 m, X축 8 m 타일) 지하 하수도·아치 수로 모듈입니다. 반원 아치 벽돌 볼트(내경 3.9 m·두께 0.35 m·콘크리트 리브 아치 5개), 이끼 낀 벽돌 측벽과 스프링 띠, 양측 점검 통로와 콘크리트 코너·단조철 난간, 중앙 벽돌 수로와 퇴적 모래·녹색 수면·거품·표류 판자·바위·떨어진 벽돌, 대형 우수관 출구(플랜지·낙수), 소배수관, 아치 정상의 벽돌 맨홀 수직관과 주철 뚜껑·벽면 사다리, 수로 수문(문판·보강재·스핀들·핸드휠·물막이판), 케이지 작업등 3기와 전선관이 포함됩니다. 크기 8.000 x 4.600 x 3.982 m · 삼각형 13,294개 · 오브젝트 160개 · 재질 15개 · PBR 텍스처 8세트(aqua_water·castcrete·forgediron·grate·hazardstripe·mossrock·sewer_brick·steel_brushed). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-58-underground-sewer-arch-culvert-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 지하·던전·도시 하수도 게임 레벨 모듈, SF·스릴러 배경, VR 탐험 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "하수도",
+        "수로",
+        "아치",
+        "볼트",
+        "맨홀",
+        "수문",
+        "벽돌",
+        "터널",
+        "지하",
+        "작업등",
+        "게임레벨",
+        "모듈형",
+        "Sewer",
+        "Culvert",
+        "Arch Tunnel",
+        "Brick Vault",
+        "Underground",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/underground-sewer-arch-culvert-module",
+      "previews": [],
+      "specs": {
+        "triangles": 13294,
+        "objects": 160,
+        "materials": 15,
+        "dimensions_mm": [
+          8000,
+          4600,
+          3982
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "aqua_water",
+          "castcrete",
+          "forgediron",
+          "grate",
+          "hazardstripe",
+          "mossrock",
+          "sewer_brick",
+          "steel_brushed"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-58-underground-sewer-arch-culvert-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-58-underground-sewer-arch-culvert-module",
+        "release_id": 490333168,
+        "title": "지하 하수도·아치 수로 모듈 (Underground Sewer Arch Culvert Module) — 원본 13,294 tris · 2K PBR",
+        "published_at": "2026-12-20T19:27:22Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-58-underground-sewer-arch-culvert-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 13,294 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module.glb",
+          "size": 5461996,
+          "sha256": "16de9b53b2db5d137967be36f9bfa39d60c2a4070043b1c8023414bc24a6069c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6b9c87c4-7d57-48f9-8b04-45e810fced14?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A11%3A13Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A11%3A07Z&ske=2026-12-20T20%3A11%3A13Z&sks=b&skv=2018-11-09&sig=KJdyeeTAgIHRzfY44RKn4%2FjQcPScTSn3GHUq1CBePZo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE2MCwibmJmIjoxNzk3Nzk0ODYwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1ErVswzCV0jqUMirhUyBIAr3bVRlmUV-deNvyWCmdbI&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 5461996,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-58-underground-sewer-arch-culvert-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module_gltf.zip",
+          "size": 5069730,
+          "sha256": "1cc88370a2b4e148dcf8016b095d82d004e904df9e5f111a2f794162dea4a0a8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1fcc08f0-0d80-4d73-8964-9c4db736552c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A09%3A18Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A08%3A26Z&ske=2026-12-20T20%3A09%3A18Z&sks=b&skv=2018-11-09&sig=867gcYIgYJdNz5SJstgvNQ0TtJLYLYjTQ5b1V4p38J4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE2MSwibmJmIjoxNzk3Nzk0ODYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ntrgoSzZtOgV7wITBXKkG0raW32P0LAzYURDMjFYwlM&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5069730,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:40Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-58-underground-sewer-arch-culvert-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 13,294 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module.blend",
+          "size": 4925198,
+          "sha256": "26230917903c3fd1af1895fa3b055e87bb35fa71d7221c1b05c0f685e2573eb5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/42998ca3-6356-42a0-b1d8-15726d24dcab?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A14%3A15Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A14%3A01Z&ske=2026-12-20T20%3A14%3A15Z&sks=b&skv=2018-11-09&sig=Bxz0T%2FtvqD81bzxEcBn%2F2RA8tWc0ZiCzui5WMAngHps%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE2MSwibmJmIjoxNzk3Nzk0ODYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ntrgoSzZtOgV7wITBXKkG0raW32P0LAzYURDMjFYwlM&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 4925198,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-58-underground-sewer-arch-culvert-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 13,294 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module.fbx",
+          "size": 725516,
+          "sha256": "e7bbc30a1e883bc8e3ca1096af712481e57ca184245f7158a698dfca3f8a04ba",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8c1433ef-1482-4442-8e34-4cd942b14318?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A12%3A35Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A11%3A43Z&ske=2026-12-20T20%3A12%3A35Z&sks=b&skv=2018-11-09&sig=Crq5iMXpzfdMghFY1wAyjwJElUP01U%2BUQeOwut8MqP8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE2MSwibmJmIjoxNzk3Nzk0ODYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ntrgoSzZtOgV7wITBXKkG0raW32P0LAzYURDMjFYwlM&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 725516,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-58-underground-sewer-arch-culvert-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 13,294 삼각형 · UV/노멀 · mtllib arch-58-underground-sewer-arch-culvert-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module.obj",
+          "size": 1151470,
+          "sha256": "27072bd9b9ea01f95cb5f6cf50998dda4be3e5245953d8d65b57b57ea04d3bca",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c7453419-83e1-4bc3-ba94-652b16bc0581?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A24%3A12Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A23%3A13Z&ske=2026-12-20T20%3A24%3A12Z&sks=b&skv=2018-11-09&sig=kLS7a%2FsKe9%2BdX0X4Gz64ne8NBmddmkAV6krT50oEJh4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE2MiwibmJmIjoxNzk3Nzk0ODYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gu31df1la87_TXCC1FrDo-w6eTak_aI07OI3fj2HK7o&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 1151470,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:41Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-58-underground-sewer-arch-culvert-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module.mtl",
+          "size": 3063,
+          "sha256": "c60e81251ccbe26e662f8967318a212f25f4e244f4d8f2043c177518a5a0ed5e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ee8931b0-ff7c-4879-a1aa-4b00b8821668?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A20%3A43Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A20%3A43Z&ske=2026-12-20T20%3A20%3A43Z&sks=b&skv=2018-11-09&sig=UnjzxSrtX27DxJlYgAQh6UUAQaInp3ASCtEld3QiAGU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE2MiwibmJmIjoxNzk3Nzk0ODYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gu31df1la87_TXCC1FrDo-w6eTak_aI07OI3fj2HK7o&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3063,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-58-underground-sewer-arch-culvert-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 13,294 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module.stl",
+          "size": 664784,
+          "sha256": "2e0a96ea3111c38ccec51f92f3c6f8411e830b96328c24199328323e8a1e46ea",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9d4663c8-77cd-489a-92e5-02e319f72129?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A07%3A50Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A07%3A06Z&ske=2026-12-20T20%3A07%3A50Z&sks=b&skv=2018-11-09&sig=fncLEYis1dmLKrC%2BZ6t4CgMzogRVlMTsFcsZSZbnmic%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE2MiwibmJmIjoxNzk3Nzk0ODYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gu31df1la87_TXCC1FrDo-w6eTak_aI07OI3fj2HK7o&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 664784,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-58-underground-sewer-arch-culvert-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module_textures_2k.zip",
+          "size": 4945182,
+          "sha256": "7bd392e6f63949bd6e48eabe5f75f70b0d38a2a193a12f3056c1b342cc3c0b9a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/47acd9ba-3c2d-4072-8031-5081f5989260?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A17%3A07Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A16%3A29Z&ske=2026-12-20T20%3A17%3A07Z&sks=b&skv=2018-11-09&sig=TbKkizgnmm%2BXPlhb95T0eJjLZG8Wq7r%2BmE6WN9it9UA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE2MywibmJmIjoxNzk3Nzk0ODYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.e9E0xpvddnmFr4HRZsaDpI3Qzdl4fgcmeVBIdRlUYZQ&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4945182,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-58-underground-sewer-arch-culvert-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module_complete.zip",
+          "size": 14871732,
+          "sha256": "6b9a7824a535cc4e60170853cb863e5863ce3a6af7de9bd897bb4c0a44679385",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/623c83a4-7e22-4e56-b75e-646f2aafda1d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A09%3A51Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A09%3A37Z&ske=2026-12-20T20%3A09%3A51Z&sks=b&skv=2018-11-09&sig=1jDZriU%2Fptq%2Bwty8sN8derKIS5xELBZMmcZ5daX9iNQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NjY2MywibmJmIjoxNzk3Nzk0ODYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kyyzL98UTyGw84NPCVCKILT3SMFQohSk2WoDuAzoj44&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 14871732,
+            "size_matches": true,
+            "checked_at": "2026-12-20T19:27:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-58-underground-sewer-arch-culvert-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 13,294 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module.glb",
+            "size": 5461996,
+            "sha256": "16de9b53b2db5d137967be36f9bfa39d60c2a4070043b1c8023414bc24a6069c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6b9c87c4-7d57-48f9-8b04-45e810fced14?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A11%3A13Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A11%3A07Z&ske=2026-12-20T20%3A11%3A13Z&sks=b&skv=2018-11-09&sig=KJdyeeTAgIHRzfY44RKn4%2FjQcPScTSn3GHUq1CBePZo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE2MCwibmJmIjoxNzk3Nzk0ODYwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1ErVswzCV0jqUMirhUyBIAr3bVRlmUV-deNvyWCmdbI&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 5461996,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-58-underground-sewer-arch-culvert-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module_gltf.zip",
+            "size": 5069730,
+            "sha256": "1cc88370a2b4e148dcf8016b095d82d004e904df9e5f111a2f794162dea4a0a8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1fcc08f0-0d80-4d73-8964-9c4db736552c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A09%3A18Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A08%3A26Z&ske=2026-12-20T20%3A09%3A18Z&sks=b&skv=2018-11-09&sig=867gcYIgYJdNz5SJstgvNQ0TtJLYLYjTQ5b1V4p38J4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE2MSwibmJmIjoxNzk3Nzk0ODYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ntrgoSzZtOgV7wITBXKkG0raW32P0LAzYURDMjFYwlM&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5069730,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:40Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-58-underground-sewer-arch-culvert-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 13,294 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module.blend",
+            "size": 4925198,
+            "sha256": "26230917903c3fd1af1895fa3b055e87bb35fa71d7221c1b05c0f685e2573eb5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/42998ca3-6356-42a0-b1d8-15726d24dcab?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A14%3A15Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A14%3A01Z&ske=2026-12-20T20%3A14%3A15Z&sks=b&skv=2018-11-09&sig=Bxz0T%2FtvqD81bzxEcBn%2F2RA8tWc0ZiCzui5WMAngHps%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE2MSwibmJmIjoxNzk3Nzk0ODYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ntrgoSzZtOgV7wITBXKkG0raW32P0LAzYURDMjFYwlM&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 4925198,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-58-underground-sewer-arch-culvert-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 13,294 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module.fbx",
+            "size": 725516,
+            "sha256": "e7bbc30a1e883bc8e3ca1096af712481e57ca184245f7158a698dfca3f8a04ba",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8c1433ef-1482-4442-8e34-4cd942b14318?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A12%3A35Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A11%3A43Z&ske=2026-12-20T20%3A12%3A35Z&sks=b&skv=2018-11-09&sig=Crq5iMXpzfdMghFY1wAyjwJElUP01U%2BUQeOwut8MqP8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE2MSwibmJmIjoxNzk3Nzk0ODYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ntrgoSzZtOgV7wITBXKkG0raW32P0LAzYURDMjFYwlM&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 725516,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-58-underground-sewer-arch-culvert-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 13,294 삼각형 · UV/노멀 · mtllib arch-58-underground-sewer-arch-culvert-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module.obj",
+            "size": 1151470,
+            "sha256": "27072bd9b9ea01f95cb5f6cf50998dda4be3e5245953d8d65b57b57ea04d3bca",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c7453419-83e1-4bc3-ba94-652b16bc0581?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A24%3A12Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A23%3A13Z&ske=2026-12-20T20%3A24%3A12Z&sks=b&skv=2018-11-09&sig=kLS7a%2FsKe9%2BdX0X4Gz64ne8NBmddmkAV6krT50oEJh4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE2MiwibmJmIjoxNzk3Nzk0ODYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gu31df1la87_TXCC1FrDo-w6eTak_aI07OI3fj2HK7o&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 1151470,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:41Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-58-underground-sewer-arch-culvert-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module.mtl",
+            "size": 3063,
+            "sha256": "c60e81251ccbe26e662f8967318a212f25f4e244f4d8f2043c177518a5a0ed5e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ee8931b0-ff7c-4879-a1aa-4b00b8821668?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A20%3A43Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A20%3A43Z&ske=2026-12-20T20%3A20%3A43Z&sks=b&skv=2018-11-09&sig=UnjzxSrtX27DxJlYgAQh6UUAQaInp3ASCtEld3QiAGU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE2MiwibmJmIjoxNzk3Nzk0ODYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gu31df1la87_TXCC1FrDo-w6eTak_aI07OI3fj2HK7o&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3063,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-58-underground-sewer-arch-culvert-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 13,294 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module.stl",
+            "size": 664784,
+            "sha256": "2e0a96ea3111c38ccec51f92f3c6f8411e830b96328c24199328323e8a1e46ea",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9d4663c8-77cd-489a-92e5-02e319f72129?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A07%3A50Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A07%3A06Z&ske=2026-12-20T20%3A07%3A50Z&sks=b&skv=2018-11-09&sig=fncLEYis1dmLKrC%2BZ6t4CgMzogRVlMTsFcsZSZbnmic%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE2MiwibmJmIjoxNzk3Nzk0ODYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gu31df1la87_TXCC1FrDo-w6eTak_aI07OI3fj2HK7o&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 664784,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-58-underground-sewer-arch-culvert-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module_textures_2k.zip",
+            "size": 4945182,
+            "sha256": "7bd392e6f63949bd6e48eabe5f75f70b0d38a2a193a12f3056c1b342cc3c0b9a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/47acd9ba-3c2d-4072-8031-5081f5989260?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A17%3A07Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A16%3A29Z&ske=2026-12-20T20%3A17%3A07Z&sks=b&skv=2018-11-09&sig=TbKkizgnmm%2BXPlhb95T0eJjLZG8Wq7r%2BmE6WN9it9UA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NTE2MywibmJmIjoxNzk3Nzk0ODYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.e9E0xpvddnmFr4HRZsaDpI3Qzdl4fgcmeVBIdRlUYZQ&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4945182,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-58-underground-sewer-arch-culvert-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-58-underground-sewer-arch-culvert-module/arch-58-underground-sewer-arch-culvert-module_complete.zip",
+            "size": 14871732,
+            "sha256": "6b9a7824a535cc4e60170853cb863e5863ce3a6af7de9bd897bb4c0a44679385",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/623c83a4-7e22-4e56-b75e-646f2aafda1d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T20%3A09%3A51Z&rscd=attachment%3B+filename%3Darch-58-underground-sewer-arch-culvert-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T19%3A09%3A37Z&ske=2026-12-20T20%3A09%3A51Z&sks=b&skv=2018-11-09&sig=1jDZriU%2Fptq%2Bwty8sN8derKIS5xELBZMmcZ5daX9iNQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc5NjY2MywibmJmIjoxNzk3Nzk0ODYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kyyzL98UTyGw84NPCVCKILT3SMFQohSk2WoDuAzoj44&response-content-disposition=attachment%3B%20filename%3Darch-58-underground-sewer-arch-culvert-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 14871732,
+              "size_matches": true,
+              "checked_at": "2026-12-20T19:27:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T19:27:43Z"
     },
     {
       "id": "salon-shampoo-bed-recliner",
