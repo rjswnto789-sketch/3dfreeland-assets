@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T16:23:50Z",
+  "updated_at": "2026-12-20T16:24:46Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -10397,6 +10397,449 @@
         ],
         "schema": "schema/cliff-rock-terrain-tile.json"
       }
+    },
+    {
+      "id": "sci-fi-hangar-bay-module",
+      "index": 3,
+      "category": "sci-fi",
+      "category_ko": "SF",
+      "name": {
+        "ko": "SF 격납고 베이 모듈",
+        "en": "Sci-Fi Hangar Bay Module"
+      },
+      "description": "SF 격납고 베이 모듈(Sci-Fi Hangar Bay Module) — Free 3D Model · Free 3D Asset. 12000 x 12000 x 8340 mm(그리드 4 m) SF 격납고 베이 모듈입니다. 데크 플레이트 바닥(착륙 패드 링·H 마크·H-07·유도선·안전 스트라이프), 리브 패널 배면 벽과 대형 베이 도어(상승식 셔터·유압 실린더·제어판·경광등·BAY 07 표제), 좌측 벽(배관·환풍기·발광 스트립·사물함·캣워크 난간·사다리), 주행 빔과 오버헤드 브리지 크레인(트롤리·호이스트·체인·마그넷 빔·펜던트), 천장 트러스·투광등 4기·경광등, LH2 연료 탱크 3기와 랙·매니폴드·호스, 작업대·공구판·공구 캐비닛, 상태 콘솔(ui_hangar 메인 스크린·보조 스크린·버튼·레버·의자), 3DF CARGO 컨테이너 3단, 이동식 비계, 라바콘이 포함됩니다. +X·-Y면이 열린 컷어웨이 모듈입니다. 크기 12.000 x 12.000 x 8.340 m · 삼각형 48,996개 · 오브젝트 471개 · 재질 23개 · PBR 텍스처 10세트(alu_brushed·grate·hangar_deck·hazardstripe·mesh·powder_black·scifi_floor·scifi_panel·steel_brushed·ui_hangar). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-03-sci-fi-hangar-bay-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 SF 격납고·우주선 정비고 게임 레벨 모듈, VR SF 환경, 아키비즈 용도로 사용할 수 있습니다.",
+      "tags": [
+        "SF",
+        "격납고",
+        "행거",
+        "베이",
+        "격납고모듈",
+        "크레인",
+        "브리지크레인",
+        "연료탱크",
+        "콘솔",
+        "셔터",
+        "사이버펑크",
+        "모듈형",
+        "Sci-Fi Hangar",
+        "Hangar Bay",
+        "Bridge Crane",
+        "Fuel Tank",
+        "Space Dock",
+        "Sci-Fi Module",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-hangar-bay-module",
+      "previews": [],
+      "specs": {
+        "triangles": 48996,
+        "objects": 471,
+        "materials": 23,
+        "dimensions_mm": [
+          12000,
+          12000,
+          8340
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "grate",
+          "hangar_deck",
+          "hazardstripe",
+          "mesh",
+          "powder_black",
+          "scifi_floor",
+          "scifi_panel",
+          "steel_brushed",
+          "ui_hangar"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "sci-fi-03-sci-fi-hangar-bay-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-03-sci-fi-hangar-bay-module",
+        "release_id": 490191306,
+        "title": "SF 격납고 베이 모듈 (Sci-Fi Hangar Bay Module) — 원본 48,996 tris · 2K PBR",
+        "published_at": "2026-12-20T16:24:22Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "sci-fi-03-sci-fi-hangar-bay-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 48,996 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module.glb",
+          "size": 5483972,
+          "sha256": "84680aa0a7c8cbe1cebd194a6ad5364c3b54205299fadc4f73bfb1913e872a8f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/55e9d217-0245-422a-ac8b-c59212988963?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A18%3A49Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A17%3A51Z&ske=2026-12-20T17%3A18%3A49Z&sks=b&skv=2018-11-09&sig=XwVLoPMmuyfdIF%2FaPA%2FHr677zmMFDC2Vjuvsaen9Tv8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDE4MywibmJmIjoxNzk3NzgzODgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rV3tp-3XkbmiRwqJFaHjZFvIA_jQn1cTm_orvNXF9io&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 5483972,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:24:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-03-sci-fi-hangar-bay-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module_gltf.zip",
+          "size": 4835734,
+          "sha256": "f3c701b252ecccbf9ff5f245c67dc485f643d9c703cd0e2e87925ea5c35f6f0e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e0addedf-0f1b-45c9-b74f-9b8271486ad1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A21%3A57Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A21%3A15Z&ske=2026-12-20T17%3A21%3A57Z&sks=b&skv=2018-11-09&sig=9TN0lS2cut7zdlSRsTVRpOxPKBN3cr6%2Fow0rNisVDVA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDE4MywibmJmIjoxNzk3NzgzODgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rV3tp-3XkbmiRwqJFaHjZFvIA_jQn1cTm_orvNXF9io&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4835734,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:24:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-03-sci-fi-hangar-bay-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 48,996 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module.blend",
+          "size": 3611895,
+          "sha256": "7a80be0c7875bf5a440129b54f91cc6363e587e222d3966e97a8ed6be32ae6aa",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0056b958-a59c-4292-9074-12099f0f1e88?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A00%3A48Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A00%3A41Z&ske=2026-12-20T17%3A00%3A48Z&sks=b&skv=2018-11-09&sig=hyIG0%2FtxV6nrh%2FF1AE7MDsH65cnQH35%2F9TBS7bdNRoo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDE4MywibmJmIjoxNzk3NzgzODgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rV3tp-3XkbmiRwqJFaHjZFvIA_jQn1cTm_orvNXF9io&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 3611895,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:24:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-03-sci-fi-hangar-bay-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 48,996 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module.fbx",
+          "size": 2120396,
+          "sha256": "c5b3b328ba970001dde6d013a45378f9b38610f5d1084fef34a4499873a28a3f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/15dbadfb-86b3-4d7e-9914-fedc4d525ccc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A10%3A21Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A10%3A16Z&ske=2026-12-20T17%3A10%3A21Z&sks=b&skv=2018-11-09&sig=ZrNBlVhOqv1SOqj6oP17iiU54j%2Fe7ORIRFd8NKfSBv8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDE4NCwibmJmIjoxNzk3NzgzODg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZD8ZpKtpik3gUNjdfLb89NbsRf5hwDhmMs73o09jLT4&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2120396,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:24:44Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-03-sci-fi-hangar-bay-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 48,996 삼각형 · UV/노멀 · mtllib sci-fi-03-sci-fi-hangar-bay-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module.obj",
+          "size": 3968812,
+          "sha256": "3d3a3866f6b89301a3c51d4035b59035113ef3dabe03f5eb7256c8c3660c19d6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9fbbdfa0-773e-4a36-9d05-d7a74391f78b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A25%3A40Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A24%3A42Z&ske=2026-12-20T17%3A25%3A40Z&sks=b&skv=2018-11-09&sig=rC6vnV6oIIU7MTbjL42Izg3g8ZUuI2F93ZeH%2FGbSIAg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDE4NCwibmJmIjoxNzk3NzgzODg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZD8ZpKtpik3gUNjdfLb89NbsRf5hwDhmMs73o09jLT4&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3968812,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:24:44Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-03-sci-fi-hangar-bay-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module.mtl",
+          "size": 4138,
+          "sha256": "1d2fa7273bed045eb6085607874acc650b5f0c2b6bb1261504bc5f75f2b43563",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4d3ea214-48e2-4f56-b194-2a899456bfcf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A09%3A51Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A09%3A23Z&ske=2026-12-20T17%3A09%3A51Z&sks=b&skv=2018-11-09&sig=ZfxmrZnOXIrYhi9aQ6TQy2qMrOtrGq6WJ8yeN5dOfqU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDE4NCwibmJmIjoxNzk3NzgzODg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZD8ZpKtpik3gUNjdfLb89NbsRf5hwDhmMs73o09jLT4&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4138,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:24:44Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-03-sci-fi-hangar-bay-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 48,996 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module.stl",
+          "size": 2449884,
+          "sha256": "10006f23f991470e7795eff24bb6bef486518f473d0ec9f4045d8a78e0121727",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/496e7b2e-b12f-4ed8-8b31-feb243d0b4d6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A15%3A42Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A14%3A44Z&ske=2026-12-20T17%3A15%3A42Z&sks=b&skv=2018-11-09&sig=3n3P%2FQ3WagBSCtbORdda95Uo0UBs1%2FNFFCc8BdyH940%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDE4NSwibmJmIjoxNzk3NzgzODg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TC9dooF0u59SndhZjOeCl8QyzpIEdA49BfqZ2jKbYTA&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2449884,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:24:45Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-03-sci-fi-hangar-bay-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module_textures_2k.zip",
+          "size": 4554891,
+          "sha256": "5b395639bb49ed843814939f05bf75995c3039a7ac32b0b2ca65cd9e9bd95a9d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8be66d73-d7ca-4c6e-b5d1-aba27a9a2dfc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A03%3A00Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A02%3A22Z&ske=2026-12-20T17%3A03%3A00Z&sks=b&skv=2018-11-09&sig=NQKna%2F%2FRZgDBHsck7L%2B2wQzH8%2FXBP6EABxQ81FKZ5n0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDE4NSwibmJmIjoxNzk3NzgzODg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TC9dooF0u59SndhZjOeCl8QyzpIEdA49BfqZ2jKbYTA&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4554891,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:24:45Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-03-sci-fi-hangar-bay-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module_complete.zip",
+          "size": 13119079,
+          "sha256": "a75a0c345a4674bf318e7681d0ea17952641ef2c4f68d4ef6a9da547677d22d7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/621ea9d2-56b3-44f2-90d8-20b3d8d3ddc7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A20%3A02Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A19%3A23Z&ske=2026-12-20T17%3A20%3A02Z&sks=b&skv=2018-11-09&sig=mPAlp%2BJvs57bMA6MQ5v6sOjO%2Fz1do5ECriD1V7v8y9s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTY4NSwibmJmIjoxNzk3NzgzODg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4ClRbtdOZXz52XH61wMnpDRppeViYmOazPrjSkJTaRA&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 13119079,
+            "size_matches": true,
+            "checked_at": "2026-12-20T16:24:45Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "sci-fi-03-sci-fi-hangar-bay-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 48,996 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module.glb",
+            "size": 5483972,
+            "sha256": "84680aa0a7c8cbe1cebd194a6ad5364c3b54205299fadc4f73bfb1913e872a8f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/55e9d217-0245-422a-ac8b-c59212988963?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A18%3A49Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A17%3A51Z&ske=2026-12-20T17%3A18%3A49Z&sks=b&skv=2018-11-09&sig=XwVLoPMmuyfdIF%2FaPA%2FHr677zmMFDC2Vjuvsaen9Tv8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDE4MywibmJmIjoxNzk3NzgzODgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rV3tp-3XkbmiRwqJFaHjZFvIA_jQn1cTm_orvNXF9io&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 5483972,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:24:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "sci-fi-03-sci-fi-hangar-bay-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module_gltf.zip",
+            "size": 4835734,
+            "sha256": "f3c701b252ecccbf9ff5f245c67dc485f643d9c703cd0e2e87925ea5c35f6f0e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e0addedf-0f1b-45c9-b74f-9b8271486ad1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A21%3A57Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A21%3A15Z&ske=2026-12-20T17%3A21%3A57Z&sks=b&skv=2018-11-09&sig=9TN0lS2cut7zdlSRsTVRpOxPKBN3cr6%2Fow0rNisVDVA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDE4MywibmJmIjoxNzk3NzgzODgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rV3tp-3XkbmiRwqJFaHjZFvIA_jQn1cTm_orvNXF9io&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4835734,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:24:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "sci-fi-03-sci-fi-hangar-bay-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 48,996 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module.blend",
+            "size": 3611895,
+            "sha256": "7a80be0c7875bf5a440129b54f91cc6363e587e222d3966e97a8ed6be32ae6aa",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0056b958-a59c-4292-9074-12099f0f1e88?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A00%3A48Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A00%3A41Z&ske=2026-12-20T17%3A00%3A48Z&sks=b&skv=2018-11-09&sig=hyIG0%2FtxV6nrh%2FF1AE7MDsH65cnQH35%2F9TBS7bdNRoo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDE4MywibmJmIjoxNzk3NzgzODgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rV3tp-3XkbmiRwqJFaHjZFvIA_jQn1cTm_orvNXF9io&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 3611895,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:24:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "sci-fi-03-sci-fi-hangar-bay-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 48,996 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module.fbx",
+            "size": 2120396,
+            "sha256": "c5b3b328ba970001dde6d013a45378f9b38610f5d1084fef34a4499873a28a3f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/15dbadfb-86b3-4d7e-9914-fedc4d525ccc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A10%3A21Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A10%3A16Z&ske=2026-12-20T17%3A10%3A21Z&sks=b&skv=2018-11-09&sig=ZrNBlVhOqv1SOqj6oP17iiU54j%2Fe7ORIRFd8NKfSBv8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDE4NCwibmJmIjoxNzk3NzgzODg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZD8ZpKtpik3gUNjdfLb89NbsRf5hwDhmMs73o09jLT4&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2120396,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:24:44Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "sci-fi-03-sci-fi-hangar-bay-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 48,996 삼각형 · UV/노멀 · mtllib sci-fi-03-sci-fi-hangar-bay-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module.obj",
+            "size": 3968812,
+            "sha256": "3d3a3866f6b89301a3c51d4035b59035113ef3dabe03f5eb7256c8c3660c19d6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9fbbdfa0-773e-4a36-9d05-d7a74391f78b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A25%3A40Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A24%3A42Z&ske=2026-12-20T17%3A25%3A40Z&sks=b&skv=2018-11-09&sig=rC6vnV6oIIU7MTbjL42Izg3g8ZUuI2F93ZeH%2FGbSIAg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDE4NCwibmJmIjoxNzk3NzgzODg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZD8ZpKtpik3gUNjdfLb89NbsRf5hwDhmMs73o09jLT4&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3968812,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:24:44Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "sci-fi-03-sci-fi-hangar-bay-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module.mtl",
+            "size": 4138,
+            "sha256": "1d2fa7273bed045eb6085607874acc650b5f0c2b6bb1261504bc5f75f2b43563",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4d3ea214-48e2-4f56-b194-2a899456bfcf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A09%3A51Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A09%3A23Z&ske=2026-12-20T17%3A09%3A51Z&sks=b&skv=2018-11-09&sig=ZfxmrZnOXIrYhi9aQ6TQy2qMrOtrGq6WJ8yeN5dOfqU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDE4NCwibmJmIjoxNzk3NzgzODg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZD8ZpKtpik3gUNjdfLb89NbsRf5hwDhmMs73o09jLT4&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4138,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:24:44Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "sci-fi-03-sci-fi-hangar-bay-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 48,996 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module.stl",
+            "size": 2449884,
+            "sha256": "10006f23f991470e7795eff24bb6bef486518f473d0ec9f4045d8a78e0121727",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/496e7b2e-b12f-4ed8-8b31-feb243d0b4d6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A15%3A42Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A14%3A44Z&ske=2026-12-20T17%3A15%3A42Z&sks=b&skv=2018-11-09&sig=3n3P%2FQ3WagBSCtbORdda95Uo0UBs1%2FNFFCc8BdyH940%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDE4NSwibmJmIjoxNzk3NzgzODg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TC9dooF0u59SndhZjOeCl8QyzpIEdA49BfqZ2jKbYTA&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2449884,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:24:45Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "sci-fi-03-sci-fi-hangar-bay-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module_textures_2k.zip",
+            "size": 4554891,
+            "sha256": "5b395639bb49ed843814939f05bf75995c3039a7ac32b0b2ca65cd9e9bd95a9d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8be66d73-d7ca-4c6e-b5d1-aba27a9a2dfc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A03%3A00Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A02%3A22Z&ske=2026-12-20T17%3A03%3A00Z&sks=b&skv=2018-11-09&sig=NQKna%2F%2FRZgDBHsck7L%2B2wQzH8%2FXBP6EABxQ81FKZ5n0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NDE4NSwibmJmIjoxNzk3NzgzODg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TC9dooF0u59SndhZjOeCl8QyzpIEdA49BfqZ2jKbYTA&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4554891,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:24:45Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "sci-fi-03-sci-fi-hangar-bay-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-03-sci-fi-hangar-bay-module/sci-fi-03-sci-fi-hangar-bay-module_complete.zip",
+            "size": 13119079,
+            "sha256": "a75a0c345a4674bf318e7681d0ea17952641ef2c4f68d4ef6a9da547677d22d7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/621ea9d2-56b3-44f2-90d8-20b3d8d3ddc7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T17%3A20%3A02Z&rscd=attachment%3B+filename%3Dsci-fi-03-sci-fi-hangar-bay-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T16%3A19%3A23Z&ske=2026-12-20T17%3A20%3A02Z&sks=b&skv=2018-11-09&sig=mPAlp%2BJvs57bMA6MQ5v6sOjO%2Fz1do5ECriD1V7v8y9s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc4NTY4NSwibmJmIjoxNzk3NzgzODg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4ClRbtdOZXz52XH61wMnpDRppeViYmOazPrjSkJTaRA&response-content-disposition=attachment%3B%20filename%3Dsci-fi-03-sci-fi-hangar-bay-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 13119079,
+              "size_matches": true,
+              "checked_at": "2026-12-20T16:24:45Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T16:24:46Z"
     },
     {
       "id": "ergonomic-mesh-office-chair",
