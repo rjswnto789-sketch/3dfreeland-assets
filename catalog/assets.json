@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T07:29:06Z",
+  "updated_at": "2026-12-20T08:43:08Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -48219,6 +48219,453 @@
         ]
       },
       "updated_at": "2026-12-20T07:29:06Z"
+    },
+    {
+      "id": "industrial-injection-molding-machine",
+      "index": 71,
+      "category": "props",
+      "category_ko": "소품",
+      "name": {
+        "ko": "대형 산업용 사출 성형기",
+        "en": "Industrial Hydraulic Toggle-Clamp Injection Moulding Machine (IM-450)"
+      },
+      "description": "대형 산업용 사출 성형기(Industrial Hydraulic Toggle-Clamp Injection Moulding Machine (IM-450)) — Free 3D Model · Free 3D Asset. 8840 x 4400 x 2770 mm(작업 패드 포함) 유압 토글식 사출 성형기입니다. 후방·고정·가동 플래튼과 4개의 크롬 타이바, 개방된 2판 금형과 이젝터 핀, 토글 링크 기구와 크로스헤드, 클램프 유압 실린더, 5개 구리 히터 밴드가 둘러진 배럴과 노즐, 스테인리스 생수 호퍼와 펠릿, 스크류 모터·기어박스·사출 실린더, 유압 파워 유닛과 유압 게이지·호스, 안전 유리 도어와 라이트 커튼 포스트, 3색 신호등, 조작반(ui_molding 화면·버튼·비상정지·키보드 선반), 안전 입간판과 바닥 안전선이 포함됩니다. 크기 8.800 x 4.400 x 2.770 m · 삼각형 36,796개 · 오브젝트 260개 · 재질 24개 · PBR 텍스처 14세트(alu_brushed·anodized·brass·chrome·formcrete·grille·iron·powder_black·powderw·rubber·slotted·steel_brushed·sticker·ui_molding). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-71-industrial-injection-molding-machine · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 사출 성형 공장·제조 설비 아키비즈, 산업 시뮬레이션, 게임·VR 환경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "사출성형기",
+        "사출기",
+        "성형기",
+        "유압사출기",
+        "금형",
+        "타이바",
+        "토글",
+        "호퍼",
+        "산업기계",
+        "플라스틱",
+        "제조설비",
+        "아키비즈",
+        "Injection Molding Machine",
+        "Injection Moulding",
+        "Hydraulic Press",
+        "Clamping Unit",
+        "Industrial Machinery",
+        "Manufacturing",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/industrial-injection-molding-machine",
+      "previews": [],
+      "specs": {
+        "triangles": 36796,
+        "objects": 260,
+        "materials": 24,
+        "dimensions_mm": [
+          8800,
+          4400,
+          2770
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "anodized",
+          "brass",
+          "chrome",
+          "formcrete",
+          "grille",
+          "iron",
+          "powder_black",
+          "powderw",
+          "rubber",
+          "slotted",
+          "steel_brushed",
+          "sticker",
+          "ui_molding"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "props-71-industrial-injection-molding-machine",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/props-71-industrial-injection-molding-machine",
+        "release_id": 489843795,
+        "title": "대형 산업용 사출 성형기 (Industrial Hydraulic Toggle-Clamp Injection Moulding Machine (IM-450)) — 원본 36,796 tris · 2K PBR",
+        "published_at": "2026-12-20T08:42:45Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "props-71-industrial-injection-molding-machine.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 36,796 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine.glb",
+          "size": 6842060,
+          "sha256": "fe90881ccec7404d9ecda53796bdc736612607681a0b2e77adbd57a91d725640",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5a7aed64-7912-47ce-a3ef-abaee9f4ea63?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A14Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A59Z&ske=2026-12-20T09%3A23%3A14Z&sks=b&skv=2018-11-09&sig=ey%2B8VizTsBIbU7Q45E%2BA1uMGxTwGe%2FPAGocv7WlOUg0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjQ4NSwibmJmIjoxNzk3NzU2MTg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lCQJbmmYzwri8U-uUsdzPpkU3YA4EXfMJjlqUJX_1GE&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6842060,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:43:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-71-industrial-injection-molding-machine_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine_gltf.zip",
+          "size": 6699207,
+          "sha256": "f9d918b54aa1de349017b44bb8baaa70a2f46be41f8d8746857ae42941970c15",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2df8f6d8-bce6-4fc0-af54-c0bf5d988293?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A25%3A45Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A43Z&ske=2026-12-20T09%3A25%3A45Z&sks=b&skv=2018-11-09&sig=cAloUW6W9Vo%2FE0b%2BoFKc91lsGBYkHdkCfKVP4noR3uc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjQ4NiwibmJmIjoxNzk3NzU2MTg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ukf0C6tq70c4eQiKgQxq3kEExAofslJLc7GWmcIp8gE&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6699207,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:43:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-71-industrial-injection-molding-machine.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 36,796 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine.blend",
+          "size": 5750418,
+          "sha256": "cef9cf81d92fc933e68a62a49322b2610bc20e50703145dcad9c1c6f60133c1b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4205f81b-5f65-455e-a248-e003f17e50d3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A28Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A26%3A00Z&ske=2026-12-20T09%3A26%3A28Z&sks=b&skv=2018-11-09&sig=Af%2Bea6krmrEt3BM22r8idYmVDO4WMCb6DswoJ3ifILM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjQ4NiwibmJmIjoxNzk3NzU2MTg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ukf0C6tq70c4eQiKgQxq3kEExAofslJLc7GWmcIp8gE&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5750418,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:43:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-71-industrial-injection-molding-machine.fbx",
+          "format": "FBX",
+          "description": "FBX · 36,796 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine.fbx",
+          "size": 1371612,
+          "sha256": "5258982be6e5395aa6e5e66606f6edbfed3a66770f8660cdd893e8d8dd2e3d87",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9464b532-024a-4406-b002-e60c4e896b0f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A24Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A33Z&ske=2026-12-20T09%3A23%3A24Z&sks=b&skv=2018-11-09&sig=QTjyRAx55Ha6UZ%2FukiOeVqZac%2BqALNfxkRKvgDaKGTw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjQ4NiwibmJmIjoxNzk3NzU2MTg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ukf0C6tq70c4eQiKgQxq3kEExAofslJLc7GWmcIp8gE&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1371612,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:43:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-71-industrial-injection-molding-machine.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 36,796 삼각형 · UV/노멀 · mtllib props-71-industrial-injection-molding-machine.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine.obj",
+          "size": 2818371,
+          "sha256": "c8ee3f8c4d813e93a47bf35d2f300d53d4d189be22d06fa3c430537c7f7b2d9a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7918eaef-468d-459c-a06c-05e330115f1d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A27%3A01Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A26%3A33Z&ske=2026-12-20T09%3A27%3A01Z&sks=b&skv=2018-11-09&sig=wbnv7HhAKqTx9AGuLjQKrd7yXuRa4u19AOqTFtet9kM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjQ4NywibmJmIjoxNzk3NzU2MTg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UK2CIV0yg9YO7OrIluEcaxNkj9Wem_n6bJTpJQFxd9c&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2818371,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:43:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-71-industrial-injection-molding-machine.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine.mtl",
+          "size": 4820,
+          "sha256": "33016144e7cd340cd657ea85c665d11118e237bbef2496703af7c16c95403b18",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b44ef8b1-7e73-48db-9f29-462648d1c4e1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A25Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A39Z&ske=2026-12-20T09%3A26%3A25Z&sks=b&skv=2018-11-09&sig=eEaCNvZooZOynLArykT%2FxirRiXThOQiurmdfl9NQ25s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjQ4NywibmJmIjoxNzk3NzU2MTg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UK2CIV0yg9YO7OrIluEcaxNkj9Wem_n6bJTpJQFxd9c&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4820,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:43:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-71-industrial-injection-molding-machine.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 36,796 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine.stl",
+          "size": 1839884,
+          "sha256": "14cc9c0c7619e9d7524caa9aca6dfc8daa18bfe9ad6a426ef85bb2de6c3503e7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/870e8473-2f7d-461a-b507-724514e62cbb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A17Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A39Z&ske=2026-12-20T09%3A23%3A17Z&sks=b&skv=2018-11-09&sig=O7FOAVkmen3QhHBF0dink%2FpTPObbZgU9OoVkat0GGOo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjQ4NywibmJmIjoxNzk3NzU2MTg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UK2CIV0yg9YO7OrIluEcaxNkj9Wem_n6bJTpJQFxd9c&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1839884,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:43:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-71-industrial-injection-molding-machine_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine_textures_2k.zip",
+          "size": 6447271,
+          "sha256": "63c7cb417f8304c043de4591168f1b23fe8bcca9d00cd49209460dadc03da729",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f686f8a6-8fb3-4135-9e94-83710ef9058a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A05Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A42Z&ske=2026-12-20T09%3A23%3A05Z&sks=b&skv=2018-11-09&sig=slSbdlA7vLvffx2IGIInWT1YNzBuGa25mLcDtTOd78A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjQ4OCwibmJmIjoxNzk3NzU2MTg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Hy4C-UdrojYngOFRqyfcPOFnP3-J9byJXNljmJ2Ebc0&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6447271,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:43:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "props-71-industrial-injection-molding-machine_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine_complete.zip",
+          "size": 18568950,
+          "sha256": "73aed852d574c40f36e0268cc05b14eb84f7c56b95188d1b5e14f894a68cc7be",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/795a94b2-4042-4970-b133-b2579e372f3f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A04Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A50Z&ske=2026-12-20T09%3A26%3A04Z&sks=b&skv=2018-11-09&sig=C5I%2B1fuUQuWQ0BpxdOmvMBa2dDX6rYZu7xOfcsdlv4U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Nzk4OCwibmJmIjoxNzk3NzU2MTg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.cSRyiCCgfksPW6S7L-h8jqhCmboSzv2XXTK6TktVMNA&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 18568950,
+            "size_matches": true,
+            "checked_at": "2026-12-20T08:43:08Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "props-71-industrial-injection-molding-machine.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 36,796 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine.glb",
+            "size": 6842060,
+            "sha256": "fe90881ccec7404d9ecda53796bdc736612607681a0b2e77adbd57a91d725640",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5a7aed64-7912-47ce-a3ef-abaee9f4ea63?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A14Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A59Z&ske=2026-12-20T09%3A23%3A14Z&sks=b&skv=2018-11-09&sig=ey%2B8VizTsBIbU7Q45E%2BA1uMGxTwGe%2FPAGocv7WlOUg0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjQ4NSwibmJmIjoxNzk3NzU2MTg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lCQJbmmYzwri8U-uUsdzPpkU3YA4EXfMJjlqUJX_1GE&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6842060,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:43:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "props-71-industrial-injection-molding-machine_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine_gltf.zip",
+            "size": 6699207,
+            "sha256": "f9d918b54aa1de349017b44bb8baaa70a2f46be41f8d8746857ae42941970c15",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2df8f6d8-bce6-4fc0-af54-c0bf5d988293?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A25%3A45Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A43Z&ske=2026-12-20T09%3A25%3A45Z&sks=b&skv=2018-11-09&sig=cAloUW6W9Vo%2FE0b%2BoFKc91lsGBYkHdkCfKVP4noR3uc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjQ4NiwibmJmIjoxNzk3NzU2MTg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ukf0C6tq70c4eQiKgQxq3kEExAofslJLc7GWmcIp8gE&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6699207,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:43:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "props-71-industrial-injection-molding-machine.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 36,796 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine.blend",
+            "size": 5750418,
+            "sha256": "cef9cf81d92fc933e68a62a49322b2610bc20e50703145dcad9c1c6f60133c1b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4205f81b-5f65-455e-a248-e003f17e50d3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A28Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A26%3A00Z&ske=2026-12-20T09%3A26%3A28Z&sks=b&skv=2018-11-09&sig=Af%2Bea6krmrEt3BM22r8idYmVDO4WMCb6DswoJ3ifILM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjQ4NiwibmJmIjoxNzk3NzU2MTg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ukf0C6tq70c4eQiKgQxq3kEExAofslJLc7GWmcIp8gE&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5750418,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:43:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "props-71-industrial-injection-molding-machine.fbx",
+            "format": "FBX",
+            "description": "FBX · 36,796 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine.fbx",
+            "size": 1371612,
+            "sha256": "5258982be6e5395aa6e5e66606f6edbfed3a66770f8660cdd893e8d8dd2e3d87",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9464b532-024a-4406-b002-e60c4e896b0f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A24Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A33Z&ske=2026-12-20T09%3A23%3A24Z&sks=b&skv=2018-11-09&sig=QTjyRAx55Ha6UZ%2FukiOeVqZac%2BqALNfxkRKvgDaKGTw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjQ4NiwibmJmIjoxNzk3NzU2MTg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ukf0C6tq70c4eQiKgQxq3kEExAofslJLc7GWmcIp8gE&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1371612,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:43:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "props-71-industrial-injection-molding-machine.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 36,796 삼각형 · UV/노멀 · mtllib props-71-industrial-injection-molding-machine.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine.obj",
+            "size": 2818371,
+            "sha256": "c8ee3f8c4d813e93a47bf35d2f300d53d4d189be22d06fa3c430537c7f7b2d9a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7918eaef-468d-459c-a06c-05e330115f1d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A27%3A01Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A26%3A33Z&ske=2026-12-20T09%3A27%3A01Z&sks=b&skv=2018-11-09&sig=wbnv7HhAKqTx9AGuLjQKrd7yXuRa4u19AOqTFtet9kM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjQ4NywibmJmIjoxNzk3NzU2MTg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UK2CIV0yg9YO7OrIluEcaxNkj9Wem_n6bJTpJQFxd9c&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2818371,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:43:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "props-71-industrial-injection-molding-machine.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine.mtl",
+            "size": 4820,
+            "sha256": "33016144e7cd340cd657ea85c665d11118e237bbef2496703af7c16c95403b18",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b44ef8b1-7e73-48db-9f29-462648d1c4e1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A25Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A39Z&ske=2026-12-20T09%3A26%3A25Z&sks=b&skv=2018-11-09&sig=eEaCNvZooZOynLArykT%2FxirRiXThOQiurmdfl9NQ25s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjQ4NywibmJmIjoxNzk3NzU2MTg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UK2CIV0yg9YO7OrIluEcaxNkj9Wem_n6bJTpJQFxd9c&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4820,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:43:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "props-71-industrial-injection-molding-machine.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 36,796 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine.stl",
+            "size": 1839884,
+            "sha256": "14cc9c0c7619e9d7524caa9aca6dfc8daa18bfe9ad6a426ef85bb2de6c3503e7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/870e8473-2f7d-461a-b507-724514e62cbb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A17Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A39Z&ske=2026-12-20T09%3A23%3A17Z&sks=b&skv=2018-11-09&sig=O7FOAVkmen3QhHBF0dink%2FpTPObbZgU9OoVkat0GGOo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjQ4NywibmJmIjoxNzk3NzU2MTg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.UK2CIV0yg9YO7OrIluEcaxNkj9Wem_n6bJTpJQFxd9c&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1839884,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:43:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "props-71-industrial-injection-molding-machine_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine_textures_2k.zip",
+            "size": 6447271,
+            "sha256": "63c7cb417f8304c043de4591168f1b23fe8bcca9d00cd49209460dadc03da729",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f686f8a6-8fb3-4135-9e94-83710ef9058a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A23%3A05Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A22%3A42Z&ske=2026-12-20T09%3A23%3A05Z&sks=b&skv=2018-11-09&sig=slSbdlA7vLvffx2IGIInWT1YNzBuGa25mLcDtTOd78A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1NjQ4OCwibmJmIjoxNzk3NzU2MTg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Hy4C-UdrojYngOFRqyfcPOFnP3-J9byJXNljmJ2Ebc0&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6447271,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:43:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "props-71-industrial-injection-molding-machine_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/props-71-industrial-injection-molding-machine/props-71-industrial-injection-molding-machine_complete.zip",
+            "size": 18568950,
+            "sha256": "73aed852d574c40f36e0268cc05b14eb84f7c56b95188d1b5e14f894a68cc7be",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/795a94b2-4042-4970-b133-b2579e372f3f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-20T09%3A26%3A04Z&rscd=attachment%3B+filename%3Dprops-71-industrial-injection-molding-machine_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-20T08%3A25%3A50Z&ske=2026-12-20T09%3A26%3A04Z&sks=b&skv=2018-11-09&sig=C5I%2B1fuUQuWQ0BpxdOmvMBa2dDX6rYZu7xOfcsdlv4U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzc1Nzk4OCwibmJmIjoxNzk3NzU2MTg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.cSRyiCCgfksPW6S7L-h8jqhCmboSzv2XXTK6TktVMNA&response-content-disposition=attachment%3B%20filename%3Dprops-71-industrial-injection-molding-machine_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 18568950,
+              "size_matches": true,
+              "checked_at": "2026-12-20T08:43:08Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-20T08:43:08Z"
     }
   ]
 }
