@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T04:48:50Z",
+  "updated_at": "2026-12-21T04:49:35Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -155004,6 +155004,456 @@
         ]
       },
       "updated_at": "2026-12-21T04:48:50Z"
+    },
+    {
+      "id": "industrial-warehouse-agv-charging-sorting-lane-module",
+      "index": 96,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "산업용 물류 로봇 AGV 충전·분류 레인 모듈",
+        "en": "Industrial Warehouse AGV Charging and Sorting Lane Module"
+      },
+      "description": "산업용 물류 로봇 AGV 충전·분류 레인 모듈(Industrial Warehouse AGV Charging and Sorting Lane Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 4440 mm(그리드 2 m, 정면 -Y 개방 실내) 산업용 물류 로봇 AGV 충전·분류 레인 모듈입니다. 에폭시 바닥(노란 AGV 차선·점선·안전 스타프), 골판 후면 벽·측면 벽·강철 트러스 지붕·고천장 LED 조명, 고층 팔레트 랙(기둥·주황 빔·X자 브레이스·팔레트·적재 박스·보호대), 중앙 롤러 컨베이어(측판·발광 띠·롤러 40개·지지 다리·택배 박스·토트·테이프·바코드), 바코드 스캔 아치(카메라·렌즈·LED), 다이버터 푸셔 2기, AGV 4대(AGV-01 충전 중·AGV-02 토트 운반·AGV-03 팔레트 운반·AGV-04 박스 운반: 섀시·상판·데크·범퍼·전조등·후미등·측면등·라이다·비콘·바퀴), 충전독 2기(스크린·표시등·헤드·콘센트·케이블·게이지·C-01/C-02 베이 라인), 분류 슈트 3기(경사판·토트 카트·번호판)와 대형 분류통, AGV 현황 단말기·벽면 대형 현황판·「SORTING LANE A-01 분류 레인」 간판·행잉 사인·안전 볼라드 8기·위치 마커가 포함됩니다. 크기 8.000 x 8.010 x 4.440 m · 삼각형 54,722개 · 오브젝트 539개 · 재질 34개 · PBR 텍스처 12세트(agv_screen·alu_brushed·cardboard·castcrete·conveyor_belt·corrug·harbor_plank·hazardstripe·insul_panel·polcrete·steel_brushed·warehouse_epoxy). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-96-industrial-warehouse-agv-charging-sorting-lane-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 스마트 물류창고·자동화 공장 시각화, 산업 게임 배경, AGV·AMR 시뮬레이션 용도로 사용할 수 있습니다.",
+      "tags": [
+        "물류",
+        "창고",
+        "AGV",
+        "로봇",
+        "충전",
+        "분류",
+        "컨베이어",
+        "팔레트랙",
+        "토트",
+        "택배",
+        "자동화",
+        "모듈형",
+        "Warehouse",
+        "Logistics",
+        "AGV",
+        "Robot",
+        "Charging Dock",
+        "Sorting",
+        "Conveyor",
+        "Pallet Rack",
+        "Tote",
+        "Automation",
+        "Industrial",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/industrial-warehouse-agv-charging-sorting-lane-module",
+      "previews": [],
+      "specs": {
+        "triangles": 54722,
+        "objects": 539,
+        "materials": 34,
+        "dimensions_mm": [
+          8000,
+          8010,
+          4440
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "agv_screen",
+          "alu_brushed",
+          "cardboard",
+          "castcrete",
+          "conveyor_belt",
+          "corrug",
+          "harbor_plank",
+          "hazardstripe",
+          "insul_panel",
+          "polcrete",
+          "steel_brushed",
+          "warehouse_epoxy"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-96-industrial-warehouse-agv-charging-sorting-lane-module",
+        "release_id": 490717329,
+        "title": "산업용 물류 로봇 AGV 충전·분류 레인 모듈 (Industrial Warehouse AGV Charging and Sorting Lane Module) — 원본 54,722 tris · 2K PBR",
+        "published_at": "2026-12-21T04:49:08Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 54,722 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module.glb",
+          "size": 7326880,
+          "sha256": "ece44cb4b3a302ff1e546a30db0686195312e741eeb9925700989857f037800b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1293f398-3e30-4efd-85d8-449c1b848d3b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A31%3A51Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A31%3A04Z&ske=2026-12-21T05%3A31%3A51Z&sks=b&skv=2018-11-09&sig=Q3eplHg%2BT%2BnVR6iQ3xJ0Km26jR9AsIJSEF%2BZHb56x0g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODg3MSwibmJmIjoxNzk3ODI4NTcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.g61gD6RKvAWnKII9JvEyk2b8kd0RBkMFeeWFtSV2neE&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7326880,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:49:31Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module_gltf.zip",
+          "size": 7372019,
+          "sha256": "dbf0757293f55e9d1a88b53347d4f7b18048d4c566efdc03e392c8e07f554ce6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7463dece-51ce-46e4-a195-ea7225ccce38?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A41%3A56Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A41%3A01Z&ske=2026-12-21T05%3A41%3A56Z&sks=b&skv=2018-11-09&sig=gRR5eqd7JwRwTHi2jnP8u%2BQqPrjEHwNBpLQSL0YAUNI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODg3MiwibmJmIjoxNzk3ODI4NTcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mX_sTR-sH5kZ3I4wbH_XWvIVE-2Xkgc_w7muoo7SiqE&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7372019,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:49:31Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 54,722 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module.blend",
+          "size": 5995119,
+          "sha256": "4361e21e60950c8d4bd0796e8f4837730ff1e7a37157f1ee28c46b885c233feb",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d4640b0d-c458-493e-88ce-5f861c2ec9b8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A46%3A44Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A45%3A48Z&ske=2026-12-21T05%3A46%3A44Z&sks=b&skv=2018-11-09&sig=JSbyt9bGMcTrYxVAJG2HWoG7xHkdBt2qlMWiqlkxIbI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODg3MiwibmJmIjoxNzk3ODI4NTcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mX_sTR-sH5kZ3I4wbH_XWvIVE-2Xkgc_w7muoo7SiqE&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5995119,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:49:32Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 54,722 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module.fbx",
+          "size": 2357996,
+          "sha256": "d0110827ecd572f2eb89060c0257975760ea3639906c09fdc35576cb8e90bcf4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8dfd2047-c1fc-4a81-9767-e23fe8b9c015?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A26%3A50Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A26%3A10Z&ske=2026-12-21T05%3A26%3A50Z&sks=b&skv=2018-11-09&sig=E%2FW7wqPAzd6iGDOR4YJwOYJIyLhL6bQcB1Iqf2tENjo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODg3MywibmJmIjoxNzk3ODI4NTczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.__8tUIWmu38Nd5g7fFY13mzJx1KBSs8f5P-EG4iNoMo&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2357996,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:49:33Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 54,722 삼각형 · UV/노멀 · mtllib arch-96-industrial-warehouse-agv-charging-sorting-lane-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module.obj",
+          "size": 4352542,
+          "sha256": "29e03352a7ceb0174d9acd5c6b02f9374a5710c8d7a61e7a7cd99c9c1e78b3da",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/233f0b97-40e3-4e67-9da2-4b85ad77b66c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A33%3A20Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A32%3A27Z&ske=2026-12-21T05%3A33%3A20Z&sks=b&skv=2018-11-09&sig=CCTjGlCVvdPlWxIWHULs76VsOIMlQqhNWEErwhA75N4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODg3MywibmJmIjoxNzk3ODI4NTczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.__8tUIWmu38Nd5g7fFY13mzJx1KBSs8f5P-EG4iNoMo&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4352542,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:49:33Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module.mtl",
+          "size": 6131,
+          "sha256": "0b8f2113d3e1ffefa7050dc3df2561942eea248bea0b6c12e2b5c8f8d3d6b602",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e7a3d87b-1664-453b-aaa9-65ea8fb2cd54?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A32%3A13Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A31%3A49Z&ske=2026-12-21T05%3A32%3A13Z&sks=b&skv=2018-11-09&sig=FPkgOEP1fXUW62wE%2Fr8zbkhVwhv5ikukTt3kqdTG1VU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODg3NCwibmJmIjoxNzk3ODI4NTc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.G8K-JfgOBynZ2Xv35gBb_bjIOeUpKghv1SyB-s0cAbo&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6131,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:49:33Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 54,722 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module.stl",
+          "size": 2736184,
+          "sha256": "16f0995da73722640e89d87ee9f8b132532e26991030a7b43ef4e8440768d050",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/75a71a4a-6668-4ba7-9e7e-cbb5f2598410?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A29%3A48Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A28%3A52Z&ske=2026-12-21T05%3A29%3A48Z&sks=b&skv=2018-11-09&sig=bF3aNpLz8NcPoxfR4xhaTvaXw6xb9ZEJxMxHWfQwkK4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODg3NCwibmJmIjoxNzk3ODI4NTc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.G8K-JfgOBynZ2Xv35gBb_bjIOeUpKghv1SyB-s0cAbo&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2736184,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:49:34Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module_textures_2k.zip",
+          "size": 7054048,
+          "sha256": "0779b0e8b119a4a66634de392989121703971ef5a862be75749ba2805656a870",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9209aced-8c3a-4187-b07a-7ee5c0680084?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A43%3A52Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A43%3A25Z&ske=2026-12-21T05%3A43%3A52Z&sks=b&skv=2018-11-09&sig=hsfCWqn0mHEHkAJALNDAYlA0vihW1ew%2FgpLXpsF5Hxc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODg3NSwibmJmIjoxNzk3ODI4NTc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gV4wsD8e6PvDfpxz3PaqJEidi6hOPUzdoIZgc-S92uw&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7054048,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:49:34Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module_complete.zip",
+          "size": 20348350,
+          "sha256": "69e3b19be4c4d522e6b6087ac7941c5cbe47f04ec04fcfbf2c01d071be3b731a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d0ae9dac-d4a0-4e1b-b76f-9a829ddf8103?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A33%3A37Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A33%3A04Z&ske=2026-12-21T05%3A33%3A37Z&sks=b&skv=2018-11-09&sig=dRKQmwZ92ssYMKYZ4QKPjs9THkdLWqLOtDmXLDpMbHA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzMDM3NSwibmJmIjoxNzk3ODI4NTc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KNloIWV4GajFmPobeIkscM_btwRe1XLb_t9KiSeqpFs&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 20348350,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:49:35Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 54,722 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module.glb",
+            "size": 7326880,
+            "sha256": "ece44cb4b3a302ff1e546a30db0686195312e741eeb9925700989857f037800b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1293f398-3e30-4efd-85d8-449c1b848d3b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A31%3A51Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A31%3A04Z&ske=2026-12-21T05%3A31%3A51Z&sks=b&skv=2018-11-09&sig=Q3eplHg%2BT%2BnVR6iQ3xJ0Km26jR9AsIJSEF%2BZHb56x0g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODg3MSwibmJmIjoxNzk3ODI4NTcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.g61gD6RKvAWnKII9JvEyk2b8kd0RBkMFeeWFtSV2neE&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7326880,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:49:31Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module_gltf.zip",
+            "size": 7372019,
+            "sha256": "dbf0757293f55e9d1a88b53347d4f7b18048d4c566efdc03e392c8e07f554ce6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7463dece-51ce-46e4-a195-ea7225ccce38?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A41%3A56Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A41%3A01Z&ske=2026-12-21T05%3A41%3A56Z&sks=b&skv=2018-11-09&sig=gRR5eqd7JwRwTHi2jnP8u%2BQqPrjEHwNBpLQSL0YAUNI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODg3MiwibmJmIjoxNzk3ODI4NTcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mX_sTR-sH5kZ3I4wbH_XWvIVE-2Xkgc_w7muoo7SiqE&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7372019,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:49:31Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 54,722 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module.blend",
+            "size": 5995119,
+            "sha256": "4361e21e60950c8d4bd0796e8f4837730ff1e7a37157f1ee28c46b885c233feb",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d4640b0d-c458-493e-88ce-5f861c2ec9b8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A46%3A44Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A45%3A48Z&ske=2026-12-21T05%3A46%3A44Z&sks=b&skv=2018-11-09&sig=JSbyt9bGMcTrYxVAJG2HWoG7xHkdBt2qlMWiqlkxIbI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODg3MiwibmJmIjoxNzk3ODI4NTcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mX_sTR-sH5kZ3I4wbH_XWvIVE-2Xkgc_w7muoo7SiqE&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5995119,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:49:32Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 54,722 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module.fbx",
+            "size": 2357996,
+            "sha256": "d0110827ecd572f2eb89060c0257975760ea3639906c09fdc35576cb8e90bcf4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8dfd2047-c1fc-4a81-9767-e23fe8b9c015?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A26%3A50Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A26%3A10Z&ske=2026-12-21T05%3A26%3A50Z&sks=b&skv=2018-11-09&sig=E%2FW7wqPAzd6iGDOR4YJwOYJIyLhL6bQcB1Iqf2tENjo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODg3MywibmJmIjoxNzk3ODI4NTczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.__8tUIWmu38Nd5g7fFY13mzJx1KBSs8f5P-EG4iNoMo&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2357996,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:49:33Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 54,722 삼각형 · UV/노멀 · mtllib arch-96-industrial-warehouse-agv-charging-sorting-lane-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module.obj",
+            "size": 4352542,
+            "sha256": "29e03352a7ceb0174d9acd5c6b02f9374a5710c8d7a61e7a7cd99c9c1e78b3da",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/233f0b97-40e3-4e67-9da2-4b85ad77b66c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A33%3A20Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A32%3A27Z&ske=2026-12-21T05%3A33%3A20Z&sks=b&skv=2018-11-09&sig=CCTjGlCVvdPlWxIWHULs76VsOIMlQqhNWEErwhA75N4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODg3MywibmJmIjoxNzk3ODI4NTczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.__8tUIWmu38Nd5g7fFY13mzJx1KBSs8f5P-EG4iNoMo&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4352542,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:49:33Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module.mtl",
+            "size": 6131,
+            "sha256": "0b8f2113d3e1ffefa7050dc3df2561942eea248bea0b6c12e2b5c8f8d3d6b602",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e7a3d87b-1664-453b-aaa9-65ea8fb2cd54?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A32%3A13Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A31%3A49Z&ske=2026-12-21T05%3A32%3A13Z&sks=b&skv=2018-11-09&sig=FPkgOEP1fXUW62wE%2Fr8zbkhVwhv5ikukTt3kqdTG1VU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODg3NCwibmJmIjoxNzk3ODI4NTc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.G8K-JfgOBynZ2Xv35gBb_bjIOeUpKghv1SyB-s0cAbo&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6131,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:49:33Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 54,722 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module.stl",
+            "size": 2736184,
+            "sha256": "16f0995da73722640e89d87ee9f8b132532e26991030a7b43ef4e8440768d050",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/75a71a4a-6668-4ba7-9e7e-cbb5f2598410?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A29%3A48Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A28%3A52Z&ske=2026-12-21T05%3A29%3A48Z&sks=b&skv=2018-11-09&sig=bF3aNpLz8NcPoxfR4xhaTvaXw6xb9ZEJxMxHWfQwkK4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODg3NCwibmJmIjoxNzk3ODI4NTc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.G8K-JfgOBynZ2Xv35gBb_bjIOeUpKghv1SyB-s0cAbo&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2736184,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:49:34Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module_textures_2k.zip",
+            "size": 7054048,
+            "sha256": "0779b0e8b119a4a66634de392989121703971ef5a862be75749ba2805656a870",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9209aced-8c3a-4187-b07a-7ee5c0680084?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A43%3A52Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A43%3A25Z&ske=2026-12-21T05%3A43%3A52Z&sks=b&skv=2018-11-09&sig=hsfCWqn0mHEHkAJALNDAYlA0vihW1ew%2FgpLXpsF5Hxc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODg3NSwibmJmIjoxNzk3ODI4NTc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gV4wsD8e6PvDfpxz3PaqJEidi6hOPUzdoIZgc-S92uw&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7054048,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:49:34Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-96-industrial-warehouse-agv-charging-sorting-lane-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-96-industrial-warehouse-agv-charging-sorting-lane-module/arch-96-industrial-warehouse-agv-charging-sorting-lane-module_complete.zip",
+            "size": 20348350,
+            "sha256": "69e3b19be4c4d522e6b6087ac7941c5cbe47f04ec04fcfbf2c01d071be3b731a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d0ae9dac-d4a0-4e1b-b76f-9a829ddf8103?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A33%3A37Z&rscd=attachment%3B+filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A33%3A04Z&ske=2026-12-21T05%3A33%3A37Z&sks=b&skv=2018-11-09&sig=dRKQmwZ92ssYMKYZ4QKPjs9THkdLWqLOtDmXLDpMbHA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzMDM3NSwibmJmIjoxNzk3ODI4NTc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KNloIWV4GajFmPobeIkscM_btwRe1XLb_t9KiSeqpFs&response-content-disposition=attachment%3B%20filename%3Darch-96-industrial-warehouse-agv-charging-sorting-lane-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 20348350,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:49:35Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T04:49:35Z"
     }
   ],
   "modular_standard": {
