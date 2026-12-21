@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:50:28Z",
+  "updated_at": "2026-12-21T08:51:19Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -46920,6 +46920,457 @@
         ],
         "schema": "schema/ancient-roman-amphitheater-arch-seating-corner-module.json"
       }
+    },
+    {
+      "id": "sci-fi-spaceport-monorail-platform-checkpoint-gate-module",
+      "index": 12,
+      "category": "sci-fi",
+      "category_ko": "SF",
+      "name": {
+        "ko": "SF 우주항만 모노레일 승강장·검문 게이트 모듈",
+        "en": "Sci-Fi Spaceport Monorail Platform and Checkpoint Gate Module"
+      },
+      "description": "SF 우주항만 모노레일 승강장·검문 게이트 모듈(Sci-Fi Spaceport Monorail Platform and Checkpoint Gate Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 4540 mm(그리드 2 m, 정면 -Y) SF 우주항만 모노레일 승강장·검문 게이트 모듈입니다. SF 패널 바닥과 청록 유도선·노란 점자 안전선·승강장 단차, 가이드웨이 빔·커버·가이드레일·흑색 궤도 베드, 흰색·틸 모노레일 차량(차체·루프·전면 유리·전조등·범퍼·행선표시·도어·하부 스커트·공조기), 갠트리 포털 2기(기둥·상부빔·발광띠·조명)와 종빔, 반높이 스크린도어(기둥 10기·틸 유리 패널·하부/상부틀·발광선·탑승문 사인), 후벽 패널과 대형 출발안내판(ui_monorail: ORBITAL PORT MONORAIL)·보조 안내판·배관·소화전함, 3레인 검문 게이트(페데스탈 4기·유리 플랩·LED·독자·유리벽·트러스 간판), 신체 스캔 아치(BODY SCAN), 발권기 2대·스탠션 5기, 벤치 3개·짐 트롤리·여행가방·더플백·화물 컨테이너, 서비스봇, 분리수거함, 행잉사인 2기와 「COSMIC」급SF 조명이 포함됩니다. 크기 8.000 x 8.010 x 4.540 m · 삼각형 62,300개 · 오브젝트 298개 · 재질 31개 · PBR 텍스처 13세트(alu_brushed·castcrete·chrome·hazardstripe·insul_panel·leather·monorail_hull·platform_tactile·rubber·scifi_floor·scifi_panel·steel_brushed·ui_monorail). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 SF 우주항만·모노레일 승강장 게임 배경, 사이버펑크 교통 허브 시각화, 미래 검문소 연출 용도로 사용할 수 있습니다.",
+      "tags": [
+        "SF",
+        "우주항만",
+        "모노레일",
+        "승강장",
+        "검문소",
+        "게이트",
+        "스크린도어",
+        "스캐너",
+        "발권기",
+        "우주항",
+        "미래",
+        "모듈형",
+        "Sci-Fi",
+        "Spaceport",
+        "Monorail",
+        "Platform",
+        "Checkpoint",
+        "Gate",
+        "Screen Door",
+        "Scanner",
+        "Departure Board",
+        "Futuristic",
+        "Modular",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-spaceport-monorail-platform-checkpoint-gate-module",
+      "previews": [],
+      "specs": {
+        "triangles": 62300,
+        "objects": 298,
+        "materials": 31,
+        "dimensions_mm": [
+          8000,
+          8010,
+          4540
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "castcrete",
+          "chrome",
+          "hazardstripe",
+          "insul_panel",
+          "leather",
+          "monorail_hull",
+          "platform_tactile",
+          "rubber",
+          "scifi_floor",
+          "scifi_panel",
+          "steel_brushed",
+          "ui_monorail"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module",
+        "release_id": 490924064,
+        "title": "SF 우주항만 모노레일 승강장·검문 게이트 모듈 (Sci-Fi Spaceport Monorail Platform and Checkpoint Gate Module) — 원본 62,300 tris · 2K PBR",
+        "published_at": "2026-12-21T08:50:51Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 62,300 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.glb",
+          "size": 8153916,
+          "sha256": "7f6def40a273fc3a565345fc5012591efb6c46029233c9f3aa6030e95655b1cf",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/83b36bb0-2613-4f83-9901-50f3a64d0fe9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A41Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A38Z&ske=2026-12-21T09%3A43%3A41Z&sks=b&skv=2018-11-09&sig=0IYVf6sDeEx9Sya0OiEp53icj9AoVUF8AwngqK1r7EA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzM3NSwibmJmIjoxNzk3ODQzMDc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RnFrrsurWE0_AGJ1gJiBeCM60EhxSTn2j1D0WyLh7xU&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 8153916,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:51:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_gltf.zip",
+          "size": 6924355,
+          "sha256": "33e8b8d65fae6c837deb8b9ee7d5b6596bf180c68c5834b086d33ad1bc9db435",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/192333b3-1b43-4ecc-b21a-252523c2a774?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A04Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A34Z&ske=2026-12-21T09%3A41%3A04Z&sks=b&skv=2018-11-09&sig=8TeG9UbV4y0dTyYMHr9LOuSNa%2Bi%2FvP9hzLvLFDt%2BoQg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzM3NiwibmJmIjoxNzk3ODQzMDc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5-k3ESw3Fg3GGi7rRIglLp-utyz8jmjVnV4UBRlNmPM&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6924355,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:51:15Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 62,300 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.blend",
+          "size": 6814365,
+          "sha256": "5c5b80a40038cedb438c947843caaf861392955854f8269d5d50d2864fa4d208",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c72aafeb-03a3-4533-a39b-553e6a5f3c8a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A13Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A39%3A26Z&ske=2026-12-21T09%3A40%3A13Z&sks=b&skv=2018-11-09&sig=HjQdq3qjSKtCCytnTYh3mOGcuLNNhheVUBSyY7pIf6c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzM3NiwibmJmIjoxNzk3ODQzMDc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5-k3ESw3Fg3GGi7rRIglLp-utyz8jmjVnV4UBRlNmPM&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6814365,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:51:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 62,300 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.fbx",
+          "size": 1839116,
+          "sha256": "6e7dffa357461e5a7dad55f4240e246cad34d5451f8b8ea949c8f5930a66897a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3652a3b4-5be2-4df5-88ee-d5c69f100da4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A44%3A49Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A44%3A27Z&ske=2026-12-21T09%3A44%3A49Z&sks=b&skv=2018-11-09&sig=lKVgQJSM9yxoqO%2FPAUxyTlDkUSrFPE03CRmlLCFWACs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzM3NiwibmJmIjoxNzk3ODQzMDc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5-k3ESw3Fg3GGi7rRIglLp-utyz8jmjVnV4UBRlNmPM&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1839116,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:51:16Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 62,300 삼각형 · UV/노멀 · mtllib sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.obj",
+          "size": 4506897,
+          "sha256": "c096284f4a0c901c23db5525b37c7c04f75d560d7d6962dd46d2f0a772a373d0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7889fbf-cf7b-45a2-a8de-6ba576486b7c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A44%3A41Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A44%3A05Z&ske=2026-12-21T09%3A44%3A41Z&sks=b&skv=2018-11-09&sig=Wxr3jNIxCwF2EdGkYXv5TgmUeGX9PlDdZ5rNwvmq8ts%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzM3NywibmJmIjoxNzk3ODQzMDc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.xjkei-WX3T2MxNl3aosQJsPquunpJo1U3F0_kG0wLu8&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4506897,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:51:17Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.mtl",
+          "size": 5976,
+          "sha256": "c0e1d2ab26ba679ad2f9660ec6bbcdedd9676ae5d375fb9c97967567eb442cb5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a2f42223-7b32-42bd-abde-63f131f24c0c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A45%3A28Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A44%3A38Z&ske=2026-12-21T09%3A45%3A28Z&sks=b&skv=2018-11-09&sig=LCkPGufrFgtV%2F8hq4LzFF0sCDStb8bcJuqF0879csLg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzM3NywibmJmIjoxNzk3ODQzMDc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.xjkei-WX3T2MxNl3aosQJsPquunpJo1U3F0_kG0wLu8&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 5976,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:51:17Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 62,300 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.stl",
+          "size": 3115084,
+          "sha256": "54bfa131286d3a1c12319c0684d1f70198f397aa13de838b1e67b831fa8830fa",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/16f14133-92cc-4644-8310-6ee5cf1af252?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A36%3A25Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A35%3A28Z&ske=2026-12-21T09%3A36%3A25Z&sks=b&skv=2018-11-09&sig=ID%2F7A3KDaO1iCyTnj%2FFKZW9C3oD8CU%2FB0gGWbaHoJ5c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzM3NywibmJmIjoxNzk3ODQzMDc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.xjkei-WX3T2MxNl3aosQJsPquunpJo1U3F0_kG0wLu8&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3115084,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:51:17Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_textures_2k.zip",
+          "size": 6399766,
+          "sha256": "a8bf15320e1eaad24929e4f3bb73c59690ef3923bf45cdff9fcdce822e33e9fa",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a0d13ffe-4b8b-4fbd-9e98-8caf1aa8f8cd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A45%3A49Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A45%3A41Z&ske=2026-12-21T09%3A45%3A49Z&sks=b&skv=2018-11-09&sig=nbvLu0mHSEGWDJI%2Bd3e9Gd8HFflAZRVfMzTyZQv35NM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzM3OCwibmJmIjoxNzk3ODQzMDc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Bzrs29U6LsfltoH83Y4y2XE8whsWF1AYh6S6EMy1PQ0&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6399766,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:51:18Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_complete.zip",
+          "size": 21777918,
+          "sha256": "1e61b1da49cd27f6c431c4ee65decc72f863b73b701fce4ca077bc3a11689fc4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/05bf5669-32b0-4fd7-a834-4818a9c322e7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A50Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A35Z&ske=2026-12-21T09%3A40%3A50Z&sks=b&skv=2018-11-09&sig=CrsfGCxaFMm%2Bv41l34L0f%2Bo9roxLrJnhE02vnYdh5Ao%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDg3OCwibmJmIjoxNzk3ODQzMDc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wv_VNKdObdqypRONMZdkUSesaPG1CJCkoNmY8ZogETI&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 21777918,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:51:18Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 62,300 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.glb",
+            "size": 8153916,
+            "sha256": "7f6def40a273fc3a565345fc5012591efb6c46029233c9f3aa6030e95655b1cf",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/83b36bb0-2613-4f83-9901-50f3a64d0fe9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A41Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A38Z&ske=2026-12-21T09%3A43%3A41Z&sks=b&skv=2018-11-09&sig=0IYVf6sDeEx9Sya0OiEp53icj9AoVUF8AwngqK1r7EA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzM3NSwibmJmIjoxNzk3ODQzMDc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RnFrrsurWE0_AGJ1gJiBeCM60EhxSTn2j1D0WyLh7xU&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 8153916,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:51:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_gltf.zip",
+            "size": 6924355,
+            "sha256": "33e8b8d65fae6c837deb8b9ee7d5b6596bf180c68c5834b086d33ad1bc9db435",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/192333b3-1b43-4ecc-b21a-252523c2a774?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A04Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A34Z&ske=2026-12-21T09%3A41%3A04Z&sks=b&skv=2018-11-09&sig=8TeG9UbV4y0dTyYMHr9LOuSNa%2Bi%2FvP9hzLvLFDt%2BoQg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzM3NiwibmJmIjoxNzk3ODQzMDc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5-k3ESw3Fg3GGi7rRIglLp-utyz8jmjVnV4UBRlNmPM&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6924355,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:51:15Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 62,300 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.blend",
+            "size": 6814365,
+            "sha256": "5c5b80a40038cedb438c947843caaf861392955854f8269d5d50d2864fa4d208",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c72aafeb-03a3-4533-a39b-553e6a5f3c8a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A13Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A39%3A26Z&ske=2026-12-21T09%3A40%3A13Z&sks=b&skv=2018-11-09&sig=HjQdq3qjSKtCCytnTYh3mOGcuLNNhheVUBSyY7pIf6c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzM3NiwibmJmIjoxNzk3ODQzMDc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5-k3ESw3Fg3GGi7rRIglLp-utyz8jmjVnV4UBRlNmPM&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6814365,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:51:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 62,300 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.fbx",
+            "size": 1839116,
+            "sha256": "6e7dffa357461e5a7dad55f4240e246cad34d5451f8b8ea949c8f5930a66897a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3652a3b4-5be2-4df5-88ee-d5c69f100da4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A44%3A49Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A44%3A27Z&ske=2026-12-21T09%3A44%3A49Z&sks=b&skv=2018-11-09&sig=lKVgQJSM9yxoqO%2FPAUxyTlDkUSrFPE03CRmlLCFWACs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzM3NiwibmJmIjoxNzk3ODQzMDc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5-k3ESw3Fg3GGi7rRIglLp-utyz8jmjVnV4UBRlNmPM&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1839116,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:51:16Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 62,300 삼각형 · UV/노멀 · mtllib sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.obj",
+            "size": 4506897,
+            "sha256": "c096284f4a0c901c23db5525b37c7c04f75d560d7d6962dd46d2f0a772a373d0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a7889fbf-cf7b-45a2-a8de-6ba576486b7c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A44%3A41Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A44%3A05Z&ske=2026-12-21T09%3A44%3A41Z&sks=b&skv=2018-11-09&sig=Wxr3jNIxCwF2EdGkYXv5TgmUeGX9PlDdZ5rNwvmq8ts%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzM3NywibmJmIjoxNzk3ODQzMDc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.xjkei-WX3T2MxNl3aosQJsPquunpJo1U3F0_kG0wLu8&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4506897,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:51:17Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.mtl",
+            "size": 5976,
+            "sha256": "c0e1d2ab26ba679ad2f9660ec6bbcdedd9676ae5d375fb9c97967567eb442cb5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a2f42223-7b32-42bd-abde-63f131f24c0c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A45%3A28Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A44%3A38Z&ske=2026-12-21T09%3A45%3A28Z&sks=b&skv=2018-11-09&sig=LCkPGufrFgtV%2F8hq4LzFF0sCDStb8bcJuqF0879csLg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzM3NywibmJmIjoxNzk3ODQzMDc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.xjkei-WX3T2MxNl3aosQJsPquunpJo1U3F0_kG0wLu8&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 5976,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:51:17Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 62,300 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.stl",
+            "size": 3115084,
+            "sha256": "54bfa131286d3a1c12319c0684d1f70198f397aa13de838b1e67b831fa8830fa",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/16f14133-92cc-4644-8310-6ee5cf1af252?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A36%3A25Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A35%3A28Z&ske=2026-12-21T09%3A36%3A25Z&sks=b&skv=2018-11-09&sig=ID%2F7A3KDaO1iCyTnj%2FFKZW9C3oD8CU%2FB0gGWbaHoJ5c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzM3NywibmJmIjoxNzk3ODQzMDc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.xjkei-WX3T2MxNl3aosQJsPquunpJo1U3F0_kG0wLu8&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3115084,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:51:17Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_textures_2k.zip",
+            "size": 6399766,
+            "sha256": "a8bf15320e1eaad24929e4f3bb73c59690ef3923bf45cdff9fcdce822e33e9fa",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a0d13ffe-4b8b-4fbd-9e98-8caf1aa8f8cd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A45%3A49Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A45%3A41Z&ske=2026-12-21T09%3A45%3A49Z&sks=b&skv=2018-11-09&sig=nbvLu0mHSEGWDJI%2Bd3e9Gd8HFflAZRVfMzTyZQv35NM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzM3OCwibmJmIjoxNzk3ODQzMDc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Bzrs29U6LsfltoH83Y4y2XE8whsWF1AYh6S6EMy1PQ0&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6399766,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:51:18Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module/sci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_complete.zip",
+            "size": 21777918,
+            "sha256": "1e61b1da49cd27f6c431c4ee65decc72f863b73b701fce4ca077bc3a11689fc4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/05bf5669-32b0-4fd7-a834-4818a9c322e7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A50Z&rscd=attachment%3B+filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A35Z&ske=2026-12-21T09%3A40%3A50Z&sks=b&skv=2018-11-09&sig=CrsfGCxaFMm%2Bv41l34L0f%2Bo9roxLrJnhE02vnYdh5Ao%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDg3OCwibmJmIjoxNzk3ODQzMDc4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wv_VNKdObdqypRONMZdkUSesaPG1CJCkoNmY8ZogETI&response-content-disposition=attachment%3B%20filename%3Dsci-fi-12-sci-fi-spaceport-monorail-platform-checkpoint-gate-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 21777918,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:51:18Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T08:51:19Z"
     },
     {
       "id": "standing-floor-air-conditioner",
