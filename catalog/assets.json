@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T03:03:52Z",
+  "updated_at": "2026-12-21T03:04:34Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -140218,6 +140218,459 @@
         ]
       },
       "updated_at": "2026-12-21T03:03:52Z"
+    },
+    {
+      "id": "suburban-railway-crossing-barrier-track-module",
+      "index": 85,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "교외 기차 건널목·차단기 철로 모듈",
+        "en": "Suburban Railway Level Crossing and Barrier Track Module"
+      },
+      "description": "교외 기차 건널목·차단기 철로 모듈(Suburban Railway Level Crossing and Barrier Track Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 6258 mm(그리드 2 m, 정면 -Y) 교외 기차 건널목·차단기 철로 모듈입니다. 콘크리트 기초와 자갈 도상(볼라스트), 콘크리트 침목 12개와 클립, 강철 레일 2선(플랜지·웹·두부·이음판·볼트), 경사 완화 램프가 있는 2차선 아스팔트 도로(중앙선·정지선), 목재 내측 데크 8장과 고무 외측 패널·강재 앵글·안전띠·배수 홈으로 된 건널목 데크, 십자표지·점멸 적등 2기·경보기·\"철길건널목 RAILROAD CROSSING\" 명판이 있는 건널목 신호주 2기, 내려진 차단기와 올라간 차단기(모터 하우징·교대 배열 암·반사판·정지 표지), 3등 색등 철도 신호기(사다리·번호판), 전차선 전주 2기(암·애자·접촉선·조가선·행어), 목재·강관 트랙 펜스 4구간, 계전기함(안전띠·루버), \"신촌건널목 SINCHON CROSSING\" 표지, 잔디·관목·바위·풀숲 버짓이 포함됩니다. 크기 8.000 x 8.000 x 6.258 m · 삼각형 53,458개 · 오브젝트 297개 · 재질 26개 · PBR 텍스처 15세트(alu_brushed·asphalt·ballast·castcrete·charred·hazardstripe·leaf·leaf_dark·powder_black·rubber·rusty_steel·soil·steel_brushed·turf·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-85-suburban-railway-crossing-barrier-track-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 철도·교외풍 게임 배경, 교통 안전 시설물 시각화, 레벨 크로싱 디오라마 용도로 사용할 수 있습니다.",
+      "tags": [
+        "건널목",
+        "철도",
+        "기차",
+        "차단기",
+        "십자표지",
+        "레일",
+        "침목",
+        "도상",
+        "전차선",
+        "신호기",
+        "교외",
+        "모듈형",
+        "Railway Crossing",
+        "Level Crossing",
+        "Barrier Gate",
+        "Crossbuck",
+        "Rail Track",
+        "Sleeper",
+        "Ballast",
+        "Catenary",
+        "Signal",
+        "Suburban",
+        "Train",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/suburban-railway-crossing-barrier-track-module",
+      "previews": [],
+      "specs": {
+        "triangles": 53458,
+        "objects": 297,
+        "materials": 26,
+        "dimensions_mm": [
+          8000,
+          8000,
+          6258
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "asphalt",
+          "ballast",
+          "castcrete",
+          "charred",
+          "hazardstripe",
+          "leaf",
+          "leaf_dark",
+          "powder_black",
+          "rubber",
+          "rusty_steel",
+          "soil",
+          "steel_brushed",
+          "turf",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-85-suburban-railway-crossing-barrier-track-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-85-suburban-railway-crossing-barrier-track-module",
+        "release_id": 490645218,
+        "title": "교외 기차 건널목·차단기 철로 모듈 (Suburban Railway Level Crossing and Barrier Track Module) — 원본 53,458 tris · 2K PBR",
+        "published_at": "2026-12-21T03:04:07Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-85-suburban-railway-crossing-barrier-track-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 53,458 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module.glb",
+          "size": 12476108,
+          "sha256": "61a22c8e5c282c82ffc64cf5befd1d2f8b4e17a5271d35147228ba64321b6fd3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8baa93a6-7390-42ab-9196-66e352e80284?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A49%3A44Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A49%3A17Z&ske=2026-12-21T03%3A49%3A44Z&sks=b&skv=2018-11-09&sig=jIv%2Fk51jeiZFcw2Iy6C1r4jMD4F8%2Bgre5SgMZWgICGg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDA3MCwibmJmIjoxNzk3ODIyMjcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2pMAlzyIfxiazEL97y3dCYpDENY7gpfAkRAoRADYUnQ&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 12476108,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:04:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-85-suburban-railway-crossing-barrier-track-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module_gltf.zip",
+          "size": 12275737,
+          "sha256": "b6ed21220a09bffb593f9e4d6ea8d4b3d43c9ccfe35c80d7505760ac4cac9dfb",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/50285930-d5b9-45a8-8075-d66d971b5b71?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A01%3A18Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A00%3A25Z&ske=2026-12-21T04%3A01%3A18Z&sks=b&skv=2018-11-09&sig=fYQnfK208Cvj3Q5IgtR0kbBhkduQ5slsMX%2Bqlaa1LPc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDA3MSwibmJmIjoxNzk3ODIyMjcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-hgIv7zq3ykDWk3gbTrjFJUBLXrjTgCsvV6u-x-yyLk&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 12275737,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:04:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-85-suburban-railway-crossing-barrier-track-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 53,458 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module.blend",
+          "size": 11586844,
+          "sha256": "349c3d45b2aa4f8b926461c53b539cb34ff4982f2776f971cce5cb4cec78ded6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d8d8b32b-d65b-4fbe-9053-b0cf75da85c4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A50%3A01Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A49%3A22Z&ske=2026-12-21T03%3A50%3A01Z&sks=b&skv=2018-11-09&sig=qd%2BDcvAqgS3AmT%2BgIr2r7t7F8ydk5Qdgz0DqOsxtp%2Fk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDA3MSwibmJmIjoxNzk3ODIyMjcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-hgIv7zq3ykDWk3gbTrjFJUBLXrjTgCsvV6u-x-yyLk&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 11586844,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:04:31Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-85-suburban-railway-crossing-barrier-track-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 53,458 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module.fbx",
+          "size": 1789212,
+          "sha256": "ae56f97146686262298980d6090cf22bc5030311079482c287c202eca76297e5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e536d4ca-b340-4172-8208-5034d937135b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A51%3A42Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A50%3A45Z&ske=2026-12-21T03%3A51%3A42Z&sks=b&skv=2018-11-09&sig=34RUlF%2FtL3YCtTrSHdjonvWckoa2wgAaxNOIaxz4ap0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjU3MSwibmJmIjoxNzk3ODIyMjcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.tRttk1V2J3kcWlZcuWs7ufHk6-ZN6zXUlA01BdDSLa4&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1789212,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:04:31Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-85-suburban-railway-crossing-barrier-track-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 53,458 삼각형 · UV/노멀 · mtllib arch-85-suburban-railway-crossing-barrier-track-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module.obj",
+          "size": 4030088,
+          "sha256": "3695a3677699b4abbe94bc0c319cbd0788d373d4116696d5fb28a0650bed3e8a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0c9682ab-f6a4-4db6-9d89-4f8d63fac36a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A50%3A21Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A49%3A34Z&ske=2026-12-21T03%3A50%3A21Z&sks=b&skv=2018-11-09&sig=zTL1Q7asePpIhewx2eBa6fl%2Fbo4eIWN11SlKXRlEpLY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjU3MiwibmJmIjoxNzk3ODIyMjcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.B0G9fmMvwpsJMsIKUEC0zwgbupq71Wf2h2Y_lXEV3hU&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4030088,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:04:31Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-85-suburban-railway-crossing-barrier-track-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module.mtl",
+          "size": 5188,
+          "sha256": "a3310880110c783c80152bf51b93df5a8beecac59e3fec8abee69441b86e9748",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2d68e8db-4776-4783-be13-9a0ec366e8ae?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A03%3A32Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A02%3A55Z&ske=2026-12-21T04%3A03%3A32Z&sks=b&skv=2018-11-09&sig=LlPuOsnrSIsxi24K8Zhs5DxWoup3bcKrIDHfSIUXkZM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjU3MiwibmJmIjoxNzk3ODIyMjcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.B0G9fmMvwpsJMsIKUEC0zwgbupq71Wf2h2Y_lXEV3hU&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 5188,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:04:32Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-85-suburban-railway-crossing-barrier-track-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 53,458 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module.stl",
+          "size": 2672984,
+          "sha256": "1d13bbae05ef4244e7e4197cd444e90f143c7a322ffed57c03e25c98d9832543",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b2ae8242-d565-4219-869e-ae32112b21d8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A00%3A45Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A00%3A03Z&ske=2026-12-21T04%3A00%3A45Z&sks=b&skv=2018-11-09&sig=y43IKbhSwfkGuBQPg24BW2ReT%2BShvoDwaqWU2B82NKk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjU3MywibmJmIjoxNzk3ODIyMjczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HA5j_KzvuwD89xUqC0u0Qwtq4ek33TeTqQ4zexuhr-I&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2672984,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:04:32Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-85-suburban-railway-crossing-barrier-track-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module_textures_2k.zip",
+          "size": 11805350,
+          "sha256": "a68a9944d55c7c842f9156f387099233ff3ee8b38c6a04d89b366a6b9d68fc74",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0c35e3ab-2204-470b-a352-68cf26b538bd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A01%3A15Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A01%3A00Z&ske=2026-12-21T04%3A01%3A15Z&sks=b&skv=2018-11-09&sig=aSzJXuUP4LGk%2BGD9YCyOhGSXJm9tR9cOGTRzdOBvqY4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDA3MywibmJmIjoxNzk3ODIyMjczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ukiKsWxeB7QklQXWJGice6Xg4vmIqFxCugyeqrkDtbE&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 11805350,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:04:33Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-85-suburban-railway-crossing-barrier-track-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module_complete.zip",
+          "size": 36356810,
+          "sha256": "ff5ceba299ce4b08f6aee0996b91278804052f9b331aab718f194ea26a284044",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4cbab0fc-5ac8-4759-a939-5684b3a50f3a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A56%3A09Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A56%3A00Z&ske=2026-12-21T03%3A56%3A09Z&sks=b&skv=2018-11-09&sig=%2FNLf%2BXAyx2LQjuIGP6RlEHzfr4rDlN%2FSTFxGisV%2Be%2FM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDA3MywibmJmIjoxNzk3ODIyMjczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ukiKsWxeB7QklQXWJGice6Xg4vmIqFxCugyeqrkDtbE&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 36356810,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:04:33Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-85-suburban-railway-crossing-barrier-track-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 53,458 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module.glb",
+            "size": 12476108,
+            "sha256": "61a22c8e5c282c82ffc64cf5befd1d2f8b4e17a5271d35147228ba64321b6fd3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8baa93a6-7390-42ab-9196-66e352e80284?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A49%3A44Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A49%3A17Z&ske=2026-12-21T03%3A49%3A44Z&sks=b&skv=2018-11-09&sig=jIv%2Fk51jeiZFcw2Iy6C1r4jMD4F8%2Bgre5SgMZWgICGg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDA3MCwibmJmIjoxNzk3ODIyMjcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2pMAlzyIfxiazEL97y3dCYpDENY7gpfAkRAoRADYUnQ&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 12476108,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:04:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-85-suburban-railway-crossing-barrier-track-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module_gltf.zip",
+            "size": 12275737,
+            "sha256": "b6ed21220a09bffb593f9e4d6ea8d4b3d43c9ccfe35c80d7505760ac4cac9dfb",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/50285930-d5b9-45a8-8075-d66d971b5b71?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A01%3A18Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A00%3A25Z&ske=2026-12-21T04%3A01%3A18Z&sks=b&skv=2018-11-09&sig=fYQnfK208Cvj3Q5IgtR0kbBhkduQ5slsMX%2Bqlaa1LPc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDA3MSwibmJmIjoxNzk3ODIyMjcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-hgIv7zq3ykDWk3gbTrjFJUBLXrjTgCsvV6u-x-yyLk&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 12275737,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:04:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-85-suburban-railway-crossing-barrier-track-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 53,458 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module.blend",
+            "size": 11586844,
+            "sha256": "349c3d45b2aa4f8b926461c53b539cb34ff4982f2776f971cce5cb4cec78ded6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d8d8b32b-d65b-4fbe-9053-b0cf75da85c4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A50%3A01Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A49%3A22Z&ske=2026-12-21T03%3A50%3A01Z&sks=b&skv=2018-11-09&sig=qd%2BDcvAqgS3AmT%2BgIr2r7t7F8ydk5Qdgz0DqOsxtp%2Fk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDA3MSwibmJmIjoxNzk3ODIyMjcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-hgIv7zq3ykDWk3gbTrjFJUBLXrjTgCsvV6u-x-yyLk&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 11586844,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:04:31Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-85-suburban-railway-crossing-barrier-track-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 53,458 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module.fbx",
+            "size": 1789212,
+            "sha256": "ae56f97146686262298980d6090cf22bc5030311079482c287c202eca76297e5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e536d4ca-b340-4172-8208-5034d937135b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A51%3A42Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A50%3A45Z&ske=2026-12-21T03%3A51%3A42Z&sks=b&skv=2018-11-09&sig=34RUlF%2FtL3YCtTrSHdjonvWckoa2wgAaxNOIaxz4ap0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjU3MSwibmJmIjoxNzk3ODIyMjcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.tRttk1V2J3kcWlZcuWs7ufHk6-ZN6zXUlA01BdDSLa4&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1789212,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:04:31Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-85-suburban-railway-crossing-barrier-track-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 53,458 삼각형 · UV/노멀 · mtllib arch-85-suburban-railway-crossing-barrier-track-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module.obj",
+            "size": 4030088,
+            "sha256": "3695a3677699b4abbe94bc0c319cbd0788d373d4116696d5fb28a0650bed3e8a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0c9682ab-f6a4-4db6-9d89-4f8d63fac36a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A50%3A21Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A49%3A34Z&ske=2026-12-21T03%3A50%3A21Z&sks=b&skv=2018-11-09&sig=zTL1Q7asePpIhewx2eBa6fl%2Fbo4eIWN11SlKXRlEpLY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjU3MiwibmJmIjoxNzk3ODIyMjcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.B0G9fmMvwpsJMsIKUEC0zwgbupq71Wf2h2Y_lXEV3hU&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4030088,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:04:31Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-85-suburban-railway-crossing-barrier-track-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module.mtl",
+            "size": 5188,
+            "sha256": "a3310880110c783c80152bf51b93df5a8beecac59e3fec8abee69441b86e9748",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2d68e8db-4776-4783-be13-9a0ec366e8ae?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A03%3A32Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A02%3A55Z&ske=2026-12-21T04%3A03%3A32Z&sks=b&skv=2018-11-09&sig=LlPuOsnrSIsxi24K8Zhs5DxWoup3bcKrIDHfSIUXkZM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjU3MiwibmJmIjoxNzk3ODIyMjcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.B0G9fmMvwpsJMsIKUEC0zwgbupq71Wf2h2Y_lXEV3hU&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 5188,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:04:32Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-85-suburban-railway-crossing-barrier-track-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 53,458 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module.stl",
+            "size": 2672984,
+            "sha256": "1d13bbae05ef4244e7e4197cd444e90f143c7a322ffed57c03e25c98d9832543",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b2ae8242-d565-4219-869e-ae32112b21d8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A00%3A45Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A00%3A03Z&ske=2026-12-21T04%3A00%3A45Z&sks=b&skv=2018-11-09&sig=y43IKbhSwfkGuBQPg24BW2ReT%2BShvoDwaqWU2B82NKk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjU3MywibmJmIjoxNzk3ODIyMjczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HA5j_KzvuwD89xUqC0u0Qwtq4ek33TeTqQ4zexuhr-I&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2672984,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:04:32Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-85-suburban-railway-crossing-barrier-track-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module_textures_2k.zip",
+            "size": 11805350,
+            "sha256": "a68a9944d55c7c842f9156f387099233ff3ee8b38c6a04d89b366a6b9d68fc74",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0c35e3ab-2204-470b-a352-68cf26b538bd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A01%3A15Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A01%3A00Z&ske=2026-12-21T04%3A01%3A15Z&sks=b&skv=2018-11-09&sig=aSzJXuUP4LGk%2BGD9YCyOhGSXJm9tR9cOGTRzdOBvqY4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDA3MywibmJmIjoxNzk3ODIyMjczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ukiKsWxeB7QklQXWJGice6Xg4vmIqFxCugyeqrkDtbE&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 11805350,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:04:33Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-85-suburban-railway-crossing-barrier-track-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-85-suburban-railway-crossing-barrier-track-module/arch-85-suburban-railway-crossing-barrier-track-module_complete.zip",
+            "size": 36356810,
+            "sha256": "ff5ceba299ce4b08f6aee0996b91278804052f9b331aab718f194ea26a284044",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4cbab0fc-5ac8-4759-a939-5684b3a50f3a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A56%3A09Z&rscd=attachment%3B+filename%3Darch-85-suburban-railway-crossing-barrier-track-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A56%3A00Z&ske=2026-12-21T03%3A56%3A09Z&sks=b&skv=2018-11-09&sig=%2FNLf%2BXAyx2LQjuIGP6RlEHzfr4rDlN%2FSTFxGisV%2Be%2FM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDA3MywibmJmIjoxNzk3ODIyMjczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ukiKsWxeB7QklQXWJGice6Xg4vmIqFxCugyeqrkDtbE&response-content-disposition=attachment%3B%20filename%3Darch-85-suburban-railway-crossing-barrier-track-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 36356810,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:04:33Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T03:04:34Z"
     }
   ],
   "modular_standard": {
