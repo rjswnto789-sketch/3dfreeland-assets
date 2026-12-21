@@ -1,0 +1,827 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "steampunk-clocktower-gear-brass-balcony-module",
+ "name": {
+  "ko": "스팀펑크 시계탑 기어·황동 발코니 모듈",
+  "en": "Steampunk Clocktower Gear and Brass Balcony Module"
+ },
+ "category": {
+  "id": "game-props",
+  "ko": "게임 소품",
+  "en": "Game Props"
+ },
+ "description": {
+  "ko": "스팀펑크 시계탑 기어·황동 발코니 모듈(Steampunk Clocktower Gear and Brass Balcony Module) — Free 3D Model · Free 3D Asset. 8080 x 8000 x 6840 mm(그리드 2 m, -Y 개방) 스팀펑크 시계탑 기어·황동 발코니 모듈입니다. 탑 마루·벽돌벽·석재 몰딩·철골 지붕 트러스, 황동 베젤 대형 시계판(clock_face·리벳·유리·시계침 2개·\"TEMPUS FUGIT · 시계탑\" 명판), 벽면 기어열 7기(황동·구리 톱니·살·허브·축·크랭크 로드), 황동 발코니 갤러리(마루·보·주철 기둥 4기·주두·브래킷·발루스터 난간·뉴얼·구슬·측면 난간·선박식 계단·난간), 진자 프레임(주철 기둥·황동 추·봉), 바닥 수평 기어 트레인, 구리 보일러(리벳 밴드·화실 불꽃·굴뚝·압력계·증기관·밸브 휠·조타륜), 석탄함·삽, 평형추 3개, 벽 랜턴이 포함됩니다. 크기 8.080 x 8.000 x 6.840 m · 삼각형 54,874개 · 오브젝트 518개 · 재질 21개 · PBR 텍스처 11세트(brass·brass_brushed·charred·clock_face·copper·dial·forgediron·paris_stone·patina·planks·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-09-steampunk-clocktower-gear-brass-balcony-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 스팀펑크·빅토리아 게임 배경, 시계탑 디오라마, RPG 기계 장치 소품 용도로 사용할 수 있습니다.",
+  "en": "Steampunk Clocktower Gear and Brass Balcony Module — free 3D model from 3DFreeland. Category: Game Props. Dimensions: 8.080 × 8.000 × 6.840 m (X width × Y depth × Z height). Triangles: 54,874, 518 meshes. Materials: 18. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/steampunk-clocktower-gear-brass-balcony-module"
+ },
+ "tags": [
+  "스팀펑크",
+  "시계탑",
+  "기어",
+  "황동",
+  "발코니",
+  "시계판",
+  "보일러",
+  "진자",
+  "증기기관",
+  "빅토리아",
+  "구리관",
+  "모듈형",
+  "Steampunk",
+  "Clock Tower",
+  "Gear",
+  "Brass",
+  "Balcony",
+  "Clock Face",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"스팀펑크 시계탑 기어·황동 발코니 모듈 (Steampunk Clocktower Gear and Brass Balcony Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/steampunk-clocktower-gear-brass-balcony-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.08,
+   "y": 8.0,
+   "z": 6.84
+  },
+  "dimensions_mm": [
+   8080,
+   8000,
+   6840
+  ],
+  "polygons": {
+   "triangles": 54874,
+   "vertices": null,
+   "meshes": 518,
+   "materials": 21
+  },
+  "materials": {
+   "count": 21,
+   "pbr": true,
+   "texture_sets": [
+    "brass",
+    "brass_brushed",
+    "charred",
+    "clock_face",
+    "copper",
+    "dial",
+    "forgediron",
+    "paris_stone",
+    "patina",
+    "planks",
+    "workoak"
+   ],
+   "texture_sets_count": 11,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    6.84
+   ],
+   "position_mm": [
+    0,
+    0,
+    6840
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    3.42
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    3420
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    3.42
+   ],
+   "position_mm": [
+    0,
+    4000,
+    3420
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.04,
+    0.0,
+    3.42
+   ],
+   "position_mm": [
+    -4040,
+    0,
+    3420
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.04,
+    0.0,
+    3.42
+   ],
+   "position_mm": [
+    4040,
+    0,
+    3420
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.16
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    160
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "tower_floor",
+   "compatible": [
+    "tower_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.16
+   ],
+   "position_mm": [
+    4000,
+    0,
+    160
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "tower_floor",
+   "compatible": [
+    "tower_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "tower_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.16
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    160
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "visitor_flow"
+   ]
+  },
+  {
+   "name": "clock_dial",
+   "role": "mount",
+   "position_m": [
+    0.7,
+    3.66,
+    4.23
+   ],
+   "position_mm": [
+    700,
+    3660,
+    4230
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "clock_face",
+   "compatible": [
+    "clock_face",
+    "landmark"
+   ]
+  },
+  {
+   "name": "clock_hub",
+   "role": "mount",
+   "position_m": [
+    0.7,
+    3.5,
+    4.23
+   ],
+   "position_mm": [
+    700,
+    3500,
+    4230
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "clock_hands",
+   "compatible": [
+    "clock_hands",
+    "mechanical"
+   ]
+  },
+  {
+   "name": "gear_wall_west",
+   "role": "mount",
+   "position_m": [
+    -2.65,
+    3.75,
+    3.9
+   ],
+   "position_mm": [
+    -2650,
+    3750,
+    3900
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "gear_mount",
+   "compatible": [
+    "gear_train",
+    "brass"
+   ]
+  },
+  {
+   "name": "gear_wall_east",
+   "role": "mount",
+   "position_m": [
+    2.85,
+    3.75,
+    4.05
+   ],
+   "position_mm": [
+    2850,
+    3750,
+    4050
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "gear_mount",
+   "compatible": [
+    "gear_train",
+    "brass"
+   ]
+  },
+  {
+   "name": "brass_balcony",
+   "role": "base",
+   "position_m": [
+    -0.7,
+    3.0,
+    2.56
+   ],
+   "position_mm": [
+    -700,
+    3000,
+    2560
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "balcony",
+   "compatible": [
+    "balcony",
+    "walkable"
+   ]
+  },
+  {
+   "name": "balcony_rail",
+   "role": "front",
+   "position_m": [
+    -0.7,
+    2.34,
+    3.5
+   ],
+   "position_mm": [
+    -700,
+    2340,
+    3500
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "railing",
+   "compatible": [
+    "balustrade",
+    "railing"
+   ]
+  },
+  {
+   "name": "balcony_stair",
+   "role": "base",
+   "position_m": [
+    2.36,
+    3.0,
+    0.16
+   ],
+   "position_mm": [
+    2360,
+    3000,
+    160
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "stairs",
+   "compatible": [
+    "stair",
+    "access"
+   ]
+  },
+  {
+   "name": "pendulum",
+   "role": "base",
+   "position_m": [
+    -2.6,
+    -1.5,
+    0.16
+   ],
+   "position_mm": [
+    -2600,
+    -1500,
+    160
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "pendulum",
+   "compatible": [
+    "pendulum",
+    "clockwork"
+   ]
+  },
+  {
+   "name": "floor_gear",
+   "role": "base",
+   "position_m": [
+    -3.05,
+    0.65,
+    0.16
+   ],
+   "position_mm": [
+    -3050,
+    650,
+    160
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "gear_train",
+   "compatible": [
+    "gear",
+    "machinery"
+   ]
+  },
+  {
+   "name": "steam_boiler",
+   "role": "base",
+   "position_m": [
+    3.05,
+    2.65,
+    0.16
+   ],
+   "position_mm": [
+    3050,
+    2650,
+    160
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "boiler",
+   "compatible": [
+    "boiler",
+    "steam"
+   ]
+  },
+  {
+   "name": "valve_wheel",
+   "role": "mount",
+   "position_m": [
+    3.6,
+    1.5,
+    3.9
+   ],
+   "position_mm": [
+    3600,
+    1500,
+    3900
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "valve",
+   "compatible": [
+    "valve",
+    "pipe"
+   ]
+  },
+  {
+   "name": "coal_bin",
+   "role": "base",
+   "position_m": [
+    2.1,
+    3.25,
+    0.16
+   ],
+   "position_mm": [
+    2100,
+    3250,
+    160
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop",
+   "compatible": [
+    "coal_bin",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "counterweight",
+   "role": "ceiling",
+   "position_m": [
+    2.95,
+    2.15,
+    5.8
+   ],
+   "position_mm": [
+    2950,
+    2150,
+    5800
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "weight",
+   "compatible": [
+    "counterweight",
+    "chain"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.08,
+   8.0
+  ],
+  "height_m": 6.84,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "tower_entry",
+   "clock_dial",
+   "clock_hub",
+   "gear_wall_west",
+   "gear_wall_east",
+   "brass_balcony",
+   "balcony_rail",
+   "balcony_stair",
+   "pendulum",
+   "floor_gear",
+   "steam_boiler",
+   "valve_wheel",
+   "coal_bin",
+   "counterweight"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 스팀펑크 시계탑 기어·황동 발코니 모듈(-Y 개방): 마루 z=0.16, 시계판 중심 (0.70, 4.23) r 1.25 m, 벽면 기어열 7기 x -3.28~3.42, 황동 발코니 x -3.74~2.36 / y 2.32~3.68 상면 z=2.56, 진자 프레임 (-2.6, -1.5), 보일러 (3.05, 2.65), 지붕 트러스 상단 z≈6.84.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.08,
+   "y": 8.0,
+   "z": 6.84
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   3.42
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "game-props-09-steampunk-clocktower-gear-brass-balcony-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-09-steampunk-clocktower-gear-brass-balcony-module/game-props-09-steampunk-clocktower-gear-brass-balcony-module.glb",
+   "bytes": 7245836,
+   "sha256": "458eca95808dce524954529396ff28b77a559ef9320b7bab1a67be5feaeca40b"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/steampunk-clocktower-gear-brass-balcony-module/f-cb0a5ec5965db4d6c19448dfa9671ada2abfbafbacc3cdb6dbf70846b5164d51",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/steampunk-clocktower-gear-brass-balcony-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/steampunk-clocktower-gear-brass-balcony-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "game-props-09-steampunk-clocktower-gear-brass-balcony-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-09-steampunk-clocktower-gear-brass-balcony-module",
+  "release_title": "스팀펑크 시계탑 기어·황동 발코니 모듈 (Steampunk Clocktower Gear and Brass Balcony Module) — 원본 54,874 tris · 2K PBR",
+  "published_at": "2026-12-21T01:09:55Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "game-props-09-steampunk-clocktower-gear-brass-balcony-module.glb",
+    "format": "GLB",
+    "bytes": 7245836,
+    "sha256": "458eca95808dce524954529396ff28b77a559ef9320b7bab1a67be5feaeca40b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-09-steampunk-clocktower-gear-brass-balcony-module/game-props-09-steampunk-clocktower-gear-brass-balcony-module.glb",
+    "description": "GLB 단일 파일 · 54,874 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "game-props-09-steampunk-clocktower-gear-brass-balcony-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 5346700,
+    "sha256": "d3cd327f2994a9a34e198a691beb4961e18c8da6cfa192a3049e84002daf1383",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-09-steampunk-clocktower-gear-brass-balcony-module/game-props-09-steampunk-clocktower-gear-brass-balcony-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "game-props-09-steampunk-clocktower-gear-brass-balcony-module.blend",
+    "format": "BLEND",
+    "bytes": 5337493,
+    "sha256": "ca35f8466f450c348e8f2438ab2b8cc5cd396b049153eb728752307b77c914ec",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-09-steampunk-clocktower-gear-brass-balcony-module/game-props-09-steampunk-clocktower-gear-brass-balcony-module.blend",
+    "description": "Blender 5.0 · 54,874 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "game-props-09-steampunk-clocktower-gear-brass-balcony-module.fbx",
+    "format": "FBX",
+    "bytes": 2577324,
+    "sha256": "091571e7a964b7eb7f12f86b705da265bd3b10f7d92da817e3bb2121bd99293e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-09-steampunk-clocktower-gear-brass-balcony-module/game-props-09-steampunk-clocktower-gear-brass-balcony-module.fbx",
+    "description": "FBX · 54,874 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "game-props-09-steampunk-clocktower-gear-brass-balcony-module.obj",
+    "format": "OBJ",
+    "bytes": 5143215,
+    "sha256": "273cf41c4ef756c9557c194a97a4f4c530f5a39bec8bdfe6503cf495ea52b3d1",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-09-steampunk-clocktower-gear-brass-balcony-module/game-props-09-steampunk-clocktower-gear-brass-balcony-module.obj",
+    "description": "Wavefront OBJ · 54,874 삼각형 · UV/노멀 · mtllib game-props-09-steampunk-clocktower-gear-brass-balcony-module.mtl"
+   },
+   {
+    "filename": "game-props-09-steampunk-clocktower-gear-brass-balcony-module.mtl",
+    "format": "MTL",
+    "bytes": 3949,
+    "sha256": "22de4a1d9185c08417b08666fac8cb7d043600a1ac3a0c2a852bbefc7def1106",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-09-steampunk-clocktower-gear-brass-balcony-module/game-props-09-steampunk-clocktower-gear-brass-balcony-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "game-props-09-steampunk-clocktower-gear-brass-balcony-module.stl",
+    "format": "STL",
+    "bytes": 2743784,
+    "sha256": "c4fa0fb456728aa4baa2a16f9474ba628dcabfb23febea519193655d95837d15",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-09-steampunk-clocktower-gear-brass-balcony-module/game-props-09-steampunk-clocktower-gear-brass-balcony-module.stl",
+    "description": "STL 바이너리 · 54,874 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "game-props-09-steampunk-clocktower-gear-brass-balcony-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 4944112,
+    "sha256": "979297640e5f3252d86d6463aea0f7d7dea3ae6326c3ab6f364afe8ee9edb2d9",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-09-steampunk-clocktower-gear-brass-balcony-module/game-props-09-steampunk-clocktower-gear-brass-balcony-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "game-props-09-steampunk-clocktower-gear-brass-balcony-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 17467308,
+    "sha256": "36a99c53b0c2f91c42bb6a716cd6c20338fd771898329613a41907767b8d2df2",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-09-steampunk-clocktower-gear-brass-balcony-module/game-props-09-steampunk-clocktower-gear-brass-balcony-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 94,
+ "updated_at": "2026-12-21T01:51:21Z"
+}

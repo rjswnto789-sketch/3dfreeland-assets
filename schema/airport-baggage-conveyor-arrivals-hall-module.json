@@ -1,0 +1,785 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "airport-baggage-conveyor-arrivals-hall-module",
+ "name": {
+  "ko": "대형 공항 수하물 컨베이어·입국장 모듈",
+  "en": "Airport Baggage Carousel and Arrivals Hall Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "대형 공항 수하물 컨베이어·입국장 모듈(Airport Baggage Carousel and Arrivals Hall Module) — Free 3D Model · Free 3D Asset. 8080 x 8015 x 3980 mm(그리드 2 m, -Y 개방 실내) 대형 공항 수하물 컨베이어·입국장 모듈입니다. 테라조 바닥·화강암 테두리·점자블록, 커튼월 후벽(멀리언·유리·안전띠·\"입국 ARRIVALS\" 간판·광고 라이트박스 2개), 부분 천장·LED·매다는 조명·원형 알루미늄 기둥 2기, 스타디움형 수하물 컨베이어(리브 고무 벨트·알루미늄 스커트·스테인리스 경사 내판·상판), 여행가방 10개와 더플백(바퀴·손잡이·태그), 벽면 개구부·경사 수하물 슈트·고무 커튼, \"수하물 BAGGAGE CLAIM ③\" 매다는 간판, FIDS 화면 2개(ui_station·ui_boarding), 입국심사대 2기(유리 스크린·모니터(ui_pos)·여권 스캐너·지문 리더·레인 표시등·번호판)·\"입국심사 IMMIGRATION\" 간판·대기선 4기, 중첩 수하물 카트 3대, 대합실 좌석 4인, 분리수거함 3구, 화분이 포함됩니다. 크기 8.080 x 8.015 x 3.980 m · 삼각형 51,606개 · 오브젝트 344개 · 재질 42개 · PBR 텍스처 20세트(ad_poster·alu_brushed·castcrete·cinema_poster·conveyor_belt·granite·hazardstripe·leaf·leaf_dark·officewall·soil·steel_brushed·tactile_paving·terracotta·terrazzo·ui_baggage·ui_boarding·ui_pos·ui_station·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-79-airport-baggage-conveyor-arrivals-hall-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 공항 터미널·수하물 수취대 아키비즈, 여행·시뮬레이션 게임 배경, 교통 시각화 용도로 사용할 수 있습니다.",
+  "en": "Airport Baggage Carousel and Arrivals Hall Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.080 × 8.015 × 3.980 m (X width × Y depth × Z height). Triangles: 51,606, 344 meshes. Materials: 39. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/airport-baggage-conveyor-arrivals-hall-module"
+ },
+ "tags": [
+  "공항",
+  "수하물",
+  "컨베이어",
+  "캐러셀",
+  "입국장",
+  "터미널",
+  "여행가방",
+  "입국심사",
+  "카트",
+  "점자블록",
+  "모듈형",
+  "FIDS",
+  "Airport",
+  "Baggage Carousel",
+  "Conveyor Belt",
+  "Arrivals Hall",
+  "Luggage",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"대형 공항 수하물 컨베이어·입국장 모듈 (Airport Baggage Carousel and Arrivals Hall Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/airport-baggage-conveyor-arrivals-hall-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.08,
+   "y": 8.015,
+   "z": 3.98
+  },
+  "dimensions_mm": [
+   8080,
+   8015,
+   3980
+  ],
+  "polygons": {
+   "triangles": 51606,
+   "vertices": null,
+   "meshes": 344,
+   "materials": 42
+  },
+  "materials": {
+   "count": 42,
+   "pbr": true,
+   "texture_sets": [
+    "ad_poster",
+    "alu_brushed",
+    "castcrete",
+    "cinema_poster",
+    "conveyor_belt",
+    "granite",
+    "hazardstripe",
+    "leaf",
+    "leaf_dark",
+    "officewall",
+    "soil",
+    "steel_brushed",
+    "tactile_paving",
+    "terracotta",
+    "terrazzo",
+    "ui_baggage",
+    "ui_boarding",
+    "ui_pos",
+    "ui_station",
+    "workoak"
+   ],
+   "texture_sets_count": 20,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.98
+   ],
+   "position_mm": [
+    0,
+    0,
+    3980
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0075,
+    1.99
+   ],
+   "position_mm": [
+    0,
+    -4008,
+    1990
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0075,
+    1.99
+   ],
+   "position_mm": [
+    0,
+    4008,
+    1990
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.04,
+    0.0,
+    1.99
+   ],
+   "position_mm": [
+    -4040,
+    0,
+    1990
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.04,
+    0.0,
+    1.99
+   ],
+   "position_mm": [
+    4040,
+    0,
+    1990
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "terrazzo_floor",
+   "compatible": [
+    "terrazzo_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    4000,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "terrazzo_floor",
+   "compatible": [
+    "terrazzo_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "arrivals_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "passenger_flow"
+   ]
+  },
+  {
+   "name": "baggage_carousel",
+   "role": "base",
+   "position_m": [
+    -0.4,
+    0.22,
+    0.64
+   ],
+   "position_mm": [
+    -400,
+    220,
+    640
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "baggage_carousel",
+   "compatible": [
+    "carousel",
+    "baggage_belt"
+   ]
+  },
+  {
+   "name": "baggage_chute",
+   "role": "mount",
+   "position_m": [
+    -0.82,
+    3.0,
+    1.4
+   ],
+   "position_mm": [
+    -820,
+    3000,
+    1400
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "chute",
+   "compatible": [
+    "chute",
+    "baggage_infeed"
+   ]
+  },
+  {
+   "name": "belt_number_sign",
+   "role": "ceiling",
+   "position_m": [
+    -0.42,
+    0.7,
+    3.13
+   ],
+   "position_mm": [
+    -420,
+    700,
+    3130
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "sign_mount",
+   "compatible": [
+    "baggage_claim_sign",
+    "sign"
+   ]
+  },
+  {
+   "name": "fids_screen",
+   "role": "ceiling",
+   "position_m": [
+    1.55,
+    0.74,
+    3.12
+   ],
+   "position_mm": [
+    1550,
+    740,
+    3120
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "display_mount",
+   "compatible": [
+    "fids",
+    "flight_info"
+   ]
+  },
+  {
+   "name": "immigration_booth_1",
+   "role": "base",
+   "position_m": [
+    2.4,
+    2.9,
+    0.15
+   ],
+   "position_mm": [
+    2400,
+    2900,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "inspection_booth",
+   "compatible": [
+    "immigration",
+    "inspection"
+   ]
+  },
+  {
+   "name": "immigration_booth_2",
+   "role": "base",
+   "position_m": [
+    3.3,
+    2.9,
+    0.15
+   ],
+   "position_mm": [
+    3300,
+    2900,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "inspection_booth",
+   "compatible": [
+    "immigration",
+    "inspection"
+   ]
+  },
+  {
+   "name": "luggage_carts",
+   "role": "base",
+   "position_m": [
+    -3.05,
+    -2.45,
+    0.15
+   ],
+   "position_mm": [
+    -3050,
+    -2450,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "cart_slot",
+   "compatible": [
+    "luggage_cart",
+    "prop_floor"
+   ]
+  },
+  {
+   "name": "waiting_seats",
+   "role": "base",
+   "position_m": [
+    2.35,
+    -2.7,
+    0.15
+   ],
+   "position_mm": [
+    2350,
+    -2700,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "airport_seat",
+    "seating"
+   ]
+  },
+  {
+   "name": "recycling_station",
+   "role": "base",
+   "position_m": [
+    -3.2,
+    3.35,
+    0.15
+   ],
+   "position_mm": [
+    -3200,
+    3350,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "recycle",
+   "compatible": [
+    "recycle_bin",
+    "utility"
+   ]
+  },
+  {
+   "name": "ad_lightbox",
+   "role": "mount",
+   "position_m": [
+    -3.2,
+    3.72,
+    0.6
+   ],
+   "position_mm": [
+    -3200,
+    3720,
+    600
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "ad_lightbox",
+    "sign"
+   ]
+  },
+  {
+   "name": "ceiling_light",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    2.0,
+    3.4
+   ],
+   "position_mm": [
+    0,
+    2000,
+    3400
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "ceiling_light",
+    "light"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.08,
+   8.015
+  ],
+  "height_m": 3.98,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "arrivals_entry",
+   "baggage_carousel",
+   "baggage_chute",
+   "belt_number_sign",
+   "fids_screen",
+   "immigration_booth_1",
+   "immigration_booth_2",
+   "luggage_carts",
+   "waiting_seats",
+   "recycling_station",
+   "ad_lightbox",
+   "ceiling_light"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 대형 공항 수하물 컨베이어·입국장 모듈(-Y 개방 실내): 바닥 z=0.15, 스타디움 컨베이어 중심 (-0.40, 0.22) 외곽 x -2.75~1.95 / y -0.88~1.32 · 벨트 z=0.64, 수하물 슈트 x=-0.82, 입국심사대 2기 x 2.40·3.30 / y 2.45~3.32, 부분 천장 z=3.50. edge_west/east에서 X축 8 m 주기로 입국장을 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.08,
+   "y": 8.015,
+   "z": 3.98
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.99
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.glb",
+   "bytes": 10224568,
+   "sha256": "02d35307cd1994b06eee19ba8fd06faf4e00d7ee7ac1d84e572670309c559093"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/airport-baggage-conveyor-arrivals-hall-module/f-cb679a2c565d4c447771002c5bf1050478372850fb682b584cd8ddf640b55454",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/airport-baggage-conveyor-arrivals-hall-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/airport-baggage-conveyor-arrivals-hall-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-79-airport-baggage-conveyor-arrivals-hall-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-79-airport-baggage-conveyor-arrivals-hall-module",
+  "release_title": "대형 공항 수하물 컨베이어·입국장 모듈 (Airport Baggage Carousel and Arrivals Hall Module) — 원본 51,606 tris · 2K PBR",
+  "published_at": "2026-12-21T01:08:39Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.glb",
+    "format": "GLB",
+    "bytes": 10224568,
+    "sha256": "02d35307cd1994b06eee19ba8fd06faf4e00d7ee7ac1d84e572670309c559093",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.glb",
+    "description": "GLB 단일 파일 · 51,606 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 10272094,
+    "sha256": "76700cfb7ae195f354d173195a40f6673eb6db7aff000811c5507c3894944d96",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.blend",
+    "format": "BLEND",
+    "bytes": 9029779,
+    "sha256": "11450c8857c7b03a36bb62d4d89452faf9a7858cadcded096fe78f051588bf5a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.blend",
+    "description": "Blender 5.0 · 51,606 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.fbx",
+    "format": "FBX",
+    "bytes": 1799292,
+    "sha256": "7f67343864912fa6ef8b85b3b55ce83f721b3bb4e2dfd881f93a530d21adf22c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.fbx",
+    "description": "FBX · 51,606 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.obj",
+    "format": "OBJ",
+    "bytes": 3826671,
+    "sha256": "99367b6390488f28c8a624a6084662793236ece69702264ce718d8690442200a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.obj",
+    "description": "Wavefront OBJ · 51,606 삼각형 · UV/노멀 · mtllib arch-79-airport-baggage-conveyor-arrivals-hall-module.mtl"
+   },
+   {
+    "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.mtl",
+    "format": "MTL",
+    "bytes": 7988,
+    "sha256": "3722ba38ce9515f61b899a0e6a667a1769161a4311e097f967ce9ab846d990b0",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.stl",
+    "format": "STL",
+    "bytes": 2580384,
+    "sha256": "4efa3178469a7a5942989768cce2bd1c3cf708c28c91d585594b0636a71307f2",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.stl",
+    "description": "STL 바이너리 · 51,606 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 9865513,
+    "sha256": "7c1d431d6cb7e10f1f50160d41ac89a00face086d59d7508deff9a22f36695bd",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 29178371,
+    "sha256": "248587ade14830c9e5985c56450520b7c24e863a66eb3526150b64b2784ffefd",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 97,
+ "updated_at": "2026-12-21T01:51:21Z"
+}

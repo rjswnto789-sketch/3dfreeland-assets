@@ -1,0 +1,756 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "urban-subway-ticket-hall-fare-gate-module",
+ "name": {
+  "ko": "도심 지하철 개찰구·매표소 홀 모듈",
+  "en": "Urban Subway Fare Gate and Ticket Hall Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "도심 지하철 개찰구·매표소 홀 모듈(Urban Subway Fare Gate and Ticket Hall Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 3640 mm(그리드 2 m, -Y 개방 실내) 도심 지하철 개찰구·매표소 홀 모듈입니다. 역 타일 바닥과 점자블록 유도선, 흰 타일 후벽·측벽과 청색 띠·화강암 걸레받이, 부분 천장(보·LED 스트립·매다는 조명)·전면 원형 기둥 2기, 스테인리스 개찰구 5기(유리 배리어 플랩·단말 패드(ui_gate)·녹/적 표시등·번호판·측면 패드)와 4개 통로 화살표, 단부함 2기, 발매기 3대(화면 ui_atm·카드/키패드·동전/지폐구·지급구·\"발매기 TICKET\" 헤더), 유리 매표소 부스(카운터·현금 트레이·인터폰·모니터(ui_pos)·프린터·의자·\"매표소 TICKET OFFICE\" 간판·역 번호 2), 독립형 노선도 키오스크(노선 5개·환승역 표시·범례), \"중앙역 CENTRAL STATION ②\" 역명판, 행선 안내 화면(ui_station), 벽시계, 소화기함, 분리수거함 2개, 광고 라이트박스 2개, 대기선 스탠션 4기·벨트, CCTV, 매다는 방향 표지 \"개찰구 ↑ TAP CARD\"·\"매표소 → TICKET OFFICE\"가 포함됩니다. 크기 8.000 x 8.000 x 3.640 m · 삼각형 52,422개 · 오브젝트 335개 · 재질 34개 · PBR 텍스처 15세트(ad_poster·alu_brushed·castcrete·cinema_poster·granite·officewall·station_floor·steel_brushed·subwaytile·tactile_paving·ui_atm·ui_gate·ui_pos·ui_station·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-76-urban-subway-ticket-hall-fare-gate-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 지하철역·환승센터 실내 아키비즈, 도시 게임 배경, 교통 시각화 용도로 사용할 수 있습니다.",
+  "en": "Urban Subway Fare Gate and Ticket Hall Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.000 × 8.000 × 3.640 m (X width × Y depth × Z height). Triangles: 52,422, 335 meshes. Materials: 33. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/urban-subway-ticket-hall-fare-gate-module"
+ },
+ "tags": [
+  "지하철",
+  "개찰구",
+  "매표소",
+  "역사",
+  "발매기",
+  "노선도",
+  "점자블록",
+  "게이트",
+  "타일",
+  "환승",
+  "대합실",
+  "모듈형",
+  "Subway",
+  "Fare Gate",
+  "Ticket Hall",
+  "Turnstile",
+  "Ticket Machine",
+  "Metro Station",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"도심 지하철 개찰구·매표소 홀 모듈 (Urban Subway Fare Gate and Ticket Hall Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/urban-subway-ticket-hall-fare-gate-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 3.64
+  },
+  "dimensions_mm": [
+   8000,
+   8000,
+   3640
+  ],
+  "polygons": {
+   "triangles": 52422,
+   "vertices": null,
+   "meshes": 335,
+   "materials": 34
+  },
+  "materials": {
+   "count": 34,
+   "pbr": true,
+   "texture_sets": [
+    "ad_poster",
+    "alu_brushed",
+    "castcrete",
+    "cinema_poster",
+    "granite",
+    "officewall",
+    "station_floor",
+    "steel_brushed",
+    "subwaytile",
+    "tactile_paving",
+    "ui_atm",
+    "ui_gate",
+    "ui_pos",
+    "ui_station",
+    "workoak"
+   ],
+   "texture_sets_count": 15,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.64
+   ],
+   "position_mm": [
+    0,
+    0,
+    3640
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    1.82
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    1820
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    1.82
+   ],
+   "position_mm": [
+    0,
+    4000,
+    1820
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    1.82
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    1820
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    1.82
+   ],
+   "position_mm": [
+    4000,
+    0,
+    1820
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "station_floor",
+   "compatible": [
+    "station_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    4000,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "station_floor",
+   "compatible": [
+    "station_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "station_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "passenger_flow"
+   ]
+  },
+  {
+   "name": "fare_gate_line",
+   "role": "base",
+   "position_m": [
+    0.0,
+    -0.2,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -200,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "fare_gate",
+   "compatible": [
+    "fare_gate",
+    "gate_line"
+   ]
+  },
+  {
+   "name": "gate_aisle_west",
+   "role": "base",
+   "position_m": [
+    -1.8,
+    -0.2,
+    0.15
+   ],
+   "position_mm": [
+    -1800,
+    -200,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "gate_lane",
+   "compatible": [
+    "gate_lane",
+    "passenger_flow"
+   ]
+  },
+  {
+   "name": "gate_aisle_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    -0.2,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -200,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "gate_lane",
+   "compatible": [
+    "gate_lane",
+    "passenger_flow"
+   ]
+  },
+  {
+   "name": "gate_aisle_east",
+   "role": "base",
+   "position_m": [
+    1.8,
+    -0.2,
+    0.15
+   ],
+   "position_mm": [
+    1800,
+    -200,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "gate_lane",
+   "compatible": [
+    "gate_lane",
+    "passenger_flow"
+   ]
+  },
+  {
+   "name": "ticket_machine",
+   "role": "base",
+   "position_m": [
+    -1.9,
+    3.33,
+    0.15
+   ],
+   "position_mm": [
+    -1900,
+    3330,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "ticket_machine",
+   "compatible": [
+    "ticket_machine",
+    "retail"
+   ]
+  },
+  {
+   "name": "ticket_office",
+   "role": "front",
+   "position_m": [
+    2.63,
+    2.25,
+    0.15
+   ],
+   "position_mm": [
+    2630,
+    2250,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "ticket_office",
+   "compatible": [
+    "ticket_office",
+    "service_counter"
+   ]
+  },
+  {
+   "name": "route_map",
+   "role": "mount",
+   "position_m": [
+    -0.82,
+    1.02,
+    0.15
+   ],
+   "position_mm": [
+    -820,
+    1020,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "info_board",
+   "compatible": [
+    "route_map",
+    "info_board"
+   ]
+  },
+  {
+   "name": "station_sign",
+   "role": "mount",
+   "position_m": [
+    -1.9,
+    3.73,
+    2.74
+   ],
+   "position_mm": [
+    -1900,
+    3730,
+    2740
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "station_sign",
+    "sign"
+   ]
+  },
+  {
+   "name": "hanging_sign",
+   "role": "ceiling",
+   "position_m": [
+    -0.65,
+    -1.35,
+    3.31
+   ],
+   "position_mm": [
+    -650,
+    -1350,
+    3310
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "sign_mount",
+   "compatible": [
+    "hanging_sign",
+    "sign"
+   ]
+  },
+  {
+   "name": "ceiling_light",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    2.0,
+    3.4
+   ],
+   "position_mm": [
+    0,
+    2000,
+    3400
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "ceiling_light",
+    "light"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.0
+  ],
+  "height_m": 3.64,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "station_entry",
+   "fare_gate_line",
+   "gate_aisle_west",
+   "gate_aisle_center",
+   "gate_aisle_east",
+   "ticket_machine",
+   "ticket_office",
+   "route_map",
+   "station_sign",
+   "hanging_sign",
+   "ceiling_light"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 도심 지하철 개찰구·매표소 홀 모듈(-Y 개방 실내): 바닥 z=0.15, 개찰구 5기 x -2.40~2.40 / y -0.95~0.55, 발매기 3대 x -3.36~-0.44 / y 2.90~3.76, 매표소 부스 x 1.50~3.76 / y 2.25~3.77, 노선도 키오스크 (-0.82, 1.02), 부분 천장 z=3.50. edge_west/east에서 X축 8 m 주기로 대합실을 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 3.64
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.82
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.glb",
+   "bytes": 8731916,
+   "sha256": "1dc5f2ebbf3d461f9c173912121950c09eeebf84046bc7aaec5e237c056b98af"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/urban-subway-ticket-hall-fare-gate-module/f-ba3e129d50afe9335b1d3dfc993b74578acac4f1d19c0d58e014d42610d00af0",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/urban-subway-ticket-hall-fare-gate-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/urban-subway-ticket-hall-fare-gate-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-76-urban-subway-ticket-hall-fare-gate-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-76-urban-subway-ticket-hall-fare-gate-module",
+  "release_title": "도심 지하철 개찰구·매표소 홀 모듈 (Urban Subway Fare Gate and Ticket Hall Module) — 원본 52,422 tris · 2K PBR",
+  "published_at": "2026-12-21T01:06:02Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.glb",
+    "format": "GLB",
+    "bytes": 8731916,
+    "sha256": "1dc5f2ebbf3d461f9c173912121950c09eeebf84046bc7aaec5e237c056b98af",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.glb",
+    "description": "GLB 단일 파일 · 52,422 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 7484307,
+    "sha256": "9b8bcbff689830579aa8c83a16b04b0d8f257921636ee5957a32509f156c5c62",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.blend",
+    "format": "BLEND",
+    "bytes": 7359286,
+    "sha256": "f90a4d9adcfa747d264385afbc034db46f3eb6696a95afd44de4e2f57c5ca46c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.blend",
+    "description": "Blender 5.0 · 52,422 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.fbx",
+    "format": "FBX",
+    "bytes": 1745036,
+    "sha256": "a293329703980531f3c3f435bdb24bd42a56bd135e3fcd5fd0fd067cee4b52c0",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.fbx",
+    "description": "FBX · 52,422 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.obj",
+    "format": "OBJ",
+    "bytes": 3831120,
+    "sha256": "e63d8823143703664bc467e905567248d1ebe5b966bcf562222901208ab76c16",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.obj",
+    "description": "Wavefront OBJ · 52,422 삼각형 · UV/노멀 · mtllib arch-76-urban-subway-ticket-hall-fare-gate-module.mtl"
+   },
+   {
+    "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.mtl",
+    "format": "MTL",
+    "bytes": 6721,
+    "sha256": "3b68defac90c539cfb6a6d74e9ec3e42e8481394d02894cd3a9cb35ff0fb6108",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.stl",
+    "format": "STL",
+    "bytes": 2621184,
+    "sha256": "0373d0c65d09d11286a06ad9154a360a58b42c408ce1c4daa596bc776b94636e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.stl",
+    "description": "STL 바이너리 · 52,422 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 7086745,
+    "sha256": "a2d7e16eb6f269b10f21a2529e706b8c1c7647ae0db447674b03070578c75911",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 23232889,
+    "sha256": "b0b28294d781894b11611a398b6f77500cd1a376da2688bc900450900598fd80",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 97,
+ "updated_at": "2026-12-21T01:51:21Z"
+}

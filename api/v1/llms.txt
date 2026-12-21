@@ -1,9 +1,9 @@
 # 3DFreeland AI Agent Asset Network
 
-> 3DFreeland(3D 프리랜드)가 공개하는 무료 3D 에셋 354종을 AI 에이전트가 자연어로 검색·조회·추천받아 로그인 없이 다운로드받을 수 있게 정리한 공개 정적 JSON API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 출처 표시(3DFreeland · 최건주) 시 상업 이용·개작이 가능합니다. 사람이 쓰는 페이지: https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html
+> 3DFreeland(3D 프리랜드)가 공개하는 무료 3D 에셋 364종을 AI 에이전트가 자연어로 검색·조회·추천받아 로그인 없이 다운로드받을 수 있게 정리한 공개 정적 JSON API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 출처 표시(3DFreeland · 최건주) 시 상업 이용·개작이 가능합니다. 사람이 쓰는 페이지: https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html
 
 ## API 엔드포인트
-- [assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json): 에셋 354종 전체 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100), 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game, pc-game, web, vr-ar, archviz, render, 3d-printing), 비로그인 직링크 다운로드 URL (HTTP 200, CORS `*`) · 모듈형 에셋은 `modular_schema`(그리드·attachment_points·collision) 포함
+- [assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json): 에셋 364종 전체 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100), 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game, pc-game, web, vr-ar, archviz, render, 3d-printing), 비로그인 직링크 다운로드 URL (HTTP 200, CORS `*`) · 모듈형 에셋은 `modular_schema`(그리드·attachment_points·collision) 포함
 - [mcp-manifest.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/mcp-manifest.json): MCP 도구 정의 9종 — `search_3d_assets`, `get_3d_asset`, `get_ready_to_use_asset`, `batch_get_3d_assets`, `convert_3d_model`, `optimize_3d_model`, `repair_3d_model`, `check_3d_license`, `generate_3d_scene` + 전송(stdio·Streamable HTTP·SSE)·설치 안내
 - [3dfreeland_mcp_server.py](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/3dfreeland_mcp_server.py): 위 9개 도구를 구현한 MCP 서버 v2.1.0 (Python 3.9+ 표준 라이브러리만, stdio + `--http` Streamable HTTP/SSE/REST)
 - [AI 장면 생성기](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/scene_generator): 자연어 → 카탈로그 에셋 자동 배치 + 절차적 환경 → 실제 .glb 엔진(Python·JS) · 브라우저 페이지 https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html
@@ -49,12 +49,12 @@ MCP 서버 (도구 9종, 의존성 0):
 - 다른 AI 설정 파일: `https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/ai-configs` · OpenAPI 3.1: `https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/openapi/openapi.json` · 설치 문서: `https://rjswnto789-sketch.github.io/3dfreeland-assets/`
 
 ## 에셋 데이터 요약
-- 전체 354종 · GitHub Releases 원본 7종 포맷 패키지 200종 · 치수 공개 354종
-- 카테고리: 가구 46, 소품 112, 건축 94, 자연 26, SF 27, 게임 소품 27, 건축·도시 21, 캐릭터·동물 1
-- 용도별 태그: mobile-game 186, pc-game 344, web 308, vr-ar 343, archviz 301, render 325, 3d-printing 200
+- 전체 364종 · GitHub Releases 원본 7종 포맷 패키지 210종 · 치수 공개 364종
+- 카테고리: 가구 46, 소품 112, 건축 101, 자연 26, SF 28, 게임 소품 29, 건축·도시 21, 캐릭터·동물 1
+- 용도별 태그: mobile-game 191, pc-game 354, web 318, vr-ar 353, archviz 309, render 335, 3d-printing 210
 - 품질 점수: PBR 텍스처(30) + 메시 밀도(25) + 텍스처 해상도(20) + 완성도(25) = 0~100점
-- 실제 치수: GLB POSITION bounds 실측 267종, 릴리스 스펙 80종, 설명 표기 4종, 라이브 스펙 3종
-- 모듈형 표준 스키마(modular_schema): 그리드 2/4 m · 원점 floor_center · Z-up/-Y · attachment_points · collision · license — 70종 포함
+- 실제 치수: GLB POSITION bounds 실측 267종, 릴리스 스펙 90종, 설명 표기 4종, 라이브 스펙 3종
+- 모듈형 표준 스키마(modular_schema): 그리드 2/4 m · 원점 floor_center · Z-up/-Y · attachment_points · collision · license — 80종 포함
 
 ## 대표 에셋 (품질 점수 상위)
 - `wine-cellar-cabinet-oak` — 대형 원목 와인 셀러 & 진열장 / Large Oak Wine Cellar Cabinet & Glass-Door Wine Display · 가구 · 116,974 tris · 품질 97 · 2.50×0.81×2.73 m · CC BY 4.0

@@ -1,0 +1,760 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "korean-street-pojangmacha-awning-module",
+ "name": {
+  "ko": "한국식 포장마차 천막·골목 어닝 모듈",
+  "en": "Korean Street Pojangmacha Canopy and Alley Awning Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "한국식 포장마차 천막·골목 어닝 모듈(Korean Street Pojangmacha Canopy and Alley Awning Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 4584 mm(그리드 2 m, 정면 -Y) 한국식 포장마차 천막·골목 어닝 모듈입니다. 아스팔트 골목과 화강암 연석·보도블록·배수 그레이트·맨홀, 벽돌·회벽 상가 벽(롤 셔터문·온광 진열 창·작은 창·\"김씨네 분식\" 간판·메뉴 라이트박스(food_menu)·포스터 3장·실외기·배관·계량기·벽등), 접이식 홍백 줄무늬 어닝(천막·롤바·발란스·암·브래킷), 포장마차 천막(강철 폴딩 프레임 기둥 6기·주황 비닐 지붕·발란스·투명 비닐 커튼·\"포장마차 / 어묵 · 떡볶이 · 라면\" 문구), 스테인리스 조리대 카트(큰 냄비·김·떡볶이 철판·오뎅 냄비와 꼬치·그릇 더미·국자·소주병·진열장), 매다는 가격 메뉴판, 전구 줄, 가스통, 아이스박스, 원형 접이식 테이블 2개(소주병·잔·떡볶이 접시·물티슈)와 빨강·파랑 플라스틱 의자 6개, A형 입간판 OPEN 24시, 가로등, 라바콘, 맥주 상자·종이 상자·물통, 화분, 쓰레기봉투가 포함됩니다. 크기 8.000 x 8.000 x 4.584 m · 삼각형 66,806개 · 오브젝트 277개 · 재질 43개 · PBR 텍스처 19세트(ad_poster·alu_brushed·asphalt·awning·cardboard·charred·food_menu·granite·grate·leaf·leaf_dark·paver·plaster·pojang_tarp·soil·steel_brushed·terracotta·treadplate·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-77-korean-street-pojangmacha-awning-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 한국 골목·야시장 게임 배경, 길거리 음식 시각화, 도시 디오라마 용도로 사용할 수 있습니다.",
+  "en": "Korean Street Pojangmacha Canopy and Alley Awning Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.000 × 8.000 × 4.584 m (X width × Y depth × Z height). Triangles: 66,806, 277 meshes. Materials: 43. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/korean-street-pojangmacha-awning-module"
+ },
+ "tags": [
+  "포장마차",
+  "천막",
+  "어닝",
+  "골목",
+  "한국",
+  "길거리음식",
+  "떡볶이",
+  "오뎅",
+  "조리대",
+  "야시장",
+  "간판",
+  "모듈형",
+  "Pojangmacha",
+  "Street Food",
+  "Tent",
+  "Canopy",
+  "Awning",
+  "Alley",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"한국식 포장마차 천막·골목 어닝 모듈 (Korean Street Pojangmacha Canopy and Alley Awning Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/korean-street-pojangmacha-awning-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 4.584
+  },
+  "dimensions_mm": [
+   8000,
+   8000,
+   4584
+  ],
+  "polygons": {
+   "triangles": 66806,
+   "vertices": null,
+   "meshes": 277,
+   "materials": 43
+  },
+  "materials": {
+   "count": 43,
+   "pbr": true,
+   "texture_sets": [
+    "ad_poster",
+    "alu_brushed",
+    "asphalt",
+    "awning",
+    "cardboard",
+    "charred",
+    "food_menu",
+    "granite",
+    "grate",
+    "leaf",
+    "leaf_dark",
+    "paver",
+    "plaster",
+    "pojang_tarp",
+    "soil",
+    "steel_brushed",
+    "terracotta",
+    "treadplate",
+    "workoak"
+   ],
+   "texture_sets_count": 19,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    4.584
+   ],
+   "position_mm": [
+    0,
+    0,
+    4584
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    2.292
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    2292
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    2.292
+   ],
+   "position_mm": [
+    0,
+    4000,
+    2292
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    2.292
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    2292
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    2.292
+   ],
+   "position_mm": [
+    4000,
+    0,
+    2292
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.1
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    100
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "alley_road",
+   "compatible": [
+    "alley_road",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.1
+   ],
+   "position_mm": [
+    4000,
+    0,
+    100
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "alley_road",
+   "compatible": [
+    "alley_road",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "alley_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.1
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "visitor_flow"
+   ]
+  },
+  {
+   "name": "tent_canopy",
+   "role": "mount",
+   "position_m": [
+    -0.4,
+    0.5,
+    2.56
+   ],
+   "position_mm": [
+    -400,
+    500,
+    2560
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "canopy",
+   "compatible": [
+    "tent",
+    "canopy"
+   ]
+  },
+  {
+   "name": "cooking_cart",
+   "role": "base",
+   "position_m": [
+    -0.45,
+    -0.41,
+    0.1
+   ],
+   "position_mm": [
+    -450,
+    -410,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "food_cart",
+   "compatible": [
+    "food_cart",
+    "vendor"
+   ]
+  },
+  {
+   "name": "serving_counter",
+   "role": "front",
+   "position_m": [
+    -0.45,
+    -0.76,
+    0.1
+   ],
+   "position_mm": [
+    -450,
+    -760,
+    100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "service_window",
+   "compatible": [
+    "serving",
+    "counter"
+   ]
+  },
+  {
+   "name": "tent_seating_1",
+   "role": "base",
+   "position_m": [
+    -1.35,
+    -1.85,
+    0.1
+   ],
+   "position_mm": [
+    -1350,
+    -1850,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "folding_table",
+    "seating"
+   ]
+  },
+  {
+   "name": "tent_seating_2",
+   "role": "base",
+   "position_m": [
+    0.45,
+    -2.0,
+    0.1
+   ],
+   "position_mm": [
+    450,
+    -2000,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "folding_table",
+    "seating"
+   ]
+  },
+  {
+   "name": "shop_awning",
+   "role": "mount",
+   "position_m": [
+    -1.52,
+    3.17,
+    3.1
+   ],
+   "position_mm": [
+    -1520,
+    3170,
+    3100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "awning",
+   "compatible": [
+    "awning",
+    "shade"
+   ]
+  },
+  {
+   "name": "shop_door",
+   "role": "front",
+   "position_m": [
+    -2.9,
+    3.84,
+    0.17
+   ],
+   "position_mm": [
+    -2900,
+    3840,
+    170
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "door_entry",
+   "compatible": [
+    "door",
+    "shutter"
+   ]
+  },
+  {
+   "name": "menu_lightbox",
+   "role": "mount",
+   "position_m": [
+    -2.15,
+    3.74,
+    1.79
+   ],
+   "position_mm": [
+    -2150,
+    3740,
+    1790
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "menu",
+    "lightbox"
+   ]
+  },
+  {
+   "name": "street_lamp",
+   "role": "mount",
+   "position_m": [
+    3.55,
+    -1.85,
+    0.1
+   ],
+   "position_mm": [
+    3550,
+    -1850,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "light_pole",
+   "compatible": [
+    "street_lamp",
+    "light"
+   ]
+  },
+  {
+   "name": "shop_signboard",
+   "role": "mount",
+   "position_m": [
+    -1.5,
+    3.76,
+    3.65
+   ],
+   "position_mm": [
+    -1500,
+    3760,
+    3650
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "sign",
+    "board"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.0
+  ],
+  "height_m": 4.584,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "alley_entry",
+   "tent_canopy",
+   "cooking_cart",
+   "serving_counter",
+   "tent_seating_1",
+   "tent_seating_2",
+   "shop_awning",
+   "shop_door",
+   "menu_lightbox",
+   "street_lamp",
+   "shop_signboard"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 한국식 포장마차 천막·골목 어닝 모듈(정면 -Y): 아스팔트 z=0.10, 보도 z=0.17, 상가 벽면 y=3.84, 포장마차 천막 x -2.25~1.45 / y -0.90~1.90(지붕 z 2.18~2.80), 조리대 카트 x -2.05~1.15, 테이블 2개·의자 6개, 가로등 상단 z≈4.58. edge_west/east에서 X축 8 m 주기로 골목을 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 4.584
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   2.292
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-77-korean-street-pojangmacha-awning-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.glb",
+   "bytes": 12487144,
+   "sha256": "01ac82935d7391ed407f68824ae3293d97190a753949f6785efc871879afd34b"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/korean-street-pojangmacha-awning-module/f-d8321ae97542ee8fe8e28e7549cea23bb91dde733a7989cd037f4f27012fb3dd",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/korean-street-pojangmacha-awning-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/korean-street-pojangmacha-awning-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-77-korean-street-pojangmacha-awning-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-77-korean-street-pojangmacha-awning-module",
+  "release_title": "한국식 포장마차 천막·골목 어닝 모듈 (Korean Street Pojangmacha Canopy and Alley Awning Module) — 원본 66,806 tris · 2K PBR",
+  "published_at": "2026-12-21T01:06:42Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-77-korean-street-pojangmacha-awning-module.glb",
+    "format": "GLB",
+    "bytes": 12487144,
+    "sha256": "01ac82935d7391ed407f68824ae3293d97190a753949f6785efc871879afd34b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.glb",
+    "description": "GLB 단일 파일 · 66,806 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-77-korean-street-pojangmacha-awning-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 11182521,
+    "sha256": "0e967423e4b97c1b0e14c9b264b44876ae1f773b03a93ad475cdccc1b5205715",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-77-korean-street-pojangmacha-awning-module.blend",
+    "format": "BLEND",
+    "bytes": 11064525,
+    "sha256": "29e5cfd8e0d04f6d7f5d3adbcaf978134711c7da98be85ea22ca62f9cc16c7d3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.blend",
+    "description": "Blender 5.0 · 66,806 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-77-korean-street-pojangmacha-awning-module.fbx",
+    "format": "FBX",
+    "bytes": 1936124,
+    "sha256": "6fa3b756e01015c26ee5d9c7a15aff927ec0ad09d502c58db534e847c58d4672",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.fbx",
+    "description": "FBX · 66,806 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-77-korean-street-pojangmacha-awning-module.obj",
+    "format": "OBJ",
+    "bytes": 4695719,
+    "sha256": "4511a7881b98714dfb09442eca7d9770d1d99e5bce82f14b8a1ef3b69f07aae3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.obj",
+    "description": "Wavefront OBJ · 66,806 삼각형 · UV/노멀 · mtllib arch-77-korean-street-pojangmacha-awning-module.mtl"
+   },
+   {
+    "filename": "arch-77-korean-street-pojangmacha-awning-module.mtl",
+    "format": "MTL",
+    "bytes": 8866,
+    "sha256": "5899847a5d70fdc76a4a9278a85234a5a08139dad1b2a8d741b4d0374b6b37a5",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-77-korean-street-pojangmacha-awning-module.stl",
+    "format": "STL",
+    "bytes": 3340384,
+    "sha256": "2fd69717c1d418b330592854a01ec585840b4004ae95ba580c8cf134ca4ddcfc",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.stl",
+    "description": "STL 바이너리 · 66,806 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-77-korean-street-pojangmacha-awning-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 10468024,
+    "sha256": "27d686ce45139711d9585740e962ced52b535fa96af99ec568add549a3e0d50a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-77-korean-street-pojangmacha-awning-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 34670184,
+    "sha256": "7ef0a99f0928d9d47721297a7b68d561e881fd7aa3f5e22ab369ff363dfd573d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 97,
+ "updated_at": "2026-12-21T01:51:21Z"
+}

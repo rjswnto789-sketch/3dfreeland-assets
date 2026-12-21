@@ -1,0 +1,858 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "rooftop-bar-pergola-lounge-module",
+ "name": {
+  "ko": "도심 옥상 루프탑 바·퍼걸러 라운지 모듈",
+  "en": "Rooftop Bar and Pergola Lounge Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "도심 옥상 루프탑 바·퍼걸러 라운지 모듈(Rooftop Bar and Pergola Lounge Module) — Free 3D Model · Free 3D Asset. 8060 x 8070 x 3290 mm(그리드 2 m, 정면 -Y) 도심 옥상 루프탑 바·퍼걸러 라운지 모듈입니다. 루프탑 데크·테라조 스트립·벽돌 후벽·회벽 파라펫·강재 코핑·전면 입구 볼라드, L자형 바(배튼 카운터·석재 상판·황동 발걸이·캐노피 프레임·펜던트 4기·스툴 4기·맥주 탭 3기·글라스·셰이커·라임 도마·아이스버킷·에스프레소 머신), 백바 선반(온광 백판·선반 3단·병 60여 점·\"ROOFTOP 루프탑 바\" 네온), 퍼걸러(기둥 6기·보·서라 15개·덩굴·전구 줄), L형 야외 소파(쿠션·베개)·암체어 2개·파이어테이블(불꽃)·사이드테이블·러그·플로어 랜턴, 하이 테이블 3개와 스툴 6개, 콘크리트 화단 3곳(나무·관목), 파티오 히터 3기, 조명 폴 2기와 전구 줄, A형 HAPPY HOUR 입간판, 실외기 2대가 포함됩니다. 크기 8.060 x 8.070 x 3.290 m · 삼각형 68,702개 · 오브젝트 699개 · 재질 39개 · PBR 텍스처 17세트(brass·canvas_white·castcrete·granite·leaf·leaf_dark·leather_cognac·pinebark·planks·plaster·powder_black·soil·steel_brushed·terracotta·terrazzo·twill·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-81-rooftop-bar-pergola-lounge-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 옥상 루프탑 바·라운지 시각화, 도심 나이트라이프 게임 배경, 호스피탈리티 공간 연출 용도로 사용할 수 있습니다.",
+  "en": "Rooftop Bar and Pergola Lounge Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.060 × 8.070 × 3.290 m (X width × Y depth × Z height). Triangles: 68,702, 1 meshes. Materials: 37. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/rooftop-bar-pergola-lounge-module"
+ },
+ "tags": [
+  "루프탑",
+  "바",
+  "퍼걸러",
+  "라운지",
+  "옥상",
+  "칵테일",
+  "네온",
+  "파이어테이블",
+  "야외소파",
+  "전구줄",
+  "히터",
+  "모듈형",
+  "Rooftop Bar",
+  "Pergola",
+  "Lounge",
+  "Cocktail",
+  "Neon Sign",
+  "Fire Table",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"도심 옥상 루프탑 바·퍼걸러 라운지 모듈 (Rooftop Bar and Pergola Lounge Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/rooftop-bar-pergola-lounge-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.06,
+   "y": 8.07,
+   "z": 3.29
+  },
+  "dimensions_mm": [
+   8060,
+   8070,
+   3290
+  ],
+  "polygons": {
+   "triangles": 68702,
+   "vertices": null,
+   "meshes": 699,
+   "materials": 39
+  },
+  "materials": {
+   "count": 39,
+   "pbr": true,
+   "texture_sets": [
+    "brass",
+    "canvas_white",
+    "castcrete",
+    "granite",
+    "leaf",
+    "leaf_dark",
+    "leather_cognac",
+    "pinebark",
+    "planks",
+    "plaster",
+    "powder_black",
+    "soil",
+    "steel_brushed",
+    "terracotta",
+    "terrazzo",
+    "twill",
+    "workoak"
+   ],
+   "texture_sets_count": 17,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.29
+   ],
+   "position_mm": [
+    0,
+    0,
+    3290
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.035,
+    1.645
+   ],
+   "position_mm": [
+    0,
+    -4035,
+    1645
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.035,
+    1.645
+   ],
+   "position_mm": [
+    0,
+    4035,
+    1645
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.03,
+    0.0,
+    1.645
+   ],
+   "position_mm": [
+    -4030,
+    0,
+    1645
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.03,
+    0.0,
+    1.645
+   ],
+   "position_mm": [
+    4030,
+    0,
+    1645
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.3
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    300
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "rooftop_deck",
+   "compatible": [
+    "rooftop_deck",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.3
+   ],
+   "position_mm": [
+    4000,
+    0,
+    300
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "rooftop_deck",
+   "compatible": [
+    "rooftop_deck",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "roof_entry",
+   "role": "front",
+   "position_m": [
+    1.8,
+    -4.0,
+    0.3
+   ],
+   "position_mm": [
+    1800,
+    -4000,
+    300
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "visitor_flow"
+   ]
+  },
+  {
+   "name": "bar_counter",
+   "role": "front",
+   "position_m": [
+    -1.9,
+    2.32,
+    0.3
+   ],
+   "position_mm": [
+    -1900,
+    2320,
+    300
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "bar_counter",
+   "compatible": [
+    "bar_counter",
+    "service"
+   ]
+  },
+  {
+   "name": "bar_stools",
+   "role": "base",
+   "position_m": [
+    -1.9,
+    2.06,
+    0.3
+   ],
+   "position_mm": [
+    -1900,
+    2060,
+    300
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "bar_stool",
+    "seating"
+   ]
+  },
+  {
+   "name": "back_bar",
+   "role": "base",
+   "position_m": [
+    -1.9,
+    3.4,
+    0.3
+   ],
+   "position_mm": [
+    -1900,
+    3400,
+    300
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "back_bar",
+   "compatible": [
+    "bottle_shelf",
+    "back_bar"
+   ]
+  },
+  {
+   "name": "neon_sign",
+   "role": "mount",
+   "position_m": [
+    -1.88,
+    3.79,
+    2.88
+   ],
+   "position_mm": [
+    -1880,
+    3790,
+    2880
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "neon_sign",
+    "sign"
+   ]
+  },
+  {
+   "name": "pergola",
+   "role": "ceiling",
+   "position_m": [
+    2.07,
+    2.3,
+    3.0
+   ],
+   "position_mm": [
+    2070,
+    2300,
+    3000
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "pergola",
+   "compatible": [
+    "pergola",
+    "shade"
+   ]
+  },
+  {
+   "name": "lounge_sofa",
+   "role": "base",
+   "position_m": [
+    2.35,
+    3.3,
+    0.3
+   ],
+   "position_mm": [
+    2350,
+    3300,
+    300
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "outdoor_sofa",
+    "seating"
+   ]
+  },
+  {
+   "name": "fire_table",
+   "role": "base",
+   "position_m": [
+    2.05,
+    2.28,
+    0.3
+   ],
+   "position_mm": [
+    2050,
+    2280,
+    300
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "fire_feature",
+   "compatible": [
+    "fire_table",
+    "heat_source"
+   ]
+  },
+  {
+   "name": "high_table_1",
+   "role": "base",
+   "position_m": [
+    -2.75,
+    -1.3,
+    0.3
+   ],
+   "position_mm": [
+    -2750,
+    -1300,
+    300
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "barrel_table",
+    "seating"
+   ]
+  },
+  {
+   "name": "high_table_2",
+   "role": "base",
+   "position_m": [
+    -1.55,
+    -2.35,
+    0.3
+   ],
+   "position_mm": [
+    -1550,
+    -2350,
+    300
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "barrel_table",
+    "seating"
+   ]
+  },
+  {
+   "name": "high_table_3",
+   "role": "base",
+   "position_m": [
+    -3.05,
+    -2.85,
+    0.3
+   ],
+   "position_mm": [
+    -3050,
+    -2850,
+    300
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "barrel_table",
+    "seating"
+   ]
+  },
+  {
+   "name": "patio_heater",
+   "role": "base",
+   "position_m": [
+    -2.5,
+    -0.25,
+    0.3
+   ],
+   "position_mm": [
+    -2500,
+    -250,
+    300
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "heater",
+   "compatible": [
+    "patio_heater",
+    "heat_source"
+   ]
+  },
+  {
+   "name": "light_post_west",
+   "role": "mount",
+   "position_m": [
+    -3.65,
+    -3.6,
+    0.3
+   ],
+   "position_mm": [
+    -3650,
+    -3600,
+    300
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "light_pole",
+   "compatible": [
+    "light_pole",
+    "string_light"
+   ]
+  },
+  {
+   "name": "light_post_east",
+   "role": "mount",
+   "position_m": [
+    3.62,
+    -3.55,
+    0.3
+   ],
+   "position_mm": [
+    3620,
+    -3550,
+    300
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "light_pole",
+   "compatible": [
+    "light_pole",
+    "string_light"
+   ]
+  },
+  {
+   "name": "a_frame_sign",
+   "role": "front",
+   "position_m": [
+    1.78,
+    -3.05,
+    0.3
+   ],
+   "position_mm": [
+    1780,
+    -3050,
+    300
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "a_frame_sign",
+    "sign"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.06,
+   8.07
+  ],
+  "height_m": 3.29,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "roof_entry",
+   "bar_counter",
+   "bar_stools",
+   "back_bar",
+   "neon_sign",
+   "pergola",
+   "lounge_sofa",
+   "fire_table",
+   "high_table_1",
+   "high_table_2",
+   "high_table_3",
+   "patio_heater",
+   "light_post_west",
+   "light_post_east",
+   "a_frame_sign"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 도심 옥상 루프탑 바·퍼걸러 라운지 모듈(정면 -Y): 데크 z=0.30, 바 카운터 x -3.60~-0.20 / y 2.32~2.96 상판 z≈1.27, 백바 y 3.34~3.81, 퍼걸러 x 0.32~3.82 / y 0.76~3.86 상단 z≈3.21, 입구 x 1.20~2.40, 후벽 y=3.82. edge_west/east에서 X축 8 m 주기로 옥상을 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.06,
+   "y": 8.07,
+   "z": 3.29
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.645
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-81-rooftop-bar-pergola-lounge-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-81-rooftop-bar-pergola-lounge-module/arch-81-rooftop-bar-pergola-lounge-module.glb",
+   "bytes": 12915744,
+   "sha256": "15eeffcb2bfdcfb41a45edc8a677dac9f720d62295cc44150ce9bfdd594bf39f"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/rooftop-bar-pergola-lounge-module/f-e89f9a26f8bbb5a3558706ea68e7cb177a7c8f1fe3aed2c812e7cbdaf718df5b",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/rooftop-bar-pergola-lounge-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/rooftop-bar-pergola-lounge-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-81-rooftop-bar-pergola-lounge-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-81-rooftop-bar-pergola-lounge-module",
+  "release_title": "도심 옥상 루프탑 바·퍼걸러 라운지 모듈 (Rooftop Bar and Pergola Lounge Module) — 원본 68,702 tris · 2K PBR",
+  "published_at": "2026-12-21T01:11:15Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-81-rooftop-bar-pergola-lounge-module.glb",
+    "format": "GLB",
+    "bytes": 12915744,
+    "sha256": "15eeffcb2bfdcfb41a45edc8a677dac9f720d62295cc44150ce9bfdd594bf39f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-81-rooftop-bar-pergola-lounge-module/arch-81-rooftop-bar-pergola-lounge-module.glb",
+    "description": "GLB 단일 파일 · 68,702 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-81-rooftop-bar-pergola-lounge-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 12021131,
+    "sha256": "2ca067bac567a606a4049e4f02c4be5e249b26d0c1f18737c09a2f79366d86e8",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-81-rooftop-bar-pergola-lounge-module/arch-81-rooftop-bar-pergola-lounge-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-81-rooftop-bar-pergola-lounge-module.blend",
+    "format": "BLEND",
+    "bytes": 11339896,
+    "sha256": "c700a1d273034c839812922c2b39d760e93ee338258b1ea75105d8ac14d728d4",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-81-rooftop-bar-pergola-lounge-module/arch-81-rooftop-bar-pergola-lounge-module.blend",
+    "description": "Blender 5.0 · 68,702 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-81-rooftop-bar-pergola-lounge-module.fbx",
+    "format": "FBX",
+    "bytes": 3160588,
+    "sha256": "d2e9e4d801d2940f775f4f7274f2101ce4fbb5d84d610b06945c9f51ef5b6dff",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-81-rooftop-bar-pergola-lounge-module/arch-81-rooftop-bar-pergola-lounge-module.fbx",
+    "description": "FBX · 68,702 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-81-rooftop-bar-pergola-lounge-module.obj",
+    "format": "OBJ",
+    "bytes": 5819253,
+    "sha256": "6b52c5ab615820d46aa56b11b9f5cad010d3ce597ec3e74af9dfb1ce87d5ad72",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-81-rooftop-bar-pergola-lounge-module/arch-81-rooftop-bar-pergola-lounge-module.obj",
+    "description": "Wavefront OBJ · 68,702 삼각형 · UV/노멀 · mtllib arch-81-rooftop-bar-pergola-lounge-module.mtl"
+   },
+   {
+    "filename": "arch-81-rooftop-bar-pergola-lounge-module.mtl",
+    "format": "MTL",
+    "bytes": 7689,
+    "sha256": "4b6452b518c1537cbe8cde30fa67d62d0598d2afff1c93d44c1315f94641a0f9",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-81-rooftop-bar-pergola-lounge-module/arch-81-rooftop-bar-pergola-lounge-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-81-rooftop-bar-pergola-lounge-module.stl",
+    "format": "STL",
+    "bytes": 3435184,
+    "sha256": "d880cbf3dee3fd87ac5133783376d61b62daf0d7337c38f203bf7f663272f3f3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-81-rooftop-bar-pergola-lounge-module/arch-81-rooftop-bar-pergola-lounge-module.stl",
+    "description": "STL 바이너리 · 68,702 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-81-rooftop-bar-pergola-lounge-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 11466829,
+    "sha256": "7e4bdf8aad16c6b770d65f45ef32835b42a1595f6b40b79394e591ccca44c3b6",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-81-rooftop-bar-pergola-lounge-module/arch-81-rooftop-bar-pergola-lounge-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-81-rooftop-bar-pergola-lounge-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 36333794,
+    "sha256": "18387ed8e5d83aaf7b28381679b6c0c3c55648c6f492cc2d7b724fc85d6cc792",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-81-rooftop-bar-pergola-lounge-module/arch-81-rooftop-bar-pergola-lounge-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 97,
+ "updated_at": "2026-12-21T01:51:21Z"
+}

@@ -1,0 +1,775 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "ancient-egyptian-obelisk-sphinx-temple-corridor-module",
+ "name": {
+  "ko": "고대 이집트 오벨리스크·스핑크스 신전 회랑 모듈",
+  "en": "Ancient Egyptian Obelisk and Sphinx Temple Corridor Module"
+ },
+ "category": {
+  "id": "game-props",
+  "ko": "게임 소품",
+  "en": "Game Props"
+ },
+ "description": {
+  "ko": "고대 이집트 오벨리스크·스핑크스 신전 회랑 모듈(Ancient Egyptian Obelisk and Sphinx Temple Corridor Module) — Free 3D Model · Free 3D Asset. 8011 x 8000 x 5760 mm(그리드 2 m, 정면 -Y) 고대 이집트 오벨리스크·스핑크스 신전 회랑 모듈입니다. 석판 바닥과 모래 더미, 사암 후벽(처마 코니스·채색 프리즈·상형문자 띠·태양 부조·필라스터), 파피루스 다발 기둥 4기(원반 기단·골진 몸통·청동 밧줄띠·상형문자 띠·벌린 주두·주두판)와 아키트레이브·채색 코니스, 화강암 3단 기단 위 오벨리스크(상형문자 4면·황금 피라미디언·금띠), 화강암 좌대 위 스핑크스(사자 몸통·뒷다리·앞다리와 발가락·꼬리·인면·네메스 머리쓰개·눈·코·거짓수염·목걸이), 제단(암포라·제기·과일·연꽃), 청동 화로 2기(불꽃), 무너진 석재·부러진 기둥통·잔석이 포함됩니다. 크기 8.011 x 8.000 x 5.760 m · 삼각형 32,066개 · 오브젝트 252개 · 재질 20개 · PBR 텍스처 9세트(brass·gold·granite·hieroglyph·sand·sandstone·sandstone_relief·terracotta·travertine). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 이집트·사막 유적 게임 배경, 어드벤처 디오라마, RPG 신전 소품 용도로 사용할 수 있습니다.",
+  "en": "Ancient Egyptian Obelisk and Sphinx Temple Corridor Module — free 3D model from 3DFreeland. Category: Game Props. Dimensions: 8.011 × 8.000 × 5.760 m (X width × Y depth × Z height). Triangles: 32,066, 252 meshes. Materials: 20. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/ancient-egyptian-obelisk-sphinx-temple-corridor-module"
+ },
+ "tags": [
+  "이집트",
+  "오벨리스크",
+  "스핑크스",
+  "신전",
+  "상형문자",
+  "사암",
+  "기둥",
+  "사막",
+  "유적",
+  "고대",
+  "화로",
+  "모듈형",
+  "Egypt",
+  "Obelisk",
+  "Sphinx",
+  "Temple",
+  "Hieroglyph",
+  "Sandstone",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"고대 이집트 오벨리스크·스핑크스 신전 회랑 모듈 (Ancient Egyptian Obelisk and Sphinx Temple Corridor Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/ancient-egyptian-obelisk-sphinx-temple-corridor-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.011,
+   "y": 8.0,
+   "z": 5.76
+  },
+  "dimensions_mm": [
+   8011,
+   8000,
+   5760
+  ],
+  "polygons": {
+   "triangles": 32066,
+   "vertices": null,
+   "meshes": 252,
+   "materials": 20
+  },
+  "materials": {
+   "count": 20,
+   "pbr": true,
+   "texture_sets": [
+    "brass",
+    "gold",
+    "granite",
+    "hieroglyph",
+    "sand",
+    "sandstone",
+    "sandstone_relief",
+    "terracotta",
+    "travertine"
+   ],
+   "texture_sets_count": 9,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    5.76
+   ],
+   "position_mm": [
+    0,
+    0,
+    5760
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    2.88
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    2880
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    2.88
+   ],
+   "position_mm": [
+    0,
+    4000,
+    2880
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0055,
+    0.0,
+    2.88
+   ],
+   "position_mm": [
+    -4005,
+    0,
+    2880
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0055,
+    0.0,
+    2.88
+   ],
+   "position_mm": [
+    4005,
+    0,
+    2880
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.25
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    250
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "sandstone_paving",
+   "compatible": [
+    "sandstone_paving",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.25
+   ],
+   "position_mm": [
+    4000,
+    0,
+    250
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "sandstone_paving",
+   "compatible": [
+    "sandstone_paving",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "temple_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.25
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    250
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "processional_way"
+   ]
+  },
+  {
+   "name": "obelisk",
+   "role": "base",
+   "position_m": [
+    1.9,
+    0.5,
+    0.25
+   ],
+   "position_mm": [
+    1900,
+    500,
+    250
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "obelisk",
+   "compatible": [
+    "obelisk",
+    "landmark"
+   ]
+  },
+  {
+   "name": "obelisk_tip",
+   "role": "mount",
+   "position_m": [
+    1.9,
+    0.5,
+    5.6
+   ],
+   "position_mm": [
+    1900,
+    500,
+    5600
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "landmark_top",
+   "compatible": [
+    "pyramidion",
+    "gold"
+   ]
+  },
+  {
+   "name": "sphinx",
+   "role": "base",
+   "position_m": [
+    -2.1,
+    -0.15,
+    0.25
+   ],
+   "position_mm": [
+    -2100,
+    -150,
+    250
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "sphinx",
+   "compatible": [
+    "sphinx",
+    "statue"
+   ]
+  },
+  {
+   "name": "altar",
+   "role": "base",
+   "position_m": [
+    -0.9,
+    2.9,
+    0.25
+   ],
+   "position_mm": [
+    -900,
+    2900,
+    250
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "altar",
+   "compatible": [
+    "offering_table",
+    "altar"
+   ]
+  },
+  {
+   "name": "column_west_1",
+   "role": "base",
+   "position_m": [
+    -3.0,
+    1.5,
+    0.25
+   ],
+   "position_mm": [
+    -3000,
+    1500,
+    250
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "column",
+   "compatible": [
+    "papyrus_column",
+    "colonnade"
+   ]
+  },
+  {
+   "name": "column_west_2",
+   "role": "base",
+   "position_m": [
+    -1.0,
+    1.5,
+    0.25
+   ],
+   "position_mm": [
+    -1000,
+    1500,
+    250
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "column",
+   "compatible": [
+    "papyrus_column",
+    "colonnade"
+   ]
+  },
+  {
+   "name": "column_east_1",
+   "role": "base",
+   "position_m": [
+    1.0,
+    1.5,
+    0.25
+   ],
+   "position_mm": [
+    1000,
+    1500,
+    250
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "column",
+   "compatible": [
+    "papyrus_column",
+    "colonnade"
+   ]
+  },
+  {
+   "name": "column_east_2",
+   "role": "base",
+   "position_m": [
+    3.0,
+    1.5,
+    0.25
+   ],
+   "position_mm": [
+    3000,
+    1500,
+    250
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "column",
+   "compatible": [
+    "papyrus_column",
+    "colonnade"
+   ]
+  },
+  {
+   "name": "sun_relief",
+   "role": "mount",
+   "position_m": [
+    1.9,
+    3.7,
+    2.65
+   ],
+   "position_mm": [
+    1900,
+    3700,
+    2650
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "relief",
+   "compatible": [
+    "sun_disc",
+    "relief"
+   ]
+  },
+  {
+   "name": "brazier_west",
+   "role": "base",
+   "position_m": [
+    -3.25,
+    -3.1,
+    0.25
+   ],
+   "position_mm": [
+    -3250,
+    -3100,
+    250
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "brazier",
+   "compatible": [
+    "fire_brazier",
+    "light"
+   ]
+  },
+  {
+   "name": "brazier_east",
+   "role": "base",
+   "position_m": [
+    3.25,
+    -3.1,
+    0.25
+   ],
+   "position_mm": [
+    3250,
+    -3100,
+    250
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "brazier",
+   "compatible": [
+    "fire_brazier",
+    "light"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.011,
+   8.0
+  ],
+  "height_m": 5.76,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "temple_entry",
+   "obelisk",
+   "obelisk_tip",
+   "sphinx",
+   "altar",
+   "column_west_1",
+   "column_west_2",
+   "column_east_1",
+   "column_east_2",
+   "sun_relief",
+   "brazier_west",
+   "brazier_east"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 고대 이집트 오벨리스크·스핑크스 신전 회랑 모듈(정면 -Y): 석판 바닥 z=0.25, 기둥 4기 y=1.50(주두 z≈3.85, 아키트레이브 z 3.85~4.65), 오벨리스크 중심 (1.90, 0.50) 상단 z≈5.76, 스핑크스 좌대 x -3.55~-0.65 / y -1.95~1.65, 후벽 y=3.82. edge_west/east에서 X축 8 m 주기로 회랑을 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.011,
+   "y": 8.0,
+   "z": 5.76
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   2.88
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module.glb",
+   "bytes": 7031392,
+   "sha256": "145b17df9b68ca9ed466c7e567b7752517c7931ac1f41ba2c4eafd66330b509c"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/ancient-egyptian-obelisk-sphinx-temple-corridor-module/f-0d36c85b0ee27564406e1040272481724c7444e12ff23298209b917e10da5a0e",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/ancient-egyptian-obelisk-sphinx-temple-corridor-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/ancient-egyptian-obelisk-sphinx-temple-corridor-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module",
+  "release_title": "고대 이집트 오벨리스크·스핑크스 신전 회랑 모듈 (Ancient Egyptian Obelisk and Sphinx Temple Corridor Module) — 원본 32,066 tris · 2K PBR",
+  "published_at": "2026-12-21T01:07:21Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module.glb",
+    "format": "GLB",
+    "bytes": 7031392,
+    "sha256": "145b17df9b68ca9ed466c7e567b7752517c7931ac1f41ba2c4eafd66330b509c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module.glb",
+    "description": "GLB 단일 파일 · 32,066 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 6803307,
+    "sha256": "e548d2b0a3beb28f9f681957d72ede3e4eed03272d48ff8ab378c4fcb3130ee2",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module.blend",
+    "format": "BLEND",
+    "bytes": 6570254,
+    "sha256": "54f287f9cf29402969c4678f6c9e521dced8358715e08d9445ab179a921fbd34",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module.blend",
+    "description": "Blender 5.0 · 32,066 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module.fbx",
+    "format": "FBX",
+    "bytes": 1344060,
+    "sha256": "36221087cd6d728a5bbecb3dc35e63afa749992e1dcde01fde65612934a20029",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module.fbx",
+    "description": "FBX · 32,066 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module.obj",
+    "format": "OBJ",
+    "bytes": 2766601,
+    "sha256": "21fec295622b0d5865f5c00f670ca9b8e1ec0414e208f9cbb8548f456b5c7488",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module.obj",
+    "description": "Wavefront OBJ · 32,066 삼각형 · UV/노멀 · mtllib game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module.mtl"
+   },
+   {
+    "filename": "game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module.mtl",
+    "format": "MTL",
+    "bytes": 4163,
+    "sha256": "58cf5ea3484e84ce93c44871e5ba100d4231ff120647c03b8e63d435b1a660b3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module.stl",
+    "format": "STL",
+    "bytes": 1603384,
+    "sha256": "3333fffb4f1cc93cae58344ce213493fc632bcbdecd57ba496f497201d29ceae",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module.stl",
+    "description": "STL 바이너리 · 32,066 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 6477203,
+    "sha256": "190d81a26318983834678bf77e79a4992cdba8ae5fd7e18fa187ac32fba8249f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 20794035,
+    "sha256": "b16cecf65330922f08863d985da4e74f79684b174f111894c2388873a2983910",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module/game-props-08-ancient-egyptian-obelisk-sphinx-temple-corridor-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 90,
+ "updated_at": "2026-12-21T01:51:21Z"
+}
