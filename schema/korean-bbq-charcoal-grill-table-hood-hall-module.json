@@ -1,0 +1,858 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "korean-bbq-charcoal-grill-table-hood-hall-module",
+ "name": {
+  "ko": "한식 고깃집 숯불 테이블·환기 후드 홀 모듈",
+  "en": "Korean Charcoal BBQ Grill Table and Exhaust Hood Hall Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "한식 고깃집 숯불 테이블·환기 후드 홀 모듈(Korean Charcoal BBQ Grill Table and Exhaust Hood Hall Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 3590 mm(그리드 2 m, 정면 -Y 개방 실내) 한식 고깃집 숯불 테이블·환기 후드 홀 모듈입니다. 마루 바닥, 벽돌 하부·회벽 상부·우드캡 마감 벽체, 목재 천장 패널과 들보·간접 조명, 전면 기둥과 들보, 숯불 테이블 4대(스테인리스 몸체·원목 상판·원형 숯불 그릴 화로·숯불층·숯 덩어리·그릴 망·생고기와 구운 고기·집게·가위·밥그릇·숟가락·젓가락·소주잔·반찬(김치·단무지·쌈장·상추)·소주병·물티슈·호출벨)와 원형 스툴 16개, 테이블별 스테인리스 환기 후드(필터·조명·번호 표시·수직덕트·수평덕트·행어)와 후면 메인 트렁크 덕트(플랜지·환풍기 하우징·루버·모터), 셀프바 카운터(반찬 팬 6개·접시 스택·밥솥·온장고·정수기·벽 선반·위생 가드), 메뉴판(\"숯불구이·생고기·냉면\"·한우 등심·삼겹살·목살·냉면·된장찌개·공기밥), \"한우 숯불구이\" 붉은 네온 간판, 음료·주류 냉장고 2문(유리문·내부 조명·병 40여 점·헤더), 카운터(POS 화면·영수증기·카드리더·호출벨·메뉴 스탠드·미니 냉장고), OPEN 영업중 입간판, 현관 매트, 포스터 액자, 옷걸이, 실내기(에어컨), 소화기, 배너가 포함됩니다. 크기 8.000 x 8.000 x 3.590 m · 삼각형 141,488개 · 오브젝트 677개 · 재질 34개 · PBR 텍스처 12세트(alu_brushed·brick·castcrete·charcoal_glow·charred·meat_marbled·planks·plaster·steel_brushed·ui_mall·ui_pos·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 한식 숯불구이 식당·홀 실내 시각화, 외식 공간 게임 배경, 프랜차이즈 시공 프레젠테이션 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "고깃집",
+  "숯불구이",
+  "환기후드",
+  "덕트",
+  "테이블",
+  "소주",
+  "반찬",
+  "셀프바",
+  "냉장고",
+  "포스",
+  "한식",
+  "모듈형",
+  "Korean BBQ",
+  "Charcoal Grill",
+  "Exhaust Hood",
+  "Duct",
+  "Restaurant",
+  "Table",
+  "Pos",
+  "Soju",
+  "Side Dishes",
+  "Self-Serve Bar",
+  "Interior",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"한식 고깃집 숯불 테이블·환기 후드 홀 모듈 (Korean Charcoal BBQ Grill Table and Exhaust Hood Hall Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/korean-bbq-charcoal-grill-table-hood-hall-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 3.59
+  },
+  "dimensions_mm": [
+   8000,
+   8000,
+   3590
+  ],
+  "polygons": {
+   "triangles": 141488,
+   "vertices": null,
+   "meshes": 677,
+   "materials": 34
+  },
+  "materials": {
+   "count": 34,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "brick",
+    "castcrete",
+    "charcoal_glow",
+    "charred",
+    "meat_marbled",
+    "planks",
+    "plaster",
+    "steel_brushed",
+    "ui_mall",
+    "ui_pos",
+    "workoak"
+   ],
+   "texture_sets_count": 12,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.59
+   ],
+   "position_mm": [
+    0,
+    0,
+    3590
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    1.795
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    1795
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    1.795
+   ],
+   "position_mm": [
+    0,
+    4000,
+    1795
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    1.795
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    1795
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    1.795
+   ],
+   "position_mm": [
+    4000,
+    0,
+    1795
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "wood_floor",
+   "compatible": [
+    "wood_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    4000,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "wood_floor",
+   "compatible": [
+    "wood_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "hall_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "diner_flow"
+   ]
+  },
+  {
+   "name": "table_1",
+   "role": "base",
+   "position_m": [
+    -2.1,
+    1.85,
+    0.15
+   ],
+   "position_mm": [
+    -2100,
+    1850,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "grill_table",
+   "compatible": [
+    "bbq_table",
+    "charcoal_grill"
+   ]
+  },
+  {
+   "name": "table_2",
+   "role": "base",
+   "position_m": [
+    0.7,
+    1.85,
+    0.15
+   ],
+   "position_mm": [
+    700,
+    1850,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "grill_table",
+   "compatible": [
+    "bbq_table",
+    "charcoal_grill"
+   ]
+  },
+  {
+   "name": "table_3",
+   "role": "base",
+   "position_m": [
+    -2.1,
+    -0.35,
+    0.15
+   ],
+   "position_mm": [
+    -2100,
+    -350,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "grill_table",
+   "compatible": [
+    "bbq_table",
+    "charcoal_grill"
+   ]
+  },
+  {
+   "name": "table_4",
+   "role": "base",
+   "position_m": [
+    0.7,
+    -0.35,
+    0.15
+   ],
+   "position_mm": [
+    700,
+    -350,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "grill_table",
+   "compatible": [
+    "bbq_table",
+    "charcoal_grill"
+   ]
+  },
+  {
+   "name": "hood_1",
+   "role": "ceiling",
+   "position_m": [
+    -2.1,
+    1.85,
+    2.05
+   ],
+   "position_mm": [
+    -2100,
+    1850,
+    2050
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "exhaust_hood",
+   "compatible": [
+    "exhaust_hood",
+    "duct"
+   ]
+  },
+  {
+   "name": "hood_2",
+   "role": "ceiling",
+   "position_m": [
+    0.7,
+    1.85,
+    2.05
+   ],
+   "position_mm": [
+    700,
+    1850,
+    2050
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "exhaust_hood",
+   "compatible": [
+    "exhaust_hood",
+    "duct"
+   ]
+  },
+  {
+   "name": "hood_3",
+   "role": "ceiling",
+   "position_m": [
+    -2.1,
+    -0.35,
+    2.05
+   ],
+   "position_mm": [
+    -2100,
+    -350,
+    2050
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "exhaust_hood",
+   "compatible": [
+    "exhaust_hood",
+    "duct"
+   ]
+  },
+  {
+   "name": "hood_4",
+   "role": "ceiling",
+   "position_m": [
+    0.7,
+    -0.35,
+    2.05
+   ],
+   "position_mm": [
+    700,
+    -350,
+    2050
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "exhaust_hood",
+   "compatible": [
+    "exhaust_hood",
+    "duct"
+   ]
+  },
+  {
+   "name": "self_bar",
+   "role": "front",
+   "position_m": [
+    -1.525,
+    3.35,
+    1.05
+   ],
+   "position_mm": [
+    -1525,
+    3350,
+    1050
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "service_counter",
+   "compatible": [
+    "self_serve_bar",
+    "banchan"
+   ]
+  },
+  {
+   "name": "drink_fridge",
+   "role": "front",
+   "position_m": [
+    2.65,
+    3.4,
+    0.15
+   ],
+   "position_mm": [
+    2650,
+    3400,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "retail_cooler",
+   "compatible": [
+    "drink_fridge",
+    "bottles"
+   ]
+  },
+  {
+   "name": "cashier_counter",
+   "role": "front",
+   "position_m": [
+    2.7,
+    -2.85,
+    0.15
+   ],
+   "position_mm": [
+    2700,
+    -2850,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "service_counter",
+   "compatible": [
+    "cashier",
+    "pos"
+   ]
+  },
+  {
+   "name": "menu_board",
+   "role": "mount",
+   "position_m": [
+    -1.525,
+    3.76,
+    2.65
+   ],
+   "position_mm": [
+    -1525,
+    3760,
+    2650
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "menu_board",
+    "sign"
+   ]
+  },
+  {
+   "name": "neon_sign",
+   "role": "mount",
+   "position_m": [
+    2.52,
+    3.78,
+    3.0
+   ],
+   "position_mm": [
+    2520,
+    3780,
+    3000
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "neon_sign",
+    "sign"
+   ]
+  },
+  {
+   "name": "entrance_sign",
+   "role": "front",
+   "position_m": [
+    0.15,
+    -3.35,
+    0.15
+   ],
+   "position_mm": [
+    150,
+    -3350,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "a_frame_sign",
+    "open"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.0
+  ],
+  "height_m": 3.59,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "hall_entry",
+   "table_1",
+   "table_2",
+   "table_3",
+   "table_4",
+   "hood_1",
+   "hood_2",
+   "hood_3",
+   "hood_4",
+   "self_bar",
+   "drink_fridge",
+   "cashier_counter",
+   "menu_board",
+   "neon_sign",
+   "entrance_sign"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 한식 고깃집 숯불 테이블·환기 후드 홀 모듈(-Y 개방 실내): 마루 z=0.15, 숯불 테이블 4대(중심 x -2.10·0.70 / y -0.35·1.85, 상판 z≈0.93, 그릴 z≈0.98), 후드 하단 z≈2.05, 후면 셀프바 y 3.04~3.66, 음료 냉장고 x 1.90~3.40 / y 3.06~3.72, 계산 카운터 x 1.95~3.45 / y -3.12~-2.58, 부분 천장 z=3.45. edge_west/east에서 X축 8 m 주기로 홀을 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 3.59
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.795
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-83-korean-bbq-charcoal-grill-table-hood-hall-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module.glb",
+   "bytes": 11161400,
+   "sha256": "e8f435ca788829e2e9e3066ebed83a2d88e3f69e64b40947e7562d33047488c7"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/korean-bbq-charcoal-grill-table-hood-hall-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/korean-bbq-charcoal-grill-table-hood-hall-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-83-korean-bbq-charcoal-grill-table-hood-hall-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module",
+  "release_title": "한식 고깃집 숯불 테이블·환기 후드 홀 모듈 (Korean Charcoal BBQ Grill Table and Exhaust Hood Hall Module) — 원본 141,488 tris · 2K PBR",
+  "published_at": "2026-12-21T03:02:48Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "arch-83-korean-bbq-charcoal-grill-table-hood-hall-module.glb",
+    "format": "GLB",
+    "bytes": 11161400,
+    "sha256": "e8f435ca788829e2e9e3066ebed83a2d88e3f69e64b40947e7562d33047488c7",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module.glb",
+    "description": "GLB 단일 파일 · 141,488 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-83-korean-bbq-charcoal-grill-table-hood-hall-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 8527881,
+    "sha256": "5926f34a0d701f96b29da152ed1983a2ff12786494ca6bd8816684c7576b87ee",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-83-korean-bbq-charcoal-grill-table-hood-hall-module.blend",
+    "format": "BLEND",
+    "bytes": 8010595,
+    "sha256": "296e700fcda2839720ad550a02e1e270ed7055bfdb91a7545f2a13bd05cd89ef",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module.blend",
+    "description": "Blender 5.0 · 141,488 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-83-korean-bbq-charcoal-grill-table-hood-hall-module.fbx",
+    "format": "FBX",
+    "bytes": 4240124,
+    "sha256": "551e377104bce014e496c81e7a1459ad57dd3804b0b6b4a4637e3295f4a13d34",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module.fbx",
+    "description": "FBX · 141,488 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-83-korean-bbq-charcoal-grill-table-hood-hall-module.obj",
+    "format": "OBJ",
+    "bytes": 10461588,
+    "sha256": "e346932b255989cae6e8e039b9d5e3757e778e1f01d729574addc67c107677ff",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module.obj",
+    "description": "Wavefront OBJ · 141,488 삼각형 · UV/노멀 · mtllib arch-83-korean-bbq-charcoal-grill-table-hood-hall-module.mtl"
+   },
+   {
+    "filename": "arch-83-korean-bbq-charcoal-grill-table-hood-hall-module.mtl",
+    "format": "MTL",
+    "bytes": 6696,
+    "sha256": "870664c1c3064816cbd60b52806a66008201e063214dd98917358fed9d469db7",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-83-korean-bbq-charcoal-grill-table-hood-hall-module.stl",
+    "format": "STL",
+    "bytes": 7074484,
+    "sha256": "3bc99d98c7934c4c67d249116bbbf720592487061a5f9c21d291b56ec3669d35",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module.stl",
+    "description": "STL 바이너리 · 141,488 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-83-korean-bbq-charcoal-grill-table-hood-hall-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 7312406,
+    "sha256": "1075a4170f8aa317b903b910b5f99e7c3d36a07cf1d21f481bc4a5efb0e9028e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-83-korean-bbq-charcoal-grill-table-hood-hall-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 29176860,
+    "sha256": "07dc729bb661205e31e753799e66fe2ccff06f2e37c401c86b9a9b3bbd422aa4",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module/arch-83-korean-bbq-charcoal-grill-table-hood-hall-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-21T03:33:07Z"
+}

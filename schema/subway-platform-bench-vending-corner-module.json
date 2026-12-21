@@ -1,0 +1,908 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "subway-platform-bench-vending-corner-module",
+ "name": {
+  "ko": "지하철 승강장 대기 벤치·자동판매기 코너 모듈",
+  "en": "Subway Platform Bench and Vending Machine Corner Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "지하철 승강장 대기 벤치·자동판매기 코너 모듈(Subway Platform Bench and Vending Machine Corner Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 3590 mm(그리드 2 m, 정면 -Y 개방 실내) 지하철 승강장 대기 벤치·자동판매기 코너 모듈입니다. 광택 승강장 바닥, 화강암 연석·황색 안전선·점자블록·유도선, 전면 유리·스테인리스 승강장 난간(핸드레일·기둥 6기·유리 5장), \"2 승강장 PLATFORM 잠실·강남 방면\" 표지주, 타일 벽·청색 띠·화강암 걸레받이, 천장 패널·들보·LED·알루미늄 원형 기둥 2기와 번호판, 원목 대기 벤치 3개(강철 프레임·팔걸이·좌판·등판), 3구 분리수거함, 자동판매기 4대(음료·탄산·간식·커피: 백라이트 헤더·진열창과 캔 24개·유리·조작 화면·버튼·동전/지폐 투입구·배출구·LED), \"중앙역 CENTRAL STATION ②\" 역명판, 노선도 라이트박스, 벽면 선풍기, 광고 포스터 액자 3점·AED 함·역 안내 키오스크, 벽시계·포스터·비상전화 포스트, 매다는 도착 안내 LED 보드·방향 표지판·금연구역/CCTV 표지판·CCTV 2기가 포함됩니다. 크기 8.000 x 8.000 x 3.590 m · 삼각형 93,214개 · 오브젝트 409개 · 재질 34개 · PBR 텍스처 19세트(ad_poster·alu_brushed·castcrete·cinema_poster·granite·officewall·powder_black·station_floor·steel_brushed·subwaytile·tactile_paving·terrazzo·ui_coffee·ui_kiosk·ui_psd·ui_restroom·ui_station·ui_vending·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-87-subway-platform-bench-vending-corner-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 지하철역 승강장·대합 공간 시각화, 도시 교통 게임 배경, 공공 인테리어 프레젠테이션 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "지하철",
+  "승강장",
+  "벤치",
+  "자동판매기",
+  "노선도",
+  "점자블록",
+  "역명판",
+  "조명",
+  "난간",
+  "교통",
+  "키오스크",
+  "모듈형",
+  "Subway",
+  "Platform",
+  "Bench",
+  "Vending Machine",
+  "Route Map",
+  "Tactile Paving",
+  "Tactile Strip",
+  "Station",
+  "LED Board",
+  "Transit",
+  "Urban",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"지하철 승강장 대기 벤치·자동판매기 코너 모듈 (Subway Platform Bench and Vending Machine Corner Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/subway-platform-bench-vending-corner-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 3.59
+  },
+  "dimensions_mm": [
+   8000,
+   8000,
+   3590
+  ],
+  "polygons": {
+   "triangles": 93214,
+   "vertices": null,
+   "meshes": 409,
+   "materials": 34
+  },
+  "materials": {
+   "count": 34,
+   "pbr": true,
+   "texture_sets": [
+    "ad_poster",
+    "alu_brushed",
+    "castcrete",
+    "cinema_poster",
+    "granite",
+    "officewall",
+    "powder_black",
+    "station_floor",
+    "steel_brushed",
+    "subwaytile",
+    "tactile_paving",
+    "terrazzo",
+    "ui_coffee",
+    "ui_kiosk",
+    "ui_psd",
+    "ui_restroom",
+    "ui_station",
+    "ui_vending",
+    "workoak"
+   ],
+   "texture_sets_count": 19,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.59
+   ],
+   "position_mm": [
+    0,
+    0,
+    3590
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    1.795
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    1795
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    1.795
+   ],
+   "position_mm": [
+    0,
+    4000,
+    1795
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    1.795
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    1795
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    1.795
+   ],
+   "position_mm": [
+    4000,
+    0,
+    1795
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "station_floor",
+   "compatible": [
+    "station_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    4000,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "station_floor",
+   "compatible": [
+    "station_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "platform_edge",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -3.3,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -3300,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "platform_edge",
+   "compatible": [
+    "track_side",
+    "safety_line"
+   ]
+  },
+  {
+   "name": "platform_sign",
+   "role": "mount",
+   "position_m": [
+    -3.5,
+    -2.6,
+    0.15
+   ],
+   "position_mm": [
+    -3500,
+    -2600,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "platform_number_sign"
+   ]
+  },
+  {
+   "name": "bench_west",
+   "role": "base",
+   "position_m": [
+    -2.3,
+    -1.35,
+    0.15
+   ],
+   "position_mm": [
+    -2300,
+    -1350,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "bench",
+    "seating"
+   ]
+  },
+  {
+   "name": "bench_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    -1.35,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -1350,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "bench",
+    "seating"
+   ]
+  },
+  {
+   "name": "bench_east",
+   "role": "base",
+   "position_m": [
+    2.3,
+    -1.35,
+    0.15
+   ],
+   "position_mm": [
+    2300,
+    -1350,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "bench",
+    "seating"
+   ]
+  },
+  {
+   "name": "sorting_bin",
+   "role": "base",
+   "position_m": [
+    1.15,
+    -1.55,
+    0.15
+   ],
+   "position_mm": [
+    1150,
+    -1550,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "utility",
+   "compatible": [
+    "recycling_bin"
+   ]
+  },
+  {
+   "name": "vending_drink",
+   "role": "front",
+   "position_m": [
+    0.52,
+    3.38,
+    0.15
+   ],
+   "position_mm": [
+    520,
+    3380,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "vending",
+   "compatible": [
+    "vending_machine",
+    "drinks"
+   ]
+  },
+  {
+   "name": "vending_soda",
+   "role": "front",
+   "position_m": [
+    1.42,
+    3.38,
+    0.15
+   ],
+   "position_mm": [
+    1420,
+    3380,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "vending",
+   "compatible": [
+    "vending_machine",
+    "drinks"
+   ]
+  },
+  {
+   "name": "vending_snack",
+   "role": "front",
+   "position_m": [
+    2.32,
+    3.38,
+    0.15
+   ],
+   "position_mm": [
+    2320,
+    3380,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "vending",
+   "compatible": [
+    "vending_machine",
+    "snacks"
+   ]
+  },
+  {
+   "name": "vending_coffee",
+   "role": "front",
+   "position_m": [
+    3.22,
+    3.38,
+    0.15
+   ],
+   "position_mm": [
+    3220,
+    3380,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "vending",
+   "compatible": [
+    "vending_machine",
+    "coffee"
+   ]
+  },
+  {
+   "name": "route_map",
+   "role": "mount",
+   "position_m": [
+    -1.5,
+    3.8,
+    2.06
+   ],
+   "position_mm": [
+    -1500,
+    3800,
+    2060
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "info_board",
+   "compatible": [
+    "route_map",
+    "info_board"
+   ]
+  },
+  {
+   "name": "station_sign",
+   "role": "mount",
+   "position_m": [
+    -1.5,
+    3.8,
+    3.14
+   ],
+   "position_mm": [
+    -1500,
+    3800,
+    3140
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "station_name_sign"
+   ]
+  },
+  {
+   "name": "info_kiosk",
+   "role": "front",
+   "position_m": [
+    -2.9,
+    -2.1,
+    0.15
+   ],
+   "position_mm": [
+    -2900,
+    -2100,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "kiosk",
+   "compatible": [
+    "info_kiosk"
+   ]
+  },
+  {
+   "name": "aed_cabinet",
+   "role": "mount",
+   "position_m": [
+    -3.7,
+    3.35,
+    2.5
+   ],
+   "position_mm": [
+    -3700,
+    3350,
+    2500
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "emergency",
+   "compatible": [
+    "aed"
+   ]
+  },
+  {
+   "name": "emergency_phone",
+   "role": "mount",
+   "position_m": [
+    2.9,
+    -2.2,
+    0.15
+   ],
+   "position_mm": [
+    2900,
+    -2200,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "emergency",
+   "compatible": [
+    "sos_phone"
+   ]
+  },
+  {
+   "name": "arrival_board",
+   "role": "ceiling",
+   "position_m": [
+    -0.3,
+    0.6,
+    2.66
+   ],
+   "position_mm": [
+    -300,
+    600,
+    2660
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "display_mount",
+   "compatible": [
+    "arrival_board",
+    "led"
+   ]
+  },
+  {
+   "name": "direction_sign",
+   "role": "ceiling",
+   "position_m": [
+    -2.4,
+    0.3,
+    2.6
+   ],
+   "position_mm": [
+    -2400,
+    300,
+    2600
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "hanging_sign"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.0
+  ],
+  "height_m": 3.59,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "platform_edge",
+   "platform_sign",
+   "bench_west",
+   "bench_center",
+   "bench_east",
+   "sorting_bin",
+   "vending_drink",
+   "vending_soda",
+   "vending_snack",
+   "vending_coffee",
+   "route_map",
+   "station_sign",
+   "info_kiosk",
+   "aed_cabinet",
+   "emergency_phone",
+   "arrival_board",
+   "direction_sign"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 지하철 승강장 대기 벤치·자동판매기 코너 모듈(-Y 개방): 바닥 z=0.15, 승강장 연석 y=-3.76 · 안전선 y=-3.39 · 점자블록 y=-2.96 · 유리 난간 y=-3.88, 대기 벤치 3개 x -3.25/-0.95/1.35~ 등 간격(중심 -2.30·0.00·2.30, y=-1.35), 자동판매기 4대 x 0.06~3.68 / y 3.38, 노선도·역명판 후면 벽 y=3.84, 안내 키오스크 (-2.90, -2.10), 부분 천장 z=3.45. edge_west/east에서 X축 8 m 주기로 승강장을 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 3.59
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.795
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-87-subway-platform-bench-vending-corner-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.glb",
+   "bytes": 10620288,
+   "sha256": "797427af094c2047fec2e696c7c8fa9ef194e17eed6bbd6712abfd29d7f721a1"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/subway-platform-bench-vending-corner-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/subway-platform-bench-vending-corner-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-87-subway-platform-bench-vending-corner-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-87-subway-platform-bench-vending-corner-module",
+  "release_title": "지하철 승강장 대기 벤치·자동판매기 코너 모듈 (Subway Platform Bench and Vending Machine Corner Module) — 원본 93,214 tris · 2K PBR",
+  "published_at": "2026-12-21T03:07:02Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "arch-87-subway-platform-bench-vending-corner-module.glb",
+    "format": "GLB",
+    "bytes": 10620288,
+    "sha256": "797427af094c2047fec2e696c7c8fa9ef194e17eed6bbd6712abfd29d7f721a1",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.glb",
+    "description": "GLB 단일 파일 · 93,214 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-87-subway-platform-bench-vending-corner-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 9311548,
+    "sha256": "80c8acc8dd49ce41b496e3c202fc2bc84c74f2414f598470dfbbc55c22e6d71e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-87-subway-platform-bench-vending-corner-module.blend",
+    "format": "BLEND",
+    "bytes": 8465039,
+    "sha256": "9e3fa1b1bd9085cf4123a18dac80f0690cd03ee69f577506820e7d616f8d918b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.blend",
+    "description": "Blender 5.0 · 93,214 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-87-subway-platform-bench-vending-corner-module.fbx",
+    "format": "FBX",
+    "bytes": 2641276,
+    "sha256": "aeaaebfc0aaf8247211a114a14f75e2e6116b5150a7739b2516f91ec8a340ed0",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.fbx",
+    "description": "FBX · 93,214 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-87-subway-platform-bench-vending-corner-module.obj",
+    "format": "OBJ",
+    "bytes": 6643568,
+    "sha256": "9bad1979b4e716b6b2e4cdf1657bba938b16989b6dc594d65a34f840af56cbb6",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.obj",
+    "description": "Wavefront OBJ · 93,214 삼각형 · UV/노멀 · mtllib arch-87-subway-platform-bench-vending-corner-module.mtl"
+   },
+   {
+    "filename": "arch-87-subway-platform-bench-vending-corner-module.mtl",
+    "format": "MTL",
+    "bytes": 6076,
+    "sha256": "9b8957e6d62a5db1f647ab175291a4576be9fe7d514df4a8c3087424cebd8f23",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-87-subway-platform-bench-vending-corner-module.stl",
+    "format": "STL",
+    "bytes": 4660784,
+    "sha256": "d2663346352159b2726f1c557701eebee561db4007d8873672d650538932c0f8",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.stl",
+    "description": "STL 바이너리 · 93,214 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-87-subway-platform-bench-vending-corner-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 8440800,
+    "sha256": "d9bc87b7d63af6a210f50c287d58819c173cff5044442be8d3c65de401e9157d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-87-subway-platform-bench-vending-corner-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 28673611,
+    "sha256": "c61fc8fab50d708b1cad71dd557ec7a69381742b556171c5cb9d4c312cb0ba8c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-21T03:33:07Z"
+}

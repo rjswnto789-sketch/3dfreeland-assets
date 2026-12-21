@@ -1,0 +1,882 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "arcade-neon-cabinet-corner-module",
+ "name": {
+  "ko": "아케이드 오락실·네온 게임기 코너 모듈",
+  "en": "Arcade Hall and Neon Game Cabinet Corner Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "아케이드 오락실·네온 게임기 코너 모듈(Arcade Hall and Neon Game Cabinet Corner Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 3490 mm(그리드 2 m, 정면 -Y 개방 실내) 아케이드 오락실·네온 게임기 코너 모듈입니다. 네온 문양 카펫 바닥, 패널 벽과 핑크·시안 네온 스트립, 블랙 천장 패널·들보·네온관·행잉 네온링 2기, 전면 기둥 네온, 대형 \"ARCADE · 오락실 GAME CENTER\" 네온 간판, 벽면 점수판 스크린. 후면 벽면 업라이트 게임기 4대와 좌측 벽면 게임기 2대(캐비닛·사이드 아트·네온·컨트롤 데크·조이스틱·버튼 6개·픽셀 아트 CRT 화면·백라이트 마퀴 제목·동전 도어), 집게 인형뽑기 기계 2대(유리 상자·집게·인형 12개·조이스틱), 에어하키 테이블(라인·골대·말렛 2개·푸크), 핀볼 머신(플레이필드·유리·백박스 점수판·범퍼·플리퍼·런처), 동전교환기, 경품 카운터(인형·상자 경품·티켓 롤·\"PRIZE 경품 교환\" 네온), 스툴, 쓰레기통, INSERT COIN 입간판, 네온 스탠션과 로프가 포함됩니다. 크기 8.000 x 8.010 x 3.490 m · 삼각형 71,056개 · 오브젝트 426개 · 재질 34개 · PBR 텍스처 11세트(alu_brushed·arcade_carpet·arcade_screen·castcrete·cyber_wall·insul_panel·polcrete·powder_black·steel_brushed·ui_arcade·ui_score). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-84-arcade-neon-cabinet-corner-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 아케이드·오락실 게임 배경, 레트로 네온 인테리어 시각화, 엔터테인먼트 공간 연출 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "오락실",
+  "아케이드",
+  "네온",
+  "게임기",
+  "집게기계",
+  "에어하키",
+  "핀볼",
+  "인형뽑기",
+  "레트로",
+  "카펫",
+  "경품",
+  "모듈형",
+  "Arcade",
+  "Neon",
+  "Cabinet",
+  "Claw Machine",
+  "Air Hockey",
+  "Pinball",
+  "Retro",
+  "Game Center",
+  "Carpet",
+  "Prize",
+  "Entertainment",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"아케이드 오락실·네온 게임기 코너 모듈 (Arcade Hall and Neon Game Cabinet Corner Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/arcade-neon-cabinet-corner-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.49
+  },
+  "dimensions_mm": [
+   8000,
+   8010,
+   3490
+  ],
+  "polygons": {
+   "triangles": 71056,
+   "vertices": null,
+   "meshes": 426,
+   "materials": 34
+  },
+  "materials": {
+   "count": 34,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "arcade_carpet",
+    "arcade_screen",
+    "castcrete",
+    "cyber_wall",
+    "insul_panel",
+    "polcrete",
+    "powder_black",
+    "steel_brushed",
+    "ui_arcade",
+    "ui_score"
+   ],
+   "texture_sets_count": 11,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.49
+   ],
+   "position_mm": [
+    0,
+    0,
+    3490
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.005,
+    1.745
+   ],
+   "position_mm": [
+    0,
+    -4005,
+    1745
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.005,
+    1.745
+   ],
+   "position_mm": [
+    0,
+    4005,
+    1745
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    1.745
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    1745
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    1.745
+   ],
+   "position_mm": [
+    4000,
+    0,
+    1745
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "arcade_carpet",
+   "compatible": [
+    "arcade_carpet",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    4000,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "arcade_carpet",
+   "compatible": [
+    "arcade_carpet",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "hall_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "player_flow"
+   ]
+  },
+  {
+   "name": "cabinet_back_1",
+   "role": "front",
+   "position_m": [
+    -2.9,
+    3.25,
+    0.15
+   ],
+   "position_mm": [
+    -2900,
+    3250,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "arcade_cabinet",
+   "compatible": [
+    "upright_cabinet",
+    "arcade"
+   ]
+  },
+  {
+   "name": "cabinet_back_2",
+   "role": "front",
+   "position_m": [
+    -1.45,
+    3.25,
+    0.15
+   ],
+   "position_mm": [
+    -1450,
+    3250,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "arcade_cabinet",
+   "compatible": [
+    "upright_cabinet",
+    "arcade"
+   ]
+  },
+  {
+   "name": "cabinet_back_3",
+   "role": "front",
+   "position_m": [
+    0.0,
+    3.25,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    3250,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "arcade_cabinet",
+   "compatible": [
+    "upright_cabinet",
+    "arcade"
+   ]
+  },
+  {
+   "name": "cabinet_back_4",
+   "role": "front",
+   "position_m": [
+    1.45,
+    3.25,
+    0.15
+   ],
+   "position_mm": [
+    1450,
+    3250,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "arcade_cabinet",
+   "compatible": [
+    "upright_cabinet",
+    "arcade"
+   ]
+  },
+  {
+   "name": "cabinet_left_1",
+   "role": "front",
+   "position_m": [
+    -3.15,
+    1.45,
+    0.15
+   ],
+   "position_mm": [
+    -3150,
+    1450,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "arcade_cabinet",
+   "compatible": [
+    "upright_cabinet",
+    "arcade"
+   ]
+  },
+  {
+   "name": "cabinet_left_2",
+   "role": "front",
+   "position_m": [
+    -3.15,
+    2.7,
+    0.15
+   ],
+   "position_mm": [
+    -3150,
+    2700,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "arcade_cabinet",
+   "compatible": [
+    "upright_cabinet",
+    "arcade"
+   ]
+  },
+  {
+   "name": "claw_machine_1",
+   "role": "front",
+   "position_m": [
+    2.45,
+    3.2,
+    0.15
+   ],
+   "position_mm": [
+    2450,
+    3200,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "claw_machine",
+   "compatible": [
+    "claw_machine",
+    "prize"
+   ]
+  },
+  {
+   "name": "claw_machine_2",
+   "role": "front",
+   "position_m": [
+    3.35,
+    3.2,
+    0.15
+   ],
+   "position_mm": [
+    3350,
+    3200,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "claw_machine",
+   "compatible": [
+    "claw_machine",
+    "prize"
+   ]
+  },
+  {
+   "name": "air_hockey",
+   "role": "base",
+   "position_m": [
+    2.15,
+    -1.1,
+    0.15
+   ],
+   "position_mm": [
+    2150,
+    -1100,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "game_table",
+   "compatible": [
+    "air_hockey",
+    "table_game"
+   ]
+  },
+  {
+   "name": "pinball",
+   "role": "front",
+   "position_m": [
+    2.9,
+    -2.55,
+    0.15
+   ],
+   "position_mm": [
+    2900,
+    -2550,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "pinball_machine",
+   "compatible": [
+    "pinball",
+    "game"
+   ]
+  },
+  {
+   "name": "change_machine",
+   "role": "front",
+   "position_m": [
+    3.65,
+    0.7,
+    0.15
+   ],
+   "position_mm": [
+    3650,
+    700,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "vending",
+   "compatible": [
+    "change_machine",
+    "coins"
+   ]
+  },
+  {
+   "name": "prize_counter",
+   "role": "front",
+   "position_m": [
+    -3.05,
+    -2.55,
+    0.15
+   ],
+   "position_mm": [
+    -3050,
+    -2550,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "service_counter",
+   "compatible": [
+    "prize_counter",
+    "redemption"
+   ]
+  },
+  {
+   "name": "main_neon_sign",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    3.8,
+    2.6
+   ],
+   "position_mm": [
+    0,
+    3800,
+    2600
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "neon_sign",
+    "sign"
+   ]
+  },
+  {
+   "name": "neon_ring_1",
+   "role": "ceiling",
+   "position_m": [
+    -1.0,
+    -1.3,
+    2.45
+   ],
+   "position_mm": [
+    -1000,
+    -1300,
+    2450
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "neon_ring",
+    "light"
+   ]
+  },
+  {
+   "name": "neon_ring_2",
+   "role": "ceiling",
+   "position_m": [
+    1.5,
+    -1.7,
+    2.45
+   ],
+   "position_mm": [
+    1500,
+    -1700,
+    2450
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "neon_ring",
+    "light"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.01
+  ],
+  "height_m": 3.49,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "hall_entry",
+   "cabinet_back_1",
+   "cabinet_back_2",
+   "cabinet_back_3",
+   "cabinet_back_4",
+   "cabinet_left_1",
+   "cabinet_left_2",
+   "claw_machine_1",
+   "claw_machine_2",
+   "air_hockey",
+   "pinball",
+   "change_machine",
+   "prize_counter",
+   "main_neon_sign",
+   "neon_ring_1",
+   "neon_ring_2"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 아케이드 오락실·네온 게임기 코너 모듈(-Y 개방 실내): 카펫 바닥 z=0.15, 후면 게임기 4대 x -3.28~1.83 / y 3.25(깊이 0.78), 좌측 게임기 2대 x=-3.15 / y 1.45·2.70, 집게 기계 2대 x 2.00~3.80 / y 3.20, 에어하키 (2.15, -1.10), 핀볼 (2.90, -2.55), 경품 카운터 (-3.05, -2.55), 천장 z=3.35, 행잉 네온링 2기 z≈2.45. edge_west/east에서 X축 8 m 주기로 오락실을 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.49
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.745
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-84-arcade-neon-cabinet-corner-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.glb",
+   "bytes": 8164472,
+   "sha256": "7b847444a0b53b37044cfb44e4253ba723f814372f386549dd9524c1252d4b5d"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/arcade-neon-cabinet-corner-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/arcade-neon-cabinet-corner-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-84-arcade-neon-cabinet-corner-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-84-arcade-neon-cabinet-corner-module",
+  "release_title": "아케이드 오락실·네온 게임기 코너 모듈 (Arcade Hall and Neon Game Cabinet Corner Module) — 원본 71,056 tris · 2K PBR",
+  "published_at": "2026-12-21T03:03:28Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "arch-84-arcade-neon-cabinet-corner-module.glb",
+    "format": "GLB",
+    "bytes": 8164472,
+    "sha256": "7b847444a0b53b37044cfb44e4253ba723f814372f386549dd9524c1252d4b5d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.glb",
+    "description": "GLB 단일 파일 · 71,056 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-84-arcade-neon-cabinet-corner-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 6689107,
+    "sha256": "d86e50d68abf44da24efd0d32c937200e29659896de24550d237b229a7d1a72c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-84-arcade-neon-cabinet-corner-module.blend",
+    "format": "BLEND",
+    "bytes": 6561285,
+    "sha256": "bae76bb9302761f52c6dfcd57016e0fa9e99bbebcafb705b2c95c077dac9799d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.blend",
+    "description": "Blender 5.0 · 71,056 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-84-arcade-neon-cabinet-corner-module.fbx",
+    "format": "FBX",
+    "bytes": 2332780,
+    "sha256": "bebf80225222271285b35c5a45bfb6daf44333e10be5e8363e1b18d0f654c89d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.fbx",
+    "description": "FBX · 71,056 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-84-arcade-neon-cabinet-corner-module.obj",
+    "format": "OBJ",
+    "bytes": 5260257,
+    "sha256": "96aef7b12d3b08b929ef86e9e8359c498709d4213c29d0b539be30e4fca2ba42",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.obj",
+    "description": "Wavefront OBJ · 71,056 삼각형 · UV/노멀 · mtllib arch-84-arcade-neon-cabinet-corner-module.mtl"
+   },
+   {
+    "filename": "arch-84-arcade-neon-cabinet-corner-module.mtl",
+    "format": "MTL",
+    "bytes": 6375,
+    "sha256": "bc067e49f4d46324992856244523b0e084837f4b71e22457566d409e4812e956",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-84-arcade-neon-cabinet-corner-module.stl",
+    "format": "STL",
+    "bytes": 3552884,
+    "sha256": "1e0330bca5b50c6c47e7afed46158ab39361da2956bdc3d6e1c3bebab6084e2e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.stl",
+    "description": "STL 바이너리 · 71,056 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-84-arcade-neon-cabinet-corner-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 6079593,
+    "sha256": "e5acc828953c4cc5735b3ece4f31069d44921b758386fc0a88628ee440ffb9fb",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-84-arcade-neon-cabinet-corner-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 21808522,
+    "sha256": "03daa4a5a5dbe478ee7165af6c274a309f13cb62817b004c49dd0f0f67056b78",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-21T03:33:07Z"
+}
