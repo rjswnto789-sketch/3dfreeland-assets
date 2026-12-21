@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T01:08:24Z",
+  "updated_at": "2026-12-21T01:09:02Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -128541,6 +128541,464 @@
         ]
       },
       "updated_at": "2026-12-20T10:52:33Z"
+    },
+    {
+      "id": "airport-baggage-conveyor-arrivals-hall-module",
+      "index": 79,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "대형 공항 수하물 컨베이어·입국장 모듈",
+        "en": "Airport Baggage Carousel and Arrivals Hall Module"
+      },
+      "description": "대형 공항 수하물 컨베이어·입국장 모듈(Airport Baggage Carousel and Arrivals Hall Module) — Free 3D Model · Free 3D Asset. 8080 x 8015 x 3980 mm(그리드 2 m, -Y 개방 실내) 대형 공항 수하물 컨베이어·입국장 모듈입니다. 테라조 바닥·화강암 테두리·점자블록, 커튼월 후벽(멀리언·유리·안전띠·\"입국 ARRIVALS\" 간판·광고 라이트박스 2개), 부분 천장·LED·매다는 조명·원형 알루미늄 기둥 2기, 스타디움형 수하물 컨베이어(리브 고무 벨트·알루미늄 스커트·스테인리스 경사 내판·상판), 여행가방 10개와 더플백(바퀴·손잡이·태그), 벽면 개구부·경사 수하물 슈트·고무 커튼, \"수하물 BAGGAGE CLAIM ③\" 매다는 간판, FIDS 화면 2개(ui_station·ui_boarding), 입국심사대 2기(유리 스크린·모니터(ui_pos)·여권 스캐너·지문 리더·레인 표시등·번호판)·\"입국심사 IMMIGRATION\" 간판·대기선 4기, 중첩 수하물 카트 3대, 대합실 좌석 4인, 분리수거함 3구, 화분이 포함됩니다. 크기 8.080 x 8.015 x 3.980 m · 삼각형 51,606개 · 오브젝트 344개 · 재질 42개 · PBR 텍스처 20세트(ad_poster·alu_brushed·castcrete·cinema_poster·conveyor_belt·granite·hazardstripe·leaf·leaf_dark·officewall·soil·steel_brushed·tactile_paving·terracotta·terrazzo·ui_baggage·ui_boarding·ui_pos·ui_station·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-79-airport-baggage-conveyor-arrivals-hall-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 공항 터미널·수하물 수취대 아키비즈, 여행·시뮬레이션 게임 배경, 교통 시각화 용도로 사용할 수 있습니다.",
+      "tags": [
+        "공항",
+        "수하물",
+        "컨베이어",
+        "캐러셀",
+        "입국장",
+        "터미널",
+        "여행가방",
+        "입국심사",
+        "카트",
+        "FIDS",
+        "점자블록",
+        "모듈형",
+        "Airport",
+        "Baggage Carousel",
+        "Conveyor Belt",
+        "Arrivals Hall",
+        "Luggage",
+        "Suitcase",
+        "Immigration",
+        "Terminal",
+        "FIDS",
+        "Baggage Claim",
+        "Travel",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/airport-baggage-conveyor-arrivals-hall-module",
+      "previews": [],
+      "specs": {
+        "triangles": 51606,
+        "objects": 344,
+        "materials": 42,
+        "dimensions_mm": [
+          8080,
+          8015,
+          3980
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "ad_poster",
+          "alu_brushed",
+          "castcrete",
+          "cinema_poster",
+          "conveyor_belt",
+          "granite",
+          "hazardstripe",
+          "leaf",
+          "leaf_dark",
+          "officewall",
+          "soil",
+          "steel_brushed",
+          "tactile_paving",
+          "terracotta",
+          "terrazzo",
+          "ui_baggage",
+          "ui_boarding",
+          "ui_pos",
+          "ui_station",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-79-airport-baggage-conveyor-arrivals-hall-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-79-airport-baggage-conveyor-arrivals-hall-module",
+        "release_id": 490568167,
+        "title": "대형 공항 수하물 컨베이어·입국장 모듈 (Airport Baggage Carousel and Arrivals Hall Module) — 원본 51,606 tris · 2K PBR",
+        "published_at": "2026-12-21T01:08:39Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 51,606 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.glb",
+          "size": 10224568,
+          "sha256": "02d35307cd1994b06eee19ba8fd06faf4e00d7ee7ac1d84e572670309c559093",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5c2bb5bd-dc88-4a78-8845-b71e9fb58465?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A58%3A52Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A58%3A07Z&ske=2026-12-21T01%3A58%3A52Z&sks=b&skv=2018-11-09&sig=W4aLeHQ6CHW8ZR%2FNY7nJxlRrWzghIAht%2F%2Fa2oQTA%2BN0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTYzOSwibmJmIjoxNzk3ODE1MzM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HSR2syK5wJ9L6U6aAfXhMFQWyF23hP26FmeQP7TFfPk&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 10224568,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:08:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module_gltf.zip",
+          "size": 10272094,
+          "sha256": "76700cfb7ae195f354d173195a40f6673eb6db7aff000811c5507c3894944d96",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/55551095-8ac9-405a-b8bf-01bf78e6f792?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A29Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A33Z&ske=2026-12-21T01%3A57%3A29Z&sks=b&skv=2018-11-09&sig=XA4D6peuvVg0T%2F04d0W9RNu8Iwou7CwG%2BQig%2FxjCmzE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTYzOSwibmJmIjoxNzk3ODE1MzM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HSR2syK5wJ9L6U6aAfXhMFQWyF23hP26FmeQP7TFfPk&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 10272094,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:08:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 51,606 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.blend",
+          "size": 9029779,
+          "sha256": "11450c8857c7b03a36bb62d4d89452faf9a7858cadcded096fe78f051588bf5a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e26c0628-e524-4718-b352-58634f306422?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A54Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A34Z&ske=2026-12-21T01%3A56%3A54Z&sks=b&skv=2018-11-09&sig=u7Fn1p9H5ML1uG%2Fw%2BAHapDy0RW13OAMyw%2FEVJmzV9M0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY0MCwibmJmIjoxNzk3ODE1MzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3rt8R3DYixYL0pPcZZMNvmLhHmdNAX3B7aad_QHPdvM&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 9029779,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:08:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 51,606 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.fbx",
+          "size": 1799292,
+          "sha256": "7f67343864912fa6ef8b85b3b55ce83f721b3bb4e2dfd881f93a530d21adf22c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/14feec94-9f32-479f-9f3d-ceaca6ce660c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A59%3A03Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A58%3A19Z&ske=2026-12-21T01%3A59%3A03Z&sks=b&skv=2018-11-09&sig=3QVKotxLap%2Bv8sKqkV8v9YYOJKNeedPI9dtL7Cpthkw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY0MCwibmJmIjoxNzk3ODE1MzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3rt8R3DYixYL0pPcZZMNvmLhHmdNAX3B7aad_QHPdvM&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1799292,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:09:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 51,606 삼각형 · UV/노멀 · mtllib arch-79-airport-baggage-conveyor-arrivals-hall-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.obj",
+          "size": 3826671,
+          "sha256": "99367b6390488f28c8a624a6084662793236ece69702264ce718d8690442200a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/33bd64c6-1b32-4bee-9e3a-820b01eb5ba8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A44Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A08Z&ske=2026-12-21T01%3A56%3A44Z&sks=b&skv=2018-11-09&sig=tiCkCo8wsMZQdgwUW4ZJ%2FtfRa3F%2FTEUkogWeYmTG0ek%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY0MSwibmJmIjoxNzk3ODE1MzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NryBp8JJbOWrn5KwF1LZZWushRxZmSzfRHLDPN05LmY&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3826671,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:09:00Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.mtl",
+          "size": 7988,
+          "sha256": "3722ba38ce9515f61b899a0e6a667a1769161a4311e097f967ce9ab846d990b0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c6ecef35-075d-4af5-a906-2fe403391950?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A44Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A46Z&ske=2026-12-21T01%3A57%3A44Z&sks=b&skv=2018-11-09&sig=t5NsgXNp1%2Fj7TOZsdGBdO%2BFAneQNBvf4wQxXhHYrh5o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY0MSwibmJmIjoxNzk3ODE1MzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NryBp8JJbOWrn5KwF1LZZWushRxZmSzfRHLDPN05LmY&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 7988,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:09:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 51,606 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.stl",
+          "size": 2580384,
+          "sha256": "4efa3178469a7a5942989768cce2bd1c3cf708c28c91d585594b0636a71307f2",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/652e05aa-2e5e-48e6-9268-67721da0c32c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A59Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A46Z&ske=2026-12-21T01%3A56%3A59Z&sks=b&skv=2018-11-09&sig=oafdwSfdh4LZ8gH15MUITzb2yAa6jj2y2xXprAsm0lM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY0MSwibmJmIjoxNzk3ODE1MzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NryBp8JJbOWrn5KwF1LZZWushRxZmSzfRHLDPN05LmY&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2580384,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:09:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module_textures_2k.zip",
+          "size": 9865513,
+          "sha256": "7c1d431d6cb7e10f1f50160d41ac89a00face086d59d7508deff9a22f36695bd",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/59207cf1-27c2-4eb2-be6d-5b3ffe51d90e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A42Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A38Z&ske=2026-12-21T01%3A56%3A42Z&sks=b&skv=2018-11-09&sig=b%2F6kw5VLdtUhixeQdQin2HmhJlsLTUj4FxnnXFhFKv8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY0MSwibmJmIjoxNzk3ODE1MzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NryBp8JJbOWrn5KwF1LZZWushRxZmSzfRHLDPN05LmY&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9865513,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:09:01Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module_complete.zip",
+          "size": 29178371,
+          "sha256": "248587ade14830c9e5985c56450520b7c24e863a66eb3526150b64b2784ffefd",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3893d7a6-358d-4093-8f43-462bc6cbe681?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A52Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A50Z&ske=2026-12-21T01%3A56%3A52Z&sks=b&skv=2018-11-09&sig=gFNiOaeJBs1Sm3D3YdNV28I8gCrR%2BHn%2B3tMBdRFTLOM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNzE0MiwibmJmIjoxNzk3ODE1MzQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nna_e3AbD7Zl_Iw2OTykU2zdOrtnd-LPJIGvEbVoTow&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 29178371,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:09:02Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 51,606 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.glb",
+            "size": 10224568,
+            "sha256": "02d35307cd1994b06eee19ba8fd06faf4e00d7ee7ac1d84e572670309c559093",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5c2bb5bd-dc88-4a78-8845-b71e9fb58465?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A58%3A52Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A58%3A07Z&ske=2026-12-21T01%3A58%3A52Z&sks=b&skv=2018-11-09&sig=W4aLeHQ6CHW8ZR%2FNY7nJxlRrWzghIAht%2F%2Fa2oQTA%2BN0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTYzOSwibmJmIjoxNzk3ODE1MzM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HSR2syK5wJ9L6U6aAfXhMFQWyF23hP26FmeQP7TFfPk&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 10224568,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:08:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module_gltf.zip",
+            "size": 10272094,
+            "sha256": "76700cfb7ae195f354d173195a40f6673eb6db7aff000811c5507c3894944d96",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/55551095-8ac9-405a-b8bf-01bf78e6f792?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A29Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A33Z&ske=2026-12-21T01%3A57%3A29Z&sks=b&skv=2018-11-09&sig=XA4D6peuvVg0T%2F04d0W9RNu8Iwou7CwG%2BQig%2FxjCmzE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTYzOSwibmJmIjoxNzk3ODE1MzM5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HSR2syK5wJ9L6U6aAfXhMFQWyF23hP26FmeQP7TFfPk&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 10272094,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:08:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 51,606 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.blend",
+            "size": 9029779,
+            "sha256": "11450c8857c7b03a36bb62d4d89452faf9a7858cadcded096fe78f051588bf5a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e26c0628-e524-4718-b352-58634f306422?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A54Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A34Z&ske=2026-12-21T01%3A56%3A54Z&sks=b&skv=2018-11-09&sig=u7Fn1p9H5ML1uG%2Fw%2BAHapDy0RW13OAMyw%2FEVJmzV9M0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY0MCwibmJmIjoxNzk3ODE1MzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3rt8R3DYixYL0pPcZZMNvmLhHmdNAX3B7aad_QHPdvM&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 9029779,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:08:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 51,606 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.fbx",
+            "size": 1799292,
+            "sha256": "7f67343864912fa6ef8b85b3b55ce83f721b3bb4e2dfd881f93a530d21adf22c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/14feec94-9f32-479f-9f3d-ceaca6ce660c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A59%3A03Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A58%3A19Z&ske=2026-12-21T01%3A59%3A03Z&sks=b&skv=2018-11-09&sig=3QVKotxLap%2Bv8sKqkV8v9YYOJKNeedPI9dtL7Cpthkw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY0MCwibmJmIjoxNzk3ODE1MzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3rt8R3DYixYL0pPcZZMNvmLhHmdNAX3B7aad_QHPdvM&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1799292,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:09:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 51,606 삼각형 · UV/노멀 · mtllib arch-79-airport-baggage-conveyor-arrivals-hall-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.obj",
+            "size": 3826671,
+            "sha256": "99367b6390488f28c8a624a6084662793236ece69702264ce718d8690442200a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/33bd64c6-1b32-4bee-9e3a-820b01eb5ba8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A44Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A08Z&ske=2026-12-21T01%3A56%3A44Z&sks=b&skv=2018-11-09&sig=tiCkCo8wsMZQdgwUW4ZJ%2FtfRa3F%2FTEUkogWeYmTG0ek%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY0MSwibmJmIjoxNzk3ODE1MzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NryBp8JJbOWrn5KwF1LZZWushRxZmSzfRHLDPN05LmY&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3826671,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:09:00Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.mtl",
+            "size": 7988,
+            "sha256": "3722ba38ce9515f61b899a0e6a667a1769161a4311e097f967ce9ab846d990b0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c6ecef35-075d-4af5-a906-2fe403391950?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A44Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A46Z&ske=2026-12-21T01%3A57%3A44Z&sks=b&skv=2018-11-09&sig=t5NsgXNp1%2Fj7TOZsdGBdO%2BFAneQNBvf4wQxXhHYrh5o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY0MSwibmJmIjoxNzk3ODE1MzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NryBp8JJbOWrn5KwF1LZZWushRxZmSzfRHLDPN05LmY&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 7988,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:09:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 51,606 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module.stl",
+            "size": 2580384,
+            "sha256": "4efa3178469a7a5942989768cce2bd1c3cf708c28c91d585594b0636a71307f2",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/652e05aa-2e5e-48e6-9268-67721da0c32c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A59Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A46Z&ske=2026-12-21T01%3A56%3A59Z&sks=b&skv=2018-11-09&sig=oafdwSfdh4LZ8gH15MUITzb2yAa6jj2y2xXprAsm0lM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY0MSwibmJmIjoxNzk3ODE1MzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NryBp8JJbOWrn5KwF1LZZWushRxZmSzfRHLDPN05LmY&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2580384,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:09:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module_textures_2k.zip",
+            "size": 9865513,
+            "sha256": "7c1d431d6cb7e10f1f50160d41ac89a00face086d59d7508deff9a22f36695bd",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/59207cf1-27c2-4eb2-be6d-5b3ffe51d90e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A42Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A38Z&ske=2026-12-21T01%3A56%3A42Z&sks=b&skv=2018-11-09&sig=b%2F6kw5VLdtUhixeQdQin2HmhJlsLTUj4FxnnXFhFKv8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY0MSwibmJmIjoxNzk3ODE1MzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.NryBp8JJbOWrn5KwF1LZZWushRxZmSzfRHLDPN05LmY&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9865513,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:09:01Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-79-airport-baggage-conveyor-arrivals-hall-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-79-airport-baggage-conveyor-arrivals-hall-module/arch-79-airport-baggage-conveyor-arrivals-hall-module_complete.zip",
+            "size": 29178371,
+            "sha256": "248587ade14830c9e5985c56450520b7c24e863a66eb3526150b64b2784ffefd",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3893d7a6-358d-4093-8f43-462bc6cbe681?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A52Z&rscd=attachment%3B+filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A50Z&ske=2026-12-21T01%3A56%3A52Z&sks=b&skv=2018-11-09&sig=gFNiOaeJBs1Sm3D3YdNV28I8gCrR%2BHn%2B3tMBdRFTLOM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNzE0MiwibmJmIjoxNzk3ODE1MzQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nna_e3AbD7Zl_Iw2OTykU2zdOrtnd-LPJIGvEbVoTow&response-content-disposition=attachment%3B%20filename%3Darch-79-airport-baggage-conveyor-arrivals-hall-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 29178371,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:09:02Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T01:09:02Z"
     },
     {
       "id": "factory-mezzanine-steel-stair-catwalk",
