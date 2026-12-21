@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T03:06:39Z",
+  "updated_at": "2026-12-21T03:07:27Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -142036,6 +142036,463 @@
         ]
       },
       "updated_at": "2026-12-21T03:06:39Z"
+    },
+    {
+      "id": "subway-platform-bench-vending-corner-module",
+      "index": 87,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "지하철 승강장 대기 벤치·자동판매기 코너 모듈",
+        "en": "Subway Platform Bench and Vending Machine Corner Module"
+      },
+      "description": "지하철 승강장 대기 벤치·자동판매기 코너 모듈(Subway Platform Bench and Vending Machine Corner Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 3590 mm(그리드 2 m, 정면 -Y 개방 실내) 지하철 승강장 대기 벤치·자동판매기 코너 모듈입니다. 광택 승강장 바닥, 화강암 연석·황색 안전선·점자블록·유도선, 전면 유리·스테인리스 승강장 난간(핸드레일·기둥 6기·유리 5장), \"2 승강장 PLATFORM 잠실·강남 방면\" 표지주, 타일 벽·청색 띠·화강암 걸레받이, 천장 패널·들보·LED·알루미늄 원형 기둥 2기와 번호판, 원목 대기 벤치 3개(강철 프레임·팔걸이·좌판·등판), 3구 분리수거함, 자동판매기 4대(음료·탄산·간식·커피: 백라이트 헤더·진열창과 캔 24개·유리·조작 화면·버튼·동전/지폐 투입구·배출구·LED), \"중앙역 CENTRAL STATION ②\" 역명판, 노선도 라이트박스, 벽면 선풍기, 광고 포스터 액자 3점·AED 함·역 안내 키오스크, 벽시계·포스터·비상전화 포스트, 매다는 도착 안내 LED 보드·방향 표지판·금연구역/CCTV 표지판·CCTV 2기가 포함됩니다. 크기 8.000 x 8.000 x 3.590 m · 삼각형 93,214개 · 오브젝트 409개 · 재질 34개 · PBR 텍스처 19세트(ad_poster·alu_brushed·castcrete·cinema_poster·granite·officewall·powder_black·station_floor·steel_brushed·subwaytile·tactile_paving·terrazzo·ui_coffee·ui_kiosk·ui_psd·ui_restroom·ui_station·ui_vending·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-87-subway-platform-bench-vending-corner-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 지하철역 승강장·대합 공간 시각화, 도시 교통 게임 배경, 공공 인테리어 프레젠테이션 용도로 사용할 수 있습니다.",
+      "tags": [
+        "지하철",
+        "승강장",
+        "벤치",
+        "자동판매기",
+        "노선도",
+        "점자블록",
+        "역명판",
+        "조명",
+        "난간",
+        "교통",
+        "키오스크",
+        "모듈형",
+        "Subway",
+        "Platform",
+        "Bench",
+        "Vending Machine",
+        "Route Map",
+        "Tactile Paving",
+        "Tactile Strip",
+        "Station",
+        "LED Board",
+        "Transit",
+        "Urban",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/subway-platform-bench-vending-corner-module",
+      "previews": [],
+      "specs": {
+        "triangles": 93214,
+        "objects": 409,
+        "materials": 34,
+        "dimensions_mm": [
+          8000,
+          8000,
+          3590
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "ad_poster",
+          "alu_brushed",
+          "castcrete",
+          "cinema_poster",
+          "granite",
+          "officewall",
+          "powder_black",
+          "station_floor",
+          "steel_brushed",
+          "subwaytile",
+          "tactile_paving",
+          "terrazzo",
+          "ui_coffee",
+          "ui_kiosk",
+          "ui_psd",
+          "ui_restroom",
+          "ui_station",
+          "ui_vending",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-87-subway-platform-bench-vending-corner-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-87-subway-platform-bench-vending-corner-module",
+        "release_id": 490647156,
+        "title": "지하철 승강장 대기 벤치·자동판매기 코너 모듈 (Subway Platform Bench and Vending Machine Corner Module) — 원본 93,214 tris · 2K PBR",
+        "published_at": "2026-12-21T03:07:02Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-87-subway-platform-bench-vending-corner-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 93,214 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.glb",
+          "size": 10620288,
+          "sha256": "797427af094c2047fec2e696c7c8fa9ef194e17eed6bbd6712abfd29d7f721a1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f138ac93-9a49-4908-95d1-382ee8b94128?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A01%3A31Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A01%3A14Z&ske=2026-12-21T04%3A01%3A31Z&sks=b&skv=2018-11-09&sig=USNqP62jwH5E%2BS2%2BqnaZGoTbhKnmAyzUoPzHvJO6ib0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDI0MywibmJmIjoxNzk3ODIyNDQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rvfq1EZzrDm2qiloG2bkit6o2fWHPBWtXIxCjlca3do&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 10620288,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:07:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-87-subway-platform-bench-vending-corner-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module_gltf.zip",
+          "size": 9311548,
+          "sha256": "80c8acc8dd49ce41b496e3c202fc2bc84c74f2414f598470dfbbc55c22e6d71e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/77786f3d-8c93-4650-bb49-45022af95e81?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A05%3A11Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A05%3A04Z&ske=2026-12-21T04%3A05%3A11Z&sks=b&skv=2018-11-09&sig=W%2B5WDOehcGC3FQgzeI78grXoVZE1yCbrm4BJb%2FTvtEY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjc0NCwibmJmIjoxNzk3ODIyNDQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LYA79KrLH9iWRGLS5B7vTzsUBDBXwDmkciqy7998cgk&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9311548,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:07:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-87-subway-platform-bench-vending-corner-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 93,214 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.blend",
+          "size": 8465039,
+          "sha256": "9e3fa1b1bd9085cf4123a18dac80f0690cd03ee69f577506820e7d616f8d918b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bc103107-b33a-4cfe-8bce-a062e8d69f2a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A44%3A33Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A43%3A42Z&ske=2026-12-21T03%3A44%3A33Z&sks=b&skv=2018-11-09&sig=mdIUO4m%2BI3ZFOR0ySaJmhUtp%2F6Na2jsjqfJLWPbdW14%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjc0NSwibmJmIjoxNzk3ODIyNDQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3PS6IGM6-6WzqHcFsft9NMXbu2322bgU40zpZJZqpK4&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 8465039,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:07:24Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-87-subway-platform-bench-vending-corner-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 93,214 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.fbx",
+          "size": 2641276,
+          "sha256": "aeaaebfc0aaf8247211a114a14f75e2e6116b5150a7739b2516f91ec8a340ed0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c15e9fa5-e947-4b89-a697-28917a7be1cd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A51%3A28Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A51%3A15Z&ske=2026-12-21T03%3A51%3A28Z&sks=b&skv=2018-11-09&sig=FHaeIOyDZpZ%2FElI1On5LJn%2Bgn45vDqBA3sAKU64LeoA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjc0NSwibmJmIjoxNzk3ODIyNDQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3PS6IGM6-6WzqHcFsft9NMXbu2322bgU40zpZJZqpK4&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2641276,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:07:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-87-subway-platform-bench-vending-corner-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 93,214 삼각형 · UV/노멀 · mtllib arch-87-subway-platform-bench-vending-corner-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.obj",
+          "size": 6643568,
+          "sha256": "9bad1979b4e716b6b2e4cdf1657bba938b16989b6dc594d65a34f840af56cbb6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c7578ac2-a2fe-43d6-a82a-72eabca5a7b7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A50%3A12Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A49%3A51Z&ske=2026-12-21T03%3A50%3A12Z&sks=b&skv=2018-11-09&sig=3u61qYrScAJTIsCu1tyLCuAluwUAL204qVI%2B9VYYESI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjc0NiwibmJmIjoxNzk3ODIyNDQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nI1rUKJFKobk6MuD_J1w7DcY4hvzMKJctuaQA5Brigg&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 6643568,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:07:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-87-subway-platform-bench-vending-corner-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.mtl",
+          "size": 6076,
+          "sha256": "9b8957e6d62a5db1f647ab175291a4576be9fe7d514df4a8c3087424cebd8f23",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f30c5b05-50fd-436b-ae5e-95e032b1468d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A42%3A14Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A41%3A45Z&ske=2026-12-21T03%3A42%3A14Z&sks=b&skv=2018-11-09&sig=ssh0jZILZ31jwA6R18dDBDow578ko7w6JvHDyHbvC7c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjc0NiwibmJmIjoxNzk3ODIyNDQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nI1rUKJFKobk6MuD_J1w7DcY4hvzMKJctuaQA5Brigg&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6076,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:07:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-87-subway-platform-bench-vending-corner-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 93,214 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.stl",
+          "size": 4660784,
+          "sha256": "d2663346352159b2726f1c557701eebee561db4007d8873672d650538932c0f8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e3b1c492-e283-4c9e-b5f8-8310441f36f8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A01%3A52Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A00%3A56Z&ske=2026-12-21T04%3A01%3A52Z&sks=b&skv=2018-11-09&sig=%2FR187u4EyvGM%2Fe6UbFQkibEqrkJubxRnPUFusmn0tZk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjc0NiwibmJmIjoxNzk3ODIyNDQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nI1rUKJFKobk6MuD_J1w7DcY4hvzMKJctuaQA5Brigg&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 4660784,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:07:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-87-subway-platform-bench-vending-corner-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module_textures_2k.zip",
+          "size": 8440800,
+          "sha256": "d9bc87b7d63af6a210f50c287d58819c173cff5044442be8d3c65de401e9157d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/60c74cad-231b-4ef0-9e9c-bd629435d456?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A50%3A05Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A49%3A06Z&ske=2026-12-21T03%3A50%3A05Z&sks=b&skv=2018-11-09&sig=qw5WosZMMytcuwuzvqRAnpDkWnVGB%2FuTZiDgc3rai%2BE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjc0NywibmJmIjoxNzk3ODIyNDQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.DYg6YxlmIomNZP3y3ch5IlmrdHwNnkrKSPD9_Mds3dk&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 8440800,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:07:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-87-subway-platform-bench-vending-corner-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module_complete.zip",
+          "size": 28673611,
+          "sha256": "c61fc8fab50d708b1cad71dd557ec7a69381742b556171c5cb9d4c312cb0ba8c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/71c42acf-54ed-45da-b4d4-13eccdc18dcd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A02%3A45Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A02%3A15Z&ske=2026-12-21T04%3A02%3A45Z&sks=b&skv=2018-11-09&sig=NT5i3x4GcdVs064etBRB7FacahobvA5%2FxrEBgX7yQNo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDI0NywibmJmIjoxNzk3ODIyNDQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uKfO9d6oZlryv3tWWRIDmek3kUWsvvw9SrNV-MAj7_U&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 28673611,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:07:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-87-subway-platform-bench-vending-corner-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 93,214 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.glb",
+            "size": 10620288,
+            "sha256": "797427af094c2047fec2e696c7c8fa9ef194e17eed6bbd6712abfd29d7f721a1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f138ac93-9a49-4908-95d1-382ee8b94128?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A01%3A31Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A01%3A14Z&ske=2026-12-21T04%3A01%3A31Z&sks=b&skv=2018-11-09&sig=USNqP62jwH5E%2BS2%2BqnaZGoTbhKnmAyzUoPzHvJO6ib0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDI0MywibmJmIjoxNzk3ODIyNDQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rvfq1EZzrDm2qiloG2bkit6o2fWHPBWtXIxCjlca3do&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 10620288,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:07:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-87-subway-platform-bench-vending-corner-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module_gltf.zip",
+            "size": 9311548,
+            "sha256": "80c8acc8dd49ce41b496e3c202fc2bc84c74f2414f598470dfbbc55c22e6d71e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/77786f3d-8c93-4650-bb49-45022af95e81?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A05%3A11Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A05%3A04Z&ske=2026-12-21T04%3A05%3A11Z&sks=b&skv=2018-11-09&sig=W%2B5WDOehcGC3FQgzeI78grXoVZE1yCbrm4BJb%2FTvtEY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjc0NCwibmJmIjoxNzk3ODIyNDQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.LYA79KrLH9iWRGLS5B7vTzsUBDBXwDmkciqy7998cgk&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9311548,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:07:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-87-subway-platform-bench-vending-corner-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 93,214 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.blend",
+            "size": 8465039,
+            "sha256": "9e3fa1b1bd9085cf4123a18dac80f0690cd03ee69f577506820e7d616f8d918b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bc103107-b33a-4cfe-8bce-a062e8d69f2a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A44%3A33Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A43%3A42Z&ske=2026-12-21T03%3A44%3A33Z&sks=b&skv=2018-11-09&sig=mdIUO4m%2BI3ZFOR0ySaJmhUtp%2F6Na2jsjqfJLWPbdW14%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjc0NSwibmJmIjoxNzk3ODIyNDQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3PS6IGM6-6WzqHcFsft9NMXbu2322bgU40zpZJZqpK4&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 8465039,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:07:24Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-87-subway-platform-bench-vending-corner-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 93,214 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.fbx",
+            "size": 2641276,
+            "sha256": "aeaaebfc0aaf8247211a114a14f75e2e6116b5150a7739b2516f91ec8a340ed0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c15e9fa5-e947-4b89-a697-28917a7be1cd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A51%3A28Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A51%3A15Z&ske=2026-12-21T03%3A51%3A28Z&sks=b&skv=2018-11-09&sig=FHaeIOyDZpZ%2FElI1On5LJn%2Bgn45vDqBA3sAKU64LeoA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjc0NSwibmJmIjoxNzk3ODIyNDQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3PS6IGM6-6WzqHcFsft9NMXbu2322bgU40zpZJZqpK4&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2641276,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:07:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-87-subway-platform-bench-vending-corner-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 93,214 삼각형 · UV/노멀 · mtllib arch-87-subway-platform-bench-vending-corner-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.obj",
+            "size": 6643568,
+            "sha256": "9bad1979b4e716b6b2e4cdf1657bba938b16989b6dc594d65a34f840af56cbb6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c7578ac2-a2fe-43d6-a82a-72eabca5a7b7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A50%3A12Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A49%3A51Z&ske=2026-12-21T03%3A50%3A12Z&sks=b&skv=2018-11-09&sig=3u61qYrScAJTIsCu1tyLCuAluwUAL204qVI%2B9VYYESI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjc0NiwibmJmIjoxNzk3ODIyNDQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nI1rUKJFKobk6MuD_J1w7DcY4hvzMKJctuaQA5Brigg&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 6643568,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:07:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-87-subway-platform-bench-vending-corner-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.mtl",
+            "size": 6076,
+            "sha256": "9b8957e6d62a5db1f647ab175291a4576be9fe7d514df4a8c3087424cebd8f23",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f30c5b05-50fd-436b-ae5e-95e032b1468d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A42%3A14Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A41%3A45Z&ske=2026-12-21T03%3A42%3A14Z&sks=b&skv=2018-11-09&sig=ssh0jZILZ31jwA6R18dDBDow578ko7w6JvHDyHbvC7c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjc0NiwibmJmIjoxNzk3ODIyNDQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nI1rUKJFKobk6MuD_J1w7DcY4hvzMKJctuaQA5Brigg&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6076,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:07:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-87-subway-platform-bench-vending-corner-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 93,214 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module.stl",
+            "size": 4660784,
+            "sha256": "d2663346352159b2726f1c557701eebee561db4007d8873672d650538932c0f8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e3b1c492-e283-4c9e-b5f8-8310441f36f8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A01%3A52Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A00%3A56Z&ske=2026-12-21T04%3A01%3A52Z&sks=b&skv=2018-11-09&sig=%2FR187u4EyvGM%2Fe6UbFQkibEqrkJubxRnPUFusmn0tZk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjc0NiwibmJmIjoxNzk3ODIyNDQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nI1rUKJFKobk6MuD_J1w7DcY4hvzMKJctuaQA5Brigg&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 4660784,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:07:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-87-subway-platform-bench-vending-corner-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module_textures_2k.zip",
+            "size": 8440800,
+            "sha256": "d9bc87b7d63af6a210f50c287d58819c173cff5044442be8d3c65de401e9157d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/60c74cad-231b-4ef0-9e9c-bd629435d456?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A50%3A05Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A49%3A06Z&ske=2026-12-21T03%3A50%3A05Z&sks=b&skv=2018-11-09&sig=qw5WosZMMytcuwuzvqRAnpDkWnVGB%2FuTZiDgc3rai%2BE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjc0NywibmJmIjoxNzk3ODIyNDQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.DYg6YxlmIomNZP3y3ch5IlmrdHwNnkrKSPD9_Mds3dk&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 8440800,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:07:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-87-subway-platform-bench-vending-corner-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-87-subway-platform-bench-vending-corner-module/arch-87-subway-platform-bench-vending-corner-module_complete.zip",
+            "size": 28673611,
+            "sha256": "c61fc8fab50d708b1cad71dd557ec7a69381742b556171c5cb9d4c312cb0ba8c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/71c42acf-54ed-45da-b4d4-13eccdc18dcd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A02%3A45Z&rscd=attachment%3B+filename%3Darch-87-subway-platform-bench-vending-corner-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A02%3A15Z&ske=2026-12-21T04%3A02%3A45Z&sks=b&skv=2018-11-09&sig=NT5i3x4GcdVs064etBRB7FacahobvA5%2FxrEBgX7yQNo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDI0NywibmJmIjoxNzk3ODIyNDQ3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uKfO9d6oZlryv3tWWRIDmek3kUWsvvw9SrNV-MAj7_U&response-content-disposition=attachment%3B%20filename%3Darch-87-subway-platform-bench-vending-corner-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 28673611,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:07:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T03:07:27Z"
     }
   ],
   "modular_standard": {
