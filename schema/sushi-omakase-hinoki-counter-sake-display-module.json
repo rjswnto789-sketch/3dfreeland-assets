@@ -1,0 +1,823 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "sushi-omakase-hinoki-counter-sake-display-module",
+ "name": {
+  "ko": "스시 오마카세 히노끼 카운터·사케 진열장 모듈",
+  "en": "Sushi Omakase Hinoki Counter and Sake Display Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "스시 오마카세 히노끼 카운터·사케 진열장 모듈(Sushi Omakase Hinoki Counter and Sake Display Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 3490 mm(그리드 2 m, 정면 -Y 개방 실내) 스시 오마카세 히노끼 카운터·사케 진열장 모듈입니다. 짙은 석재 타일 바닥과 히노끼 벽·회벽 상부, 목재 천장 슬랫과 들보, L자 히노끼 카운터(두꺼운 상판·세로살 전판·내부 선반·황동 발받침)와 원형 스툴 8개(히노끼 좌판·남색 쿠션·황동 링), 카운터 세팅(앞접시·찻잔·간장 접시·젓가락함), 화병과 꽃가지, 작업대(스테인리스 몸체·히노끼 상판·서랍 4개)와 얼음 쇼케이스(유리·얼음·참치·연어·흰살·새우 토막·필렛), 항드리 밥통과 쌀밥, 도마·칼 3자루, 스시 게타와 니기리 9관, 선반의 접시·도쿠리·밥그릇, 후벽 사케 진열장(4단·백라이트·사케병 36병·라벨·LED·황동 캡·「酒 SAKE 銘酒」 간판), 4폭 쇼지 한지 스크린, 「おまかせ 寿司」 메인 간판과 행잉사인, 한지 펜던트 4기, 남색 노렌 4폭(「寿司」「おまかせ」), 메뉴 입간판(ui_omakase), 술통·코트랙·대기 벤치·바닥 등롱이 포함됩니다. 크기 8.000 x 8.010 x 3.490 m · 삼각형 59,014개 · 오브젝트 478개 · 재질 40개 · PBR 텍스처 13세트(brass_brushed·castcrete·celadon·ceramic·hinoki_wood·machiya_plaster·machiya_wood·planks·slate·steel_brushed·ui_omakase·washi·wood_lacquer). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-98-sushi-omakase-hinoki-counter-sake-display-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 스시 오마카세·일식 카운터 실내 시각화, 일본풍 외식 공간 연출, 요리 시뮬레이션 배경 용도로 사용할 수 있습니다.",
+  "en": "Sushi Omakase Hinoki Counter and Sake Display Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.000 × 8.010 × 3.490 m (X width × Y depth × Z height). Triangles: 59,014, 478 meshes. Materials: 37. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sushi-omakase-hinoki-counter-sake-display-module"
+ },
+ "tags": [
+  "오마카세",
+  "스시",
+  "히노끼",
+  "카운터",
+  "사케",
+  "진열장",
+  "쇼지",
+  "노렌",
+  "스툴",
+  "요리사",
+  "일식",
+  "모듈형",
+  "Sushi",
+  "Omakase",
+  "Hinoki",
+  "Counter",
+  "Sake",
+  "Display Shelf",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"스시 오마카세 히노끼 카운터·사케 진열장 모듈 (Sushi Omakase Hinoki Counter and Sake Display Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sushi-omakase-hinoki-counter-sake-display-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.49
+  },
+  "dimensions_mm": [
+   8000,
+   8010,
+   3490
+  ],
+  "polygons": {
+   "triangles": 59014,
+   "vertices": null,
+   "meshes": 478,
+   "materials": 40
+  },
+  "materials": {
+   "count": 40,
+   "pbr": true,
+   "texture_sets": [
+    "brass_brushed",
+    "castcrete",
+    "celadon",
+    "ceramic",
+    "hinoki_wood",
+    "machiya_plaster",
+    "machiya_wood",
+    "planks",
+    "slate",
+    "steel_brushed",
+    "ui_omakase",
+    "washi",
+    "wood_lacquer"
+   ],
+   "texture_sets_count": 13,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.49
+   ],
+   "position_mm": [
+    0,
+    0,
+    3490
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.005,
+    1.745
+   ],
+   "position_mm": [
+    0,
+    -4005,
+    1745
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.005,
+    1.745
+   ],
+   "position_mm": [
+    0,
+    4005,
+    1745
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    1.745
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    1745
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    1.745
+   ],
+   "position_mm": [
+    4000,
+    0,
+    1745
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "stone_floor",
+   "compatible": [
+    "stone_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    4000,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "stone_floor",
+   "compatible": [
+    "stone_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "hall_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "diner_flow"
+   ]
+  },
+  {
+   "name": "hinoki_counter",
+   "role": "front",
+   "position_m": [
+    -1.15,
+    2.36,
+    1.17
+   ],
+   "position_mm": [
+    -1150,
+    2360,
+    1170
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "counter",
+   "compatible": [
+    "counter",
+    "hinoki"
+   ]
+  },
+  {
+   "name": "stool_1",
+   "role": "base",
+   "position_m": [
+    -3.35,
+    1.95,
+    0.15
+   ],
+   "position_mm": [
+    -3350,
+    1950,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "stool",
+   "compatible": [
+    "round_stool"
+   ]
+  },
+  {
+   "name": "stool_8",
+   "role": "base",
+   "position_m": [
+    0.85,
+    1.95,
+    0.15
+   ],
+   "position_mm": [
+    850,
+    1950,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "stool",
+   "compatible": [
+    "round_stool"
+   ]
+  },
+  {
+   "name": "itamae_station",
+   "role": "front",
+   "position_m": [
+    -1.6,
+    3.43,
+    0.15
+   ],
+   "position_mm": [
+    -1600,
+    3430,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "prep_counter",
+   "compatible": [
+    "prep_counter",
+    "cutting_board"
+   ]
+  },
+  {
+   "name": "fish_case",
+   "role": "front",
+   "position_m": [
+    -3.15,
+    3.43,
+    1.22
+   ],
+   "position_mm": [
+    -3150,
+    3430,
+    1220
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "display",
+   "compatible": [
+    "ice_case",
+    "seafood"
+   ]
+  },
+  {
+   "name": "sake_shelf",
+   "role": "front",
+   "position_m": [
+    2.27,
+    3.68,
+    1.6
+   ],
+   "position_mm": [
+    2270,
+    3680,
+    1600
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "display",
+   "compatible": [
+    "sake_bottles",
+    "backlit"
+   ]
+  },
+  {
+   "name": "shoji_screen",
+   "role": "mount",
+   "position_m": [
+    -1.91,
+    3.8,
+    1.35
+   ],
+   "position_mm": [
+    -1910,
+    3800,
+    1350
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "screen",
+   "compatible": [
+    "shoji",
+    "washi"
+   ]
+  },
+  {
+   "name": "main_sign",
+   "role": "mount",
+   "position_m": [
+    -1.2,
+    3.7,
+    3.15
+   ],
+   "position_mm": [
+    -1200,
+    3700,
+    3150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "sign",
+    "omakase"
+   ]
+  },
+  {
+   "name": "noren_entry",
+   "role": "mount",
+   "position_m": [
+    -0.9,
+    -2.99,
+    2.4
+   ],
+   "position_mm": [
+    -900,
+    -2990,
+    2400
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "noren",
+   "compatible": [
+    "noren_curtain"
+   ]
+  },
+  {
+   "name": "menu_stand",
+   "role": "front",
+   "position_m": [
+    -3.3,
+    -1.9,
+    0.15
+   ],
+   "position_mm": [
+    -3300,
+    -1900,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "menu_board",
+    "screen"
+   ]
+  },
+  {
+   "name": "sake_barrel",
+   "role": "base",
+   "position_m": [
+    3.15,
+    -2.0,
+    0.15
+   ],
+   "position_mm": [
+    3150,
+    -2000,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop",
+   "compatible": [
+    "sake_barrel"
+   ]
+  },
+  {
+   "name": "floor_lantern",
+   "role": "base",
+   "position_m": [
+    2.5,
+    -2.7,
+    0.15
+   ],
+   "position_mm": [
+    2500,
+    -2700,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "shoji_lantern"
+   ]
+  },
+  {
+   "name": "pendant_light",
+   "role": "ceiling",
+   "position_m": [
+    -1.6,
+    2.5,
+    2.52
+   ],
+   "position_mm": [
+    -1600,
+    2500,
+    2520
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "washi_pendant"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.01
+  ],
+  "height_m": 3.49,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "hall_entry",
+   "hinoki_counter",
+   "stool_1",
+   "stool_8",
+   "itamae_station",
+   "fish_case",
+   "sake_shelf",
+   "shoji_screen",
+   "main_sign",
+   "noren_entry",
+   "menu_stand",
+   "sake_barrel",
+   "floor_lantern",
+   "pendant_light"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 스시 오마카세 히노끼 카운터·사케 진열장 모듈(-Y 개방 실내): 석재 바닥 z=0.15, L자 히노끼 카운터 x -3.65~1.35 / y 2.35~3.00 · 상판 z≈1.17, 스툴 8개 y=1.95 (x -3.35~0.85), 작업대 x -3.65~0.48 / y 3.44~3.86 · 상판 z≈1.08, 얼음 쇼케이스 (-3.15, 3.44), 항드리 (-2.05, 3.65), 사케 진열장 x 0.76~3.78 / y 3.65~3.86 · 4단, 쇼지 스크린 x -3.70~-0.12 / y 3.70, 펜던트 4기 y=2.50 · z≈2.50, 부분 천장 z=3.30. edge_west/east에서 X축 8 m 주기로 오마카세 카운터를 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.49
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.745
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.glb",
+   "bytes": 8624480,
+   "sha256": "df175402db6eaedc5df212047c09c0fb992c32f9ec9e09bbba7ebb08ffb3fc4a"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/sushi-omakase-hinoki-counter-sake-display-module/f-1ee5fa5c355857d3c4bc38f23cb48b82604bb8f90ebf73f39af027fea97cf78c",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sushi-omakase-hinoki-counter-sake-display-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sushi-omakase-hinoki-counter-sake-display-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-98-sushi-omakase-hinoki-counter-sake-display-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-98-sushi-omakase-hinoki-counter-sake-display-module",
+  "release_title": "스시 오마카세 히노끼 카운터·사케 진열장 모듈 (Sushi Omakase Hinoki Counter and Sake Display Module) — 원본 59,014 tris · 2K PBR",
+  "published_at": "2026-12-21T06:39:23Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.glb",
+    "format": "GLB",
+    "bytes": 8624480,
+    "sha256": "df175402db6eaedc5df212047c09c0fb992c32f9ec9e09bbba7ebb08ffb3fc4a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.glb",
+    "description": "GLB 단일 파일 · 59,014 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 7196349,
+    "sha256": "9534b8228255926f3e91fdf43d271728f7c20d0a14e79bd66e46b30475cc48f5",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.blend",
+    "format": "BLEND",
+    "bytes": 7130721,
+    "sha256": "e3a639b59ab5001d1cdd2a2f855b3ceaa0c53f88a6ac3f20e6ef65ec4bad7a31",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.blend",
+    "description": "Blender 5.0 · 59,014 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.fbx",
+    "format": "FBX",
+    "bytes": 2425164,
+    "sha256": "07244293e61fd792e2aad42dadedd00f7cd4adc70fe1070b60eefaa20c334849",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.fbx",
+    "description": "FBX · 59,014 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.obj",
+    "format": "OBJ",
+    "bytes": 4783302,
+    "sha256": "88dde247397c27175ba382e2ddf2f9a04b2e5626b768fa583790f3521f8945bd",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.obj",
+    "description": "Wavefront OBJ · 59,014 삼각형 · UV/노멀 · mtllib arch-98-sushi-omakase-hinoki-counter-sake-display-module.mtl"
+   },
+   {
+    "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.mtl",
+    "format": "MTL",
+    "bytes": 7500,
+    "sha256": "5de5d1788e67384b038b7cf582009549d2b1283b0496a571b9f7bc98140b3480",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.stl",
+    "format": "STL",
+    "bytes": 2950784,
+    "sha256": "86839b1f6e17b9220839efd48b4d2e2f88848f57b1b67458f6ea0b9697930058",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.stl",
+    "description": "STL 바이너리 · 59,014 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 6679558,
+    "sha256": "95f3dc94fff1c0037d1311ab7804d0794ad3ad83e4031a462f43e42bb8cb6a4d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 23022468,
+    "sha256": "8565ba17815a05396a425b63a0b2c31d556552946638d3f247ce785f40c4876a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 97,
+ "updated_at": "2026-12-21T07:05:22Z"
+}

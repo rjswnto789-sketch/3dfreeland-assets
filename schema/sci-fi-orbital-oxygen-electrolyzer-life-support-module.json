@@ -1,0 +1,822 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "sci-fi-orbital-oxygen-electrolyzer-life-support-module",
+ "name": {
+  "ko": "SF 우주정거장 산소발생 전해조·생명유지 모듈",
+  "en": "Sci-Fi Orbital Oxygen Electrolyzer Life Support Module"
+ },
+ "category": {
+  "id": "sci-fi",
+  "ko": "SF",
+  "en": "Sci-Fi"
+ },
+ "description": {
+  "ko": "SF 우주정거장 산소발생 전해조·생명유지 모듈(Sci-Fi Orbital Oxygen Electrolyzer Life Support Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 3640 mm(그리드 2 m, 정면 -Y 개방 실내) SF 우주정거장 산소발생 전해조·생명유지 모듈입니다. SF 패널 바닥과 중앙 그레이팅 통로·안전선, 생명유지 패널 벽(틸 띠·옐로 스텐실)과 SF 상부 패널, 천장 슬래브·들보·조명바·배관 3열, 전해조 탱크 2기(기단·안전띠·발광 밴드·산소 기포 창 3면·보강링·돔·출구관·밸브휠·압력계·지지대·명판), 상부 헤더관과 급수 배관, 산소 저장 실린더 랙(2단×4열·블루 숄더·밸브휠·라벨·가드·매니폴드·「O2 산소 저장 뱅크」), CO2 스크러버 2기(카트리지 3단·밴드·밸브·명판·호스), 대형 상태판과 오퍼레이터 콘솔(경사판 화면 2개·키보드·트랙볼·스툴 2개·경광 기둥), 환풍기 2기(날개 5개·허브), 비상산소함·마스크 2개, 공구카트·공구함·스패너·호스릴, 휴대용 O2 3기, 바닥 케이블함·벽 사다리·천장 해치·가스센서·「O2 PLANT 생명유지 모듈」 행잉사인이 포함됩니다. 크기 8.000 x 8.010 x 3.640 m · 삼각형 38,444개 · 오브젝트 292개 · 재질 32개 · PBR 텍스처 14세트(alu_brushed·castcrete·chrome·grate·hazardstripe·insul_panel·ls_panel·oxygen_gel·scifi_floor·scifi_panel·screen_vital·steel_brushed·ui_console·ui_lifesupport). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 SF 우주정거장·생명유지 플랜트 게임 배경, 산소·전해조 시설 시각화, 사이버펑크 인더스트리얼 연출 용도로 사용할 수 있습니다.",
+  "en": "Sci-Fi Orbital Oxygen Electrolyzer Life Support Module — free 3D model from 3DFreeland. Category: Sci-Fi. Dimensions: 8.000 × 8.010 × 3.640 m (X width × Y depth × Z height). Triangles: 38,444, 292 meshes. Materials: 28. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-orbital-oxygen-electrolyzer-life-support-module"
+ },
+ "tags": [
+  "우주정거장",
+  "산소발생",
+  "전해조",
+  "생명유지",
+  "산소탱크",
+  "스크러버",
+  "콘솔",
+  "환풍기",
+  "우주선",
+  "미래",
+  "모듈형",
+  "SF",
+  "Sci-Fi",
+  "Space Station",
+  "Oxygen",
+  "Electrolyzer",
+  "Life Support",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"SF 우주정거장 산소발생 전해조·생명유지 모듈 (Sci-Fi Orbital Oxygen Electrolyzer Life Support Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-orbital-oxygen-electrolyzer-life-support-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.64
+  },
+  "dimensions_mm": [
+   8000,
+   8010,
+   3640
+  ],
+  "polygons": {
+   "triangles": 38444,
+   "vertices": null,
+   "meshes": 292,
+   "materials": 32
+  },
+  "materials": {
+   "count": 32,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "castcrete",
+    "chrome",
+    "grate",
+    "hazardstripe",
+    "insul_panel",
+    "ls_panel",
+    "oxygen_gel",
+    "scifi_floor",
+    "scifi_panel",
+    "screen_vital",
+    "steel_brushed",
+    "ui_console",
+    "ui_lifesupport"
+   ],
+   "texture_sets_count": 14,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.64
+   ],
+   "position_mm": [
+    0,
+    0,
+    3640
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.005,
+    1.82
+   ],
+   "position_mm": [
+    0,
+    -4005,
+    1820
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.005,
+    1.82
+   ],
+   "position_mm": [
+    0,
+    4005,
+    1820
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    1.82
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    1820
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    1.82
+   ],
+   "position_mm": [
+    4000,
+    0,
+    1820
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "deck_floor",
+   "compatible": [
+    "deck_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    4000,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "deck_floor",
+   "compatible": [
+    "deck_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "hall_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "crew_flow"
+   ]
+  },
+  {
+   "name": "electrolyzer_a",
+   "role": "base",
+   "position_m": [
+    -2.35,
+    2.35,
+    0.15
+   ],
+   "position_mm": [
+    -2350,
+    2350,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "tank",
+   "compatible": [
+    "electrolyzer",
+    "water_tank"
+   ]
+  },
+  {
+   "name": "electrolyzer_b",
+   "role": "base",
+   "position_m": [
+    -2.35,
+    0.9,
+    0.15
+   ],
+   "position_mm": [
+    -2350,
+    900,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "tank",
+   "compatible": [
+    "electrolyzer",
+    "water_tank"
+   ]
+  },
+  {
+   "name": "o2_storage_rack",
+   "role": "front",
+   "position_m": [
+    1.83,
+    3.52,
+    0.15
+   ],
+   "position_mm": [
+    1830,
+    3520,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "o2_cylinders",
+    "rack"
+   ]
+  },
+  {
+   "name": "co2_scrubber_1",
+   "role": "base",
+   "position_m": [
+    2.78,
+    3.05,
+    0.15
+   ],
+   "position_mm": [
+    2780,
+    3050,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "scrubber",
+   "compatible": [
+    "co2_scrubber"
+   ]
+  },
+  {
+   "name": "co2_scrubber_2",
+   "role": "base",
+   "position_m": [
+    3.4,
+    3.05,
+    0.15
+   ],
+   "position_mm": [
+    3400,
+    3050,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "scrubber",
+   "compatible": [
+    "co2_scrubber"
+   ]
+  },
+  {
+   "name": "operator_console",
+   "role": "front",
+   "position_m": [
+    -0.3,
+    1.85,
+    0.15
+   ],
+   "position_mm": [
+    -300,
+    1850,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "console",
+   "compatible": [
+    "console",
+    "screen"
+   ]
+  },
+  {
+   "name": "status_board",
+   "role": "mount",
+   "position_m": [
+    -0.3,
+    3.8,
+    2.56
+   ],
+   "position_mm": [
+    -300,
+    3800,
+    2560
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "status_board",
+    "screen"
+   ]
+  },
+  {
+   "name": "vent_fan_1",
+   "role": "mount",
+   "position_m": [
+    3.7,
+    1.5,
+    2.19
+   ],
+   "position_mm": [
+    3700,
+    1500,
+    2190
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "vent",
+   "compatible": [
+    "ventilation_fan"
+   ]
+  },
+  {
+   "name": "vent_fan_2",
+   "role": "mount",
+   "position_m": [
+    3.7,
+    0.5,
+    2.19
+   ],
+   "position_mm": [
+    3700,
+    500,
+    2190
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "vent",
+   "compatible": [
+    "ventilation_fan"
+   ]
+  },
+  {
+   "name": "emergency_o2_station",
+   "role": "mount",
+   "position_m": [
+    -3.7,
+    -2.1,
+    1.3
+   ],
+   "position_mm": [
+    -3700,
+    -2100,
+    1300
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "safety",
+   "compatible": [
+    "oxygen_mask",
+    "emergency"
+   ]
+  },
+  {
+   "name": "tool_cart",
+   "role": "base",
+   "position_m": [
+    0.38,
+    -1.45,
+    0.15
+   ],
+   "position_mm": [
+    380,
+    -1450,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "tool_cart",
+   "compatible": [
+    "tool_cart"
+   ]
+  },
+  {
+   "name": "portable_o2_bottles",
+   "role": "base",
+   "position_m": [
+    0.97,
+    2.9,
+    0.15
+   ],
+   "position_mm": [
+    970,
+    2900,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "o2_bottle"
+   ]
+  },
+  {
+   "name": "ceiling_light",
+   "role": "ceiling",
+   "position_m": [
+    -2.4,
+    1.2,
+    3.45
+   ],
+   "position_mm": [
+    -2400,
+    1200,
+    3450
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "ceiling_light_bar"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.01
+  ],
+  "height_m": 3.64,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "hall_entry",
+   "electrolyzer_a",
+   "electrolyzer_b",
+   "o2_storage_rack",
+   "co2_scrubber_1",
+   "co2_scrubber_2",
+   "operator_console",
+   "status_board",
+   "vent_fan_1",
+   "vent_fan_2",
+   "emergency_o2_station",
+   "tool_cart",
+   "portable_o2_bottles",
+   "ceiling_light"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m SF 우주정거장 산소발생 전해조·생명유지 모듈(-Y 개방 실내): SF 패널 바닥 z=0.15, 중앙 그레이팅 x -0.85~0.85, 전해조 탱크 2기 (-2.35, 2.35)·(-2.35, 0.90) 지름 1.28 m · 높이 z≈2.80, 산소 저장 랙 x 1.15~2.50 / y 3.29~3.81 · 2단×4열, CO2 스크러버 (2.78, 3.05)·(3.40, 3.05) · 상단 z≈2.45, 콘솔 (-0.30, 1.85), 상태판 (-0.30, 3.79) z 2.06~3.29, 환풍기 x=3.70 / y 1.50·0.50 · z≈2.19, 비상산소함 x=-3.70 / y -2.10, 부분 천장 z=3.50. edge_west/east에서 X축 8 m 주기로 생명유지실을 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.64
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.82
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.glb",
+   "bytes": 7188824,
+   "sha256": "a90fc9db9005285d3a0d4b1a953bd07513b23c16040b015d48e63491515144e1"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/sci-fi-orbital-oxygen-electrolyzer-life-support-module/f-55547c729898b2b5fa83c7f00d575fbb1619933e8dd3af1a7be9a442d7a9722a",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-orbital-oxygen-electrolyzer-life-support-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-orbital-oxygen-electrolyzer-life-support-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module",
+  "release_title": "SF 우주정거장 산소발생 전해조·생명유지 모듈 (Sci-Fi Orbital Oxygen Electrolyzer Life Support Module) — 원본 38,444 tris · 2K PBR",
+  "published_at": "2026-12-21T06:42:31Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.glb",
+    "format": "GLB",
+    "bytes": 7188824,
+    "sha256": "a90fc9db9005285d3a0d4b1a953bd07513b23c16040b015d48e63491515144e1",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.glb",
+    "description": "GLB 단일 파일 · 38,444 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 6674345,
+    "sha256": "d2b75fec94aa196f4fa4199f59ca03b3c93ac71f1bec745c2073c9630b4965be",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.blend",
+    "format": "BLEND",
+    "bytes": 5890814,
+    "sha256": "d09c41cd81db5a5126886945d46bb0249aeecd5539d58ab57ec43f7427aaaeb5",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.blend",
+    "description": "Blender 5.0 · 38,444 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.fbx",
+    "format": "FBX",
+    "bytes": 1495100,
+    "sha256": "c2a2c55efba1d98e0ecdc6db76e8aec737eb1cfaf731ca0a3329bf549a2f76e0",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.fbx",
+    "description": "FBX · 38,444 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.obj",
+    "format": "OBJ",
+    "bytes": 2876220,
+    "sha256": "119db0058efaaff77f4f403c7feb5a0b49cf7f4ae871b004c7a1956f0ed75a6a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.obj",
+    "description": "Wavefront OBJ · 38,444 삼각형 · UV/노멀 · mtllib sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.mtl"
+   },
+   {
+    "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.mtl",
+    "format": "MTL",
+    "bytes": 5660,
+    "sha256": "e654177e49cea044225a3216f5b094ee97b611e9211028ef1494bb0bbe8e2051",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.stl",
+    "format": "STL",
+    "bytes": 1922284,
+    "sha256": "b619a44785c473633725c7820436d08f7939199643ccfff2968dc6660c6cc5d9",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.stl",
+    "description": "STL 바이너리 · 38,444 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 6335151,
+    "sha256": "843a00d1edd6660e7a9fec7064f04d95ed8f15c06e3c48b8ab804d683f09f8e8",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 19167055,
+    "sha256": "43332768a6fc702da80f53620a76b1e336709593791ec8896ea715a9bdd5484b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 93,
+ "updated_at": "2026-12-21T07:05:22Z"
+}

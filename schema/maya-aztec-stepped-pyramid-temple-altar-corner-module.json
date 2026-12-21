@@ -1,0 +1,815 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "maya-aztec-stepped-pyramid-temple-altar-corner-module",
+ "name": {
+  "ko": "마야·아즈텍 계단식 피라미드 신전 제단 코너 모듈",
+  "en": "Maya and Aztec Stepped Pyramid Temple Altar Corner Module"
+ },
+ "category": {
+  "id": "game-props",
+  "ko": "게임 소품",
+  "en": "Game Props"
+ },
+ "description": {
+  "ko": "마야·아즈텍 계단식 피라미드 신전 제단 코너 모듈(Maya and Aztec Stepped Pyramid Temple Altar Corner Module) — Free 3D Model · Free 3D Asset. 8085 x 7900 x 5641 mm(그리드 2 m, 정면 -Y) 마야·아즈텍 계단식 피라미드 신전 제단 코너 모듈입니다. 4단 계단식 피라미드(각 단 기단 몰딩·상단 코니스·마야 부조 띠·석판·측면 부조), 20단 중앙 계단과 경사 난간벽·코핑, 난간 끝의 깃털 뱀머리 조각 2기(송곳니·흑요석 눈·청록·적색 깃털·코뿔), 정상 신전(기단·후벽·측벽·전벽·문상인방·문미 부조·벽화 패널·내부 제단·봉헌 그릇 3개·지붕·용마루와 부조·가면 장식·화로 2기), 광장 포장과 둥근 제단석(부조링·성혈·옥 구슬 4개·금 원판 4개), 비석 2기(부조·이끼), 뱀머리 석상 2기, 두개골대(기둥 2개·가로대 3개·두개골 15개·눈구멍), 광장 화로 2기, 유적 벽돌 4개·떨어진 기둥돌 3개, 숲 흙바닥과 풀, 야자수 4그루, 몬스테라·고사리 군락, 이끼 덩어리, 덩굴이 포함됩니다. 크기 8.085 x 7.900 x 5.641 m · 삼각형 42,687개 · 오브젝트 460개 · 재질 23개 · PBR 텍스처 12세트(aqua_water·fern_leaf·leaf_dark·maya_glyph·maya_mural·meso_stone·monstera_leaf·moss·palmbark·palmfrond·soil·turf). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 중남미 고대 유적 게임 배경, 어드벤처·탐험 RPG 맵 모듈, 정글 신전 디오라마 용도로 사용할 수 있습니다.",
+  "en": "Maya and Aztec Stepped Pyramid Temple Altar Corner Module — free 3D model from 3DFreeland. Category: Game Props. Dimensions: 8.085 × 7.900 × 5.641 m (X width × Y depth × Z height). Triangles: 42,687, 1 meshes. Materials: 23. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/maya-aztec-stepped-pyramid-temple-altar-corner-module"
+ },
+ "tags": [
+  "마야",
+  "아즈텍",
+  "피라미드",
+  "신전",
+  "제단",
+  "계단",
+  "뱀머리",
+  "벽화",
+  "부조",
+  "유적",
+  "정글",
+  "모듈형",
+  "Maya",
+  "Aztec",
+  "Stepped Pyramid",
+  "Temple",
+  "Altar",
+  "Stairs",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"마야·아즈텍 계단식 피라미드 신전 제단 코너 모듈 (Maya and Aztec Stepped Pyramid Temple Altar Corner Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/maya-aztec-stepped-pyramid-temple-altar-corner-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.085,
+   "y": 7.9,
+   "z": 5.641
+  },
+  "dimensions_mm": [
+   8085,
+   7900,
+   5641
+  ],
+  "polygons": {
+   "triangles": 42687,
+   "vertices": null,
+   "meshes": 460,
+   "materials": 23
+  },
+  "materials": {
+   "count": 23,
+   "pbr": true,
+   "texture_sets": [
+    "aqua_water",
+    "fern_leaf",
+    "leaf_dark",
+    "maya_glyph",
+    "maya_mural",
+    "meso_stone",
+    "monstera_leaf",
+    "moss",
+    "palmbark",
+    "palmfrond",
+    "soil",
+    "turf"
+   ],
+   "texture_sets_count": 12,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    5.641
+   ],
+   "position_mm": [
+    0,
+    0,
+    5641
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -3.95,
+    2.8205
+   ],
+   "position_mm": [
+    0,
+    -3950,
+    2820
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    3.95,
+    2.8205
+   ],
+   "position_mm": [
+    0,
+    3950,
+    2820
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0425,
+    0.0,
+    2.8205
+   ],
+   "position_mm": [
+    -4043,
+    0,
+    2820
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0425,
+    0.0,
+    2.8205
+   ],
+   "position_mm": [
+    4043,
+    0,
+    2820
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "plaza_entry",
+   "role": "front",
+   "position_m": [
+    -0.2,
+    -3.9,
+    0.0
+   ],
+   "position_mm": [
+    -200,
+    -3900,
+    0
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "plaza"
+   ]
+  },
+  {
+   "name": "round_altar",
+   "role": "base",
+   "position_m": [
+    -0.2,
+    -2.9,
+    0.02
+   ],
+   "position_mm": [
+    -200,
+    -2900,
+    20
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "altar",
+   "compatible": [
+    "altar_stone",
+    "offering"
+   ]
+  },
+  {
+   "name": "stair_base",
+   "role": "front",
+   "position_m": [
+    -0.55,
+    -2.06,
+    0.0
+   ],
+   "position_mm": [
+    -550,
+    -2060,
+    0
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "stairs",
+   "compatible": [
+    "temple_stairs"
+   ]
+  },
+  {
+   "name": "stair_top",
+   "role": "base",
+   "position_m": [
+    -0.55,
+    -0.14,
+    3.13
+   ],
+   "position_mm": [
+    -550,
+    -140,
+    3130
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "landing",
+   "compatible": [
+    "summit_platform"
+   ]
+  },
+  {
+   "name": "serpent_head_left",
+   "role": "front",
+   "position_m": [
+    -1.39,
+    -2.28,
+    0.08
+   ],
+   "position_mm": [
+    -1390,
+    -2280,
+    80
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "sculpture",
+   "compatible": [
+    "feathered_serpent"
+   ]
+  },
+  {
+   "name": "serpent_head_right",
+   "role": "front",
+   "position_m": [
+    0.29,
+    -2.28,
+    0.08
+   ],
+   "position_mm": [
+    290,
+    -2280,
+    80
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "sculpture",
+   "compatible": [
+    "feathered_serpent"
+   ]
+  },
+  {
+   "name": "shrine_doorway",
+   "role": "front",
+   "position_m": [
+    -0.55,
+    0.9,
+    3.24
+   ],
+   "position_mm": [
+    -550,
+    900,
+    3240
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "door_entry",
+   "compatible": [
+    "shrine_door"
+   ]
+  },
+  {
+   "name": "shrine_altar",
+   "role": "front",
+   "position_m": [
+    -0.55,
+    1.74,
+    3.24
+   ],
+   "position_mm": [
+    -550,
+    1740,
+    3240
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "altar",
+   "compatible": [
+    "inner_altar",
+    "offerings"
+   ]
+  },
+  {
+   "name": "shrine_brazier_left",
+   "role": "front",
+   "position_m": [
+    -1.65,
+    0.68,
+    3.1
+   ],
+   "position_mm": [
+    -1650,
+    680,
+    3100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "brazier"
+   ]
+  },
+  {
+   "name": "shrine_brazier_right",
+   "role": "front",
+   "position_m": [
+    0.55,
+    0.68,
+    3.1
+   ],
+   "position_mm": [
+    550,
+    680,
+    3100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "brazier"
+   ]
+  },
+  {
+   "name": "stela_left",
+   "role": "front",
+   "position_m": [
+    -3.15,
+    -3.05,
+    0.02
+   ],
+   "position_mm": [
+    -3150,
+    -3050,
+    20
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "sculpture",
+   "compatible": [
+    "carved_stela"
+   ]
+  },
+  {
+   "name": "stela_right",
+   "role": "front",
+   "position_m": [
+    2.95,
+    -3.1,
+    0.02
+   ],
+   "position_mm": [
+    2950,
+    -3100,
+    20
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "sculpture",
+   "compatible": [
+    "carved_stela"
+   ]
+  },
+  {
+   "name": "skull_rack",
+   "role": "front",
+   "position_m": [
+    2.9,
+    -2.35,
+    0.02
+   ],
+   "position_mm": [
+    2900,
+    -2350,
+    20
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "prop",
+   "compatible": [
+    "tzompantli",
+    "skulls"
+   ]
+  },
+  {
+   "name": "plaza_brazier_west",
+   "role": "base",
+   "position_m": [
+    -3.65,
+    -3.6,
+    0.02
+   ],
+   "position_mm": [
+    -3650,
+    -3600,
+    20
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "brazier"
+   ]
+  },
+  {
+   "name": "plaza_brazier_east",
+   "role": "base",
+   "position_m": [
+    3.65,
+    -3.6,
+    0.02
+   ],
+   "position_mm": [
+    3650,
+    -3600,
+    20
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "brazier"
+   ]
+  },
+  {
+   "name": "jungle_palm",
+   "role": "base",
+   "position_m": [
+    2.62,
+    0.8,
+    0.04
+   ],
+   "position_mm": [
+    2620,
+    800,
+    40
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop",
+   "compatible": [
+    "palm",
+    "jungle"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.085,
+   7.9
+  ],
+  "height_m": 5.641,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "plaza_entry",
+   "round_altar",
+   "stair_base",
+   "stair_top",
+   "serpent_head_left",
+   "serpent_head_right",
+   "shrine_doorway",
+   "shrine_altar",
+   "shrine_brazier_left",
+   "shrine_brazier_right",
+   "stela_left",
+   "stela_right",
+   "skull_rack",
+   "plaza_brazier_west",
+   "plaza_brazier_east",
+   "jungle_palm"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [],
+  "tile_period_m": [
+   null,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 마야·아즈텍 계단식 피라미드 신전 제단 코너 모듈(정면 -Y, 단독형): 광장 z=0.02, 피라미드 중심 (-0.55, 0.90~1.05) · 4단 (상면 z 0.85·1.65·2.40·3.10) · 1단 x -4.09~2.90 / y -2.00~3.80, 계단 폭 1.38 m · x=-0.55 / y -2.06~-0.14 · 난간벽 x -1.39·0.29, 뱀머리 조각 난간 하단 (-1.39·0.29, -2.28), 신전 x -1.50~0.40 / y 0.90~2.15 · 지붕 z≈4.75 · 용마루 상단 z≈5.64, 둥근 제단석 (-0.20, -2.90) 지름 1.28 m · 높이 z≈0.53, 비석 (-3.15, -3.05)·(2.95, -3.10), 두개골대 (2.90, -2.35), 야자수 4그루 (2.62, 0.80)·(2.72, -1.00)·(2.10, 2.60)·(2.60, 2.85). 모서리 단독 모듈로 인접 피라미드 구역과 조합합니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.085,
+   "y": 7.9,
+   "z": 5.641
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   2.8205
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.glb",
+   "bytes": 10171624,
+   "sha256": "0a771ed619020ce8948990196c8d7c7f3dff2259f785a4061dec907b5d726d97"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/maya-aztec-stepped-pyramid-temple-altar-corner-module/f-682f4befc914b11381d640d91fedeeb0e197994a63e58aeefba5a1f5b6f1273e",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/maya-aztec-stepped-pyramid-temple-altar-corner-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/maya-aztec-stepped-pyramid-temple-altar-corner-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module",
+  "release_title": "마야·아즈텍 계단식 피라미드 신전 제단 코너 모듈 (Maya and Aztec Stepped Pyramid Temple Altar Corner Module) — 원본 42,687 tris · 2K PBR",
+  "published_at": "2026-12-21T06:45:31Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.glb",
+    "format": "GLB",
+    "bytes": 10171624,
+    "sha256": "0a771ed619020ce8948990196c8d7c7f3dff2259f785a4061dec907b5d726d97",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.glb",
+    "description": "GLB 단일 파일 · 42,687 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 9764406,
+    "sha256": "72da3de992f45078d5fe62cf0c7d3d448bfad87bc7e4833b27d6fa9ee2fe9549",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.blend",
+    "format": "BLEND",
+    "bytes": 9352593,
+    "sha256": "a1c42ffcc956b44e04df3dba7fb2253527d46548078ae1fc3e6e823bac14c2b1",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.blend",
+    "description": "Blender 5.0 · 42,687 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.fbx",
+    "format": "FBX",
+    "bytes": 2208524,
+    "sha256": "42ecbf8fdd9766c4a54c388a1747f9917b9f8bd217f2b56914071858929f2a4a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.fbx",
+    "description": "FBX · 42,687 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.obj",
+    "format": "OBJ",
+    "bytes": 3968299,
+    "sha256": "45ddc29407432fb96aa46673ae7290f1960803c62fd00db7490a4894b2505edf",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.obj",
+    "description": "Wavefront OBJ · 42,687 삼각형 · UV/노멀 · mtllib game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.mtl"
+   },
+   {
+    "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.mtl",
+    "format": "MTL",
+    "bytes": 4875,
+    "sha256": "a73f1d12293618c4c6f49a563b64bc5f25824c5c04dd77e5aa5feeaa15487480",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.stl",
+    "format": "STL",
+    "bytes": 2134434,
+    "sha256": "a857a1821755051247e23a136a4025f6f3e6b13bd819ca6d0ede54b5c5ca6a71",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.stl",
+    "description": "STL 바이너리 · 42,687 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 9347418,
+    "sha256": "74f1bf50d049e3a73aa38ca04e4757e8e33c8d45cb45ad30f012e492746fcc8d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 29820510,
+    "sha256": "be797196d0bca21a0c794867501d45fc7d77d816a13e0ecc20183f31ed218f5b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 93,
+ "updated_at": "2026-12-21T07:05:22Z"
+}

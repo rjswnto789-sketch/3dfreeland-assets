@@ -1,0 +1,873 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "korean-bunsik-tteokbokki-griddle-selfbar-hall-module",
+ "name": {
+  "ko": "한국식 분식집 떡볶이 철판·셀프바 홀 모듈",
+  "en": "Korean Bunsik Snack Shop Tteokbokki Griddle and Self-Bar Hall Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "한국식 분식집 떡볶이 철판·셀프바 홀 모듈(Korean Bunsik Snack Shop Tteokbokki Griddle and Self-Bar Hall Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 3390 mm(그리드 2 m, 정면 -Y 개방 실내) 한국식 분식집 떡볶이 철판·셀프바 홀 모듈입니다. 크림·빨강 체크 타일 바닥과 현관 매트, 흰 서브웨이 타일 벽·회벽 상부·빨간 띠, 철판 카운터(스테인리스 몸체·서랍 4개·상판), 대형 떡볶이 철판(양념·떡 27개·어묵 7장·삶은 계란 4개·파·국자·유리 가림막·후드와 덕트), 로제 팬(양념·떡 8개), 종이용기·양념병, 셀프바(육수 솥과 국자·밥그릇 스택 9개·대접 스택 7개·쟁반 스택 6개·튀김 쟁반 14개·김말이 4개·집게통·단무지·소스 펌프 2개·냅킨함·물통), 메뉴판(ui_bunsik)·「김가네 분식」 네온 간판·입구 행잉사인, 식탁 3대와 원형 스툴 12개·식사 세팅, 좌측 벽 벤치, 음료 냉장고(5단·음료캔 45개·유리문·간판), 라면 선반 4단(라면 봉지 28개), 정수기, 벽걸이 선풍기·벽시계·포스터, 아이스크림 냉동고·쓰레기통·A형 입간판·노란 상자·한지등 2기가 포함됩니다. 크기 8.000 x 8.010 x 3.390 m · 삼각형 82,510개 · 오브젝트 408개 · 재질 37개 · PBR 텍스처 11세트(ad_poster·bunsik_tile·castcrete·chrome·griddle_steel·plaster·rubber·steel_brushed·subwaytile·ui_bunsik·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 한국 분식집·떡볶이집 실내 시각화, 일상·요리 게임 배경, 로컬 푸드코트 연출 용도로 사용할 수 있습니다.",
+  "en": "Korean Bunsik Snack Shop Tteokbokki Griddle and Self-Bar Hall Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.000 × 8.010 × 3.390 m (X width × Y depth × Z height). Triangles: 82,510, 408 meshes. Materials: 36. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/korean-bunsik-tteokbokki-griddle-selfbar-hall-module"
+ },
+ "tags": [
+  "분식집",
+  "떡볶이",
+  "철판",
+  "셀프바",
+  "튀김",
+  "순대",
+  "김밥",
+  "라면",
+  "메뉴판",
+  "식탁",
+  "분식",
+  "모듈형",
+  "Bunsik",
+  "Korean Snack",
+  "Tteokbokki",
+  "Griddle",
+  "Self-Bar",
+  "Fried Snack",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"한국식 분식집 떡볶이 철판·셀프바 홀 모듈 (Korean Bunsik Snack Shop Tteokbokki Griddle and Self-Bar Hall Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/korean-bunsik-tteokbokki-griddle-selfbar-hall-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.39
+  },
+  "dimensions_mm": [
+   8000,
+   8010,
+   3390
+  ],
+  "polygons": {
+   "triangles": 82510,
+   "vertices": null,
+   "meshes": 408,
+   "materials": 37
+  },
+  "materials": {
+   "count": 37,
+   "pbr": true,
+   "texture_sets": [
+    "ad_poster",
+    "bunsik_tile",
+    "castcrete",
+    "chrome",
+    "griddle_steel",
+    "plaster",
+    "rubber",
+    "steel_brushed",
+    "subwaytile",
+    "ui_bunsik",
+    "workoak"
+   ],
+   "texture_sets_count": 11,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.39
+   ],
+   "position_mm": [
+    0,
+    0,
+    3390
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.005,
+    1.695
+   ],
+   "position_mm": [
+    0,
+    -4005,
+    1695
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.005,
+    1.695
+   ],
+   "position_mm": [
+    0,
+    4005,
+    1695
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    1.695
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    1695
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    1.695
+   ],
+   "position_mm": [
+    4000,
+    0,
+    1695
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "checker_floor",
+   "compatible": [
+    "checker_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    4000,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "checker_floor",
+   "compatible": [
+    "checker_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "hall_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "customer_flow"
+   ]
+  },
+  {
+   "name": "tteokbokki_griddle",
+   "role": "front",
+   "position_m": [
+    -2.45,
+    3.42,
+    0.15
+   ],
+   "position_mm": [
+    -2450,
+    3420,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "griddle",
+   "compatible": [
+    "tteokbokki",
+    "griddle",
+    "sneeze_guard"
+   ]
+  },
+  {
+   "name": "rose_pan",
+   "role": "front",
+   "position_m": [
+    -0.9,
+    3.42,
+    0.15
+   ],
+   "position_mm": [
+    -900,
+    3420,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "griddle",
+   "compatible": [
+    "rose_tteokbokki",
+    "pan"
+   ]
+  },
+  {
+   "name": "self_bar",
+   "role": "front",
+   "position_m": [
+    1.95,
+    3.5,
+    0.15
+   ],
+   "position_mm": [
+    1950,
+    3500,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "self_bar",
+   "compatible": [
+    "self_bar",
+    "broth",
+    "fried_snack"
+   ]
+  },
+  {
+   "name": "broth_pot",
+   "role": "front",
+   "position_m": [
+    0.52,
+    3.46,
+    0.15
+   ],
+   "position_mm": [
+    520,
+    3460,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "cook_pot",
+   "compatible": [
+    "broth_pot"
+   ]
+  },
+  {
+   "name": "fried_tray",
+   "role": "front",
+   "position_m": [
+    2.18,
+    3.46,
+    0.15
+   ],
+   "position_mm": [
+    2180,
+    3460,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "food_tray",
+   "compatible": [
+    "fried_snack"
+   ]
+  },
+  {
+   "name": "menu_board",
+   "role": "mount",
+   "position_m": [
+    -1.9,
+    3.79,
+    2.54
+   ],
+   "position_mm": [
+    -1900,
+    3790,
+    2540
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "menu_board",
+    "screen"
+   ]
+  },
+  {
+   "name": "neon_sign",
+   "role": "mount",
+   "position_m": [
+    0.83,
+    3.82,
+    2.76
+   ],
+   "position_mm": [
+    830,
+    3820,
+    2760
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "neon_sign",
+    "bunsik"
+   ]
+  },
+  {
+   "name": "dining_table_1",
+   "role": "base",
+   "position_m": [
+    -2.55,
+    -1.3,
+    0.15
+   ],
+   "position_mm": [
+    -2550,
+    -1300,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "dining_table",
+   "compatible": [
+    "table",
+    "stool"
+   ]
+  },
+  {
+   "name": "dining_table_2",
+   "role": "base",
+   "position_m": [
+    -0.25,
+    -1.65,
+    0.15
+   ],
+   "position_mm": [
+    -250,
+    -1650,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "dining_table",
+   "compatible": [
+    "table",
+    "stool"
+   ]
+  },
+  {
+   "name": "dining_table_3",
+   "role": "base",
+   "position_m": [
+    2.15,
+    -1.5,
+    0.15
+   ],
+   "position_mm": [
+    2150,
+    -1500,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "dining_table",
+   "compatible": [
+    "table",
+    "stool"
+   ]
+  },
+  {
+   "name": "drink_fridge",
+   "role": "front",
+   "position_m": [
+    3.52,
+    -2.05,
+    0.15
+   ],
+   "position_mm": [
+    3520,
+    -2050,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "drink_fridge",
+    "glass_door"
+   ]
+  },
+  {
+   "name": "ramen_shelf",
+   "role": "front",
+   "position_m": [
+    3.72,
+    1.45,
+    0.15
+   ],
+   "position_mm": [
+    3720,
+    1450,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "ramen_shelf"
+   ]
+  },
+  {
+   "name": "ice_freezer",
+   "role": "front",
+   "position_m": [
+    1.15,
+    -3.05,
+    0.15
+   ],
+   "position_mm": [
+    1150,
+    -3050,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "ice_cream_freezer"
+   ]
+  },
+  {
+   "name": "wall_bench",
+   "role": "base",
+   "position_m": [
+    -3.58,
+    -1.6,
+    0.5
+   ],
+   "position_mm": [
+    -3580,
+    -1600,
+    500
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "bench"
+   ]
+  },
+  {
+   "name": "a_frame_sign",
+   "role": "front",
+   "position_m": [
+    -1.3,
+    -3.25,
+    0.15
+   ],
+   "position_mm": [
+    -1300,
+    -3250,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "a_board"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.01
+  ],
+  "height_m": 3.39,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "hall_entry",
+   "tteokbokki_griddle",
+   "rose_pan",
+   "self_bar",
+   "broth_pot",
+   "fried_tray",
+   "menu_board",
+   "neon_sign",
+   "dining_table_1",
+   "dining_table_2",
+   "dining_table_3",
+   "drink_fridge",
+   "ramen_shelf",
+   "ice_freezer",
+   "wall_bench",
+   "a_frame_sign"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 한국식 분식집 떡볶이 철판·셀프바 홀 모듈(-Y 개방 실내): 체크 타일 바닥 z=0.15, 철판 카운터 x -3.65~-0.25 / y 3.08~3.86 · 상판 z≈1.08, 떡볶이 철판 (-2.45, 3.42) 1.9x0.64 m, 로제 팬 (-0.90, 3.42), 셀프바 x 0.15~3.76 / y 3.16~3.84 · 상판 z≈1.07, 메뉴판 (-1.90, 3.79) z 2.08~3.04, 네온 간판 (0.83, 3.82), 식탁 3대 (-2.55, -1.30)·(-0.25, -1.65)·(2.15, -1.50) 상판 z≈0.94, 음료 냉장고 x 3.23~3.85 / y -2.95~-1.15, 라면 선반 (3.72, 1.45), 냉동고 (1.15, -3.05), 부분 천장 z=3.25. edge_west/east에서 X축 8 m 주기로 분식집 홀을 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.39
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.695
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module.glb",
+   "bytes": 7261112,
+   "sha256": "d4f70b4b8a61fa652f2cd781cf64c1b0a2255c9381fe14189cfd23f41bf0782f"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/korean-bunsik-tteokbokki-griddle-selfbar-hall-module/f-ff58e0dd70e86f2064d7c71221f650034daf0908711aa4a5ae2499f8e2ad93f5",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/korean-bunsik-tteokbokki-griddle-selfbar-hall-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/korean-bunsik-tteokbokki-griddle-selfbar-hall-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module",
+  "release_title": "한국식 분식집 떡볶이 철판·셀프바 홀 모듈 (Korean Bunsik Snack Shop Tteokbokki Griddle and Self-Bar Hall Module) — 원본 82,510 tris · 2K PBR",
+  "published_at": "2026-12-21T06:44:03Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module.glb",
+    "format": "GLB",
+    "bytes": 7261112,
+    "sha256": "d4f70b4b8a61fa652f2cd781cf64c1b0a2255c9381fe14189cfd23f41bf0782f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module.glb",
+    "description": "GLB 단일 파일 · 82,510 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 5274547,
+    "sha256": "0cc246e81d88347fd92fbbafe583b9ef1cb0a6c0b4a858543b10778aacbfcc8f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module.blend",
+    "format": "BLEND",
+    "bytes": 5334761,
+    "sha256": "084b1d7165e4028980aff0dbde900221309a6d1a401d890e726c77dde6611d56",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module.blend",
+    "description": "Blender 5.0 · 82,510 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module.fbx",
+    "format": "FBX",
+    "bytes": 2545404,
+    "sha256": "b7b95edafd3864d43029f2e2012672a97bb8b5edbe953acfe24281dd8b6c6781",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module.fbx",
+    "description": "FBX · 82,510 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module.obj",
+    "format": "OBJ",
+    "bytes": 6204882,
+    "sha256": "0ddd592e5e75ceb964a2134770de574677220af77018cfd9a1e598ce4412f1bb",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module.obj",
+    "description": "Wavefront OBJ · 82,510 삼각형 · UV/노멀 · mtllib arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module.mtl"
+   },
+   {
+    "filename": "arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module.mtl",
+    "format": "MTL",
+    "bytes": 7098,
+    "sha256": "dab52fbf51bc153d8f97e0329752f972e102c0fabd5be4c7ce79a5144e6a62f0",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module.stl",
+    "format": "STL",
+    "bytes": 4125584,
+    "sha256": "6296303641d17af9eef8a1124fb661af6d9344f3c45295efd0bdffa1aec74555",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module.stl",
+    "description": "STL 바이너리 · 82,510 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 4518873,
+    "sha256": "fe57a01aecad5565594f41cc074f1d3a48f91a0d090a9858cba6fcd9913d007b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 18561593,
+    "sha256": "92a4aae6b88fc3a9a54885077346d0cbb114623246f96aed5cce466272b44d6a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module/arch-103-korean-bunsik-tteokbokki-griddle-selfbar-hall-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 94,
+ "updated_at": "2026-12-21T07:05:22Z"
+}

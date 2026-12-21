@@ -1,0 +1,894 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "gothic-cathedral-pipe-organ-choir-stall-module",
+ "name": {
+  "ko": "고딕 대성당 파이프오르간·성가대석 모듈",
+  "en": "Gothic Cathedral Pipe Organ and Choir Stall Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "고딕 대성당 파이프오르간·성가대석 모듈(Gothic Cathedral Pipe Organ and Choir Stall Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 6785 mm(그리드 2 m, 정면 -Y 개방 단면) 고딕 대성당 파이프오르간·성가대석 모듈입니다. 트래버틴 석재 바닥과 붉은 성단 융단, 높이 6.75 m의 고딕 석조 대벽·측벽, 전면 코너 피어와 3개의 횡단 포인티드 아치, 클러스터 기둥 4기(주춧돌·부속주·주두), 8 m 높이의 3연 아치 오르간 갤러리(석조 계단·대리석 난간 아치 14칸), 파이프오르간(5개 탑 케이스·오르간 파이프 33관·황동 밸브휠·압력계·콘솔: 3단 건반·스톱 노브 24개·악보대·페달 24키·오르간 의자), 좌우 마주보는 2단 성가대석(조각 등벽·포인티드 아치 트레이서리·악보대·벨벳 쿠션·팔걸이 첨탑), 스테인드글라스 란셋 창 4개와 장미창, 황동 촛대 2기(촛불 10개), 철제 샹들리에 2기, 석조 성서대와 펼친 성경, 붉은 벨벳 배너 2폭, 헌금함·벽 촛대·천정 리브가 포함됩니다. 크기 8.000 x 8.000 x 6.785 m · 삼각형 57,432개 · 오브젝트 723개 · 재질 24개 · PBR 텍스처 14세트(antique_oak·brass_brushed·forgediron·gold·gothic_stone·marble_white·organ_oak·organ_pipe·parchment·rug_red·slate·stained_glass·travertine·velvet). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-99-gothic-cathedral-pipe-organ-choir-stall-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 고딕 대성당·성당 내부 시각화, 클래식 음악·오르간 공연 배경, 중세 판타지 게임 맵 용도로 사용할 수 있습니다.",
+  "en": "Gothic Cathedral Pipe Organ and Choir Stall Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.000 × 8.000 × 6.785 m (X width × Y depth × Z height). Triangles: 57,432, 1 meshes. Materials: 20. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/gothic-cathedral-pipe-organ-choir-stall-module"
+ },
+ "tags": [
+  "고딕",
+  "대성당",
+  "성당",
+  "파이프오르간",
+  "오르간",
+  "성가대석",
+  "스테인드글라스",
+  "장미창",
+  "아치",
+  "촛대",
+  "샹들리에",
+  "모듈형",
+  "Gothic",
+  "Cathedral",
+  "Pipe Organ",
+  "Choir Stall",
+  "Stained Glass",
+  "Rose Window",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"고딕 대성당 파이프오르간·성가대석 모듈 (Gothic Cathedral Pipe Organ and Choir Stall Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/gothic-cathedral-pipe-organ-choir-stall-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 6.785
+  },
+  "dimensions_mm": [
+   8000,
+   8000,
+   6785
+  ],
+  "polygons": {
+   "triangles": 57432,
+   "vertices": null,
+   "meshes": 723,
+   "materials": 24
+  },
+  "materials": {
+   "count": 24,
+   "pbr": true,
+   "texture_sets": [
+    "antique_oak",
+    "brass_brushed",
+    "forgediron",
+    "gold",
+    "gothic_stone",
+    "marble_white",
+    "organ_oak",
+    "organ_pipe",
+    "parchment",
+    "rug_red",
+    "slate",
+    "stained_glass",
+    "travertine",
+    "velvet"
+   ],
+   "texture_sets_count": 14,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    6.785
+   ],
+   "position_mm": [
+    0,
+    0,
+    6785
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    3.3925
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    3392
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    3.3925
+   ],
+   "position_mm": [
+    0,
+    4000,
+    3392
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    3.3925
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    3392
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    3.3925
+   ],
+   "position_mm": [
+    4000,
+    0,
+    3392
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "stone_floor",
+   "compatible": [
+    "stone_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    4000,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "stone_floor",
+   "compatible": [
+    "stone_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "nave_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "nave"
+   ]
+  },
+  {
+   "name": "organ_gallery",
+   "role": "front",
+   "position_m": [
+    0.0,
+    2.42,
+    1.6
+   ],
+   "position_mm": [
+    0,
+    2420,
+    1600
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "gallery",
+   "compatible": [
+    "organ_gallery",
+    "steps"
+   ]
+  },
+  {
+   "name": "pipe_organ",
+   "role": "front",
+   "position_m": [
+    0.0,
+    3.44,
+    1.6
+   ],
+   "position_mm": [
+    0,
+    3440,
+    1600
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "organ",
+   "compatible": [
+    "pipe_organ",
+    "case"
+   ]
+  },
+  {
+   "name": "organ_console",
+   "role": "front",
+   "position_m": [
+    0.0,
+    2.9,
+    1.6
+   ],
+   "position_mm": [
+    0,
+    2900,
+    1600
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "console",
+   "compatible": [
+    "organ_console",
+    "manuals"
+   ]
+  },
+  {
+   "name": "choir_stall_left",
+   "role": "front",
+   "position_m": [
+    -2.35,
+    0.7,
+    0.15
+   ],
+   "position_mm": [
+    -2350,
+    700,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "choir_stall"
+   ]
+  },
+  {
+   "name": "choir_stall_right",
+   "role": "front",
+   "position_m": [
+    2.35,
+    0.7,
+    0.15
+   ],
+   "position_mm": [
+    2350,
+    700,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "choir_stall"
+   ]
+  },
+  {
+   "name": "lancet_window_west_1",
+   "role": "mount",
+   "position_m": [
+    -3.7,
+    -1.7,
+    3.55
+   ],
+   "position_mm": [
+    -3700,
+    -1700,
+    3550
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "window",
+   "compatible": [
+    "stained_glass"
+   ]
+  },
+  {
+   "name": "lancet_window_west_2",
+   "role": "mount",
+   "position_m": [
+    -3.7,
+    1.4,
+    3.55
+   ],
+   "position_mm": [
+    -3700,
+    1400,
+    3550
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "window",
+   "compatible": [
+    "stained_glass"
+   ]
+  },
+  {
+   "name": "lancet_window_east_1",
+   "role": "mount",
+   "position_m": [
+    3.7,
+    -1.7,
+    3.55
+   ],
+   "position_mm": [
+    3700,
+    -1700,
+    3550
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "window",
+   "compatible": [
+    "stained_glass"
+   ]
+  },
+  {
+   "name": "lancet_window_east_2",
+   "role": "mount",
+   "position_m": [
+    3.7,
+    1.4,
+    3.55
+   ],
+   "position_mm": [
+    3700,
+    1400,
+    3550
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "window",
+   "compatible": [
+    "stained_glass"
+   ]
+  },
+  {
+   "name": "rose_window",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    3.79,
+    6.1
+   ],
+   "position_mm": [
+    0,
+    3790,
+    6100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "window",
+   "compatible": [
+    "rose_window",
+    "stained_glass"
+   ]
+  },
+  {
+   "name": "lectern",
+   "role": "front",
+   "position_m": [
+    -1.25,
+    -3.2,
+    0.15
+   ],
+   "position_mm": [
+    -1250,
+    -3200,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "lectern",
+   "compatible": [
+    "stone_lectern",
+    "bible"
+   ]
+  },
+  {
+   "name": "candelabra_1",
+   "role": "base",
+   "position_m": [
+    -1.35,
+    -2.35,
+    0.15
+   ],
+   "position_mm": [
+    -1350,
+    -2350,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "candelabra"
+   ]
+  },
+  {
+   "name": "candelabra_2",
+   "role": "base",
+   "position_m": [
+    1.35,
+    -2.35,
+    0.15
+   ],
+   "position_mm": [
+    1350,
+    -2350,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "candelabra"
+   ]
+  },
+  {
+   "name": "chandelier_1",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.3,
+    4.05
+   ],
+   "position_mm": [
+    0,
+    300,
+    4050
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "iron_chandelier"
+   ]
+  },
+  {
+   "name": "chandelier_2",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    1.9,
+    4.05
+   ],
+   "position_mm": [
+    0,
+    1900,
+    4050
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "iron_chandelier"
+   ]
+  },
+  {
+   "name": "offering_box",
+   "role": "base",
+   "position_m": [
+    1.25,
+    -3.25,
+    0.15
+   ],
+   "position_mm": [
+    1250,
+    -3250,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop",
+   "compatible": [
+    "offering_box"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.0
+  ],
+  "height_m": 6.785,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "nave_entry",
+   "organ_gallery",
+   "pipe_organ",
+   "organ_console",
+   "choir_stall_left",
+   "choir_stall_right",
+   "lancet_window_west_1",
+   "lancet_window_west_2",
+   "lancet_window_east_1",
+   "lancet_window_east_2",
+   "rose_window",
+   "lectern",
+   "candelabra_1",
+   "candelabra_2",
+   "chandelier_1",
+   "chandelier_2",
+   "offering_box"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 고딕 대성당 파이프오르간·성가대석 모듈(-Y 개방 단면): 석재 바닥 z=0.15, 융단 폭 1.50 m, 오르간 갤러리 x -3.40~3.40 / y 2.40~3.76 · 상면 z=1.60, 파이프오르간 x -2.50~2.50 · 파이프 상단 z≈4.6~5.4, 콘솔 (0, 2.90) · 건반 3단, 성가대석 좌우 x ∓1.60~∓3.76 / y -0.90~2.35 (2단 · 상단 z≈1.83~2.75), 란셋 창 4개 x=±3.70 / y -1.70·1.40 · z 2.95~5.75, 장미창 (0, 3.79) z≈5.95 · 지름 1.12 m, 기둥 4기 (∓3.10, 0.50·2.60), 최고점 z=6.78. edge_west/east에서 X축 8 m 주기로 신랑을 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 6.785
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   3.3925
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-99-gothic-cathedral-pipe-organ-choir-stall-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-99-gothic-cathedral-pipe-organ-choir-stall-module/arch-99-gothic-cathedral-pipe-organ-choir-stall-module.glb",
+   "bytes": 9282408,
+   "sha256": "6b5b52f214069f3587ef60cca43face964a9eeb75b8265ff79e1c88c5622f2a2"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/gothic-cathedral-pipe-organ-choir-stall-module/f-a613e92680dccec8f8c1b2a409092f15092ebc89acb1fd2659c6e40b9b33a860",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/gothic-cathedral-pipe-organ-choir-stall-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/gothic-cathedral-pipe-organ-choir-stall-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-99-gothic-cathedral-pipe-organ-choir-stall-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-99-gothic-cathedral-pipe-organ-choir-stall-module",
+  "release_title": "고딕 대성당 파이프오르간·성가대석 모듈 (Gothic Cathedral Pipe Organ and Choir Stall Module) — 원본 57,432 tris · 2K PBR",
+  "published_at": "2026-12-21T06:40:10Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-99-gothic-cathedral-pipe-organ-choir-stall-module.glb",
+    "format": "GLB",
+    "bytes": 9282408,
+    "sha256": "6b5b52f214069f3587ef60cca43face964a9eeb75b8265ff79e1c88c5622f2a2",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-99-gothic-cathedral-pipe-organ-choir-stall-module/arch-99-gothic-cathedral-pipe-organ-choir-stall-module.glb",
+    "description": "GLB 단일 파일 · 57,432 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-99-gothic-cathedral-pipe-organ-choir-stall-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 7976105,
+    "sha256": "95d8affd788b2ef55963dba0c8f464396cbef65a493fa09a350ba3ef87549c36",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-99-gothic-cathedral-pipe-organ-choir-stall-module/arch-99-gothic-cathedral-pipe-organ-choir-stall-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-99-gothic-cathedral-pipe-organ-choir-stall-module.blend",
+    "format": "BLEND",
+    "bytes": 7246196,
+    "sha256": "eb4aec04ecb60600af7ebd712aebd0ce52137bf77d60975bb788c4cec5f09425",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-99-gothic-cathedral-pipe-organ-choir-stall-module/arch-99-gothic-cathedral-pipe-organ-choir-stall-module.blend",
+    "description": "Blender 5.0 · 57,432 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-99-gothic-cathedral-pipe-organ-choir-stall-module.fbx",
+    "format": "FBX",
+    "bytes": 3113868,
+    "sha256": "71a592a434bd7d043615f40d58d384759f8dd1bd9418b619c3339a1cf326c5ad",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-99-gothic-cathedral-pipe-organ-choir-stall-module/arch-99-gothic-cathedral-pipe-organ-choir-stall-module.fbx",
+    "description": "FBX · 57,432 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-99-gothic-cathedral-pipe-organ-choir-stall-module.obj",
+    "format": "OBJ",
+    "bytes": 5299008,
+    "sha256": "2b48bd83a709ec86c7e69800aef8307ac6f75b989e9241838fa73a91b01d2655",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-99-gothic-cathedral-pipe-organ-choir-stall-module/arch-99-gothic-cathedral-pipe-organ-choir-stall-module.obj",
+    "description": "Wavefront OBJ · 57,432 삼각형 · UV/노멀 · mtllib arch-99-gothic-cathedral-pipe-organ-choir-stall-module.mtl"
+   },
+   {
+    "filename": "arch-99-gothic-cathedral-pipe-organ-choir-stall-module.mtl",
+    "format": "MTL",
+    "bytes": 4347,
+    "sha256": "afef4d7f47a85405b0765c1c25e2cdde12301ec28293cc26e567b70f0ff4e13f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-99-gothic-cathedral-pipe-organ-choir-stall-module/arch-99-gothic-cathedral-pipe-organ-choir-stall-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-99-gothic-cathedral-pipe-organ-choir-stall-module.stl",
+    "format": "STL",
+    "bytes": 2871684,
+    "sha256": "d0923b4e35f2918d4cc3778c2dda4b8ceb88a73dd73383d1b673344e1fdb8cb9",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-99-gothic-cathedral-pipe-organ-choir-stall-module/arch-99-gothic-cathedral-pipe-organ-choir-stall-module.stl",
+    "description": "STL 바이너리 · 57,432 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-99-gothic-cathedral-pipe-organ-choir-stall-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 7653385,
+    "sha256": "a60d2ef560c45c4f01eacbe2e81691d85e0c6ad74767566a741a5be1d10e38ea",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-99-gothic-cathedral-pipe-organ-choir-stall-module/arch-99-gothic-cathedral-pipe-organ-choir-stall-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-99-gothic-cathedral-pipe-organ-choir-stall-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 23693977,
+    "sha256": "3246cd87de1e565a31e5e9602041cde2ae8782f334dd67c200d73d61392ea5ec",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-99-gothic-cathedral-pipe-organ-choir-stall-module/arch-99-gothic-cathedral-pipe-organ-choir-stall-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 97,
+ "updated_at": "2026-12-21T07:05:22Z"
+}
