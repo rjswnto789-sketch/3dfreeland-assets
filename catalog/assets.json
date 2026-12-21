@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T04:42:48Z",
+  "updated_at": "2026-12-21T04:43:39Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -151822,6 +151822,458 @@
         ]
       },
       "updated_at": "2026-12-21T04:42:48Z"
+    },
+    {
+      "id": "japanese-izakaya-datchi-counter-yakitori-corner-module",
+      "index": 90,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "일본식 이자카야 다찌 카운터·야키토리 숯불 코너 모듈",
+        "en": "Japanese Izakaya Datchi Counter and Yakitori Charcoal Corner Module"
+      },
+      "description": "일본식 이자카야 다찌 카운터·야키토리 숯불 코너 모듈(Japanese Izakaya Datchi Counter and Yakitori Charcoal Corner Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 3490 mm(그리드 2 m, 정면 -Y 개방 실내) 일본식 이자카야 다찌 카운터·야키토리 숯불 코너 모듈입니다. 흑칠 원목 마루와 현관 단상, 목벽 하부·회벽 상부, 「이자카야 炭火焼鳥」 간판, L자 다찌 카운터(흑칠 상판·황동 발받침)와 원형 스툴 8개(붉은 쿠션), 상 위 생맥주 탭 타워 4탭·양념함·앞접시·맥주잔·젓가락, 뒷주방의 숯불 야키토리 화로(빈초탄 숯층·구이 쇠줄·닭고기·닭껍질·대파 꼬치 7줄·후드·덕트), 스테인리스 작업대(도마·식재료 트레이), 오뎅 냄비(꼬치 오뎅), 사케병 선반 12병·유리잔 선반·밥솥·냄비, 노렌 커튼 7폭(패스 빔)과 입구 노렌 4폭(「居酒屋」), 초친등(붉은 한지 등) 5기와 펜던트 램프 3기, 메뉴판(야키토리·생맥주·사케), 좌·우 벽 격자·사케 선반·네온 사인, 입식 술통 테이블 3개, 술통 2개·맥주상자·A형 칠판 입간판·코트 랙·쓰레기통이 포함됩니다. 크기 8.000 x 8.010 x 3.490 m · 삼각형 68,486개 · 오브젝트 383개 · 재질 39개 · PBR 텍스처 14세트(brass_brushed·castcrete·ceramic·charcoal_glow·charred·machiya_plaster·machiya_wood·noren·planks·steel_brushed·straw·ui_izakaya·washi·wood_lacquer). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 이자카야·일식 주점 실내 시각화, 일본풍 게임 배경, 외식 공간 연출 용도로 사용할 수 있습니다.",
+      "tags": [
+        "이자카야",
+        "다찌",
+        "카운터",
+        "야키토리",
+        "숯불",
+        "노렌",
+        "초친등",
+        "사케",
+        "생맥주",
+        "오뎅",
+        "일본식",
+        "모듈형",
+        "Izakaya",
+        "Datchi Counter",
+        "Yakitori",
+        "Charcoal Grill",
+        "Noren",
+        "Lantern",
+        "Sake",
+        "Beer Tap",
+        "Oden",
+        "Japanese",
+        "Bar",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/japanese-izakaya-datchi-counter-yakitori-corner-module",
+      "previews": [],
+      "specs": {
+        "triangles": 68486,
+        "objects": 383,
+        "materials": 39,
+        "dimensions_mm": [
+          8000,
+          8010,
+          3490
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "brass_brushed",
+          "castcrete",
+          "ceramic",
+          "charcoal_glow",
+          "charred",
+          "machiya_plaster",
+          "machiya_wood",
+          "noren",
+          "planks",
+          "steel_brushed",
+          "straw",
+          "ui_izakaya",
+          "washi",
+          "wood_lacquer"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module",
+        "release_id": 490713150,
+        "title": "일본식 이자카야 다찌 카운터·야키토리 숯불 코너 모듈 (Japanese Izakaya Datchi Counter and Yakitori Charcoal Corner Module) — 원본 68,486 tris · 2K PBR",
+        "published_at": "2026-12-21T04:43:12Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 68,486 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.glb",
+          "size": 9117344,
+          "sha256": "b7bae9af47d5781a877f8720685eb50ad0bde33ef1dd81fb3fe752af6b994e46",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b29ca19b-1aab-4f0d-9599-815a449429b2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A33%3A28Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A32%3A51Z&ske=2026-12-21T05%3A33%3A28Z&sks=b&skv=2018-11-09&sig=Ug22Du7ajp4COf4RslxXNrLEzkNxoQR7%2BLt0zbYCVlQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODUxNSwibmJmIjoxNzk3ODI4MjE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.f54bHPA1MQFgdp6fo8Jj5Z4xgmNjK1tP0Es18wJ365Y&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 9117344,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:43:35Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_gltf.zip",
+          "size": 8392456,
+          "sha256": "0409c51492cab19c5cd25d966a69695c7f2342fa90638f97f89bef43fcd1730b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2ea9ff6c-e52b-435e-9d15-285a32324ede?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A26%3A35Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A26%3A19Z&ske=2026-12-21T05%3A26%3A35Z&sks=b&skv=2018-11-09&sig=OmK9UjgKEZAmP9tKebXGDyDHkBNHx3UKZn5fA%2BO6cwY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODUxNiwibmJmIjoxNzk3ODI4MjE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YukDl71s0XTBFHeHsJXs32sA3k3J7tFfsossTsnoYA4&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 8392456,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:43:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 68,486 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.blend",
+          "size": 7542393,
+          "sha256": "8ef40ed065a5589690c53962ab75961a87ad7b270f5d0d7b9cfc8876881e0ecf",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/221706bc-0e17-4d4e-b27b-2b53589cf6cc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A42%3A00Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A41%3A04Z&ske=2026-12-21T05%3A42%3A00Z&sks=b&skv=2018-11-09&sig=Yeb0lyzaoSO4EPGo76fdJ3gUBf%2FR1KfA0YZs4LEWieQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODUxNiwibmJmIjoxNzk3ODI4MjE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YukDl71s0XTBFHeHsJXs32sA3k3J7tFfsossTsnoYA4&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 7542393,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:43:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 68,486 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.fbx",
+          "size": 2334428,
+          "sha256": "0ef578fc8597a97333f807a446467a25cd43ebf31dc8d5b11c7fb3fbf83dc7b8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6e6e0611-7671-4f1b-b255-302bc17d4cc9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A38%3A39Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A38%3A03Z&ske=2026-12-21T05%3A38%3A39Z&sks=b&skv=2018-11-09&sig=FsGTvDMlri2XiAdVG29HZCg%2F3FLHBOItcEWoD1JU9pQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODUxNywibmJmIjoxNzk3ODI4MjE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0TXl3a6Tw3EkP-VhHTUKWL9f9sAVupKtgj3SC0bYi4A&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2334428,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:43:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 68,486 삼각형 · UV/노멀 · mtllib arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.obj",
+          "size": 5296037,
+          "sha256": "14f89b3b6b49f132c165043c0260d13525e19195bf5664fb50d99e5421080946",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/38378f4d-e013-484f-8adb-4497cfb39840?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A26%3A52Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A26%3A16Z&ske=2026-12-21T05%3A26%3A52Z&sks=b&skv=2018-11-09&sig=K2w54ehqPsC8vx26OMWbORuxNs3g8UvnoR1xXEEq8cE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODUxNywibmJmIjoxNzk3ODI4MjE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0TXl3a6Tw3EkP-VhHTUKWL9f9sAVupKtgj3SC0bYi4A&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 5296037,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:43:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.mtl",
+          "size": 7521,
+          "sha256": "43915f7dab3c9137b9fef1e131c683dd650ccc02d9781dc94ed74d7a3268284a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6cdaf59b-fa47-4675-a929-f57b96a4bb84?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A20%3A56Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A20%3A49Z&ske=2026-12-21T05%3A20%3A56Z&sks=b&skv=2018-11-09&sig=iS96ZKom5kcSCsGhRips1AnGjoai07PS79HEH8ObUTA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODUxNywibmJmIjoxNzk3ODI4MjE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0TXl3a6Tw3EkP-VhHTUKWL9f9sAVupKtgj3SC0bYi4A&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 7521,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:43:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 68,486 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.stl",
+          "size": 3424384,
+          "sha256": "a33c7765a32567183b8740a73d426c6717269c4561888b24284d9f85b5c22933",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bc060892-51c6-42d6-8015-aafb7c70abdc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A22%3A44Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A21%3A57Z&ske=2026-12-21T05%3A22%3A44Z&sks=b&skv=2018-11-09&sig=rHtuLP2FkDAgksn105CPI7Yi28aYPPQ90EAsC7rCmdA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODUxOCwibmJmIjoxNzk3ODI4MjE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6J_wwUPSsWBJKgvzm7EW42uxLa5wokKQTiUJyzCvnHE&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3424384,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:43:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_textures_2k.zip",
+          "size": 7710419,
+          "sha256": "7edb7f87bc9b6e235199610ea62ac05c43733682549ec335bce5268e32113e72",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/06d81cd4-3da5-4514-9797-fe09245c64d8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A32%3A43Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A32%3A09Z&ske=2026-12-21T05%3A32%3A43Z&sks=b&skv=2018-11-09&sig=M2jzeH3uiVq2s%2BlyxLmBHVn0Ex5zSM4NKFdmaYZsnVs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODUxOCwibmJmIjoxNzk3ODI4MjE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6J_wwUPSsWBJKgvzm7EW42uxLa5wokKQTiUJyzCvnHE&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7710419,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:43:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_complete.zip",
+          "size": 25654650,
+          "sha256": "87c3056eda59abbf77f517015fcc6932cb6c29ff3b1c59ac6e473933d2d370ed",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/279bd039-631b-4815-b177-3af51527186f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A26%3A51Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A26%3A25Z&ske=2026-12-21T05%3A26%3A51Z&sks=b&skv=2018-11-09&sig=7Tr%2BprNYEWs%2FjPrkve0ZuHOSlByZO1AG01cZqWfzAuA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzMDAxOCwibmJmIjoxNzk3ODI4MjE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.R0i4kMxZkIoV63iHEXmEF4HCunUYDKNfiGwehhfKwbk&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 25654650,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:43:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 68,486 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.glb",
+            "size": 9117344,
+            "sha256": "b7bae9af47d5781a877f8720685eb50ad0bde33ef1dd81fb3fe752af6b994e46",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b29ca19b-1aab-4f0d-9599-815a449429b2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A33%3A28Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A32%3A51Z&ske=2026-12-21T05%3A33%3A28Z&sks=b&skv=2018-11-09&sig=Ug22Du7ajp4COf4RslxXNrLEzkNxoQR7%2BLt0zbYCVlQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODUxNSwibmJmIjoxNzk3ODI4MjE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.f54bHPA1MQFgdp6fo8Jj5Z4xgmNjK1tP0Es18wJ365Y&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 9117344,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:43:35Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_gltf.zip",
+            "size": 8392456,
+            "sha256": "0409c51492cab19c5cd25d966a69695c7f2342fa90638f97f89bef43fcd1730b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2ea9ff6c-e52b-435e-9d15-285a32324ede?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A26%3A35Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A26%3A19Z&ske=2026-12-21T05%3A26%3A35Z&sks=b&skv=2018-11-09&sig=OmK9UjgKEZAmP9tKebXGDyDHkBNHx3UKZn5fA%2BO6cwY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODUxNiwibmJmIjoxNzk3ODI4MjE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YukDl71s0XTBFHeHsJXs32sA3k3J7tFfsossTsnoYA4&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 8392456,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:43:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 68,486 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.blend",
+            "size": 7542393,
+            "sha256": "8ef40ed065a5589690c53962ab75961a87ad7b270f5d0d7b9cfc8876881e0ecf",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/221706bc-0e17-4d4e-b27b-2b53589cf6cc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A42%3A00Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A41%3A04Z&ske=2026-12-21T05%3A42%3A00Z&sks=b&skv=2018-11-09&sig=Yeb0lyzaoSO4EPGo76fdJ3gUBf%2FR1KfA0YZs4LEWieQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODUxNiwibmJmIjoxNzk3ODI4MjE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YukDl71s0XTBFHeHsJXs32sA3k3J7tFfsossTsnoYA4&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 7542393,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:43:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 68,486 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.fbx",
+            "size": 2334428,
+            "sha256": "0ef578fc8597a97333f807a446467a25cd43ebf31dc8d5b11c7fb3fbf83dc7b8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6e6e0611-7671-4f1b-b255-302bc17d4cc9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A38%3A39Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A38%3A03Z&ske=2026-12-21T05%3A38%3A39Z&sks=b&skv=2018-11-09&sig=FsGTvDMlri2XiAdVG29HZCg%2F3FLHBOItcEWoD1JU9pQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODUxNywibmJmIjoxNzk3ODI4MjE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0TXl3a6Tw3EkP-VhHTUKWL9f9sAVupKtgj3SC0bYi4A&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2334428,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:43:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 68,486 삼각형 · UV/노멀 · mtllib arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.obj",
+            "size": 5296037,
+            "sha256": "14f89b3b6b49f132c165043c0260d13525e19195bf5664fb50d99e5421080946",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/38378f4d-e013-484f-8adb-4497cfb39840?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A26%3A52Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A26%3A16Z&ske=2026-12-21T05%3A26%3A52Z&sks=b&skv=2018-11-09&sig=K2w54ehqPsC8vx26OMWbORuxNs3g8UvnoR1xXEEq8cE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODUxNywibmJmIjoxNzk3ODI4MjE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0TXl3a6Tw3EkP-VhHTUKWL9f9sAVupKtgj3SC0bYi4A&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 5296037,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:43:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.mtl",
+            "size": 7521,
+            "sha256": "43915f7dab3c9137b9fef1e131c683dd650ccc02d9781dc94ed74d7a3268284a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6cdaf59b-fa47-4675-a929-f57b96a4bb84?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A20%3A56Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A20%3A49Z&ske=2026-12-21T05%3A20%3A56Z&sks=b&skv=2018-11-09&sig=iS96ZKom5kcSCsGhRips1AnGjoai07PS79HEH8ObUTA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODUxNywibmJmIjoxNzk3ODI4MjE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0TXl3a6Tw3EkP-VhHTUKWL9f9sAVupKtgj3SC0bYi4A&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 7521,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:43:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 68,486 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.stl",
+            "size": 3424384,
+            "sha256": "a33c7765a32567183b8740a73d426c6717269c4561888b24284d9f85b5c22933",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bc060892-51c6-42d6-8015-aafb7c70abdc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A22%3A44Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A21%3A57Z&ske=2026-12-21T05%3A22%3A44Z&sks=b&skv=2018-11-09&sig=rHtuLP2FkDAgksn105CPI7Yi28aYPPQ90EAsC7rCmdA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODUxOCwibmJmIjoxNzk3ODI4MjE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6J_wwUPSsWBJKgvzm7EW42uxLa5wokKQTiUJyzCvnHE&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3424384,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:43:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_textures_2k.zip",
+            "size": 7710419,
+            "sha256": "7edb7f87bc9b6e235199610ea62ac05c43733682549ec335bce5268e32113e72",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/06d81cd4-3da5-4514-9797-fe09245c64d8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A32%3A43Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A32%3A09Z&ske=2026-12-21T05%3A32%3A43Z&sks=b&skv=2018-11-09&sig=M2jzeH3uiVq2s%2BlyxLmBHVn0Ex5zSM4NKFdmaYZsnVs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODUxOCwibmJmIjoxNzk3ODI4MjE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6J_wwUPSsWBJKgvzm7EW42uxLa5wokKQTiUJyzCvnHE&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7710419,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:43:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module/arch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_complete.zip",
+            "size": 25654650,
+            "sha256": "87c3056eda59abbf77f517015fcc6932cb6c29ff3b1c59ac6e473933d2d370ed",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/279bd039-631b-4815-b177-3af51527186f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A26%3A51Z&rscd=attachment%3B+filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A26%3A25Z&ske=2026-12-21T05%3A26%3A51Z&sks=b&skv=2018-11-09&sig=7Tr%2BprNYEWs%2FjPrkve0ZuHOSlByZO1AG01cZqWfzAuA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzMDAxOCwibmJmIjoxNzk3ODI4MjE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.R0i4kMxZkIoV63iHEXmEF4HCunUYDKNfiGwehhfKwbk&response-content-disposition=attachment%3B%20filename%3Darch-90-japanese-izakaya-datchi-counter-yakitori-corner-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 25654650,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:43:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T04:43:39Z"
     }
   ],
   "modular_standard": {
