@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:44:30Z",
+  "updated_at": "2026-12-21T06:45:14Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -168550,6 +168550,456 @@
         ]
       },
       "updated_at": "2026-12-21T06:44:30Z"
+    },
+    {
+      "id": "port-customs-xray-cargo-scanner-gantry-gate-module",
+      "index": 104,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "항만 세관 X-ray 대형 화물 스캐너 게이트 모듈",
+        "en": "Port Customs X-Ray Cargo Scanner Gantry Gate Module"
+      },
+      "description": "항만 세관 X-ray 대형 화물 스캐너 게이트 모듈(Port Customs X-Ray Cargo Scanner Gantry Gate Module) — Free 3D Model · Free 3D Asset. 8000 x 8040 x 5760 mm(그리드 2 m, 정면 -Y) 항만 세관 X-ray 대형 화물 스캐너 게이트 모듈입니다. 아스팔트 검색 차로(차선·중앙 점선·정지선·스캔구역 안전 경계·진행 화살표·바닥 STOP), 대형 스캐너 게이트(기초 2기·타워 2기 4.25 m: 방사선 표지·엑스레이 발사부·검출부 패널 7개·점검문·전선관·경광등, 상부 빔 5.4 m: 「CUSTOMS X-RAY」 대형 간판·한글 안내·투광등 4기·경광등 2기·CCTV·사이렌·케이블 트레이), 컨테이너 화물 트럭(컨테이너 2.45×2.55×4.3 m·요철·후면문·문바·「PORT CARGO」 로고·섀시·캡·윈드실드·측창·미러·전조등·그릴·범퍼·번호판·바퀴 6개·연료탱크·배기 스택·루프 디플렉터), 제어실(콘솔·모니터 2대·계단·에어컨·안테나·경광등), 차단기(차단봉 3.6 m·경광등·신호등 적/황/녹 3등·속도 표지 30), 콘 5개·볼라드 5개·방사선 표지판, 경비초소, 조명탑 2기, 울타리, 적재 컨테이너, 발전기, 케이블 릴이 포함됩니다. 크기 8.000 x 8.040 x 5.760 m · 삼각형 54,716개 · 오브젝트 256개 · 재질 32개 · PBR 텍스처 12세트(alu_brushed·asphalt·castcrete·chrome·corrug·hazardstripe·rad_sign·rubber·steel_brushed·ui_customs·ui_xray·xray_housing). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 항만·세관 검색장 시각화, 보안·물류 시뮬레이션 배경, 산업 인프라 디오라마 용도로 사용할 수 있습니다.",
+      "tags": [
+        "항만",
+        "세관",
+        "X-ray",
+        "화물",
+        "스캐너",
+        "게이트",
+        "컨테이너",
+        "트럭",
+        "차단기",
+        "방사선",
+        "보안",
+        "모듈형",
+        "Port",
+        "Customs",
+        "X-Ray",
+        "Cargo",
+        "Scanner",
+        "Gantry",
+        "Container",
+        "Truck",
+        "Barrier",
+        "Security",
+        "Industrial",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/port-customs-xray-cargo-scanner-gantry-gate-module",
+      "previews": [],
+      "specs": {
+        "triangles": 54716,
+        "objects": 256,
+        "materials": 32,
+        "dimensions_mm": [
+          8000,
+          8040,
+          5760
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "asphalt",
+          "castcrete",
+          "chrome",
+          "corrug",
+          "hazardstripe",
+          "rad_sign",
+          "rubber",
+          "steel_brushed",
+          "ui_customs",
+          "ui_xray",
+          "xray_housing"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module",
+        "release_id": 490805258,
+        "title": "항만 세관 X-ray 대형 화물 스캐너 게이트 모듈 (Port Customs X-Ray Cargo Scanner Gantry Gate Module) — 원본 54,716 tris · 2K PBR",
+        "published_at": "2026-12-21T06:44:47Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 54,716 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.glb",
+          "size": 7483816,
+          "sha256": "ed56331f8ddb040afdd6999b5d1e4ca680d4b27e343d089e00987bb866a23058",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/626de228-fcb5-4543-883f-cdf34ae38e18?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A40%3A07Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A39%3A45Z&ske=2026-12-21T07%3A40%3A07Z&sks=b&skv=2018-11-09&sig=3nvhCrLu3MubbChcIiz%2BXrtRr%2Fi5GS1SjPsRMvniX9k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTgwOSwibmJmIjoxNzk3ODM1NTA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.02ZKL2YKTrF3dZsZm5jGvjVyVAAdy0mmtfeBkJ_JcXE&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7483816,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:09Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module_gltf.zip",
+          "size": 6494518,
+          "sha256": "3f7222ff89099664fc7a0ccf8410e5d43fef041e7b2269ac2eaebac28b170b65",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f141cc2c-9ff5-42da-8de3-cff1fa79283e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A30%3A15Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A29%3A51Z&ske=2026-12-21T07%3A30%3A15Z&sks=b&skv=2018-11-09&sig=kryC2HzHdZ8DXXrbvIThmt4fg2wdud6CsUULwe1H8T0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTgxMCwibmJmIjoxNzk3ODM1NTEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OHsuSkSX5GQRIWijv80sqwQaclnAQeE-hP6v61Zfgg0&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6494518,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:09Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 54,716 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.blend",
+          "size": 6304247,
+          "sha256": "d8f079bbff8429cf3db7ca6e12c59a064518608cf355ca9b794b8a5c384d89df",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a754960f-4408-4226-b31a-b97f1a80efc0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A23%3A24Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A23%3A10Z&ske=2026-12-21T07%3A23%3A24Z&sks=b&skv=2018-11-09&sig=0uaTLtEFbnzNUj%2FQrFI%2FlzAdUJ6j%2BxuPGfwQUm0HPg8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTgxMCwibmJmIjoxNzk3ODM1NTEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OHsuSkSX5GQRIWijv80sqwQaclnAQeE-hP6v61Zfgg0&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6304247,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:10Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 54,716 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.fbx",
+          "size": 1625564,
+          "sha256": "7873ec9d96ae456a7d02d90e76599d988fac4278af5a1ec05d4304193961a438",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6cbf4124-7c48-4aeb-9d8a-3d33a69056cf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A27%3A10Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A27%3A05Z&ske=2026-12-21T07%3A27%3A10Z&sks=b&skv=2018-11-09&sig=DFxA08MIopz21VL%2B%2FGXo0Xn3NjpnUBJKYtu1t%2FfJgRQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTgxMSwibmJmIjoxNzk3ODM1NTExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pbiG7BvRt5odpbxfASd2r0-GPMo-yyVR44ztUJqsx8Y&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1625564,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:10Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 54,716 삼각형 · UV/노멀 · mtllib arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.obj",
+          "size": 3824712,
+          "sha256": "9ab99ee055a6048428c7f467938c993f0314a8aee5a25b7f9d63107465fa2e53",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/438721aa-311e-46f7-8bb9-17dce6e475a3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A44%3A12Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A43%3A19Z&ske=2026-12-21T07%3A44%3A12Z&sks=b&skv=2018-11-09&sig=8uATzOfjjCH693cj4zLDoWm0dF4Ur11mhLc00hDiAfA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTgxMSwibmJmIjoxNzk3ODM1NTExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pbiG7BvRt5odpbxfASd2r0-GPMo-yyVR44ztUJqsx8Y&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3824712,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:11Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.mtl",
+          "size": 5652,
+          "sha256": "dd5dc7f10047c1af989dd209a706b9dd06e26d6b0b58b9b1e60983e03b60f849",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/34060311-0aaa-443b-96d4-a5e3922be0c7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A36%3A23Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A36%3A05Z&ske=2026-12-21T07%3A36%3A23Z&sks=b&skv=2018-11-09&sig=uwmFV4ZnFxhxkXSVueuXCkaWf3ovwPZjAa69vQ%2BjU2U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTgxMiwibmJmIjoxNzk3ODM1NTEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C2BR4oKygO49PuqsMUxDFacsfzl2M7HVhUpu5WP8SQ8&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 5652,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:11Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 54,716 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.stl",
+          "size": 2735884,
+          "sha256": "c8cdb18afb0e14b45dbeb99a430f93ac666ae106b5b0bd7d1008b51448165a85",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b75ce935-0870-4e06-b761-cb241c1a4ae5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A27%3A26Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A26%3A39Z&ske=2026-12-21T07%3A27%3A26Z&sks=b&skv=2018-11-09&sig=xqyessqarY5H0HS9%2BTMOxZO8k%2FT%2F3jEuGkCfpdhL7Pk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTgxMiwibmJmIjoxNzk3ODM1NTEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C2BR4oKygO49PuqsMUxDFacsfzl2M7HVhUpu5WP8SQ8&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2735884,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:12Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module_textures_2k.zip",
+          "size": 5990079,
+          "sha256": "2d3b53413b814876cd23a8d1920465b7b63ddbeee3e5777a725f05fa1fbb7795",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/af469e75-2746-4e7e-884f-51df7c92c1eb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A24%3A43Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A24%3A23Z&ske=2026-12-21T07%3A24%3A43Z&sks=b&skv=2018-11-09&sig=iDfOb0I9mYfhKFzV97Ejopigx%2BaLPEgs3c8i4oDV7yI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTgxMywibmJmIjoxNzk3ODM1NTEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rR4QlHABNG3VKycQ8MqN5QhTAD2yTvz_UXlFOutpFDc&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5990079,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:12Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module_complete.zip",
+          "size": 20352669,
+          "sha256": "83ca2f55de6def155ee3381705eabc5f136cfd8dd103fde2bb53510fb76a7ac5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8cbd339f-1142-401c-8cdc-8e729fd45e0e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A38%3A21Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A38%3A20Z&ske=2026-12-21T07%3A38%3A21Z&sks=b&skv=2018-11-09&sig=XGs8MZG8VyWeUD16b0kiZcYq1ADy0Qtxc%2BhQCB13%2BAs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNzMxMywibmJmIjoxNzk3ODM1NTEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hBvA-GBY6MQaDzKNQXQsBXPMH-n0MFSrYzzOmN6A8Eo&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 20352669,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:13Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 54,716 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.glb",
+            "size": 7483816,
+            "sha256": "ed56331f8ddb040afdd6999b5d1e4ca680d4b27e343d089e00987bb866a23058",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/626de228-fcb5-4543-883f-cdf34ae38e18?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A40%3A07Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A39%3A45Z&ske=2026-12-21T07%3A40%3A07Z&sks=b&skv=2018-11-09&sig=3nvhCrLu3MubbChcIiz%2BXrtRr%2Fi5GS1SjPsRMvniX9k%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTgwOSwibmJmIjoxNzk3ODM1NTA5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.02ZKL2YKTrF3dZsZm5jGvjVyVAAdy0mmtfeBkJ_JcXE&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7483816,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:09Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module_gltf.zip",
+            "size": 6494518,
+            "sha256": "3f7222ff89099664fc7a0ccf8410e5d43fef041e7b2269ac2eaebac28b170b65",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f141cc2c-9ff5-42da-8de3-cff1fa79283e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A30%3A15Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A29%3A51Z&ske=2026-12-21T07%3A30%3A15Z&sks=b&skv=2018-11-09&sig=kryC2HzHdZ8DXXrbvIThmt4fg2wdud6CsUULwe1H8T0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTgxMCwibmJmIjoxNzk3ODM1NTEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OHsuSkSX5GQRIWijv80sqwQaclnAQeE-hP6v61Zfgg0&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6494518,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:09Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 54,716 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.blend",
+            "size": 6304247,
+            "sha256": "d8f079bbff8429cf3db7ca6e12c59a064518608cf355ca9b794b8a5c384d89df",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a754960f-4408-4226-b31a-b97f1a80efc0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A23%3A24Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A23%3A10Z&ske=2026-12-21T07%3A23%3A24Z&sks=b&skv=2018-11-09&sig=0uaTLtEFbnzNUj%2FQrFI%2FlzAdUJ6j%2BxuPGfwQUm0HPg8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTgxMCwibmJmIjoxNzk3ODM1NTEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OHsuSkSX5GQRIWijv80sqwQaclnAQeE-hP6v61Zfgg0&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6304247,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:10Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 54,716 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.fbx",
+            "size": 1625564,
+            "sha256": "7873ec9d96ae456a7d02d90e76599d988fac4278af5a1ec05d4304193961a438",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6cbf4124-7c48-4aeb-9d8a-3d33a69056cf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A27%3A10Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A27%3A05Z&ske=2026-12-21T07%3A27%3A10Z&sks=b&skv=2018-11-09&sig=DFxA08MIopz21VL%2B%2FGXo0Xn3NjpnUBJKYtu1t%2FfJgRQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTgxMSwibmJmIjoxNzk3ODM1NTExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pbiG7BvRt5odpbxfASd2r0-GPMo-yyVR44ztUJqsx8Y&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1625564,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:10Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 54,716 삼각형 · UV/노멀 · mtllib arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.obj",
+            "size": 3824712,
+            "sha256": "9ab99ee055a6048428c7f467938c993f0314a8aee5a25b7f9d63107465fa2e53",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/438721aa-311e-46f7-8bb9-17dce6e475a3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A44%3A12Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A43%3A19Z&ske=2026-12-21T07%3A44%3A12Z&sks=b&skv=2018-11-09&sig=8uATzOfjjCH693cj4zLDoWm0dF4Ur11mhLc00hDiAfA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTgxMSwibmJmIjoxNzk3ODM1NTExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pbiG7BvRt5odpbxfASd2r0-GPMo-yyVR44ztUJqsx8Y&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3824712,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:11Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.mtl",
+            "size": 5652,
+            "sha256": "dd5dc7f10047c1af989dd209a706b9dd06e26d6b0b58b9b1e60983e03b60f849",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/34060311-0aaa-443b-96d4-a5e3922be0c7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A36%3A23Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A36%3A05Z&ske=2026-12-21T07%3A36%3A23Z&sks=b&skv=2018-11-09&sig=uwmFV4ZnFxhxkXSVueuXCkaWf3ovwPZjAa69vQ%2BjU2U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTgxMiwibmJmIjoxNzk3ODM1NTEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C2BR4oKygO49PuqsMUxDFacsfzl2M7HVhUpu5WP8SQ8&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 5652,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:11Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 54,716 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module.stl",
+            "size": 2735884,
+            "sha256": "c8cdb18afb0e14b45dbeb99a430f93ac666ae106b5b0bd7d1008b51448165a85",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b75ce935-0870-4e06-b761-cb241c1a4ae5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A27%3A26Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A26%3A39Z&ske=2026-12-21T07%3A27%3A26Z&sks=b&skv=2018-11-09&sig=xqyessqarY5H0HS9%2BTMOxZO8k%2FT%2F3jEuGkCfpdhL7Pk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTgxMiwibmJmIjoxNzk3ODM1NTEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C2BR4oKygO49PuqsMUxDFacsfzl2M7HVhUpu5WP8SQ8&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2735884,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:12Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module_textures_2k.zip",
+            "size": 5990079,
+            "sha256": "2d3b53413b814876cd23a8d1920465b7b63ddbeee3e5777a725f05fa1fbb7795",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/af469e75-2746-4e7e-884f-51df7c92c1eb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A24%3A43Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A24%3A23Z&ske=2026-12-21T07%3A24%3A43Z&sks=b&skv=2018-11-09&sig=iDfOb0I9mYfhKFzV97Ejopigx%2BaLPEgs3c8i4oDV7yI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTgxMywibmJmIjoxNzk3ODM1NTEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.rR4QlHABNG3VKycQ8MqN5QhTAD2yTvz_UXlFOutpFDc&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5990079,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:12Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-104-port-customs-xray-cargo-scanner-gantry-gate-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module/arch-104-port-customs-xray-cargo-scanner-gantry-gate-module_complete.zip",
+            "size": 20352669,
+            "sha256": "83ca2f55de6def155ee3381705eabc5f136cfd8dd103fde2bb53510fb76a7ac5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8cbd339f-1142-401c-8cdc-8e729fd45e0e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A38%3A21Z&rscd=attachment%3B+filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A38%3A20Z&ske=2026-12-21T07%3A38%3A21Z&sks=b&skv=2018-11-09&sig=XGs8MZG8VyWeUD16b0kiZcYq1ADy0Qtxc%2BhQCB13%2BAs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNzMxMywibmJmIjoxNzk3ODM1NTEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hBvA-GBY6MQaDzKNQXQsBXPMH-n0MFSrYzzOmN6A8Eo&response-content-disposition=attachment%3B%20filename%3Darch-104-port-customs-xray-cargo-scanner-gantry-gate-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 20352669,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:13Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T06:45:14Z"
     }
   ],
   "modular_standard": {
