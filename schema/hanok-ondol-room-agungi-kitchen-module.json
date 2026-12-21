@@ -1,0 +1,856 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "hanok-ondol-room-agungi-kitchen-module",
+ "name": {
+  "ko": "한옥 구들 온돌방·아궁이 부엌 모듈",
+  "en": "Hanok Ondol Room and Agungi Kitchen Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "한옥 구들 온돌방·아궁이 부엌 모듈(Hanok Ondol Room and Agungi Kitchen Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 3260 mm(그리드 2 m, 정면 -Y 개방 실내) 한옥 구들 온돌방·아궁이 부엌 모듈입니다. 구들 미장 온돌바닥(올린바닥·문턱)과 부엌 마루, 한옥 기둥 4기·주춧돌·대들보·단청 띠, 창호지 벽·회벽 하부·창살·하방목·후면 창살, 서까래 17본 천장, 온돌방(소반·놋 밥그릇/국그릇·국물·반찬·주전자·촛대, 4색 방석 4개, 반닫이 장·놋 장식·이불 더미, 4폭 병풍, 한지 등, 놋 화로·무쇠 주전자, 바닥 책, 「온돌방」 현판 ui_hanok), 칸막이 벽·미서기문, 아궁이 부엌(내화벽돌 아궁이·아궁 2구·숯불·장작·석재 상판, 무쇠 가마솥 2기·뚜껑·국자, 벽 선반·놋그릇·옹기 단지·걸이 봉·국자, 작업대·도마·배추·식칼·대접·물동이, 장작더미, 풀무, 나무양동이, 걸상), 장독대(기단·마루·옹기 항아리 5개·뚜껑), 천장 매단 말린 약초 다발이 포함됩니다. 크기 8.000 x 8.000 x 3.260 m · 삼각형 29,356개 · 오브젝트 282개 · 재질 36개 · PBR 텍스처 20세트(agungi_brick·brass_brushed·castcrete·ceramic·dancheong·felt·forgediron·giwa·leaf·leather_cognac·linen·machiya_plaster·maru_wood·ondol_floor·pinebark·steel_brushed·ui_hanok·walnut_veneer·washi·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-111-hanok-ondol-room-agungi-kitchen-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 한옥·온돌방·아궁이 부엌 실내 시각화, 전통 한국 게임 배경, 농촌 생활 디오라마 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "한옥",
+  "온돌",
+  "구들",
+  "아궁이",
+  "국방",
+  "가마솥",
+  "장독대",
+  "소반",
+  "창호지",
+  "서까래",
+  "전통",
+  "모듈형",
+  "Hanok",
+  "Ondol",
+  "Agungi",
+  "Kitchen",
+  "Gamasot",
+  "Jangdokdae",
+  "Soban",
+  "Hanji",
+  "Traditional",
+  "Korean House",
+  "Modular",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"한옥 구들 온돌방·아궁이 부엌 모듈 (Hanok Ondol Room and Agungi Kitchen Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/hanok-ondol-room-agungi-kitchen-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 3.26
+  },
+  "dimensions_mm": [
+   8000,
+   8000,
+   3260
+  ],
+  "polygons": {
+   "triangles": 29356,
+   "vertices": null,
+   "meshes": 282,
+   "materials": 36
+  },
+  "materials": {
+   "count": 36,
+   "pbr": true,
+   "texture_sets": [
+    "agungi_brick",
+    "brass_brushed",
+    "castcrete",
+    "ceramic",
+    "dancheong",
+    "felt",
+    "forgediron",
+    "giwa",
+    "leaf",
+    "leather_cognac",
+    "linen",
+    "machiya_plaster",
+    "maru_wood",
+    "ondol_floor",
+    "pinebark",
+    "steel_brushed",
+    "ui_hanok",
+    "walnut_veneer",
+    "washi",
+    "workoak"
+   ],
+   "texture_sets_count": 20,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.26
+   ],
+   "position_mm": [
+    0,
+    0,
+    3260
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    1.63
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    1630
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    1.63
+   ],
+   "position_mm": [
+    0,
+    4000,
+    1630
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    1.63
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    1630
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    1.63
+   ],
+   "position_mm": [
+    4000,
+    0,
+    1630
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "wood_floor",
+   "compatible": [
+    "wood_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    4000,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "wood_floor",
+   "compatible": [
+    "wood_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "hanok_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance"
+   ]
+  },
+  {
+   "name": "ondol_room",
+   "role": "base",
+   "position_m": [
+    -1.75,
+    1.4,
+    0.27
+   ],
+   "position_mm": [
+    -1750,
+    1400,
+    270
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "room",
+   "compatible": [
+    "ondol_floor"
+   ]
+  },
+  {
+   "name": "soban_table",
+   "role": "base",
+   "position_m": [
+    -1.75,
+    1.35,
+    0.63
+   ],
+   "position_mm": [
+    -1750,
+    1350,
+    630
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "table",
+   "compatible": [
+    "soban",
+    "brass_tableware"
+   ]
+  },
+  {
+   "name": "bandaji_chest",
+   "role": "front",
+   "position_m": [
+    -2.6,
+    3.28,
+    0.27
+   ],
+   "position_mm": [
+    -2600,
+    3280,
+    270
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "bandaji"
+   ]
+  },
+  {
+   "name": "folding_screen",
+   "role": "front",
+   "position_m": [
+    -3.6,
+    2.9,
+    0.27
+   ],
+   "position_mm": [
+    -3600,
+    2900,
+    270
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "folding_screen"
+   ]
+  },
+  {
+   "name": "ondol_plaque",
+   "role": "mount",
+   "position_m": [
+    -1.7,
+    3.68,
+    2.45
+   ],
+   "position_mm": [
+    -1700,
+    3680,
+    2450
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "name_plaque",
+    "screen"
+   ]
+  },
+  {
+   "name": "agungi_hearth",
+   "role": "front",
+   "position_m": [
+    1.65,
+    3.05,
+    0.15
+   ],
+   "position_mm": [
+    1650,
+    3050,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "kitchen",
+   "compatible": [
+    "agungi",
+    "hearth"
+   ]
+  },
+  {
+   "name": "gamasot_west",
+   "role": "base",
+   "position_m": [
+    1.09,
+    3.45,
+    1.11
+   ],
+   "position_mm": [
+    1090,
+    3450,
+    1110
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "kitchen",
+   "compatible": [
+    "gamasot"
+   ]
+  },
+  {
+   "name": "gamasot_east",
+   "role": "base",
+   "position_m": [
+    2.21,
+    3.45,
+    1.11
+   ],
+   "position_mm": [
+    2210,
+    3450,
+    1110
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "kitchen",
+   "compatible": [
+    "gamasot"
+   ]
+  },
+  {
+   "name": "prep_table",
+   "role": "base",
+   "position_m": [
+    2.95,
+    1.9,
+    0.97
+   ],
+   "position_mm": [
+    2950,
+    1900,
+    970
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "kitchen",
+   "compatible": [
+    "prep_table"
+   ]
+  },
+  {
+   "name": "jangdokdae",
+   "role": "base",
+   "position_m": [
+    2.8,
+    0.5,
+    0.37
+   ],
+   "position_mm": [
+    2800,
+    500,
+    370
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "jangdokdae",
+    "onggi_jars"
+   ]
+  },
+  {
+   "name": "partition_door",
+   "role": "connector",
+   "position_m": [
+    0.5,
+    0.46,
+    0.15
+   ],
+   "position_mm": [
+    500,
+    460,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "interior_door",
+   "compatible": [
+    "sliding_door",
+    "room_passage"
+   ]
+  },
+  {
+   "name": "bellows",
+   "role": "base",
+   "position_m": [
+    0.76,
+    3.3,
+    0.15
+   ],
+   "position_mm": [
+    760,
+    3300,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "kitchen",
+   "compatible": [
+    "bellows"
+   ]
+  },
+  {
+   "name": "firewood_stack",
+   "role": "base",
+   "position_m": [
+    3.62,
+    3.5,
+    0.15
+   ],
+   "position_mm": [
+    3620,
+    3500,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "firewood"
+   ]
+  },
+  {
+   "name": "hanji_lamp",
+   "role": "base",
+   "position_m": [
+    -0.9,
+    3.2,
+    0.27
+   ],
+   "position_mm": [
+    -900,
+    3200,
+    270
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "hanji_lamp"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.0
+  ],
+  "height_m": 3.26,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "hanok_entry",
+   "ondol_room",
+   "soban_table",
+   "bandaji_chest",
+   "folding_screen",
+   "ondol_plaque",
+   "agungi_hearth",
+   "gamasot_west",
+   "gamasot_east",
+   "prep_table",
+   "jangdokdae",
+   "partition_door",
+   "bellows",
+   "firewood_stack",
+   "hanji_lamp"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 한옥 구들 온돌방·아궁이 부엌 모듈(-Y 개방 실내): 온돌방 바닥 x -3.60~0.20 / y -0.95~3.65 · 상면 z≈0.27 · 문턱 x=0.26, 부엌 마루 x 0.50~4.00 (z=0.15), 소반 테이블 (-1.75, 1.35) 상면 z≈0.63, 반닫이 (-2.60, 3.60), 병풍 (-3.62~-3.35, 2.50~3.70), 「온돌방」 현판 (-1.70, 3.70) z 1.94~2.66, 칸막이 x=0.50 · 미서기문 y 0.40~1.24, 아궁이 벽돌몸체 x 0.50~2.80 / y 3.09~3.81 · 상판 z≈1.11 · 가마솥 2기 (1.09·2.21, 3.45), 작업대 (2.95, 1.90) 상면 z≈0.97, 장독대 x 1.80~3.80 / y -0.25~1.25 · 상면 z=0.37 · 옹기 5개, 부분 천장 z=3.12. edge_west/east에서 X축 8 m 주기로 온돌방·부엌 베이를 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 3.26
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.63
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.glb",
+   "bytes": 12812104,
+   "sha256": "42c3ba94f527e81e48912897e760a552edb97df6a359eff5971662218219d9ac"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/hanok-ondol-room-agungi-kitchen-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/hanok-ondol-room-agungi-kitchen-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-111-hanok-ondol-room-agungi-kitchen-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-111-hanok-ondol-room-agungi-kitchen-module",
+  "release_title": "한옥 구들 온돌방·아궁이 부엌 모듈 (Hanok Ondol Room and Agungi Kitchen Module) — 원본 29,356 tris · 2K PBR",
+  "published_at": "2026-12-21T08:53:18Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.glb",
+    "format": "GLB",
+    "bytes": 12812104,
+    "sha256": "42c3ba94f527e81e48912897e760a552edb97df6a359eff5971662218219d9ac",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.glb",
+    "description": "GLB 단일 파일 · 29,356 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 13454549,
+    "sha256": "719a98028e687637a8b7589bed93d3d27dd344995545f7157fecdeb6ca2d495b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.blend",
+    "format": "BLEND",
+    "bytes": 12337528,
+    "sha256": "5672b838283f8f5f89e115fef6abd9b0177dc5d8f4c484f8801cf94a29e933b8",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.blend",
+    "description": "Blender 5.0 · 29,356 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.fbx",
+    "format": "FBX",
+    "bytes": 1473948,
+    "sha256": "daea7c6bb2cbe6063f91e846ca7bdb9b72e407647a441b54a2f444738094162d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.fbx",
+    "description": "FBX · 29,356 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.obj",
+    "format": "OBJ",
+    "bytes": 2714989,
+    "sha256": "0aaeada508906f4979dad23a32b672129b454ff98e70e5d15afba1749cfa7565",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.obj",
+    "description": "Wavefront OBJ · 29,356 삼각형 · UV/노멀 · mtllib arch-111-hanok-ondol-room-agungi-kitchen-module.mtl"
+   },
+   {
+    "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.mtl",
+    "format": "MTL",
+    "bytes": 6255,
+    "sha256": "2f591d802e8ddbf3c9f9b1598def3a467ec96e51c56e718b10c93afd8bdfc62a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.stl",
+    "format": "STL",
+    "bytes": 1467884,
+    "sha256": "9dbd74fa7daaa48cdc28b21e93dda19d70ab9c81b06617415a5e831bb44fa807",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.stl",
+    "description": "STL 바이너리 · 29,356 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 13190026,
+    "sha256": "816a358658f50c1a973f02e8ba38b8d46de1a176bc59825f27887d4c1077e008",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 38053043,
+    "sha256": "1db792c6539be6c8af38e258a470677f81bbefca2e52ba043416af66399b8560",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-21T09:09:44Z"
+}

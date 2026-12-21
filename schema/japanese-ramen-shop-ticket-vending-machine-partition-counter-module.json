@@ -1,0 +1,900 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "japanese-ramen-shop-ticket-vending-machine-partition-counter-module",
+ "name": {
+  "ko": "일본식 라멘집 자판기·1인 칸막이 다찌 모듈",
+  "en": "Japanese Ramen Shop Ticket Vending Machine and Partitioned Counter Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "일본식 라멘집 자판기·1인 칸막이 다찌 모듈(Japanese Ramen Shop Ticket Vending Machine and Partitioned Counter Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 3550 mm(그리드 2 m, 정면 -Y 개방 실내) 일본식 라멘집 자판기·1인 칸막이 다찌 모듈입니다. 크림·빨강 체크 타일 바닥과 현관 매트, 어두운 목벽·회벽 상부·상방목, 히노끼 다찌 카운터(전판·발받침·내부 선반)와 5석 1인 칸막이(기둥·판·상단·후크·메뉴 스트립), 빨간 비닐 스툴 5개, 좌석별 젓가락통·양념 트레이·물컵·오시보리, 라멘그릇 2개(국물·면·차슈·계란·노리·파 고명)·그릇 더미·물피처·타레병, 오픈 주방(돈코츠 육수 솥·국자·테보 4기 면솥·스테인리스 조리대·차슈 도마·그릇·머그 선반·후드·덕트·걸이 봉 한제기), 입구의 食券機 티켓 자판기(버튼 패널·동전/지폐구·반환 레버·배출구·동전함), 인디고 노렌 4폭과 「ラーメン」 글자, 빨간 등롱 3기, 후벽 메뉴판(ui_ramen)·목패 5장·네온 간판, 우산통·대기 벤치·물 선반·쓰레기통·포스터·비상구등·CCTV가 포함됩니다. 크기 8.000 x 8.010 x 3.550 m · 삼각형 74,262개 · 오브젝트 324개 · 재질 40개 · PBR 텍스처 16세트(ad_poster·brass_brushed·castcrete·ceramic·chrome·hinoki_wood·leaf·machiya_plaster·machiya_wood·porcelain·ramen_tile·steel_brushed·ticket_panel·twill·ui_ramen·wood_lacquer). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 일본 라멘집·다찌 카운터 실내 시각화, 티켓 자판기 식당 연출, 요리·식당 시뮬레이션 배경 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "라멘집",
+  "라멘",
+  "다찌",
+  "카운터",
+  "칸막이",
+  "자판기",
+  "식권기",
+  "노렌",
+  "등롱",
+  "돈코츠",
+  "일본풍",
+  "모듈형",
+  "Ramen Shop",
+  "Ticket Vending Machine",
+  "Partition Counter",
+  "Datchi",
+  "Noren",
+  "Lantern",
+  "Tonkotsu",
+  "Japanese",
+  "Restaurant",
+  "Interior",
+  "Modular",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"일본식 라멘집 자판기·1인 칸막이 다찌 모듈 (Japanese Ramen Shop Ticket Vending Machine and Partitioned Counter Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/japanese-ramen-shop-ticket-vending-machine-partition-counter-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.55
+  },
+  "dimensions_mm": [
+   8000,
+   8010,
+   3550
+  ],
+  "polygons": {
+   "triangles": 74262,
+   "vertices": null,
+   "meshes": 324,
+   "materials": 40
+  },
+  "materials": {
+   "count": 40,
+   "pbr": true,
+   "texture_sets": [
+    "ad_poster",
+    "brass_brushed",
+    "castcrete",
+    "ceramic",
+    "chrome",
+    "hinoki_wood",
+    "leaf",
+    "machiya_plaster",
+    "machiya_wood",
+    "porcelain",
+    "ramen_tile",
+    "steel_brushed",
+    "ticket_panel",
+    "twill",
+    "ui_ramen",
+    "wood_lacquer"
+   ],
+   "texture_sets_count": 16,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.55
+   ],
+   "position_mm": [
+    0,
+    0,
+    3550
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.005,
+    1.775
+   ],
+   "position_mm": [
+    0,
+    -4005,
+    1775
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.005,
+    1.775
+   ],
+   "position_mm": [
+    0,
+    4005,
+    1775
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    1.775
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    1775
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    1.775
+   ],
+   "position_mm": [
+    4000,
+    0,
+    1775
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "tile_floor",
+   "compatible": [
+    "tile_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    4000,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "tile_floor",
+   "compatible": [
+    "tile_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "hall_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "diner_flow"
+   ]
+  },
+  {
+   "name": "datchi_counter",
+   "role": "front",
+   "position_m": [
+    0.0,
+    2.3,
+    1.22
+   ],
+   "position_mm": [
+    0,
+    2300,
+    1220
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "counter",
+   "compatible": [
+    "datchi_counter",
+    "hinoki"
+   ]
+  },
+  {
+   "name": "partition_west",
+   "role": "front",
+   "position_m": [
+    -3.45,
+    2.4,
+    1.23
+   ],
+   "position_mm": [
+    -3450,
+    2400,
+    1230
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "partition",
+   "compatible": [
+    "kakishi_partition"
+   ]
+  },
+  {
+   "name": "partition_center",
+   "role": "front",
+   "position_m": [
+    -0.69,
+    2.4,
+    1.23
+   ],
+   "position_mm": [
+    -690,
+    2400,
+    1230
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "partition",
+   "compatible": [
+    "kakishi_partition"
+   ]
+  },
+  {
+   "name": "partition_east",
+   "role": "front",
+   "position_m": [
+    2.07,
+    2.4,
+    1.23
+   ],
+   "position_mm": [
+    2070,
+    2400,
+    1230
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "partition",
+   "compatible": [
+    "kakishi_partition"
+   ]
+  },
+  {
+   "name": "seat_1",
+   "role": "base",
+   "position_m": [
+    -2.76,
+    1.94,
+    0.75
+   ],
+   "position_mm": [
+    -2760,
+    1940,
+    750
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "round_stool"
+   ]
+  },
+  {
+   "name": "seat_3",
+   "role": "base",
+   "position_m": [
+    0.0,
+    1.94,
+    0.75
+   ],
+   "position_mm": [
+    0,
+    1940,
+    750
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "round_stool"
+   ]
+  },
+  {
+   "name": "seat_5",
+   "role": "base",
+   "position_m": [
+    2.76,
+    1.94,
+    0.75
+   ],
+   "position_mm": [
+    2760,
+    1940,
+    750
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "round_stool"
+   ]
+  },
+  {
+   "name": "stock_pot",
+   "role": "base",
+   "position_m": [
+    -2.05,
+    3.42,
+    0.15
+   ],
+   "position_mm": [
+    -2050,
+    3420,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "kitchen",
+   "compatible": [
+    "tonkotsu_pot"
+   ]
+  },
+  {
+   "name": "noodle_boiler",
+   "role": "base",
+   "position_m": [
+    -0.5,
+    3.42,
+    0.15
+   ],
+   "position_mm": [
+    -500,
+    3420,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "kitchen",
+   "compatible": [
+    "noodle_boiler",
+    "tebo"
+   ]
+  },
+  {
+   "name": "prep_bench",
+   "role": "front",
+   "position_m": [
+    1.9,
+    3.0,
+    0.15
+   ],
+   "position_mm": [
+    1900,
+    3000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "kitchen",
+   "compatible": [
+    "prep_bench"
+   ]
+  },
+  {
+   "name": "ticket_machine",
+   "role": "front",
+   "position_m": [
+    2.98,
+    -3.26,
+    0.15
+   ],
+   "position_mm": [
+    2980,
+    -3260,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "service",
+   "compatible": [
+    "ticket_vending_machine",
+    "screen"
+   ]
+  },
+  {
+   "name": "menu_board",
+   "role": "mount",
+   "position_m": [
+    2.45,
+    3.8,
+    3.05
+   ],
+   "position_mm": [
+    2450,
+    3800,
+    3050
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "menu_board",
+    "screen"
+   ]
+  },
+  {
+   "name": "main_sign",
+   "role": "mount",
+   "position_m": [
+    -1.0,
+    3.8,
+    3.17
+   ],
+   "position_mm": [
+    -1000,
+    3800,
+    3170
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "neon_sign"
+   ]
+  },
+  {
+   "name": "noren_curtain",
+   "role": "mount",
+   "position_m": [
+    -0.25,
+    -2.95,
+    2.95
+   ],
+   "position_mm": [
+    -250,
+    -2950,
+    2950
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "noren_curtain"
+   ]
+  },
+  {
+   "name": "paper_lantern_west",
+   "role": "mount",
+   "position_m": [
+    -2.3,
+    -2.3,
+    2.5
+   ],
+   "position_mm": [
+    -2300,
+    -2300,
+    2500
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "paper_lantern"
+   ]
+  },
+  {
+   "name": "waiting_bench",
+   "role": "base",
+   "position_m": [
+    -3.56,
+    -1.2,
+    0.57
+   ],
+   "position_mm": [
+    -3560,
+    -1200,
+    570
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "bench"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.01
+  ],
+  "height_m": 3.55,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "hall_entry",
+   "datchi_counter",
+   "partition_west",
+   "partition_center",
+   "partition_east",
+   "seat_1",
+   "seat_3",
+   "seat_5",
+   "stock_pot",
+   "noodle_boiler",
+   "prep_bench",
+   "ticket_machine",
+   "menu_board",
+   "main_sign",
+   "noren_curtain",
+   "paper_lantern_west",
+   "waiting_bench"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 일본식 라멘집 자판기·1인 칸막이 다찌 모듈(-Y 개방 실내): 체크 타일 바닥 z=0.15, 히노끼 다찌 카운터 x -3.55~3.55 / y 2.38~3.02 · 상판 z≈1.22, 1인 칸막이 6장 x -3.45·-2.07·-0.69·0.69·2.07·3.45 (높이 z≈1.98), 스툴 5개 (∓2.76·∓1.38·0, 1.94) 좌면 z≈0.87, 오픈 주방 y 3.0~3.85 (돈코츠 솥 (-2.05, 3.42) · 면솥 (-0.50, 3.42) · 조리대 (1.90, 3.42) · 후드 z 2.28~2.56), 食券機 자판기 (2.98, -3.39) 높이 z≈2.02, 노렌 y=-2.95 z 2.36~3.00, 등롱 3기, 메뉴판 (2.45, 3.80) z≈3.05, 부분 천장 z=3.35. edge_west/east에서 X축 8 m 주기로 라멘집을 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.55
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.775
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.glb",
+   "bytes": 10105124,
+   "sha256": "2dbd2061ea9ecae16666dc16bc470540b6f73cb1fad243bc63ba6b31c9826e69"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/japanese-ramen-shop-ticket-vending-machine-partition-counter-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/japanese-ramen-shop-ticket-vending-machine-partition-counter-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module",
+  "release_title": "일본식 라멘집 자판기·1인 칸막이 다찌 모듈 (Japanese Ramen Shop Ticket Vending Machine and Partitioned Counter Module) — 원본 74,262 tris · 2K PBR",
+  "published_at": "2026-12-21T08:48:07Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.glb",
+    "format": "GLB",
+    "bytes": 10105124,
+    "sha256": "2dbd2061ea9ecae16666dc16bc470540b6f73cb1fad243bc63ba6b31c9826e69",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.glb",
+    "description": "GLB 단일 파일 · 74,262 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 8183377,
+    "sha256": "3b012019d5582e0b57acc2798939126468694caf97905d9511dc2e8acc322993",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.blend",
+    "format": "BLEND",
+    "bytes": 7812450,
+    "sha256": "b7109bbc2d02d3cc11e2bd911c574903abb90961b8bd9b621774386303b63e2b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.blend",
+    "description": "Blender 5.0 · 74,262 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.fbx",
+    "format": "FBX",
+    "bytes": 2268268,
+    "sha256": "be407b80a1cf73951dde9b590d6e858493bb0f706dfa6fa46abac7214864415f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.fbx",
+    "description": "FBX · 74,262 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.obj",
+    "format": "OBJ",
+    "bytes": 5698741,
+    "sha256": "963980a44974e0255993aea67e12b5d4b263ec7ba7df0575d00ef32e0c1a86f6",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.obj",
+    "description": "Wavefront OBJ · 74,262 삼각형 · UV/노멀 · mtllib arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.mtl"
+   },
+   {
+    "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.mtl",
+    "format": "MTL",
+    "bytes": 7748,
+    "sha256": "de01a3f606a3487e68f992bc04797e2a69e892f58e5b25bb04474aba59e2f738",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.stl",
+    "format": "STL",
+    "bytes": 3713184,
+    "sha256": "5bf5c7e817962b35b6c243d64d01dff12c931e1f083e7de9edc231904bec0d64",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.stl",
+    "description": "STL 바이너리 · 74,262 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 7477574,
+    "sha256": "895bd6b4d646f8cca8569462e57dd4c10bf487d0ba5529aad9c3eb7fb2601c95",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 26049747,
+    "sha256": "edf457ebd41f6db687f3d74a9044f28d6ae4e0d9be154df99a1951af06bb955a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-21T09:09:44Z"
+}

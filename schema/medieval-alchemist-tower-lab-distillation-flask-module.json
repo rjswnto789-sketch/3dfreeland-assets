@@ -1,0 +1,827 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "medieval-alchemist-tower-lab-distillation-flask-module",
+ "name": {
+  "ko": "중세 연금술사 탑 실험실·증류 플라스크 서고 모듈",
+  "en": "Medieval Alchemist Tower Lab and Distillation Flask Library Module"
+ },
+ "category": {
+  "id": "game-props",
+  "ko": "게임 소품",
+  "en": "Game Props"
+ },
+ "description": {
+  "ko": "중세 연금술사 탑 실험실·증류 플라스크 서고 모듈(Medieval Alchemist Tower Lab and Distillation Flask Library Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 6732 mm(그리드 2 m, 정면 -Y 개방 단면) 중세 연금술사 탑 실험실·증류 플라스크 서고 모듈입니다. 그을린 석조 원형 탑 벽(14분할)·걸침대·입구 벽기둥, 아치 나무문(철 경첩띠·고리·못), 달빛 스테인드 글라스 창 3개(창틀·창살·선반), 목조 서까래 천장과 링빔·널·중심판·철제 샹들리에(촛불 8기), 나선 석제 계단(중심주 19단·난간대·손잡이), 오크 작업대(서랍 3·화로·숯불·구리 증류기: 구리솥·모자·백조목·냉각통·출구관·수령 플라스크, 레토르트·램프·굽은관, 유리 플라스크 4기, 펼친 책·잉크병·깃펜·황동 저울·절구·두루마리), 벽 선반 2단(책·플라스크), 좌벽 5단 플라스크 서고(책·플라스크·항아리·두루마리함), 우벽 서고 선반 4단, 궤짝·나무통·부대자루, 바닥 마법진(이중 원·6선·촛불 6기)과 중앙 석탁(천체도·수정구·플라스크·고서·촛대), 벽면 연금술 표(ui_alch)·천체도(moon_chart)·현수막 2폭·벽 촛대 3기·천장 매단 약초 다발이 포함됩니다. 크기 8.000 x 8.000 x 6.732 m · 삼각형 62,998개 · 오브젝트 522개 · 재질 32개 · PBR 텍스처 14세트(alch_stone·books·brass_brushed·castcrete·copper·forgediron·leaf·moon_chart·parchment·rug_red·twill·ui_alch·walnut_veneer·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 중세 연금술사 탑·마법 실험실 게임 배경, 판타지 RPG 던전 모듈, 연금술 디오라마 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "연금술",
+  "연금술사",
+  "탑",
+  "실험실",
+  "증류기",
+  "플라스크",
+  "서고",
+  "마법진",
+  "석탑",
+  "중세",
+  "판타지",
+  "모듈형",
+  "Alchemist",
+  "Tower",
+  "Laboratory",
+  "Distillation",
+  "Alembic",
+  "Flask",
+  "Library",
+  "Magic Circle",
+  "Medieval",
+  "Fantasy",
+  "Modular",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"중세 연금술사 탑 실험실·증류 플라스크 서고 모듈 (Medieval Alchemist Tower Lab and Distillation Flask Library Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-alchemist-tower-lab-distillation-flask-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 6.732
+  },
+  "dimensions_mm": [
+   8000,
+   8000,
+   6732
+  ],
+  "polygons": {
+   "triangles": 62998,
+   "vertices": null,
+   "meshes": 522,
+   "materials": 32
+  },
+  "materials": {
+   "count": 32,
+   "pbr": true,
+   "texture_sets": [
+    "alch_stone",
+    "books",
+    "brass_brushed",
+    "castcrete",
+    "copper",
+    "forgediron",
+    "leaf",
+    "moon_chart",
+    "parchment",
+    "rug_red",
+    "twill",
+    "ui_alch",
+    "walnut_veneer",
+    "workoak"
+   ],
+   "texture_sets_count": 14,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    6.732
+   ],
+   "position_mm": [
+    0,
+    0,
+    6732
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    3.366
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    3366
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    3.366
+   ],
+   "position_mm": [
+    0,
+    4000,
+    3366
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    3.366
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    3366
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    3.366
+   ],
+   "position_mm": [
+    4000,
+    0,
+    3366
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "tower_door",
+   "role": "front",
+   "position_m": [
+    0.0,
+    3.47,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    3470,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "arched_door"
+   ]
+  },
+  {
+   "name": "window_northwest",
+   "role": "mount",
+   "position_m": [
+    -1.86,
+    2.78,
+    3.37
+   ],
+   "position_mm": [
+    -1860,
+    2780,
+    3370
+   ],
+   "normal": [
+    0.56,
+    -0.83,
+    0.0
+   ],
+   "snap": "window",
+   "compatible": [
+    "lancet_window",
+    "moonlight"
+   ]
+  },
+  {
+   "name": "window_west",
+   "role": "mount",
+   "position_m": [
+    -3.2,
+    -1.16,
+    3.37
+   ],
+   "position_mm": [
+    -3200,
+    -1160,
+    3370
+   ],
+   "normal": [
+    0.94,
+    0.34,
+    0.0
+   ],
+   "snap": "window",
+   "compatible": [
+    "lancet_window",
+    "moonlight"
+   ]
+  },
+  {
+   "name": "window_east",
+   "role": "mount",
+   "position_m": [
+    3.2,
+    1.16,
+    3.37
+   ],
+   "position_mm": [
+    3200,
+    1160,
+    3370
+   ],
+   "normal": [
+    -0.94,
+    -0.34,
+    0.0
+   ],
+   "snap": "window",
+   "compatible": [
+    "lancet_window",
+    "moonlight"
+   ]
+  },
+  {
+   "name": "workbench",
+   "role": "front",
+   "position_m": [
+    -1.35,
+    2.3,
+    1.1
+   ],
+   "position_mm": [
+    -1350,
+    2300,
+    1100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "workbench",
+   "compatible": [
+    "alchemist_bench",
+    "alembic"
+   ]
+  },
+  {
+   "name": "alembic_still",
+   "role": "base",
+   "position_m": [
+    -2.29,
+    2.7,
+    1.1
+   ],
+   "position_mm": [
+    -2290,
+    2700,
+    1100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "equipment",
+   "compatible": [
+    "copper_still",
+    "brazier"
+   ]
+  },
+  {
+   "name": "retort_apparatus",
+   "role": "base",
+   "position_m": [
+    -1.69,
+    2.7,
+    1.1
+   ],
+   "position_mm": [
+    -1690,
+    2700,
+    1100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "equipment",
+   "compatible": [
+    "retort",
+    "glass_flask"
+   ]
+  },
+  {
+   "name": "flask_library_west",
+   "role": "front",
+   "position_m": [
+    -3.06,
+    0.7,
+    0.15
+   ],
+   "position_mm": [
+    -3060,
+    700,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "flask_library",
+    "bookshelf"
+   ]
+  },
+  {
+   "name": "flask_shelf_east",
+   "role": "front",
+   "position_m": [
+    2.24,
+    2.16,
+    0.15
+   ],
+   "position_mm": [
+    2240,
+    2160,
+    150
+   ],
+   "normal": [
+    -0.72,
+    -0.69,
+    0.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "flask_shelf"
+   ]
+  },
+  {
+   "name": "central_table",
+   "role": "base",
+   "position_m": [
+    0.0,
+    -0.15,
+    1.05
+   ],
+   "position_mm": [
+    0,
+    -150,
+    1050
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "focus",
+   "compatible": [
+    "stone_table",
+    "star_chart"
+   ]
+  },
+  {
+   "name": "magic_circle",
+   "role": "base",
+   "position_m": [
+    0.0,
+    -0.15,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -150,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "floor_mark",
+   "compatible": [
+    "chalk_circle"
+   ]
+  },
+  {
+   "name": "spiral_stair",
+   "role": "base",
+   "position_m": [
+    2.35,
+    1.75,
+    0.15
+   ],
+   "position_mm": [
+    2350,
+    1750,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "circulation",
+   "compatible": [
+    "spiral_stair"
+   ]
+  },
+  {
+   "name": "star_chart_frame",
+   "role": "mount",
+   "position_m": [
+    -3.43,
+    0.73,
+    3.4
+   ],
+   "position_mm": [
+    -3430,
+    730,
+    3400
+   ],
+   "normal": [
+    0.98,
+    -0.21,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "star_chart",
+    "frame"
+   ]
+  },
+  {
+   "name": "alchemy_chart",
+   "role": "mount",
+   "position_m": [
+    1.64,
+    3.09,
+    2.46
+   ],
+   "position_mm": [
+    1640,
+    3090,
+    2460
+   ],
+   "normal": [
+    -0.47,
+    -0.88,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "alchemy_chart",
+    "screen"
+   ]
+  },
+  {
+   "name": "iron_chandelier",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    4.8
+   ],
+   "position_mm": [
+    0,
+    0,
+    4800
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "iron_chandelier"
+   ]
+  },
+  {
+   "name": "treasure_chest",
+   "role": "base",
+   "position_m": [
+    0.9,
+    3.35,
+    0.15
+   ],
+   "position_mm": [
+    900,
+    3350,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "chest"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.0
+  ],
+  "height_m": 6.732,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "tower_door",
+   "window_northwest",
+   "window_west",
+   "window_east",
+   "workbench",
+   "alembic_still",
+   "retort_apparatus",
+   "flask_library_west",
+   "flask_shelf_east",
+   "central_table",
+   "magic_circle",
+   "spiral_stair",
+   "star_chart_frame",
+   "alchemy_chart",
+   "iron_chandelier",
+   "treasure_chest"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [],
+  "tile_period_m": [
+   null,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 중세 연금술사 탑 실험실·증류 플라스크 서고 모듈(정면 -Y 개방 단면, 단독형): 원형 석벽 반지름 3.72 m · 벽 두께 0.24 m · 높이 6.50 m · 전면 120도 개방(210°~330°), 아치 문 (0, 3.47) 높이 2.45 m, 창 3개 (각도 20°·130°·198°, z 2.70~3.95), 작업대 x -2.85~0.15 / y 2.27~3.13 · 상판 z≈1.10 · 구리 증류기 (-2.29, 2.70) · 레토르트 (-1.69, 2.70), 서고 x≈-3.32 / y -0.50~1.90, 석탁 중심 (0.00, -0.15) 높이 z=1.05, 마법진 반지름 1.77 m, 나선 계단 중심주 (2.35, 1.75), 목조 천장 z=6.65~6.73. 단독 탑 모듈로 인접 구역과 조합합니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.0,
+   "z": 6.732
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   3.366
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.glb",
+   "bytes": 9760688,
+   "sha256": "ab414508a70fb507391bf4badfe5f197262ef068b2337ca660db2523c268c881"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-alchemist-tower-lab-distillation-flask-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-alchemist-tower-lab-distillation-flask-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module",
+  "release_title": "중세 연금술사 탑 실험실·증류 플라스크 서고 모듈 (Medieval Alchemist Tower Lab and Distillation Flask Library Module) — 원본 62,998 tris · 2K PBR",
+  "published_at": "2026-12-21T08:48:59Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.glb",
+    "format": "GLB",
+    "bytes": 9760688,
+    "sha256": "ab414508a70fb507391bf4badfe5f197262ef068b2337ca660db2523c268c881",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.glb",
+    "description": "GLB 단일 파일 · 62,998 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 9488221,
+    "sha256": "6055d8f5245bd7b1ac5f3aac28cc57bd2fd2f38f062fa2d27be135412d61cca5",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.blend",
+    "format": "BLEND",
+    "bytes": 8237926,
+    "sha256": "bb92e52bd83dd90a80d16246619e243f44c8c0a04c383ec9878395a3c68efd6c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.blend",
+    "description": "Blender 5.0 · 62,998 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.fbx",
+    "format": "FBX",
+    "bytes": 2606796,
+    "sha256": "a42c2c2af46fcf753d64e038cbf7f7c880e7ce6efbbbeb1a93164651c9552dac",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.fbx",
+    "description": "FBX · 62,998 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.obj",
+    "format": "OBJ",
+    "bytes": 5273984,
+    "sha256": "5bf33108b7757fd8f27f5e43594e6aaf100fd2947644d3cc591cc9034aa36a3e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.obj",
+    "description": "Wavefront OBJ · 62,998 삼각형 · UV/노멀 · mtllib game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.mtl"
+   },
+   {
+    "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.mtl",
+    "format": "MTL",
+    "bytes": 5605,
+    "sha256": "757c6c995b08fa47f08bfc73d5210e93ca2990056d6f9bedc0bc8c0971650ee9",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.stl",
+    "format": "STL",
+    "bytes": 3149984,
+    "sha256": "317b0d858b7f7e31a3d200818f8565afa65a95030332a81367d340a343402b75",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.stl",
+    "description": "STL 바이너리 · 62,998 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 9064961,
+    "sha256": "bfb9ec0bfa3e38c1b8643b368fba026fa9c5b4c202d409d23c5ed2fc33d8c93a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 27719612,
+    "sha256": "dfc951a17b8a77502d5bf70a3b83ffb2ccaa502df8a9c611ebccc405b2d1d9d3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-21T09:09:44Z"
+}

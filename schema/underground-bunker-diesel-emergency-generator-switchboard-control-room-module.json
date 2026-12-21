@@ -1,0 +1,940 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "underground-bunker-diesel-emergency-generator-switchboard-control-room-module",
+ "name": {
+  "ko": "지하 벙커 디젤 비상발전기·배전반 제어실 모듈",
+  "en": "Underground Bunker Diesel Emergency Generator and Switchboard Control Room Module"
+ },
+ "category": {
+  "id": "game-props",
+  "ko": "게임 소품",
+  "en": "Game Props"
+ },
+ "description": {
+  "ko": "지하 벙커 디젤 비상발전기·배전반 제어실 모듈(Underground Bunker Diesel Emergency Generator and Switchboard Control Room Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 3600 mm(그리드 2 m, 정면 -Y 개방 실내) 지하 벙커 디젤 비상발전기·배전반 제어실 모듈입니다. 어두운 타설 콘크리트 벽·바닥·천장과 벽기둥·들보·케이블 트레이·전선관, 형광등 5기, 220 kVA 디젤 발전기 세트(스키드·방진패드·해저드 경계선, 엔진 블록·밸브커버 6기·인젝터, 배기 매니폴드·터보·배기 스택·머플러, 에어클리너·오일필터·스타터, 플라이휠 하우징·교류발전기·냉각핀·단자함, 라디에이터·팬 셔라우드·냉각팬·그릴, 연료 데이탱크·게이지·배관, 발전기 제어함(ui_bunker), 배터리 2기·시동 케이블·오일팬·명판·경고표지), 배전반 캐비닛 4기(switch_panel 패널·손잡이·표시등·MCC 번호·전선관·브리지·바닥 전선 트렌치), 후벽 대형 모의반(ui_bunker)·운전 콘솔(모니터 2대·키보드·버튼·비상정지·전화기·운전일지·램프)·의자, 방폭문(휠·스포크·경첩·해저드), 제리캔 3개·오일드럼 2개·공구판(스패너·해머)·공구선반·소화기 3기·공구카트·경광등·배수구·실명 간판이 포함됩니다. 크기 8.000 x 8.010 x 3.600 m · 삼각형 46,406개 · 오브젝트 290개 · 재질 31개 · PBR 텍스처 10세트(alu_brushed·bunker_conc·copper·diesel_paint·grate·hazardstripe·steel_brushed·switch_panel·ui_bunker·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 지하 벙커·발전실 게임 배경, 디젤 발전기·배전반 시각화, 산업 인프라·서바이벌 게임 맵 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "벙커",
+  "발전기",
+  "디젤",
+  "비상발전기",
+  "배전반",
+  "제어실",
+  "배전실",
+  "콘크리트",
+  "방폭문",
+  "산업",
+  "지하",
+  "모듈형",
+  "Bunker",
+  "Diesel Generator",
+  "Emergency Power",
+  "Switchboard",
+  "Control Room",
+  "Control Panel",
+  "Concrete",
+  "Blast Door",
+  "Industrial",
+  "Underground",
+  "Modular",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"지하 벙커 디젤 비상발전기·배전반 제어실 모듈 (Underground Bunker Diesel Emergency Generator and Switchboard Control Room Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/underground-bunker-diesel-emergency-generator-switchboard-control-room-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.6
+  },
+  "dimensions_mm": [
+   8000,
+   8010,
+   3600
+  ],
+  "polygons": {
+   "triangles": 46406,
+   "vertices": null,
+   "meshes": 290,
+   "materials": 31
+  },
+  "materials": {
+   "count": 31,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "bunker_conc",
+    "copper",
+    "diesel_paint",
+    "grate",
+    "hazardstripe",
+    "steel_brushed",
+    "switch_panel",
+    "ui_bunker",
+    "workoak"
+   ],
+   "texture_sets_count": 10,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.6
+   ],
+   "position_mm": [
+    0,
+    0,
+    3600
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.005,
+    1.8
+   ],
+   "position_mm": [
+    0,
+    -4005,
+    1800
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.005,
+    1.8
+   ],
+   "position_mm": [
+    0,
+    4005,
+    1800
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    1.8
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    1800
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    1.8
+   ],
+   "position_mm": [
+    4000,
+    0,
+    1800
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "bunker_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "personnel_flow"
+   ]
+  },
+  {
+   "name": "generator_set",
+   "role": "base",
+   "position_m": [
+    -1.75,
+    1.05,
+    0.15
+   ],
+   "position_mm": [
+    -1750,
+    1050,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "equipment",
+   "compatible": [
+    "diesel_generator",
+    "skid"
+   ]
+  },
+  {
+   "name": "generator_control",
+   "role": "front",
+   "position_m": [
+    -0.8,
+    0.38,
+    0.53
+   ],
+   "position_mm": [
+    -800,
+    380,
+    530
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "control",
+   "compatible": [
+    "gen_control_box",
+    "screen"
+   ]
+  },
+  {
+   "name": "exhaust_stack",
+   "role": "ceiling",
+   "position_m": [
+    -1.27,
+    1.6,
+    3.43
+   ],
+   "position_mm": [
+    -1270,
+    1600,
+    3430
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "vent",
+   "compatible": [
+    "exhaust_stack"
+   ]
+  },
+  {
+   "name": "radiator",
+   "role": "base",
+   "position_m": [
+    -0.42,
+    1.05,
+    0.31
+   ],
+   "position_mm": [
+    -420,
+    1050,
+    310
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "equipment",
+   "compatible": [
+    "radiator",
+    "fan"
+   ]
+  },
+  {
+   "name": "fuel_day_tank",
+   "role": "base",
+   "position_m": [
+    0.03,
+    1.55,
+    0.31
+   ],
+   "position_mm": [
+    30,
+    1550,
+    310
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "equipment",
+   "compatible": [
+    "day_tank"
+   ]
+  },
+  {
+   "name": "switchboard_1",
+   "role": "front",
+   "position_m": [
+    3.07,
+    -0.45,
+    0.15
+   ],
+   "position_mm": [
+    3070,
+    -450,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "electrical",
+   "compatible": [
+    "switchboard",
+    "breaker_panel"
+   ]
+  },
+  {
+   "name": "switchboard_2",
+   "role": "front",
+   "position_m": [
+    3.07,
+    0.26,
+    0.15
+   ],
+   "position_mm": [
+    3070,
+    260,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "electrical",
+   "compatible": [
+    "switchboard"
+   ]
+  },
+  {
+   "name": "switchboard_3",
+   "role": "front",
+   "position_m": [
+    3.07,
+    0.97,
+    0.15
+   ],
+   "position_mm": [
+    3070,
+    970,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "electrical",
+   "compatible": [
+    "switchboard"
+   ]
+  },
+  {
+   "name": "switchboard_4",
+   "role": "front",
+   "position_m": [
+    3.07,
+    1.68,
+    0.15
+   ],
+   "position_mm": [
+    3070,
+    1680,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "electrical",
+   "compatible": [
+    "switchboard"
+   ]
+  },
+  {
+   "name": "wall_mimic_panel",
+   "role": "mount",
+   "position_m": [
+    1.25,
+    3.72,
+    2.35
+   ],
+   "position_mm": [
+    1250,
+    3720,
+    2350
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "control",
+   "compatible": [
+    "wall_mimic",
+    "screen"
+   ]
+  },
+  {
+   "name": "operator_console",
+   "role": "front",
+   "position_m": [
+    1.25,
+    2.95,
+    0.15
+   ],
+   "position_mm": [
+    1250,
+    2950,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "control",
+   "compatible": [
+    "operator_console",
+    "monitors"
+   ]
+  },
+  {
+   "name": "blast_door",
+   "role": "front",
+   "position_m": [
+    -2.35,
+    3.68,
+    0.15
+   ],
+   "position_mm": [
+    -2350,
+    3680,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "door",
+   "compatible": [
+    "blast_door"
+   ]
+  },
+  {
+   "name": "tool_board",
+   "role": "front",
+   "position_m": [
+    -3.79,
+    2.6,
+    1.3
+   ],
+   "position_mm": [
+    -3790,
+    2600,
+    1300
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "tool_board"
+   ]
+  },
+  {
+   "name": "tool_shelf",
+   "role": "base",
+   "position_m": [
+    -3.74,
+    1.85,
+    0.15
+   ],
+   "position_mm": [
+    -3740,
+    1850,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "steel_shelf"
+   ]
+  },
+  {
+   "name": "jerry_cans",
+   "role": "base",
+   "position_m": [
+    -3.6,
+    0.62,
+    0.15
+   ],
+   "position_mm": [
+    -3600,
+    620,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "jerry_can"
+   ]
+  },
+  {
+   "name": "oil_drums",
+   "role": "base",
+   "position_m": [
+    -3.56,
+    2.05,
+    0.15
+   ],
+   "position_mm": [
+    -3560,
+    2050,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "oil_drum"
+   ]
+  },
+  {
+   "name": "fire_extinguisher",
+   "role": "base",
+   "position_m": [
+    -3.2,
+    -0.2,
+    0.15
+   ],
+   "position_mm": [
+    -3200,
+    -200,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "safety",
+   "compatible": [
+    "fire_extinguisher"
+   ]
+  },
+  {
+   "name": "tool_cart",
+   "role": "base",
+   "position_m": [
+    0.45,
+    2.5,
+    0.27
+   ],
+   "position_mm": [
+    450,
+    2500,
+    270
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "equipment",
+   "compatible": [
+    "tool_cart"
+   ]
+  },
+  {
+   "name": "emergency_beacon",
+   "role": "ceiling",
+   "position_m": [
+    1.25,
+    2.9,
+    3.05
+   ],
+   "position_mm": [
+    1250,
+    2900,
+    3050
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "emergency_beacon"
+   ]
+  },
+  {
+   "name": "ceiling_light",
+   "role": "ceiling",
+   "position_m": [
+    -2.3,
+    1.1,
+    3.05
+   ],
+   "position_mm": [
+    -2300,
+    1100,
+    3050
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "ceiling_light"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.01
+  ],
+  "height_m": 3.6,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "bunker_entry",
+   "generator_set",
+   "generator_control",
+   "exhaust_stack",
+   "radiator",
+   "fuel_day_tank",
+   "switchboard_1",
+   "switchboard_2",
+   "switchboard_3",
+   "switchboard_4",
+   "wall_mimic_panel",
+   "operator_console",
+   "blast_door",
+   "tool_board",
+   "tool_shelf",
+   "jerry_cans",
+   "oil_drums",
+   "fire_extinguisher",
+   "tool_cart",
+   "emergency_beacon",
+   "ceiling_light"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [],
+  "tile_period_m": [
+   null,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 지하 벙커 디젤 비상발전기·배전반 제어실 모듈(-Y 개방 실내, 단독형): 콘크리트 바닥 z=0.15, 발전기 스키드 x -3.45~-0.05 / y 0.30~1.80 · 상면 z=0.31 · 엔진 블록 x -2.50~-0.80 · 상부 z≈1.86 · 교류발전기 x≈-3.35 · 라디에이터 x≈-0.42 · 배기 스택 (x -1.27, y 1.60) 천장까지 z=3.43, 제어함 (-0.80, 0.38) z 0.51~1.29, 배전반 캐비닛 4기 x 3.08~3.72 / y -0.80~2.03 · 높이 z≈2.21, 모의반 (1.25, 3.72) z 1.75~2.95, 운전 콘솔 (1.25, 2.95) · 모니터 z≈1.74, 방폭문 (-2.35, 3.68) 높이 z≈2.53, 공구선반 x≈-3.74 / y 1.20~2.50, 부분 천장 z=3.45. 벙커 단독 모듈로 인접 구역과 조합합니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.6
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.8
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.glb",
+   "bytes": 6750360,
+   "sha256": "ee681c03e54b4b399b36a31d66a05166aa3f3789642a85d9203116fd2b455827"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/underground-bunker-diesel-emergency-generator-switchboard-control-room-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/underground-bunker-diesel-emergency-generator-switchboard-control-room-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module",
+  "release_title": "지하 벙커 디젤 비상발전기·배전반 제어실 모듈 (Underground Bunker Diesel Emergency Generator and Switchboard Control Room Module) — 원본 46,406 tris · 2K PBR",
+  "published_at": "2026-12-21T08:54:04Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.glb",
+    "format": "GLB",
+    "bytes": 6750360,
+    "sha256": "ee681c03e54b4b399b36a31d66a05166aa3f3789642a85d9203116fd2b455827",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.glb",
+    "description": "GLB 단일 파일 · 46,406 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 5257578,
+    "sha256": "be116fe9b22ce7f48a93d50af41662443afca54dc1b47b00acc19d152d72ee80",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.blend",
+    "format": "BLEND",
+    "bytes": 5273104,
+    "sha256": "5fef11a36f41fe00b3b4f95156209108b3e42f6952078b8f6747a1d74da4c233",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.blend",
+    "description": "Blender 5.0 · 46,406 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.fbx",
+    "format": "FBX",
+    "bytes": 1633148,
+    "sha256": "ad1b31697051d1a6b7890636f1ebb7875a7b3986fb1e6e4d7306171a42d3dc62",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.fbx",
+    "description": "FBX · 46,406 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.obj",
+    "format": "OBJ",
+    "bytes": 3597150,
+    "sha256": "fb0560d276dac37ab214a8b89f08d2e9e30f37c6677b3356da2149179d37f3a0",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.obj",
+    "description": "Wavefront OBJ · 46,406 삼각형 · UV/노멀 · mtllib game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.mtl"
+   },
+   {
+    "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.mtl",
+    "format": "MTL",
+    "bytes": 6137,
+    "sha256": "2a56af979a437ceea82bf09815af97313fde447d7c569045e5a966074608abb9",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.stl",
+    "format": "STL",
+    "bytes": 2320384,
+    "sha256": "bf77210fbfe8cc96a20540afed9890c30819e5a6b7437748ff29766888ef599a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.stl",
+    "description": "STL 바이너리 · 46,406 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 4888014,
+    "sha256": "6b514f93abc940202f1a5046d753ee3b1674ea7f1ca9c07dd1d4fb797f820897",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 16720639,
+    "sha256": "fff5fb4f540809b86d46e0ab9f3126570fd4c954e2e0307b726d4d432919eb0e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-21T09:09:44Z"
+}

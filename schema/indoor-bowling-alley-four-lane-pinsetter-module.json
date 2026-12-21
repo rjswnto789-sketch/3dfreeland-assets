@@ -1,0 +1,774 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "indoor-bowling-alley-four-lane-pinsetter-module",
+ "name": {
+  "ko": "실내 볼링장 4레인·자동 핀세터 모듈",
+  "en": "Indoor Bowling Alley Four-Lane and Automatic Pinsetter Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "실내 볼링장 4레인·자동 핀세터 모듈(Indoor Bowling Alley Four-Lane and Automatic Pinsetter Module) — Free 3D Model · Free 3D Asset. 8000 x 8026 x 3740 mm(그리드 2 m, 정면 -Y 개방 실내) 실내 볼링장 4레인·자동 핀세터 모듈입니다. 우주 테마 기하 카펫 바닥과 어두운 패널 벽·네온 띠, 메이플 볼링 레인 4개(보드·어프로치 점·조준 화살표·파울 라인·레인 번호판·핀 데크), 거터 5열(바닥·스틸 캡), 볼링핀 40개(레인당 10개·빨간 목 띠), 핀세터 하우징 4기와 마스킹 패널(핑크·퍼플 도트 스트라이프), 스위프 바·상태등·격벽·측벽, 천장 마스킹 빔·네온·「COSMIC BOWL · 4 LANES」 간판, 후드형 볼 리턴 랙 2기(광택 볼링공 10개·핑거 홀·레일), 좌우 소파 베이 2곳(가죽 소파·로우 테이블·음료·스낵볼·스코어 콘솔: ui_bowling·볼링가방), 볼링화 대여 카운터(신발장 20칸·볼링화·데스크·모니터), 벽면 스페어 볼 랙, 레인 조명·스포트·포스터·비상구등이 포함됩니다. 크기 8.000 x 8.026 x 3.740 m · 삼각형 74,390개 · 오브젝트 448개 · 재질 32개 · PBR 텍스처 12세트(ad_poster·bowling_carpet·bowling_lane·bowling_mask·castcrete·chrome·leather·powder_black·steel_brushed·twill·ui_bowling·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-110-indoor-bowling-alley-four-lane-pinsetter-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 볼링장·레저 스포츠 실내 시각화, 아케이드 게임 배경, 나이트 스포츠 디오라마 용도로 사용할 수 있습니다.",
+  "en": ""
+ },
+ "tags": [
+  "볼링장",
+  "볼링",
+  "레인",
+  "핀세터",
+  "핀",
+  "마스킹",
+  "볼링공",
+  "스코어",
+  "소파",
+  "레저",
+  "아케이드",
+  "모듈형",
+  "Bowling Alley",
+  "Bowling",
+  "Lane",
+  "Pinsetter",
+  "Pins",
+  "Masking Unit",
+  "Ball Return",
+  "Score Console",
+  "Shoe Rental",
+  "Arcade",
+  "Modular",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"실내 볼링장 4레인·자동 핀세터 모듈 (Indoor Bowling Alley Four-Lane and Automatic Pinsetter Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/indoor-bowling-alley-four-lane-pinsetter-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.026,
+   "z": 3.74
+  },
+  "dimensions_mm": [
+   8000,
+   8026,
+   3740
+  ],
+  "polygons": {
+   "triangles": 74390,
+   "vertices": null,
+   "meshes": 448,
+   "materials": 32
+  },
+  "materials": {
+   "count": 32,
+   "pbr": true,
+   "texture_sets": [
+    "ad_poster",
+    "bowling_carpet",
+    "bowling_lane",
+    "bowling_mask",
+    "castcrete",
+    "chrome",
+    "leather",
+    "powder_black",
+    "steel_brushed",
+    "twill",
+    "ui_bowling",
+    "workoak"
+   ],
+   "texture_sets_count": 12,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.74
+   ],
+   "position_mm": [
+    0,
+    0,
+    3740
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.013,
+    1.87
+   ],
+   "position_mm": [
+    0,
+    -4013,
+    1870
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.013,
+    1.87
+   ],
+   "position_mm": [
+    0,
+    4013,
+    1870
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    1.87
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    1870
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    1.87
+   ],
+   "position_mm": [
+    4000,
+    0,
+    1870
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "alley_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "player_flow"
+   ]
+  },
+  {
+   "name": "lane_1",
+   "role": "base",
+   "position_m": [
+    -2.25,
+    1.0,
+    0.15
+   ],
+   "position_mm": [
+    -2250,
+    1000,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "lane",
+   "compatible": [
+    "bowling_lane"
+   ]
+  },
+  {
+   "name": "lane_4",
+   "role": "base",
+   "position_m": [
+    2.25,
+    1.0,
+    0.15
+   ],
+   "position_mm": [
+    2250,
+    1000,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "lane",
+   "compatible": [
+    "bowling_lane"
+   ]
+  },
+  {
+   "name": "pin_deck",
+   "role": "base",
+   "position_m": [
+    0.0,
+    2.9,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    2900,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "pins",
+   "compatible": [
+    "bowling_pins"
+   ]
+  },
+  {
+   "name": "masking_unit",
+   "role": "mount",
+   "position_m": [
+    -2.25,
+    3.32,
+    1.3
+   ],
+   "position_mm": [
+    -2250,
+    3320,
+    1300
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "machinery",
+   "compatible": [
+    "masking_unit",
+    "pinsetter"
+   ]
+  },
+  {
+   "name": "ball_return_west",
+   "role": "base",
+   "position_m": [
+    -1.5,
+    -2.55,
+    0.15
+   ],
+   "position_mm": [
+    -1500,
+    -2550,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "equipment",
+   "compatible": [
+    "ball_return",
+    "bowling_balls"
+   ]
+  },
+  {
+   "name": "ball_return_east",
+   "role": "base",
+   "position_m": [
+    1.5,
+    -2.55,
+    0.15
+   ],
+   "position_mm": [
+    1500,
+    -2550,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "equipment",
+   "compatible": [
+    "ball_return",
+    "bowling_balls"
+   ]
+  },
+  {
+   "name": "score_console_west",
+   "role": "front",
+   "position_m": [
+    -1.95,
+    -3.15,
+    0.15
+   ],
+   "position_mm": [
+    -1950,
+    -3150,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "control",
+   "compatible": [
+    "score_console",
+    "screen"
+   ]
+  },
+  {
+   "name": "score_console_east",
+   "role": "front",
+   "position_m": [
+    1.95,
+    -3.15,
+    0.15
+   ],
+   "position_mm": [
+    1950,
+    -3150,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "control",
+   "compatible": [
+    "score_console",
+    "screen"
+   ]
+  },
+  {
+   "name": "sofa_west",
+   "role": "base",
+   "position_m": [
+    -2.85,
+    -3.5,
+    0.15
+   ],
+   "position_mm": [
+    -2850,
+    -3500,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "sofa"
+   ]
+  },
+  {
+   "name": "sofa_east",
+   "role": "base",
+   "position_m": [
+    2.85,
+    -3.5,
+    0.15
+   ],
+   "position_mm": [
+    2850,
+    -3500,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "sofa"
+   ]
+  },
+  {
+   "name": "shoe_counter",
+   "role": "front",
+   "position_m": [
+    3.1,
+    0.15,
+    0.15
+   ],
+   "position_mm": [
+    3100,
+    150,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "service",
+   "compatible": [
+    "shoe_rental",
+    "cubbies"
+   ]
+  },
+  {
+   "name": "spare_ball_rack",
+   "role": "base",
+   "position_m": [
+    -3.62,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -3620,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "equipment",
+   "compatible": [
+    "spare_balls"
+   ]
+  },
+  {
+   "name": "lane_light",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    2.1,
+    3.55
+   ],
+   "position_mm": [
+    0,
+    2100,
+    3550
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "lane_light"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.026
+  ],
+  "height_m": 3.74,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "alley_entry",
+   "lane_1",
+   "lane_4",
+   "pin_deck",
+   "masking_unit",
+   "ball_return_west",
+   "ball_return_east",
+   "score_console_west",
+   "score_console_east",
+   "sofa_west",
+   "sofa_east",
+   "shoe_counter",
+   "spare_ball_rack",
+   "lane_light"
+  ],
+  "custom_point_names": [],
+  "tileable": false,
+  "grid_multiple": true,
+  "tile_axes": [],
+  "tile_period_m": [
+   null,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 실내 볼링장 4레인·자동 핀세터 모듈(-Y 개방 실내, 단독형): 카펫 바닥 z=0.15, 레인 중심 x -2.25·-0.75·0.75·2.25 (폭 1.30 m) · y -3.20~3.35 · 거터 5열 (x -3.00·-1.50·0·1.50·3.00), 파울 라인 y=-2.35, 핀 데크 y 2.30~3.35 · 핀 40개 (행 y 2.48·2.70·2.92·3.14), 핀세터 하우징 y 3.35~3.82 · 마스킹 패널 z 1.30~2.30 · 상단 빔 z≈2.64, 볼 리턴 랙 2기 (∓1.50, -3.35~-1.75) · 볼 10개, 소파 베이 (∓2.85, -3.50) · 스코어 콘솔 (∓1.95, -3.15), 볼링화 대여 카운터 x 3.10~3.64 / y -0.60~0.90, 부분 천장 z=3.60. 4레인 단독 모듈로 인접 레인 구역과 나란히 배치합니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.026,
+   "z": 3.74
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.87
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.glb",
+   "bytes": 8160212,
+   "sha256": "21c4f997b5090240c4915eae7f53637e89875dd51627a24295b63868ff78d3ac"
+  },
+  "web_glb_url": null,
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/indoor-bowling-alley-four-lane-pinsetter-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/indoor-bowling-alley-four-lane-pinsetter-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-110-indoor-bowling-alley-four-lane-pinsetter-module",
+  "release_title": "실내 볼링장 4레인·자동 핀세터 모듈 (Indoor Bowling Alley Four-Lane and Automatic Pinsetter Module) — 원본 74,390 tris · 2K PBR",
+  "published_at": "2026-12-21T08:52:28Z",
+  "in_catalog": true,
+  "in_api": false,
+  "files": [
+   {
+    "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.glb",
+    "format": "GLB",
+    "bytes": 8160212,
+    "sha256": "21c4f997b5090240c4915eae7f53637e89875dd51627a24295b63868ff78d3ac",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.glb",
+    "description": "GLB 단일 파일 · 74,390 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 6449670,
+    "sha256": "895f6340faa73ad71ce7d09128c3ca81e57a7cbf6f14a40fc36e4defe0c9f546",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.blend",
+    "format": "BLEND",
+    "bytes": 6325409,
+    "sha256": "1b60f0c8e90e9806bcbc51025fc99d6566c793c668c055feedf6642bac1aac8c",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.blend",
+    "description": "Blender 5.0 · 74,390 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.fbx",
+    "format": "FBX",
+    "bytes": 2346124,
+    "sha256": "61288db576d5f054636091ecf145327b9a6dfc26572077067d38b0ec8a0072ff",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.fbx",
+    "description": "FBX · 74,390 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.obj",
+    "format": "OBJ",
+    "bytes": 5413722,
+    "sha256": "cadcaf9762553cd9ae6a759e77847ce237b9ee22fce04aa7a8e162d565c6c3d3",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.obj",
+    "description": "Wavefront OBJ · 74,390 삼각형 · UV/노멀 · mtllib arch-110-indoor-bowling-alley-four-lane-pinsetter-module.mtl"
+   },
+   {
+    "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.mtl",
+    "format": "MTL",
+    "bytes": 6074,
+    "sha256": "8b9f86054e9f260a19a9887e6e0b4d76e747689e4853afdc7f10a9c08b902843",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.stl",
+    "format": "STL",
+    "bytes": 3719584,
+    "sha256": "19d8ba1e84bd85e49b952749f5afa80fdbc23f888bea9e77086968826e046260",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.stl",
+    "description": "STL 바이너리 · 74,390 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 6093586,
+    "sha256": "ca4a0407160a2155c527e5344a09228e95967d196b68f10913d1aaec4d9b1ee8",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 21037758,
+    "sha256": "2d1938fc2c121ba3d83f985bb630a979ae49bb282b5cfa17c5f5e233e34a526e",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": null,
+ "updated_at": "2026-12-21T09:09:44Z"
+}
