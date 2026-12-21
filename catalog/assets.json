@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:40:37Z",
+  "updated_at": "2026-12-21T06:41:25Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -166290,6 +166290,460 @@
         ]
       },
       "updated_at": "2026-12-21T06:40:37Z"
+    },
+    {
+      "id": "snowfield-weather-radar-dome-snowmobile-garage-module",
+      "index": 100,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "설원 기상관측소 레이돔·스노모빌 격납 모듈",
+        "en": "Snowfield Weather Radar Dome and Snowmobile Garage Module"
+      },
+      "description": "설원 기상관측소 레이돔·스노모빌 격납 모듈(Snowfield Weather Radar Dome and Snowmobile Garage Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 5619 mm(그리드 2 m, 정면 -Y) 설원 기상관측소 레이돔·스노모빌 격납 모듈입니다. 설원 바닥과 눈더미·제설 차로·얼음 바위 4개·주황 설표 8기, 백색 레이돔(패널 이음·리벳·서리, 원통형 장비실: 철문·문패·루버·전선관·기상 콘솔 화면·난간·사다리·케이지·피뢰침·적색 항공장애등·안테나), 기상탑(콘크리트 기초·와이어 3본·풍속계 컵 3개·풍향계·온습도 셔터·위성접시·태양광 패널·경광등·계측함 화면), 골판 지붕 스노모빌 격납고(강철 기둥 6기·적설 지붕·오픈 롤러 셔터·작업등·「SNOWMOBILE 격납고」 간판), 붉은 스노모빌(궤도·클리트·롤러·터널·시트·후드·윈드실드·전조등·핸들바·스키 2개·서스펜션·리어 랙·테일등·배기), 작업대·공구함·부품함·연료통·공구판·삽·로프 코일·타프 짐·케이블 드럼, 「설원 기상관측소 WEATHER STATION」 안내판과 주황 깃발이 포함됩니다. 크기 8.000 x 8.000 x 5.619 m · 삼각형 47,300개 · 오브젝트 274개 · 재질 31개 · PBR 텍스처 16세트(alu_brushed·castcrete·corrug·hazardstripe·ice·ice_crushed·insul_panel·leather·powder_black·radome_panel·rubber·snow·steel_brushed·tarp_olive·ui_weather·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 설원·극지 기상관측소 시각화, 오프로드·설상 게임 배경, 겨울 리조트 디오라마 용도로 사용할 수 있습니다.",
+      "tags": [
+        "설원",
+        "기상관측소",
+        "레이돔",
+        "기상탑",
+        "풍속계",
+        "스노모빌",
+        "격납고",
+        "눈",
+        "관측소",
+        "극지",
+        "차고",
+        "모듈형",
+        "Snowfield",
+        "Weather Station",
+        "Radar Dome",
+        "Radome",
+        "Weather Mast",
+        "Snowmobile",
+        "Garage",
+        "Snow",
+        "Polar",
+        "Winter",
+        "Modular",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/snowfield-weather-radar-dome-snowmobile-garage-module",
+      "previews": [],
+      "specs": {
+        "triangles": 47300,
+        "objects": 274,
+        "materials": 31,
+        "dimensions_mm": [
+          8000,
+          8000,
+          5619
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "castcrete",
+          "corrug",
+          "hazardstripe",
+          "ice",
+          "ice_crushed",
+          "insul_panel",
+          "leather",
+          "powder_black",
+          "radome_panel",
+          "rubber",
+          "snow",
+          "steel_brushed",
+          "tarp_olive",
+          "ui_weather",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module",
+        "release_id": 490801981,
+        "title": "설원 기상관측소 레이돔·스노모빌 격납 모듈 (Snowfield Weather Radar Dome and Snowmobile Garage Module) — 원본 47,300 tris · 2K PBR",
+        "published_at": "2026-12-21T06:40:56Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 47,300 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.glb",
+          "size": 9822952,
+          "sha256": "2364420edfc2746f608670176cef18c5a5b58dc4ef7fb42169b2fc86f104f2d8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/07dac7b0-a6c3-4eee-837a-0b1be7b31d10?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A21%3A19Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A21%3A13Z&ske=2026-12-21T07%3A21%3A19Z&sks=b&skv=2018-11-09&sig=v8QQ3FxSxWs%2BR6WzIJNrzmmRbb1zS6%2BxUwKdOy3QtCA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTU4MSwibmJmIjoxNzk3ODM1MjgxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qXcZVwsjlEDoFvfxOgPt_De5lZ5jL8W2ASRF-E1rzaM&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 9822952,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:41:20Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module_gltf.zip",
+          "size": 9772380,
+          "sha256": "9b5b6f07d150366bef7033ad3312b7564df67d52e486763486f3148e046a0229",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/db32d5c0-d5ec-441a-a208-ddd120487430?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A31%3A43Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A31%3A40Z&ske=2026-12-21T07%3A31%3A43Z&sks=b&skv=2018-11-09&sig=FF5xsEWA4kX0sW%2Fb2Ak8vq%2FeoCKuc2QTJCktPONxCLM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTU4MSwibmJmIjoxNzk3ODM1MjgxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qXcZVwsjlEDoFvfxOgPt_De5lZ5jL8W2ASRF-E1rzaM&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9772380,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:41:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 47,300 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.blend",
+          "size": 8993382,
+          "sha256": "25356651c79bbf25b0a8fa333e32e004bca7b95f41ea23e16afdbb2eb5637c04",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6fa2f8ab-2a43-452e-8072-a9836d5f83f2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A21%3A48Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A21%3A05Z&ske=2026-12-21T07%3A21%3A48Z&sks=b&skv=2018-11-09&sig=VyBtkYuzthUntmJMsR6QZa0DxZq%2Bu09U5u8OpQer36Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTU4MiwibmJmIjoxNzk3ODM1MjgyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.aFvGQvGt1h-5oU2HHDhR0BbfjArh_QgiD5i8YWOG9xs&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 8993382,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:41:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 47,300 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.fbx",
+          "size": 1632636,
+          "sha256": "d3b1c1c305ef114623996286905738e8145af5a47c62bd2f696d348fd997798e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/64ca51b7-f423-4aa8-8fe3-d061e4fa1d40?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A39%3A43Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A38%3A52Z&ske=2026-12-21T07%3A39%3A43Z&sks=b&skv=2018-11-09&sig=zuq%2FrIG8WFl6Oe4UsItSRQkw%2FP0rckju%2BhLusaCE1kY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTU4MiwibmJmIjoxNzk3ODM1MjgyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.aFvGQvGt1h-5oU2HHDhR0BbfjArh_QgiD5i8YWOG9xs&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1632636,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:41:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 47,300 삼각형 · UV/노멀 · mtllib arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.obj",
+          "size": 3585779,
+          "sha256": "9feb20a5e9b814f0c8076c630b3b2e281af1af991a4d4cd00d54a79e86e0bbca",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/71172401-23ce-4d99-9cef-ec21526023a8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A18%3A48Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A18%3A48Z&ske=2026-12-21T07%3A18%3A48Z&sks=b&skv=2018-11-09&sig=JSvlnv%2Br4C52h%2F%2B5Jkd6ImjmeOtuNVd7TjnOeEDFD70%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTU4MywibmJmIjoxNzk3ODM1MjgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pz_JGvZLfPbaZxRQl36342X4DpBbHILmjdNKrPjSmfQ&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3585779,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:41:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.mtl",
+          "size": 6090,
+          "sha256": "76e2bca1470843f50872e206ffa9cfb0c5f7e685d1e1e70f2724fe0d8bfea380",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/39b1a301-169c-4b35-aec8-b3ec025bc852?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A32%3A55Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A32%3A32Z&ske=2026-12-21T07%3A32%3A55Z&sks=b&skv=2018-11-09&sig=uDoHGXRgxTtOJtFYpXhjZBYnEp7Q2Obvj1mdgiPOj3E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTU4MywibmJmIjoxNzk3ODM1MjgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pz_JGvZLfPbaZxRQl36342X4DpBbHILmjdNKrPjSmfQ&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6090,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:41:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 47,300 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.stl",
+          "size": 2365084,
+          "sha256": "89a6c4ce2d88428c3c1728ae61cfadc8083ba55c547d1738de7a45ffe90bf160",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c78ed32b-7e11-4be6-9c79-917cba05cdb7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A31%3A52Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A31%3A29Z&ske=2026-12-21T07%3A31%3A52Z&sks=b&skv=2018-11-09&sig=z1gnMV5HFzVuv74C9rPFcS7GNF%2BlU25hLgkksZph16I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTU4NCwibmJmIjoxNzk3ODM1Mjg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.18jSutMK95ntgaXJ_fhi8exKHfU683SybaPgvczYwLU&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2365084,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:41:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module_textures_2k.zip",
+          "size": 9274719,
+          "sha256": "e62f7259605700c624cd3c08478799d086c0bd1c8bd237700312242ff7faddea",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2e35ecdd-b93c-4ab4-8d3e-59daa2d3cae9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A17%3A48Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A16%3A50Z&ske=2026-12-21T07%3A17%3A48Z&sks=b&skv=2018-11-09&sig=ig0HSKftJ2cOozccITvBSbGkqtkk9Z95v78PEfFrfEY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTU4NCwibmJmIjoxNzk3ODM1Mjg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.18jSutMK95ntgaXJ_fhi8exKHfU683SybaPgvczYwLU&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9274719,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:41:24Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module_complete.zip",
+          "size": 28599429,
+          "sha256": "8017a7b9f95c651c43ef895d8a5fec8de8e90223cb558d41cf2194a08673c3be",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e2983807-c908-4e16-b6fd-dec97ae70d67?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A37%3A27Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A37%3A16Z&ske=2026-12-21T07%3A37%3A27Z&sks=b&skv=2018-11-09&sig=4Iq%2BwnTi7Tk%2FAd59Yht%2BM0tiE0XjfqdnY%2FgZUDFFnuo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNzA4NCwibmJmIjoxNzk3ODM1Mjg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mFFk5JUP9YOrQcNtuiuJ7iukN8ftOp0emtySawDO1Xk&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 28599429,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:41:24Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 47,300 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.glb",
+            "size": 9822952,
+            "sha256": "2364420edfc2746f608670176cef18c5a5b58dc4ef7fb42169b2fc86f104f2d8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/07dac7b0-a6c3-4eee-837a-0b1be7b31d10?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A21%3A19Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A21%3A13Z&ske=2026-12-21T07%3A21%3A19Z&sks=b&skv=2018-11-09&sig=v8QQ3FxSxWs%2BR6WzIJNrzmmRbb1zS6%2BxUwKdOy3QtCA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTU4MSwibmJmIjoxNzk3ODM1MjgxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qXcZVwsjlEDoFvfxOgPt_De5lZ5jL8W2ASRF-E1rzaM&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 9822952,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:41:20Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module_gltf.zip",
+            "size": 9772380,
+            "sha256": "9b5b6f07d150366bef7033ad3312b7564df67d52e486763486f3148e046a0229",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/db32d5c0-d5ec-441a-a208-ddd120487430?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A31%3A43Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A31%3A40Z&ske=2026-12-21T07%3A31%3A43Z&sks=b&skv=2018-11-09&sig=FF5xsEWA4kX0sW%2Fb2Ak8vq%2FeoCKuc2QTJCktPONxCLM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTU4MSwibmJmIjoxNzk3ODM1MjgxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qXcZVwsjlEDoFvfxOgPt_De5lZ5jL8W2ASRF-E1rzaM&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9772380,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:41:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 47,300 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.blend",
+            "size": 8993382,
+            "sha256": "25356651c79bbf25b0a8fa333e32e004bca7b95f41ea23e16afdbb2eb5637c04",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6fa2f8ab-2a43-452e-8072-a9836d5f83f2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A21%3A48Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A21%3A05Z&ske=2026-12-21T07%3A21%3A48Z&sks=b&skv=2018-11-09&sig=VyBtkYuzthUntmJMsR6QZa0DxZq%2Bu09U5u8OpQer36Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTU4MiwibmJmIjoxNzk3ODM1MjgyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.aFvGQvGt1h-5oU2HHDhR0BbfjArh_QgiD5i8YWOG9xs&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 8993382,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:41:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 47,300 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.fbx",
+            "size": 1632636,
+            "sha256": "d3b1c1c305ef114623996286905738e8145af5a47c62bd2f696d348fd997798e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/64ca51b7-f423-4aa8-8fe3-d061e4fa1d40?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A39%3A43Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A38%3A52Z&ske=2026-12-21T07%3A39%3A43Z&sks=b&skv=2018-11-09&sig=zuq%2FrIG8WFl6Oe4UsItSRQkw%2FP0rckju%2BhLusaCE1kY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTU4MiwibmJmIjoxNzk3ODM1MjgyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.aFvGQvGt1h-5oU2HHDhR0BbfjArh_QgiD5i8YWOG9xs&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1632636,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:41:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 47,300 삼각형 · UV/노멀 · mtllib arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.obj",
+            "size": 3585779,
+            "sha256": "9feb20a5e9b814f0c8076c630b3b2e281af1af991a4d4cd00d54a79e86e0bbca",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/71172401-23ce-4d99-9cef-ec21526023a8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A18%3A48Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A18%3A48Z&ske=2026-12-21T07%3A18%3A48Z&sks=b&skv=2018-11-09&sig=JSvlnv%2Br4C52h%2F%2B5Jkd6ImjmeOtuNVd7TjnOeEDFD70%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTU4MywibmJmIjoxNzk3ODM1MjgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pz_JGvZLfPbaZxRQl36342X4DpBbHILmjdNKrPjSmfQ&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3585779,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:41:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.mtl",
+            "size": 6090,
+            "sha256": "76e2bca1470843f50872e206ffa9cfb0c5f7e685d1e1e70f2724fe0d8bfea380",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/39b1a301-169c-4b35-aec8-b3ec025bc852?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A32%3A55Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A32%3A32Z&ske=2026-12-21T07%3A32%3A55Z&sks=b&skv=2018-11-09&sig=uDoHGXRgxTtOJtFYpXhjZBYnEp7Q2Obvj1mdgiPOj3E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTU4MywibmJmIjoxNzk3ODM1MjgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pz_JGvZLfPbaZxRQl36342X4DpBbHILmjdNKrPjSmfQ&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6090,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:41:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 47,300 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module.stl",
+            "size": 2365084,
+            "sha256": "89a6c4ce2d88428c3c1728ae61cfadc8083ba55c547d1738de7a45ffe90bf160",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c78ed32b-7e11-4be6-9c79-917cba05cdb7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A31%3A52Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A31%3A29Z&ske=2026-12-21T07%3A31%3A52Z&sks=b&skv=2018-11-09&sig=z1gnMV5HFzVuv74C9rPFcS7GNF%2BlU25hLgkksZph16I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTU4NCwibmJmIjoxNzk3ODM1Mjg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.18jSutMK95ntgaXJ_fhi8exKHfU683SybaPgvczYwLU&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2365084,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:41:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module_textures_2k.zip",
+            "size": 9274719,
+            "sha256": "e62f7259605700c624cd3c08478799d086c0bd1c8bd237700312242ff7faddea",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2e35ecdd-b93c-4ab4-8d3e-59daa2d3cae9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A17%3A48Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A16%3A50Z&ske=2026-12-21T07%3A17%3A48Z&sks=b&skv=2018-11-09&sig=ig0HSKftJ2cOozccITvBSbGkqtkk9Z95v78PEfFrfEY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTU4NCwibmJmIjoxNzk3ODM1Mjg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.18jSutMK95ntgaXJ_fhi8exKHfU683SybaPgvczYwLU&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9274719,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:41:24Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-100-snowfield-weather-radar-dome-snowmobile-garage-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module/arch-100-snowfield-weather-radar-dome-snowmobile-garage-module_complete.zip",
+            "size": 28599429,
+            "sha256": "8017a7b9f95c651c43ef895d8a5fec8de8e90223cb558d41cf2194a08673c3be",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e2983807-c908-4e16-b6fd-dec97ae70d67?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A37%3A27Z&rscd=attachment%3B+filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A37%3A16Z&ske=2026-12-21T07%3A37%3A27Z&sks=b&skv=2018-11-09&sig=4Iq%2BwnTi7Tk%2FAd59Yht%2BM0tiE0XjfqdnY%2FgZUDFFnuo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNzA4NCwibmJmIjoxNzk3ODM1Mjg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mFFk5JUP9YOrQcNtuiuJ7iukN8ftOp0emtySawDO1Xk&response-content-disposition=attachment%3B%20filename%3Darch-100-snowfield-weather-radar-dome-snowmobile-garage-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 28599429,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:41:24Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T06:41:25Z"
     }
   ],
   "modular_standard": {
