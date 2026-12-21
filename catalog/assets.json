@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:39:00Z",
+  "updated_at": "2026-12-21T06:39:51Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -165387,6 +165387,457 @@
         ]
       },
       "updated_at": "2026-12-21T06:39:00Z"
+    },
+    {
+      "id": "sushi-omakase-hinoki-counter-sake-display-module",
+      "index": 98,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "스시 오마카세 히노끼 카운터·사케 진열장 모듈",
+        "en": "Sushi Omakase Hinoki Counter and Sake Display Module"
+      },
+      "description": "스시 오마카세 히노끼 카운터·사케 진열장 모듈(Sushi Omakase Hinoki Counter and Sake Display Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 3490 mm(그리드 2 m, 정면 -Y 개방 실내) 스시 오마카세 히노끼 카운터·사케 진열장 모듈입니다. 짙은 석재 타일 바닥과 히노끼 벽·회벽 상부, 목재 천장 슬랫과 들보, L자 히노끼 카운터(두꺼운 상판·세로살 전판·내부 선반·황동 발받침)와 원형 스툴 8개(히노끼 좌판·남색 쿠션·황동 링), 카운터 세팅(앞접시·찻잔·간장 접시·젓가락함), 화병과 꽃가지, 작업대(스테인리스 몸체·히노끼 상판·서랍 4개)와 얼음 쇼케이스(유리·얼음·참치·연어·흰살·새우 토막·필렛), 항드리 밥통과 쌀밥, 도마·칼 3자루, 스시 게타와 니기리 9관, 선반의 접시·도쿠리·밥그릇, 후벽 사케 진열장(4단·백라이트·사케병 36병·라벨·LED·황동 캡·「酒 SAKE 銘酒」 간판), 4폭 쇼지 한지 스크린, 「おまかせ 寿司」 메인 간판과 행잉사인, 한지 펜던트 4기, 남색 노렌 4폭(「寿司」「おまかせ」), 메뉴 입간판(ui_omakase), 술통·코트랙·대기 벤치·바닥 등롱이 포함됩니다. 크기 8.000 x 8.010 x 3.490 m · 삼각형 59,014개 · 오브젝트 478개 · 재질 40개 · PBR 텍스처 13세트(brass_brushed·castcrete·celadon·ceramic·hinoki_wood·machiya_plaster·machiya_wood·planks·slate·steel_brushed·ui_omakase·washi·wood_lacquer). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-98-sushi-omakase-hinoki-counter-sake-display-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 스시 오마카세·일식 카운터 실내 시각화, 일본풍 외식 공간 연출, 요리 시뮬레이션 배경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "오마카세",
+        "스시",
+        "히노끼",
+        "카운터",
+        "사케",
+        "진열장",
+        "쇼지",
+        "노렌",
+        "스툴",
+        "요리사",
+        "일식",
+        "모듈형",
+        "Sushi",
+        "Omakase",
+        "Hinoki",
+        "Counter",
+        "Sake",
+        "Display Shelf",
+        "Shoji",
+        "Noren",
+        "Japanese",
+        "Restaurant",
+        "Interior",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sushi-omakase-hinoki-counter-sake-display-module",
+      "previews": [],
+      "specs": {
+        "triangles": 59014,
+        "objects": 478,
+        "materials": 40,
+        "dimensions_mm": [
+          8000,
+          8010,
+          3490
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "brass_brushed",
+          "castcrete",
+          "celadon",
+          "ceramic",
+          "hinoki_wood",
+          "machiya_plaster",
+          "machiya_wood",
+          "planks",
+          "slate",
+          "steel_brushed",
+          "ui_omakase",
+          "washi",
+          "wood_lacquer"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-98-sushi-omakase-hinoki-counter-sake-display-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-98-sushi-omakase-hinoki-counter-sake-display-module",
+        "release_id": 490800703,
+        "title": "스시 오마카세 히노끼 카운터·사케 진열장 모듈 (Sushi Omakase Hinoki Counter and Sake Display Module) — 원본 59,014 tris · 2K PBR",
+        "published_at": "2026-12-21T06:39:23Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 59,014 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.glb",
+          "size": 8624480,
+          "sha256": "df175402db6eaedc5df212047c09c0fb992c32f9ec9e09bbba7ebb08ffb3fc4a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c02750aa-2c05-48b5-a28d-1e95126da01c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A27%3A56Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A27%3A46Z&ske=2026-12-21T07%3A27%3A56Z&sks=b&skv=2018-11-09&sig=qbkpy2PB4WbjvWzl0jpDTvmnEBA4dvhgE59G1LGnZHs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTQ4NywibmJmIjoxNzk3ODM1MTg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZoayLirFfCbp3amIFesKVh0v8gVklDptZwDdmlH_coA&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 8624480,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:39:47Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module_gltf.zip",
+          "size": 7196349,
+          "sha256": "9534b8228255926f3e91fdf43d271728f7c20d0a14e79bd66e46b30475cc48f5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e1b679f8-5fd2-46cd-8c10-4a8032a02bc3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A34%3A57Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A34%3A49Z&ske=2026-12-21T07%3A34%3A57Z&sks=b&skv=2018-11-09&sig=F55XLi70ZpuObYRIeSqzZ8yl43dcfZlrgQrSBnQbvTQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTQ4OCwibmJmIjoxNzk3ODM1MTg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.r5-88QjgQJGfrLhLd8gx_hVBBtwuR-KJcX3Fdp9vtJ8&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7196349,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:39:48Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 59,014 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.blend",
+          "size": 7130721,
+          "sha256": "e3a639b59ab5001d1cdd2a2f855b3ceaa0c53f88a6ac3f20e6ef65ec4bad7a31",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/64d1607e-59b3-4d62-be6a-fc05d8331d2e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A13%3A17Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A12%3A59Z&ske=2026-12-21T07%3A13%3A17Z&sks=b&skv=2018-11-09&sig=uyYi1TYYUFZIZ0eo0APU2sHNtIKMtUm7faTQljgnvIw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTQ4OCwibmJmIjoxNzk3ODM1MTg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.r5-88QjgQJGfrLhLd8gx_hVBBtwuR-KJcX3Fdp9vtJ8&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 7130721,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:39:48Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 59,014 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.fbx",
+          "size": 2425164,
+          "sha256": "07244293e61fd792e2aad42dadedd00f7cd4adc70fe1070b60eefaa20c334849",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d82fccfb-d813-4a7d-a288-bd39a6ae1ea7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A15%3A09Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A14%3A11Z&ske=2026-12-21T07%3A15%3A09Z&sks=b&skv=2018-11-09&sig=muLZGIgRiFlXPa5dnm7WSO5uFjLssYAkZ%2F4dprRYRtA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTQ4OSwibmJmIjoxNzk3ODM1MTg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iKBMnrmyVZiFfrh9m7OOSGwd_0suL8ooTDhRUaMturc&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2425164,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:39:48Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 59,014 삼각형 · UV/노멀 · mtllib arch-98-sushi-omakase-hinoki-counter-sake-display-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.obj",
+          "size": 4783302,
+          "sha256": "88dde247397c27175ba382e2ddf2f9a04b2e5626b768fa583790f3521f8945bd",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7dc6cd5e-67df-4dad-866d-8d6ede1d55df?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A26%3A54Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A26%3A37Z&ske=2026-12-21T07%3A26%3A54Z&sks=b&skv=2018-11-09&sig=mhk9UsHuiXAZTT66QiMmxh4oPhrG8XbG0FKppEu02mE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTQ4OSwibmJmIjoxNzk3ODM1MTg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iKBMnrmyVZiFfrh9m7OOSGwd_0suL8ooTDhRUaMturc&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4783302,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:39:49Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.mtl",
+          "size": 7500,
+          "sha256": "5de5d1788e67384b038b7cf582009549d2b1283b0496a571b9f7bc98140b3480",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7ae4e09e-66fc-46de-818d-0ba9cb5bab24?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A39%3A21Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A39%3A05Z&ske=2026-12-21T07%3A39%3A21Z&sks=b&skv=2018-11-09&sig=QKJcG0yJpe5B4yBo2XAINWVfS9WG5Z2FmlOzAism1c8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTQ4OSwibmJmIjoxNzk3ODM1MTg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iKBMnrmyVZiFfrh9m7OOSGwd_0suL8ooTDhRUaMturc&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 7500,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:39:49Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 59,014 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.stl",
+          "size": 2950784,
+          "sha256": "86839b1f6e17b9220839efd48b4d2e2f88848f57b1b67458f6ea0b9697930058",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1f018dfd-5c72-4b96-a7b2-90ef08c6f854?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A39%3A49Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A38%3A53Z&ske=2026-12-21T07%3A39%3A49Z&sks=b&skv=2018-11-09&sig=iREEwYOuUG4OnqSd3VkMjDEDkMcq6wHdltFI%2FpKXT6g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTQ5MCwibmJmIjoxNzk3ODM1MTkwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HMT6Cv8lIXA239ZUXGpSSm-quK6G6BKO2OHLhXsM0Fs&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2950784,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:39:49Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module_textures_2k.zip",
+          "size": 6679558,
+          "sha256": "95f3dc94fff1c0037d1311ab7804d0794ad3ad83e4031a462f43e42bb8cb6a4d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0bbd01b7-50ae-4f8c-b772-c582371ac51e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A24%3A13Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A23%3A15Z&ske=2026-12-21T07%3A24%3A13Z&sks=b&skv=2018-11-09&sig=dRtINey7OtdbVpFY38IxfK%2FTOQgSIvwR7fiU4LM8XpY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTQ5MCwibmJmIjoxNzk3ODM1MTkwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HMT6Cv8lIXA239ZUXGpSSm-quK6G6BKO2OHLhXsM0Fs&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6679558,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:39:50Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module_complete.zip",
+          "size": 23022468,
+          "sha256": "8565ba17815a05396a425b63a0b2c31d556552946638d3f247ce785f40c4876a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7eebe9be-c999-459a-8f1d-914b3f01ce29?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A24%3A45Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A24%3A19Z&ske=2026-12-21T07%3A24%3A45Z&sks=b&skv=2018-11-09&sig=9VhXt36ZOUKh07UqjtjoN4hw8EzFVgWZDmstvWv4BbQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNjk5MCwibmJmIjoxNzk3ODM1MTkwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0Fy6Ky_LTmJKyC2L3k-T6WydwoYAlMowXhEJ044PA_0&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 23022468,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:39:50Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 59,014 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.glb",
+            "size": 8624480,
+            "sha256": "df175402db6eaedc5df212047c09c0fb992c32f9ec9e09bbba7ebb08ffb3fc4a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c02750aa-2c05-48b5-a28d-1e95126da01c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A27%3A56Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A27%3A46Z&ske=2026-12-21T07%3A27%3A56Z&sks=b&skv=2018-11-09&sig=qbkpy2PB4WbjvWzl0jpDTvmnEBA4dvhgE59G1LGnZHs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTQ4NywibmJmIjoxNzk3ODM1MTg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZoayLirFfCbp3amIFesKVh0v8gVklDptZwDdmlH_coA&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 8624480,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:39:47Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module_gltf.zip",
+            "size": 7196349,
+            "sha256": "9534b8228255926f3e91fdf43d271728f7c20d0a14e79bd66e46b30475cc48f5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e1b679f8-5fd2-46cd-8c10-4a8032a02bc3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A34%3A57Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A34%3A49Z&ske=2026-12-21T07%3A34%3A57Z&sks=b&skv=2018-11-09&sig=F55XLi70ZpuObYRIeSqzZ8yl43dcfZlrgQrSBnQbvTQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTQ4OCwibmJmIjoxNzk3ODM1MTg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.r5-88QjgQJGfrLhLd8gx_hVBBtwuR-KJcX3Fdp9vtJ8&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7196349,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:39:48Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 59,014 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.blend",
+            "size": 7130721,
+            "sha256": "e3a639b59ab5001d1cdd2a2f855b3ceaa0c53f88a6ac3f20e6ef65ec4bad7a31",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/64d1607e-59b3-4d62-be6a-fc05d8331d2e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A13%3A17Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A12%3A59Z&ske=2026-12-21T07%3A13%3A17Z&sks=b&skv=2018-11-09&sig=uyYi1TYYUFZIZ0eo0APU2sHNtIKMtUm7faTQljgnvIw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTQ4OCwibmJmIjoxNzk3ODM1MTg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.r5-88QjgQJGfrLhLd8gx_hVBBtwuR-KJcX3Fdp9vtJ8&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 7130721,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:39:48Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 59,014 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.fbx",
+            "size": 2425164,
+            "sha256": "07244293e61fd792e2aad42dadedd00f7cd4adc70fe1070b60eefaa20c334849",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d82fccfb-d813-4a7d-a288-bd39a6ae1ea7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A15%3A09Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A14%3A11Z&ske=2026-12-21T07%3A15%3A09Z&sks=b&skv=2018-11-09&sig=muLZGIgRiFlXPa5dnm7WSO5uFjLssYAkZ%2F4dprRYRtA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTQ4OSwibmJmIjoxNzk3ODM1MTg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iKBMnrmyVZiFfrh9m7OOSGwd_0suL8ooTDhRUaMturc&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2425164,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:39:48Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 59,014 삼각형 · UV/노멀 · mtllib arch-98-sushi-omakase-hinoki-counter-sake-display-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.obj",
+            "size": 4783302,
+            "sha256": "88dde247397c27175ba382e2ddf2f9a04b2e5626b768fa583790f3521f8945bd",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7dc6cd5e-67df-4dad-866d-8d6ede1d55df?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A26%3A54Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A26%3A37Z&ske=2026-12-21T07%3A26%3A54Z&sks=b&skv=2018-11-09&sig=mhk9UsHuiXAZTT66QiMmxh4oPhrG8XbG0FKppEu02mE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTQ4OSwibmJmIjoxNzk3ODM1MTg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iKBMnrmyVZiFfrh9m7OOSGwd_0suL8ooTDhRUaMturc&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4783302,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:39:49Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.mtl",
+            "size": 7500,
+            "sha256": "5de5d1788e67384b038b7cf582009549d2b1283b0496a571b9f7bc98140b3480",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7ae4e09e-66fc-46de-818d-0ba9cb5bab24?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A39%3A21Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A39%3A05Z&ske=2026-12-21T07%3A39%3A21Z&sks=b&skv=2018-11-09&sig=QKJcG0yJpe5B4yBo2XAINWVfS9WG5Z2FmlOzAism1c8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTQ4OSwibmJmIjoxNzk3ODM1MTg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iKBMnrmyVZiFfrh9m7OOSGwd_0suL8ooTDhRUaMturc&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 7500,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:39:49Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 59,014 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module.stl",
+            "size": 2950784,
+            "sha256": "86839b1f6e17b9220839efd48b4d2e2f88848f57b1b67458f6ea0b9697930058",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1f018dfd-5c72-4b96-a7b2-90ef08c6f854?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A39%3A49Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A38%3A53Z&ske=2026-12-21T07%3A39%3A49Z&sks=b&skv=2018-11-09&sig=iREEwYOuUG4OnqSd3VkMjDEDkMcq6wHdltFI%2FpKXT6g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTQ5MCwibmJmIjoxNzk3ODM1MTkwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HMT6Cv8lIXA239ZUXGpSSm-quK6G6BKO2OHLhXsM0Fs&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2950784,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:39:49Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module_textures_2k.zip",
+            "size": 6679558,
+            "sha256": "95f3dc94fff1c0037d1311ab7804d0794ad3ad83e4031a462f43e42bb8cb6a4d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0bbd01b7-50ae-4f8c-b772-c582371ac51e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A24%3A13Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A23%3A15Z&ske=2026-12-21T07%3A24%3A13Z&sks=b&skv=2018-11-09&sig=dRtINey7OtdbVpFY38IxfK%2FTOQgSIvwR7fiU4LM8XpY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTQ5MCwibmJmIjoxNzk3ODM1MTkwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HMT6Cv8lIXA239ZUXGpSSm-quK6G6BKO2OHLhXsM0Fs&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6679558,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:39:50Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-98-sushi-omakase-hinoki-counter-sake-display-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-98-sushi-omakase-hinoki-counter-sake-display-module/arch-98-sushi-omakase-hinoki-counter-sake-display-module_complete.zip",
+            "size": 23022468,
+            "sha256": "8565ba17815a05396a425b63a0b2c31d556552946638d3f247ce785f40c4876a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7eebe9be-c999-459a-8f1d-914b3f01ce29?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A24%3A45Z&rscd=attachment%3B+filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A24%3A19Z&ske=2026-12-21T07%3A24%3A45Z&sks=b&skv=2018-11-09&sig=9VhXt36ZOUKh07UqjtjoN4hw8EzFVgWZDmstvWv4BbQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNjk5MCwibmJmIjoxNzk3ODM1MTkwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0Fy6Ky_LTmJKyC2L3k-T6WydwoYAlMowXhEJ044PA_0&response-content-disposition=attachment%3B%20filename%3Darch-98-sushi-omakase-hinoki-counter-sake-display-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 23022468,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:39:50Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T06:39:51Z"
     }
   ],
   "modular_standard": {
