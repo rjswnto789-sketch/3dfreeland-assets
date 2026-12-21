@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:42:14Z",
+  "updated_at": "2026-12-21T06:42:56Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -42934,6 +42934,458 @@
         ],
         "schema": "schema/tropical-jungle-ruin-mossy-stone-altar-tile.json"
       }
+    },
+    {
+      "id": "sci-fi-orbital-oxygen-electrolyzer-life-support-module",
+      "index": 11,
+      "category": "sci-fi",
+      "category_ko": "SF",
+      "name": {
+        "ko": "SF 우주정거장 산소발생 전해조·생명유지 모듈",
+        "en": "Sci-Fi Orbital Oxygen Electrolyzer Life Support Module"
+      },
+      "description": "SF 우주정거장 산소발생 전해조·생명유지 모듈(Sci-Fi Orbital Oxygen Electrolyzer Life Support Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 3640 mm(그리드 2 m, 정면 -Y 개방 실내) SF 우주정거장 산소발생 전해조·생명유지 모듈입니다. SF 패널 바닥과 중앙 그레이팅 통로·안전선, 생명유지 패널 벽(틸 띠·옐로 스텐실)과 SF 상부 패널, 천장 슬래브·들보·조명바·배관 3열, 전해조 탱크 2기(기단·안전띠·발광 밴드·산소 기포 창 3면·보강링·돔·출구관·밸브휠·압력계·지지대·명판), 상부 헤더관과 급수 배관, 산소 저장 실린더 랙(2단×4열·블루 숄더·밸브휠·라벨·가드·매니폴드·「O2 산소 저장 뱅크」), CO2 스크러버 2기(카트리지 3단·밴드·밸브·명판·호스), 대형 상태판과 오퍼레이터 콘솔(경사판 화면 2개·키보드·트랙볼·스툴 2개·경광 기둥), 환풍기 2기(날개 5개·허브), 비상산소함·마스크 2개, 공구카트·공구함·스패너·호스릴, 휴대용 O2 3기, 바닥 케이블함·벽 사다리·천장 해치·가스센서·「O2 PLANT 생명유지 모듈」 행잉사인이 포함됩니다. 크기 8.000 x 8.010 x 3.640 m · 삼각형 38,444개 · 오브젝트 292개 · 재질 32개 · PBR 텍스처 14세트(alu_brushed·castcrete·chrome·grate·hazardstripe·insul_panel·ls_panel·oxygen_gel·scifi_floor·scifi_panel·screen_vital·steel_brushed·ui_console·ui_lifesupport). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 SF 우주정거장·생명유지 플랜트 게임 배경, 산소·전해조 시설 시각화, 사이버펑크 인더스트리얼 연출 용도로 사용할 수 있습니다.",
+      "tags": [
+        "SF",
+        "우주정거장",
+        "산소발생",
+        "전해조",
+        "생명유지",
+        "산소탱크",
+        "스크러버",
+        "콘솔",
+        "환풍기",
+        "우주선",
+        "미래",
+        "모듈형",
+        "Sci-Fi",
+        "Space Station",
+        "Oxygen",
+        "Electrolyzer",
+        "Life Support",
+        "O2 Tank",
+        "CO2 Scrubber",
+        "Console",
+        "Ventilation",
+        "Orbital",
+        "Industrial",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-orbital-oxygen-electrolyzer-life-support-module",
+      "previews": [],
+      "specs": {
+        "triangles": 38444,
+        "objects": 292,
+        "materials": 32,
+        "dimensions_mm": [
+          8000,
+          8010,
+          3640
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "castcrete",
+          "chrome",
+          "grate",
+          "hazardstripe",
+          "insul_panel",
+          "ls_panel",
+          "oxygen_gel",
+          "scifi_floor",
+          "scifi_panel",
+          "screen_vital",
+          "steel_brushed",
+          "ui_console",
+          "ui_lifesupport"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module",
+        "release_id": 490803391,
+        "title": "SF 우주정거장 산소발생 전해조·생명유지 모듈 (Sci-Fi Orbital Oxygen Electrolyzer Life Support Module) — 원본 38,444 tris · 2K PBR",
+        "published_at": "2026-12-21T06:42:31Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 38,444 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.glb",
+          "size": 7188824,
+          "sha256": "a90fc9db9005285d3a0d4b1a953bd07513b23c16040b015d48e63491515144e1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/58a53a88-6a46-46d9-86c0-8e3a5e90c63d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A17%3A02Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A16%3A16Z&ske=2026-12-21T07%3A17%3A02Z&sks=b&skv=2018-11-09&sig=0bOe2FahV9f%2FWHEMb8cfqFvzPXQMYoLdz3VTeMhytJg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTY3MywibmJmIjoxNzk3ODM1MzczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6TDntfKlgCyuzOaJELdqvUuijxRSe-7v_oVcd3xTPdA&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7188824,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:42:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_gltf.zip",
+          "size": 6674345,
+          "sha256": "d2b75fec94aa196f4fa4199f59ca03b3c93ac71f1bec745c2073c9630b4965be",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2b3dda75-084a-4913-9ddb-1e8897771213?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A19%3A04Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A18%3A41Z&ske=2026-12-21T07%3A19%3A04Z&sks=b&skv=2018-11-09&sig=QC8l2WGIswYV7vHw4svIx5KT2Dcm%2FR%2FhUR%2Fyv0OHYJM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTY3MywibmJmIjoxNzk3ODM1MzczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6TDntfKlgCyuzOaJELdqvUuijxRSe-7v_oVcd3xTPdA&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6674345,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:42:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 38,444 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.blend",
+          "size": 5890814,
+          "sha256": "d09c41cd81db5a5126886945d46bb0249aeecd5539d58ab57ec43f7427aaaeb5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/49a9f423-0db1-41f6-9b11-3919c759aece?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A16%3A38Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A15%3A59Z&ske=2026-12-21T07%3A16%3A38Z&sks=b&skv=2018-11-09&sig=h%2FUI%2ByztEhBCH%2Fc47KRECUM5BYHTwRAcHsLSG7IlrvM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTY3MywibmJmIjoxNzk3ODM1MzczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6TDntfKlgCyuzOaJELdqvUuijxRSe-7v_oVcd3xTPdA&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5890814,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:42:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 38,444 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.fbx",
+          "size": 1495100,
+          "sha256": "c2a2c55efba1d98e0ecdc6db76e8aec737eb1cfaf731ca0a3329bf549a2f76e0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8108843a-f6b2-4184-be61-609e41395349?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A23%3A56Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A23%3A55Z&ske=2026-12-21T07%3A23%3A56Z&sks=b&skv=2018-11-09&sig=O%2B7vYGbTQUMt8io%2BOu%2BdU1erjIozmViNpHpqDiesaGI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTY3NCwibmJmIjoxNzk3ODM1Mzc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gw5mnJ-zv5ZsWZ2PELylUWPhwb5pxlnxpv4i0aeukts&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1495100,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:42:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 38,444 삼각형 · UV/노멀 · mtllib sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.obj",
+          "size": 2876220,
+          "sha256": "119db0058efaaff77f4f403c7feb5a0b49cf7f4ae871b004c7a1956f0ed75a6a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/57f40b9a-13fe-44c7-b65f-535811f2a2e3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A18%3A17Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A17%3A31Z&ske=2026-12-21T07%3A18%3A17Z&sks=b&skv=2018-11-09&sig=Y1inX4p1m0FtieQ7%2FerG6vx73IlNu6XBKpL180bY78M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTY3NCwibmJmIjoxNzk3ODM1Mzc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gw5mnJ-zv5ZsWZ2PELylUWPhwb5pxlnxpv4i0aeukts&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2876220,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:42:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.mtl",
+          "size": 5660,
+          "sha256": "e654177e49cea044225a3216f5b094ee97b611e9211028ef1494bb0bbe8e2051",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fb45b831-5351-481c-b7f0-c37e470e5ebd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A23%3A39Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A22%3A51Z&ske=2026-12-21T07%3A23%3A39Z&sks=b&skv=2018-11-09&sig=rWuBdFDtp54fwApSJr%2BiMLthpIhmQ2PWI91mmRrNbFQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTY3NCwibmJmIjoxNzk3ODM1Mzc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gw5mnJ-zv5ZsWZ2PELylUWPhwb5pxlnxpv4i0aeukts&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 5660,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:42:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 38,444 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.stl",
+          "size": 1922284,
+          "sha256": "b619a44785c473633725c7820436d08f7939199643ccfff2968dc6660c6cc5d9",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8fe3775b-e71f-4655-9840-eefa0dbab38e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A32%3A56Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A32%3A46Z&ske=2026-12-21T07%3A32%3A56Z&sks=b&skv=2018-11-09&sig=R50T1M1KGr5lFE%2B6gM2OtfLneyzq%2FmL7K1Us2XQmkJY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTY3NSwibmJmIjoxNzk3ODM1Mzc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1GfadKBHdWjM4guW6x2CJ_DUjlo0Uc-WSi4zv9GEG8k&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1922284,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:42:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_textures_2k.zip",
+          "size": 6335151,
+          "sha256": "843a00d1edd6660e7a9fec7064f04d95ed8f15c06e3c48b8ab804d683f09f8e8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/86669f39-be67-43e9-934d-ffc224646cb6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A23%3A22Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A23%3A09Z&ske=2026-12-21T07%3A23%3A22Z&sks=b&skv=2018-11-09&sig=0yZ4MzDRtY50bR9XEuUdZhGSh71Od2nWgO4ZzMr%2BckQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTY3NSwibmJmIjoxNzk3ODM1Mzc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1GfadKBHdWjM4guW6x2CJ_DUjlo0Uc-WSi4zv9GEG8k&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6335151,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:42:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_complete.zip",
+          "size": 19167055,
+          "sha256": "43332768a6fc702da80f53620a76b1e336709593791ec8896ea715a9bdd5484b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f9d6d343-2ec7-449f-ba26-26c9e40de29e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A35%3A38Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A35%3A11Z&ske=2026-12-21T07%3A35%3A38Z&sks=b&skv=2018-11-09&sig=XinQDNjh0lVOYae5hozfmrlXqYy%2FB1Fpk8FvJzUNoU8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNzE3NiwibmJmIjoxNzk3ODM1Mzc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Xiq-UV8eE1BksNQcCeaz2VPg4rEevMhVosRwkFAUoYk&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 19167055,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:42:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 38,444 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.glb",
+            "size": 7188824,
+            "sha256": "a90fc9db9005285d3a0d4b1a953bd07513b23c16040b015d48e63491515144e1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/58a53a88-6a46-46d9-86c0-8e3a5e90c63d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A17%3A02Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A16%3A16Z&ske=2026-12-21T07%3A17%3A02Z&sks=b&skv=2018-11-09&sig=0bOe2FahV9f%2FWHEMb8cfqFvzPXQMYoLdz3VTeMhytJg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTY3MywibmJmIjoxNzk3ODM1MzczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6TDntfKlgCyuzOaJELdqvUuijxRSe-7v_oVcd3xTPdA&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7188824,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:42:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_gltf.zip",
+            "size": 6674345,
+            "sha256": "d2b75fec94aa196f4fa4199f59ca03b3c93ac71f1bec745c2073c9630b4965be",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2b3dda75-084a-4913-9ddb-1e8897771213?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A19%3A04Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A18%3A41Z&ske=2026-12-21T07%3A19%3A04Z&sks=b&skv=2018-11-09&sig=QC8l2WGIswYV7vHw4svIx5KT2Dcm%2FR%2FhUR%2Fyv0OHYJM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTY3MywibmJmIjoxNzk3ODM1MzczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6TDntfKlgCyuzOaJELdqvUuijxRSe-7v_oVcd3xTPdA&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6674345,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:42:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 38,444 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.blend",
+            "size": 5890814,
+            "sha256": "d09c41cd81db5a5126886945d46bb0249aeecd5539d58ab57ec43f7427aaaeb5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/49a9f423-0db1-41f6-9b11-3919c759aece?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A16%3A38Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A15%3A59Z&ske=2026-12-21T07%3A16%3A38Z&sks=b&skv=2018-11-09&sig=h%2FUI%2ByztEhBCH%2Fc47KRECUM5BYHTwRAcHsLSG7IlrvM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTY3MywibmJmIjoxNzk3ODM1MzczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6TDntfKlgCyuzOaJELdqvUuijxRSe-7v_oVcd3xTPdA&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5890814,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:42:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 38,444 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.fbx",
+            "size": 1495100,
+            "sha256": "c2a2c55efba1d98e0ecdc6db76e8aec737eb1cfaf731ca0a3329bf549a2f76e0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8108843a-f6b2-4184-be61-609e41395349?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A23%3A56Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A23%3A55Z&ske=2026-12-21T07%3A23%3A56Z&sks=b&skv=2018-11-09&sig=O%2B7vYGbTQUMt8io%2BOu%2BdU1erjIozmViNpHpqDiesaGI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTY3NCwibmJmIjoxNzk3ODM1Mzc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gw5mnJ-zv5ZsWZ2PELylUWPhwb5pxlnxpv4i0aeukts&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1495100,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:42:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 38,444 삼각형 · UV/노멀 · mtllib sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.obj",
+            "size": 2876220,
+            "sha256": "119db0058efaaff77f4f403c7feb5a0b49cf7f4ae871b004c7a1956f0ed75a6a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/57f40b9a-13fe-44c7-b65f-535811f2a2e3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A18%3A17Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A17%3A31Z&ske=2026-12-21T07%3A18%3A17Z&sks=b&skv=2018-11-09&sig=Y1inX4p1m0FtieQ7%2FerG6vx73IlNu6XBKpL180bY78M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTY3NCwibmJmIjoxNzk3ODM1Mzc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gw5mnJ-zv5ZsWZ2PELylUWPhwb5pxlnxpv4i0aeukts&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2876220,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:42:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.mtl",
+            "size": 5660,
+            "sha256": "e654177e49cea044225a3216f5b094ee97b611e9211028ef1494bb0bbe8e2051",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fb45b831-5351-481c-b7f0-c37e470e5ebd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A23%3A39Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A22%3A51Z&ske=2026-12-21T07%3A23%3A39Z&sks=b&skv=2018-11-09&sig=rWuBdFDtp54fwApSJr%2BiMLthpIhmQ2PWI91mmRrNbFQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTY3NCwibmJmIjoxNzk3ODM1Mzc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gw5mnJ-zv5ZsWZ2PELylUWPhwb5pxlnxpv4i0aeukts&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 5660,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:42:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 38,444 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.stl",
+            "size": 1922284,
+            "sha256": "b619a44785c473633725c7820436d08f7939199643ccfff2968dc6660c6cc5d9",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8fe3775b-e71f-4655-9840-eefa0dbab38e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A32%3A56Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A32%3A46Z&ske=2026-12-21T07%3A32%3A56Z&sks=b&skv=2018-11-09&sig=R50T1M1KGr5lFE%2B6gM2OtfLneyzq%2FmL7K1Us2XQmkJY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTY3NSwibmJmIjoxNzk3ODM1Mzc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1GfadKBHdWjM4guW6x2CJ_DUjlo0Uc-WSi4zv9GEG8k&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1922284,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:42:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_textures_2k.zip",
+            "size": 6335151,
+            "sha256": "843a00d1edd6660e7a9fec7064f04d95ed8f15c06e3c48b8ab804d683f09f8e8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/86669f39-be67-43e9-934d-ffc224646cb6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A23%3A22Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A23%3A09Z&ske=2026-12-21T07%3A23%3A22Z&sks=b&skv=2018-11-09&sig=0yZ4MzDRtY50bR9XEuUdZhGSh71Od2nWgO4ZzMr%2BckQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTY3NSwibmJmIjoxNzk3ODM1Mzc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1GfadKBHdWjM4guW6x2CJ_DUjlo0Uc-WSi4zv9GEG8k&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6335151,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:42:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module/sci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_complete.zip",
+            "size": 19167055,
+            "sha256": "43332768a6fc702da80f53620a76b1e336709593791ec8896ea715a9bdd5484b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f9d6d343-2ec7-449f-ba26-26c9e40de29e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A35%3A38Z&rscd=attachment%3B+filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A35%3A11Z&ske=2026-12-21T07%3A35%3A38Z&sks=b&skv=2018-11-09&sig=XinQDNjh0lVOYae5hozfmrlXqYy%2FB1Fpk8FvJzUNoU8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNzE3NiwibmJmIjoxNzk3ODM1Mzc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Xiq-UV8eE1BksNQcCeaz2VPg4rEevMhVosRwkFAUoYk&response-content-disposition=attachment%3B%20filename%3Dsci-fi-11-sci-fi-orbital-oxygen-electrolyzer-life-support-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 19167055,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:42:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T06:42:56Z"
     },
     {
       "id": "tower-air-purifier-humidifier",
