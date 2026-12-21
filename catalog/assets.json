@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:47:47Z",
+  "updated_at": "2026-12-21T08:48:39Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -177942,6 +177942,460 @@
         ]
       },
       "updated_at": "2026-12-21T08:47:47Z"
+    },
+    {
+      "id": "japanese-ramen-shop-ticket-vending-machine-partition-counter-module",
+      "index": 107,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "일본식 라멘집 자판기·1인 칸막이 다찌 모듈",
+        "en": "Japanese Ramen Shop Ticket Vending Machine and Partitioned Counter Module"
+      },
+      "description": "일본식 라멘집 자판기·1인 칸막이 다찌 모듈(Japanese Ramen Shop Ticket Vending Machine and Partitioned Counter Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 3550 mm(그리드 2 m, 정면 -Y 개방 실내) 일본식 라멘집 자판기·1인 칸막이 다찌 모듈입니다. 크림·빨강 체크 타일 바닥과 현관 매트, 어두운 목벽·회벽 상부·상방목, 히노끼 다찌 카운터(전판·발받침·내부 선반)와 5석 1인 칸막이(기둥·판·상단·후크·메뉴 스트립), 빨간 비닐 스툴 5개, 좌석별 젓가락통·양념 트레이·물컵·오시보리, 라멘그릇 2개(국물·면·차슈·계란·노리·파 고명)·그릇 더미·물피처·타레병, 오픈 주방(돈코츠 육수 솥·국자·테보 4기 면솥·스테인리스 조리대·차슈 도마·그릇·머그 선반·후드·덕트·걸이 봉 한제기), 입구의 食券機 티켓 자판기(버튼 패널·동전/지폐구·반환 레버·배출구·동전함), 인디고 노렌 4폭과 「ラーメン」 글자, 빨간 등롱 3기, 후벽 메뉴판(ui_ramen)·목패 5장·네온 간판, 우산통·대기 벤치·물 선반·쓰레기통·포스터·비상구등·CCTV가 포함됩니다. 크기 8.000 x 8.010 x 3.550 m · 삼각형 74,262개 · 오브젝트 324개 · 재질 40개 · PBR 텍스처 16세트(ad_poster·brass_brushed·castcrete·ceramic·chrome·hinoki_wood·leaf·machiya_plaster·machiya_wood·porcelain·ramen_tile·steel_brushed·ticket_panel·twill·ui_ramen·wood_lacquer). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 일본 라멘집·다찌 카운터 실내 시각화, 티켓 자판기 식당 연출, 요리·식당 시뮬레이션 배경 용도로 사용할 수 있습니다.",
+      "tags": [
+        "라멘집",
+        "라멘",
+        "다찌",
+        "카운터",
+        "칸막이",
+        "자판기",
+        "식권기",
+        "노렌",
+        "등롱",
+        "돈코츠",
+        "일본풍",
+        "모듈형",
+        "Ramen Shop",
+        "Ticket Vending Machine",
+        "Partition Counter",
+        "Datchi",
+        "Noren",
+        "Lantern",
+        "Tonkotsu",
+        "Japanese",
+        "Restaurant",
+        "Interior",
+        "Modular",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/japanese-ramen-shop-ticket-vending-machine-partition-counter-module",
+      "previews": [],
+      "specs": {
+        "triangles": 74262,
+        "objects": 324,
+        "materials": 40,
+        "dimensions_mm": [
+          8000,
+          8010,
+          3550
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "ad_poster",
+          "brass_brushed",
+          "castcrete",
+          "ceramic",
+          "chrome",
+          "hinoki_wood",
+          "leaf",
+          "machiya_plaster",
+          "machiya_wood",
+          "porcelain",
+          "ramen_tile",
+          "steel_brushed",
+          "ticket_panel",
+          "twill",
+          "ui_ramen",
+          "wood_lacquer"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module",
+        "release_id": 490920576,
+        "title": "일본식 라멘집 자판기·1인 칸막이 다찌 모듈 (Japanese Ramen Shop Ticket Vending Machine and Partitioned Counter Module) — 원본 74,262 tris · 2K PBR",
+        "published_at": "2026-12-21T08:48:07Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 74,262 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.glb",
+          "size": 10105124,
+          "sha256": "2dbd2061ea9ecae16666dc16bc470540b6f73cb1fad243bc63ba6b31c9826e69",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fc90ab8b-f94b-483b-b39f-c43e8cf5e29a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A44%3A19Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A45Z&ske=2026-12-21T09%3A44%3A19Z&sks=b&skv=2018-11-09&sig=Vfh3a25yrykAk65t%2B7zvYcflUkHWlIBAJ2BGqnF8f%2Bs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzIxNCwibmJmIjoxNzk3ODQyOTE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.G69OCIgFkoXZFEEfZ4nWD4iRTt-mEz4f2Nu2ArCKyEw&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 10105124,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:48:33Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_gltf.zip",
+          "size": 8183377,
+          "sha256": "3b012019d5582e0b57acc2798939126468694caf97905d9511dc2e8acc322993",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/30105fb2-a2de-48cb-b672-0bd8a6505588?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A44%3A52Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A44%3A17Z&ske=2026-12-21T09%3A44%3A52Z&sks=b&skv=2018-11-09&sig=jQXmK9nwOhyn8PJ37i7kUH1brxAJODHRCeN5EPDKqYk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzIxNCwibmJmIjoxNzk3ODQyOTE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.G69OCIgFkoXZFEEfZ4nWD4iRTt-mEz4f2Nu2ArCKyEw&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 8183377,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:48:34Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 74,262 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.blend",
+          "size": 7812450,
+          "sha256": "b7109bbc2d02d3cc11e2bd911c574903abb90961b8bd9b621774386303b63e2b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ecf77162-84e0-43b6-b459-17e376f35cb3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A50Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A39%3A56Z&ske=2026-12-21T09%3A40%3A50Z&sks=b&skv=2018-11-09&sig=2BW52JSzFlN7QgqsB3%2FTCfG7IiFqG5WDdIZOgQaAdmY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzIxNSwibmJmIjoxNzk3ODQyOTE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.74QVdGfu3ZfwHankTVYX6gCVpUThHKwrvEyH1h_tUzw&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 7812450,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:48:35Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 74,262 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.fbx",
+          "size": 2268268,
+          "sha256": "be407b80a1cf73951dde9b590d6e858493bb0f706dfa6fa46abac7214864415f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9f6a411e-5152-4e16-a04a-a9c8d80b9edf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A18Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A43Z&ske=2026-12-21T09%3A41%3A18Z&sks=b&skv=2018-11-09&sig=pgcAqNXFwEPJ2FQCnhvFQV8YKggH7%2B1k9DlUzDiukPE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzIxNiwibmJmIjoxNzk3ODQyOTE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HS1cu_aPrWuILAZN4AnnPLrcU0CXes3gzJMUiQjKi-0&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2268268,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:48:35Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 74,262 삼각형 · UV/노멀 · mtllib arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.obj",
+          "size": 5698741,
+          "sha256": "963980a44974e0255993aea67e12b5d4b263ec7ba7df0575d00ef32e0c1a86f6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/acbed448-c72e-4bb5-9184-d9a1b0dc70b5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A34Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A39%3A56Z&ske=2026-12-21T09%3A40%3A34Z&sks=b&skv=2018-11-09&sig=Z%2BE8jC57PDLp8%2FGf2RXYogeY4snPcs4SA2bwkSCmSY8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzIxNiwibmJmIjoxNzk3ODQyOTE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HS1cu_aPrWuILAZN4AnnPLrcU0CXes3gzJMUiQjKi-0&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 5698741,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:48:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.mtl",
+          "size": 7748,
+          "sha256": "de01a3f606a3487e68f992bc04797e2a69e892f58e5b25bb04474aba59e2f738",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c2d88556-1d44-4309-b276-44156bf95765?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A14Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A56Z&ske=2026-12-21T09%3A41%3A14Z&sks=b&skv=2018-11-09&sig=zy6dbwdnCFYKilq5Y12Egr%2BVxW85cFmU6hYOxTMGTAs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzIxNywibmJmIjoxNzk3ODQyOTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.08UvihhXFNIxIY-VIerKtTPa2E-6JAbAxQtCxGZBEIE&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 7748,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:48:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 74,262 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.stl",
+          "size": 3713184,
+          "sha256": "5bf5c7e817962b35b6c243d64d01dff12c931e1f083e7de9edc231904bec0d64",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1ad8a2fb-5a53-4c87-997c-22315345c998?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A48Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A14Z&ske=2026-12-21T09%3A40%3A48Z&sks=b&skv=2018-11-09&sig=yeumo9VgvNiOZGkDXtzi%2FxhYYLOxiT0S8EgUMec7ZdQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzIxNywibmJmIjoxNzk3ODQyOTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.08UvihhXFNIxIY-VIerKtTPa2E-6JAbAxQtCxGZBEIE&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3713184,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:48:37Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_textures_2k.zip",
+          "size": 7477574,
+          "sha256": "895bd6b4d646f8cca8569462e57dd4c10bf487d0ba5529aad9c3eb7fb2601c95",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d1e79373-41eb-4d24-a781-15114a21a41d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A25Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A41%3A00Z&ske=2026-12-21T09%3A41%3A25Z&sks=b&skv=2018-11-09&sig=gKh57fCXF72y9Tl0pIzC3CgWACVkp7N7kRrGiemBLUs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzIxOCwibmJmIjoxNzk3ODQyOTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.S4pSUgs6Qjr13UChPgl8OmGSRGRvzhrJwrei6CPNvng&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7477574,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:48:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_complete.zip",
+          "size": 26049747,
+          "sha256": "edf457ebd41f6db687f3d74a9044f28d6ae4e0d9be154df99a1951af06bb955a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/74dec1d0-52ee-4a9c-9a08-2c4cde699f17?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A44%3A23Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A44%3A17Z&ske=2026-12-21T09%3A44%3A23Z&sks=b&skv=2018-11-09&sig=leHjjKcSqounp290ljML7RCBumeOESMy4yqvxoC27uY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDcxOCwibmJmIjoxNzk3ODQyOTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0KSiOWmRGlsONS9jHBF7bFm8fV7qcxz8L-ghFGM2oog&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 26049747,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:48:38Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 74,262 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.glb",
+            "size": 10105124,
+            "sha256": "2dbd2061ea9ecae16666dc16bc470540b6f73cb1fad243bc63ba6b31c9826e69",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fc90ab8b-f94b-483b-b39f-c43e8cf5e29a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A44%3A19Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A45Z&ske=2026-12-21T09%3A44%3A19Z&sks=b&skv=2018-11-09&sig=Vfh3a25yrykAk65t%2B7zvYcflUkHWlIBAJ2BGqnF8f%2Bs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzIxNCwibmJmIjoxNzk3ODQyOTE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.G69OCIgFkoXZFEEfZ4nWD4iRTt-mEz4f2Nu2ArCKyEw&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 10105124,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:48:33Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_gltf.zip",
+            "size": 8183377,
+            "sha256": "3b012019d5582e0b57acc2798939126468694caf97905d9511dc2e8acc322993",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/30105fb2-a2de-48cb-b672-0bd8a6505588?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A44%3A52Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A44%3A17Z&ske=2026-12-21T09%3A44%3A52Z&sks=b&skv=2018-11-09&sig=jQXmK9nwOhyn8PJ37i7kUH1brxAJODHRCeN5EPDKqYk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzIxNCwibmJmIjoxNzk3ODQyOTE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.G69OCIgFkoXZFEEfZ4nWD4iRTt-mEz4f2Nu2ArCKyEw&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 8183377,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:48:34Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 74,262 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.blend",
+            "size": 7812450,
+            "sha256": "b7109bbc2d02d3cc11e2bd911c574903abb90961b8bd9b621774386303b63e2b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ecf77162-84e0-43b6-b459-17e376f35cb3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A50Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A39%3A56Z&ske=2026-12-21T09%3A40%3A50Z&sks=b&skv=2018-11-09&sig=2BW52JSzFlN7QgqsB3%2FTCfG7IiFqG5WDdIZOgQaAdmY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzIxNSwibmJmIjoxNzk3ODQyOTE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.74QVdGfu3ZfwHankTVYX6gCVpUThHKwrvEyH1h_tUzw&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 7812450,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:48:35Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 74,262 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.fbx",
+            "size": 2268268,
+            "sha256": "be407b80a1cf73951dde9b590d6e858493bb0f706dfa6fa46abac7214864415f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9f6a411e-5152-4e16-a04a-a9c8d80b9edf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A18Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A43Z&ske=2026-12-21T09%3A41%3A18Z&sks=b&skv=2018-11-09&sig=pgcAqNXFwEPJ2FQCnhvFQV8YKggH7%2B1k9DlUzDiukPE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzIxNiwibmJmIjoxNzk3ODQyOTE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HS1cu_aPrWuILAZN4AnnPLrcU0CXes3gzJMUiQjKi-0&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2268268,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:48:35Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 74,262 삼각형 · UV/노멀 · mtllib arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.obj",
+            "size": 5698741,
+            "sha256": "963980a44974e0255993aea67e12b5d4b263ec7ba7df0575d00ef32e0c1a86f6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/acbed448-c72e-4bb5-9184-d9a1b0dc70b5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A34Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A39%3A56Z&ske=2026-12-21T09%3A40%3A34Z&sks=b&skv=2018-11-09&sig=Z%2BE8jC57PDLp8%2FGf2RXYogeY4snPcs4SA2bwkSCmSY8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzIxNiwibmJmIjoxNzk3ODQyOTE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.HS1cu_aPrWuILAZN4AnnPLrcU0CXes3gzJMUiQjKi-0&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 5698741,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:48:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.mtl",
+            "size": 7748,
+            "sha256": "de01a3f606a3487e68f992bc04797e2a69e892f58e5b25bb04474aba59e2f738",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c2d88556-1d44-4309-b276-44156bf95765?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A14Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A56Z&ske=2026-12-21T09%3A41%3A14Z&sks=b&skv=2018-11-09&sig=zy6dbwdnCFYKilq5Y12Egr%2BVxW85cFmU6hYOxTMGTAs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzIxNywibmJmIjoxNzk3ODQyOTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.08UvihhXFNIxIY-VIerKtTPa2E-6JAbAxQtCxGZBEIE&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 7748,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:48:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 74,262 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.stl",
+            "size": 3713184,
+            "sha256": "5bf5c7e817962b35b6c243d64d01dff12c931e1f083e7de9edc231904bec0d64",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1ad8a2fb-5a53-4c87-997c-22315345c998?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A48Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A14Z&ske=2026-12-21T09%3A40%3A48Z&sks=b&skv=2018-11-09&sig=yeumo9VgvNiOZGkDXtzi%2FxhYYLOxiT0S8EgUMec7ZdQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzIxNywibmJmIjoxNzk3ODQyOTE3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.08UvihhXFNIxIY-VIerKtTPa2E-6JAbAxQtCxGZBEIE&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3713184,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:48:37Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_textures_2k.zip",
+            "size": 7477574,
+            "sha256": "895bd6b4d646f8cca8569462e57dd4c10bf487d0ba5529aad9c3eb7fb2601c95",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d1e79373-41eb-4d24-a781-15114a21a41d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A25Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A41%3A00Z&ske=2026-12-21T09%3A41%3A25Z&sks=b&skv=2018-11-09&sig=gKh57fCXF72y9Tl0pIzC3CgWACVkp7N7kRrGiemBLUs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzIxOCwibmJmIjoxNzk3ODQyOTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.S4pSUgs6Qjr13UChPgl8OmGSRGRvzhrJwrei6CPNvng&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7477574,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:48:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module/arch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_complete.zip",
+            "size": 26049747,
+            "sha256": "edf457ebd41f6db687f3d74a9044f28d6ae4e0d9be154df99a1951af06bb955a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/74dec1d0-52ee-4a9c-9a08-2c4cde699f17?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A44%3A23Z&rscd=attachment%3B+filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A44%3A17Z&ske=2026-12-21T09%3A44%3A23Z&sks=b&skv=2018-11-09&sig=leHjjKcSqounp290ljML7RCBumeOESMy4yqvxoC27uY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDcxOCwibmJmIjoxNzk3ODQyOTE4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0KSiOWmRGlsONS9jHBF7bFm8fV7qcxz8L-ghFGM2oog&response-content-disposition=attachment%3B%20filename%3Darch-107-japanese-ramen-shop-ticket-vending-machine-partition-counter-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 26049747,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:48:38Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T08:48:39Z"
     }
   ],
   "modular_standard": {
