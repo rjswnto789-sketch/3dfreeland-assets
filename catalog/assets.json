@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T04:46:15Z",
+  "updated_at": "2026-12-21T04:46:56Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -38980,6 +38980,457 @@
         ],
         "schema": "schema/medieval-castle-gatehouse-drawbridge-module.json"
       }
+    },
+    {
+      "id": "sci-fi-spaceship-emergency-medbay-surgical-robot-module",
+      "index": 10,
+      "category": "sci-fi",
+      "category_ko": "SF",
+      "name": {
+        "ko": "SF 우주선 응급의무실·수술 로봇 베이 모듈",
+        "en": "Sci-Fi Spaceship Emergency Medbay and Surgical Robot Bay Module"
+      },
+      "description": "SF 우주선 응급의무실·수술 로봇 베이 모듈(Sci-Fi Spaceship Emergency Medbay and Surgical Robot Bay Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 3660 mm(그리드 2 m, 정면 -Y 개방 실내) SF 우주선 응급의무실·수술 로봇 베이 모듈입니다. 흰색 의료 패널 벽(시안 발광 띠·걸레받이)과 무균 바닥(안전선·녹색 무균 구역선), 천장 패널·들보·조명바, 입구 생체 스캔 아치(BIO-SCAN·센서 박스·발광 스트립), 중앙 수술대(승강주·프레임·3분할 매트·머리받침·사이드레일·환자 스트랩), 천장 수술등 링(발광링·렌즈 6개·허브·보조등), 천장 레일 위 다관절 수술 로봇 암 2기(캐리지·상완·전완·손목·수술 기구·집게·카메라·케이블), 기구대 트레이·수술 기구·거즈 용기, 마취 카트(서랍 4개·모니터·화면·인공호흡기·산소 실린더), 수액대(수액 백 2개·인퓨전 펌프), 후면 대형 상태판(심전도·72 BPM·98%·36.6°C), 약품장(유리문·약병 32개), 의료 콘솔·원심분리기·검체 튜브, 방호복 락커 3칸(흰·노랑 방호복·바이저), 산소탱크 3기, 응급카트(제세동기·패들), 시료 냉장고(발광 바이알), 소독 싱크·소독액 디스펜서, 의사 스툴·기구 트롤리·날카로운 폐기물함·AED 함·「MEDBAY 02 응급의무실」 간판·녹십자 표시등이 포함됩니다. 크기 8.000 x 8.010 x 3.660 m · 삼각형 56,942개 · 오브젝트 349개 · 재질 36개 · PBR 텍스처 13세트(alu_brushed·castcrete·grate·hazardstripe·insul_panel·lab_floor·med_pod·polcrete·scifi_panel·screen_vital·steel_brushed·ui_console·ui_medbay). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 SF 우주선·의료시설 게임 배경, 수술실 시나리오, 사이버펑크 병원 연출 용도로 사용할 수 있습니다.",
+      "tags": [
+        "SF",
+        "우주선",
+        "의무실",
+        "수술실",
+        "수술로봇",
+        "수술등",
+        "메드베이",
+        "모니터",
+        "약품장",
+        "격리",
+        "미래",
+        "모듈형",
+        "Sci-Fi",
+        "Spaceship",
+        "Medbay",
+        "Surgical Robot",
+        "Operating Light",
+        "Surgical Table",
+        "Monitor",
+        "Pharmacy",
+        "Sterile",
+        "Hospital",
+        "Futuristic",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-spaceship-emergency-medbay-surgical-robot-module",
+      "previews": [],
+      "specs": {
+        "triangles": 56942,
+        "objects": 349,
+        "materials": 36,
+        "dimensions_mm": [
+          8000,
+          8010,
+          3660
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "castcrete",
+          "grate",
+          "hazardstripe",
+          "insul_panel",
+          "lab_floor",
+          "med_pod",
+          "polcrete",
+          "scifi_panel",
+          "screen_vital",
+          "steel_brushed",
+          "ui_console",
+          "ui_medbay"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module",
+        "release_id": 490715514,
+        "title": "SF 우주선 응급의무실·수술 로봇 베이 모듈 (Sci-Fi Spaceship Emergency Medbay and Surgical Robot Bay Module) — 원본 56,942 tris · 2K PBR",
+        "published_at": "2026-12-21T04:46:32Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 56,942 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.glb",
+          "size": 7345312,
+          "sha256": "6568c59764a5440eae5e12b21ebb084bdc366445a6fc0beac1bd461360b970e5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/78e59b9e-2de5-4a53-bada-81f671824630?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A20%3A03Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A19%3A42Z&ske=2026-12-21T05%3A20%3A03Z&sks=b&skv=2018-11-09&sig=EgF3qSHhkVH8FfeujPR02xTIxCi%2Bixz09hxqCiU%2BkH0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODcxMywibmJmIjoxNzk3ODI4NDEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.WaCCiW8fmmxMjCoSe0HazHTfgd9MW6vUzA1NnorcQpI&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7345312,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_gltf.zip",
+          "size": 6596579,
+          "sha256": "d5ed4df44e8a757ef4cad00056c710f7ee6a78a4fa524cc0f46d23c13f7ef87a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d44093cd-5f28-489b-b1a0-13ab21ca9347?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A36%3A32Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A36%3A01Z&ske=2026-12-21T05%3A36%3A32Z&sks=b&skv=2018-11-09&sig=C9cVMyBhbCMbxmrjweaLKDoHV%2FWDoB4xH1Ehfg3QBGM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODcxNCwibmJmIjoxNzk3ODI4NDE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pbYxf3A8HeKPYFc55ZKdIIILA24EZflmnuvXzlr4b8Y&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6596579,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 56,942 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.blend",
+          "size": 5982139,
+          "sha256": "44761cae4a228293f68424740492669432c50f03f07f331c9bf1becc486dba0b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a0224370-3b17-42b1-9cd4-d69b31502750?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A46%3A04Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A45%3A13Z&ske=2026-12-21T05%3A46%3A04Z&sks=b&skv=2018-11-09&sig=27POHWMcz6dLOl0hXst8NkK3LseaMwr9J6QeYDU8raQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODcxNCwibmJmIjoxNzk3ODI4NDE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pbYxf3A8HeKPYFc55ZKdIIILA24EZflmnuvXzlr4b8Y&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5982139,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 56,942 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.fbx",
+          "size": 1849196,
+          "sha256": "0de27a4593c59cb1790cae91e010efc774e05945cb41dc4fa91e83768bba9986",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/03425bae-e0b8-4e45-bc4d-fcf95856e1a7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A22%3A44Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A22%3A05Z&ske=2026-12-21T05%3A22%3A44Z&sks=b&skv=2018-11-09&sig=2DQDh6xKhZ4t%2FyNiV9KCzBqJt1CgEicfOUmf%2Fyhh3RM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODcxNCwibmJmIjoxNzk3ODI4NDE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pbYxf3A8HeKPYFc55ZKdIIILA24EZflmnuvXzlr4b8Y&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1849196,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 56,942 삼각형 · UV/노멀 · mtllib sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.obj",
+          "size": 4060784,
+          "sha256": "40d4126ec7f51597a419c53366fabd53db5aaf84506e964f55ff4cf019969386",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7ab9e7aa-faa3-4ad1-8b26-4e86ced0f8d1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A32%3A00Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A31%3A24Z&ske=2026-12-21T05%3A32%3A00Z&sks=b&skv=2018-11-09&sig=Wd%2BzbhQ%2FgsZCIgmDiK4tYeSpm0AwnDpMi4mLToN5ilo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODcxNSwibmJmIjoxNzk3ODI4NDE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ul1NjLrDAoc9PaIVv0hNJXoeq68VFxZrAEsc__1Q2ss&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4060784,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.mtl",
+          "size": 6814,
+          "sha256": "f12d048815233c4246df7d63c6b6b75ca57e05dc45a0daf9972085c77df6741d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/40b9ad1f-c697-4f85-94ee-fc379cfbc936?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A26%3A01Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A25%3A45Z&ske=2026-12-21T05%3A26%3A01Z&sks=b&skv=2018-11-09&sig=cbekV1Z5gSPPd9DUUlu4IsfNfdpfuvGwII1obhQyaB0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODcxNSwibmJmIjoxNzk3ODI4NDE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ul1NjLrDAoc9PaIVv0hNJXoeq68VFxZrAEsc__1Q2ss&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6814,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 56,942 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.stl",
+          "size": 2847184,
+          "sha256": "4a48f87f0329723dcfbbae1042a2b2565f1dd2f7cfe29760e5c40de5c6ad897f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dd4ce386-ca93-4d95-846b-4ff220d0f76a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A26%3A01Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A25%3A59Z&ske=2026-12-21T05%3A26%3A01Z&sks=b&skv=2018-11-09&sig=yq2QcKWbmNUUfi7C%2BbWv%2BEJLsgqXWvx1Qn4YYpXCQTI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODcxNSwibmJmIjoxNzk3ODI4NDE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ul1NjLrDAoc9PaIVv0hNJXoeq68VFxZrAEsc__1Q2ss&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2847184,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_textures_2k.zip",
+          "size": 6076920,
+          "sha256": "1c048548c04c8d88d08b6eedb5a680e0a1b50f976f0edbe370dfc14a859b7538",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/119f1643-661d-409f-8204-84d581b1af06?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A32%3A13Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A32%3A05Z&ske=2026-12-21T05%3A32%3A13Z&sks=b&skv=2018-11-09&sig=FRDoGzJD%2FTq8iwLy9CP4FXp4ZFqroTkEbumvr%2FOjkOE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODcxNiwibmJmIjoxNzk3ODI4NDE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lJf1zCdL5O4rUoaVDgV8-F4cPgOPljufWviYz08xjNM&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6076920,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_complete.zip",
+          "size": 20011539,
+          "sha256": "78e5704f1088c4b8700ac62d852b89cc2901a24267365f81d8b91c46c1ab8b4b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/59eb959b-6813-4209-924b-0bfd5ead65e0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A21%3A27Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A20%3A43Z&ske=2026-12-21T05%3A21%3A27Z&sks=b&skv=2018-11-09&sig=uFl6UdXKPd7LxPY4VDpLsYbkgBZii2k2g%2FqKDB5AFwI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzMDIxNiwibmJmIjoxNzk3ODI4NDE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2u38flWUoByMGIbGqA2Qm6lsiRAYNIuk7UvRwuWFcy8&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 20011539,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 56,942 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.glb",
+            "size": 7345312,
+            "sha256": "6568c59764a5440eae5e12b21ebb084bdc366445a6fc0beac1bd461360b970e5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/78e59b9e-2de5-4a53-bada-81f671824630?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A20%3A03Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A19%3A42Z&ske=2026-12-21T05%3A20%3A03Z&sks=b&skv=2018-11-09&sig=EgF3qSHhkVH8FfeujPR02xTIxCi%2Bixz09hxqCiU%2BkH0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODcxMywibmJmIjoxNzk3ODI4NDEzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.WaCCiW8fmmxMjCoSe0HazHTfgd9MW6vUzA1NnorcQpI&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7345312,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_gltf.zip",
+            "size": 6596579,
+            "sha256": "d5ed4df44e8a757ef4cad00056c710f7ee6a78a4fa524cc0f46d23c13f7ef87a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d44093cd-5f28-489b-b1a0-13ab21ca9347?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A36%3A32Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A36%3A01Z&ske=2026-12-21T05%3A36%3A32Z&sks=b&skv=2018-11-09&sig=C9cVMyBhbCMbxmrjweaLKDoHV%2FWDoB4xH1Ehfg3QBGM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODcxNCwibmJmIjoxNzk3ODI4NDE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pbYxf3A8HeKPYFc55ZKdIIILA24EZflmnuvXzlr4b8Y&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6596579,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 56,942 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.blend",
+            "size": 5982139,
+            "sha256": "44761cae4a228293f68424740492669432c50f03f07f331c9bf1becc486dba0b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a0224370-3b17-42b1-9cd4-d69b31502750?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A46%3A04Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A45%3A13Z&ske=2026-12-21T05%3A46%3A04Z&sks=b&skv=2018-11-09&sig=27POHWMcz6dLOl0hXst8NkK3LseaMwr9J6QeYDU8raQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODcxNCwibmJmIjoxNzk3ODI4NDE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pbYxf3A8HeKPYFc55ZKdIIILA24EZflmnuvXzlr4b8Y&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5982139,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 56,942 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.fbx",
+            "size": 1849196,
+            "sha256": "0de27a4593c59cb1790cae91e010efc774e05945cb41dc4fa91e83768bba9986",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/03425bae-e0b8-4e45-bc4d-fcf95856e1a7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A22%3A44Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A22%3A05Z&ske=2026-12-21T05%3A22%3A44Z&sks=b&skv=2018-11-09&sig=2DQDh6xKhZ4t%2FyNiV9KCzBqJt1CgEicfOUmf%2Fyhh3RM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODcxNCwibmJmIjoxNzk3ODI4NDE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pbYxf3A8HeKPYFc55ZKdIIILA24EZflmnuvXzlr4b8Y&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1849196,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 56,942 삼각형 · UV/노멀 · mtllib sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.obj",
+            "size": 4060784,
+            "sha256": "40d4126ec7f51597a419c53366fabd53db5aaf84506e964f55ff4cf019969386",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7ab9e7aa-faa3-4ad1-8b26-4e86ced0f8d1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A32%3A00Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A31%3A24Z&ske=2026-12-21T05%3A32%3A00Z&sks=b&skv=2018-11-09&sig=Wd%2BzbhQ%2FgsZCIgmDiK4tYeSpm0AwnDpMi4mLToN5ilo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODcxNSwibmJmIjoxNzk3ODI4NDE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ul1NjLrDAoc9PaIVv0hNJXoeq68VFxZrAEsc__1Q2ss&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4060784,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.mtl",
+            "size": 6814,
+            "sha256": "f12d048815233c4246df7d63c6b6b75ca57e05dc45a0daf9972085c77df6741d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/40b9ad1f-c697-4f85-94ee-fc379cfbc936?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A26%3A01Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A25%3A45Z&ske=2026-12-21T05%3A26%3A01Z&sks=b&skv=2018-11-09&sig=cbekV1Z5gSPPd9DUUlu4IsfNfdpfuvGwII1obhQyaB0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODcxNSwibmJmIjoxNzk3ODI4NDE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ul1NjLrDAoc9PaIVv0hNJXoeq68VFxZrAEsc__1Q2ss&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6814,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 56,942 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.stl",
+            "size": 2847184,
+            "sha256": "4a48f87f0329723dcfbbae1042a2b2565f1dd2f7cfe29760e5c40de5c6ad897f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dd4ce386-ca93-4d95-846b-4ff220d0f76a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A26%3A01Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A25%3A59Z&ske=2026-12-21T05%3A26%3A01Z&sks=b&skv=2018-11-09&sig=yq2QcKWbmNUUfi7C%2BbWv%2BEJLsgqXWvx1Qn4YYpXCQTI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODcxNSwibmJmIjoxNzk3ODI4NDE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ul1NjLrDAoc9PaIVv0hNJXoeq68VFxZrAEsc__1Q2ss&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2847184,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_textures_2k.zip",
+            "size": 6076920,
+            "sha256": "1c048548c04c8d88d08b6eedb5a680e0a1b50f976f0edbe370dfc14a859b7538",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/119f1643-661d-409f-8204-84d581b1af06?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A32%3A13Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A32%3A05Z&ske=2026-12-21T05%3A32%3A13Z&sks=b&skv=2018-11-09&sig=FRDoGzJD%2FTq8iwLy9CP4FXp4ZFqroTkEbumvr%2FOjkOE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODcxNiwibmJmIjoxNzk3ODI4NDE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lJf1zCdL5O4rUoaVDgV8-F4cPgOPljufWviYz08xjNM&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6076920,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_complete.zip",
+            "size": 20011539,
+            "sha256": "78e5704f1088c4b8700ac62d852b89cc2901a24267365f81d8b91c46c1ab8b4b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/59eb959b-6813-4209-924b-0bfd5ead65e0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A21%3A27Z&rscd=attachment%3B+filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A20%3A43Z&ske=2026-12-21T05%3A21%3A27Z&sks=b&skv=2018-11-09&sig=uFl6UdXKPd7LxPY4VDpLsYbkgBZii2k2g%2FqKDB5AFwI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzMDIxNiwibmJmIjoxNzk3ODI4NDE2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2u38flWUoByMGIbGqA2Qm6lsiRAYNIuk7UvRwuWFcy8&response-content-disposition=attachment%3B%20filename%3Dsci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 20011539,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T04:46:56Z"
     },
     {
       "id": "kitchen-induction-range-hood",
