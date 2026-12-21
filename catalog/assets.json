@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T01:09:02Z",
+  "updated_at": "2026-12-21T01:09:37Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -30812,6 +30812,460 @@
         ]
       },
       "updated_at": "2026-12-21T01:07:43Z"
+    },
+    {
+      "id": "sci-fi-warp-core-reactor-control-module",
+      "index": 8,
+      "category": "sci-fi",
+      "category_ko": "SF",
+      "name": {
+        "ko": "SF 워프 코어·원자로 제어실 모듈",
+        "en": "Sci-Fi Warp Core and Reactor Control Room Module"
+      },
+      "description": "SF 워프 코어·원자로 제어실 모듈(Sci-Fi Warp Core and Reactor Control Room Module) — Free 3D Model · Free 3D Asset. 8000 x 8005 x 4274 mm(그리드 2 m, -Y 개방 실내) SF 워프 코어·원자로 제어실 모듈입니다. SF 패널 바닥(발광 유도선), 패널 벽·리브·발광 띠, 부분 천장·발광 바·전면 기둥, 워프 코어 원자로(그레이트 워크웨이·안전 줄무늬 기단·발광 링·플라즈마 코어(warp_plasma)·유리 격납관·자기장 링 4개와 클램프·스트럿 4기·콜렉터 돔·냉각 파이프·냉각 탱크 2기), 중앙 지휘 콘솔(화면 3면 ui_console·ui_viewscreen·ui_power·발광 키보드·트랙볼)과 조종석 2기, 좌우 보조 콘솔 2기(ui_monitor·ui_lab·ui_cyber·ui_smartbench)와 조종석 2기, 후벽 상태월 3면·상태등·\"REACTOR STATUS\", 격벽문(안전띠), 장비 캐비닛 3대, 벽면 파이프, 경보등이 포함됩니다. 크기 8.000 x 8.005 x 4.274 m · 삼각형 33,414개 · 오브젝트 346개 · 재질 29개 · PBR 텍스처 16세트(castcrete·cyber_wall·grate·hazardstripe·lab_panel·scifi_floor·scifi_panel·steel_brushed·ui_console·ui_cyber·ui_lab·ui_monitor·ui_power·ui_smartbench·ui_viewscreen·warp_plasma). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-08-sci-fi-warp-core-reactor-control-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 SF 우주선·원자로 제어실 게임 배경, VR SF 공간, 사이버펑크 시각화 용도로 사용할 수 있습니다.",
+      "tags": [
+        "SF",
+        "워프코어",
+        "원자로",
+        "제어실",
+        "플라즈마",
+        "콘솔",
+        "냉각탱크",
+        "우주선",
+        "사이버",
+        "발광",
+        "계기판",
+        "모듈형",
+        "Sci-Fi",
+        "Warp Core",
+        "Reactor",
+        "Control Room",
+        "Plasma",
+        "Console",
+        "Coolant Tank",
+        "Hologram",
+        "Spaceship",
+        "Futuristic",
+        "Cyber",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-warp-core-reactor-control-module",
+      "previews": [],
+      "specs": {
+        "triangles": 33414,
+        "objects": 346,
+        "materials": 29,
+        "dimensions_mm": [
+          8000,
+          8005,
+          4274
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "castcrete",
+          "cyber_wall",
+          "grate",
+          "hazardstripe",
+          "lab_panel",
+          "scifi_floor",
+          "scifi_panel",
+          "steel_brushed",
+          "ui_console",
+          "ui_cyber",
+          "ui_lab",
+          "ui_monitor",
+          "ui_power",
+          "ui_smartbench",
+          "ui_viewscreen",
+          "warp_plasma"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "sci-fi-08-sci-fi-warp-core-reactor-control-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-08-sci-fi-warp-core-reactor-control-module",
+        "release_id": 490568581,
+        "title": "SF 워프 코어·원자로 제어실 모듈 (Sci-Fi Warp Core and Reactor Control Room Module) — 원본 33,414 tris · 2K PBR",
+        "published_at": "2026-12-21T01:09:15Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 33,414 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module.glb",
+          "size": 6925564,
+          "sha256": "c5ad3f72600a0cd9fab4773bb6bb7aae6a4eb65406f29b6bad80a15673504d38",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/941dbfd9-7352-4a27-9e12-8634ecf0b8f1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A44Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A31Z&ske=2026-12-21T01%3A56%3A44Z&sks=b&skv=2018-11-09&sig=4QkaCLD5eDf%2B7%2B2lnaElWu%2F0Ca2wzPaBSFHz1C2Lji4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY3NCwibmJmIjoxNzk3ODE1Mzc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4rs3JxRBnaQvSiig2rcxRaYr3lHRz6q_BrpJl2IByTg&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6925564,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:09:34Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module_gltf.zip",
+          "size": 5515403,
+          "sha256": "0b20822779d5d50e087fd44e11125cd28c5c1deaee7780def985c1c6c6d5eab8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/13a39c6f-91af-4d3e-88f1-4b2006852f7b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A09Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A26Z&ske=2026-12-21T01%3A57%3A09Z&sks=b&skv=2018-11-09&sig=JktFTGRqbnK726I%2FkhOqU4iRY%2FvaN3GL35BiPg20qcQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY3NCwibmJmIjoxNzk3ODE1Mzc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4rs3JxRBnaQvSiig2rcxRaYr3lHRz6q_BrpJl2IByTg&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5515403,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:09:34Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 33,414 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module.blend",
+          "size": 5393129,
+          "sha256": "886f490b14b93453f823a669a9f3b991ad04539f6488e66723892c5a41459a7e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/38b779c8-dd34-4c0f-98cc-85f0d8269a0a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A04Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A22Z&ske=2026-12-21T01%3A57%3A04Z&sks=b&skv=2018-11-09&sig=zhLG7%2Fu0HZQ%2BEW%2By0vLsJoCbLro%2BQS0%2FMJda2ijoSqs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY3NSwibmJmIjoxNzk3ODE1Mzc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RWcGXRAEV3DyAYm4-S-ZeToIiFdOmQqUJ_XlviU2lts&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5393129,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:09:34Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 33,414 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module.fbx",
+          "size": 1503500,
+          "sha256": "d0307d5ab240559fca84cb918ab9ee8988b6dd801cab70a6d83664c3a415ca0a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e0685fb4-b063-4551-ac66-4427f1fd8feb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A27Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A31Z&ske=2026-12-21T01%3A57%3A27Z&sks=b&skv=2018-11-09&sig=G6zY9cO%2F4WYDJuG9bJaN7iY6Y5s58M6KT6ta3xeAgtg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY3NSwibmJmIjoxNzk3ODE1Mzc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RWcGXRAEV3DyAYm4-S-ZeToIiFdOmQqUJ_XlviU2lts&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1503500,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:09:35Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 33,414 삼각형 · UV/노멀 · mtllib sci-fi-08-sci-fi-warp-core-reactor-control-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module.obj",
+          "size": 2692609,
+          "sha256": "297d80ebc83f6f2fdaea19a3089ad37908a5e70f2316e356e95ef91e145d5244",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5f26cee4-9d38-4ea3-80f8-0dc5a690dc05?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A06Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A55%3A52Z&ske=2026-12-21T01%3A56%3A06Z&sks=b&skv=2018-11-09&sig=8Uc%2FWnnRqeNgPe%2F7smE1wlhMCwwfkURumRlF6XXGD5g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY3NSwibmJmIjoxNzk3ODE1Mzc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RWcGXRAEV3DyAYm4-S-ZeToIiFdOmQqUJ_XlviU2lts&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2692609,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:09:35Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module.mtl",
+          "size": 5448,
+          "sha256": "69925d5d5f4bd4d40260a22828e2638ab4d1ef3c9319c94d5d9745101c9418e4",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dcd85696-0847-4bf0-a8cf-6f5cdd725644?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T02%3A00%3A36Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A59%3A59Z&ske=2026-12-21T02%3A00%3A36Z&sks=b&skv=2018-11-09&sig=TwsVoFT55VAHoEx%2FZ96QWplMzoylUAT9cu5EhvMrbhk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY3NiwibmJmIjoxNzk3ODE1Mzc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O8t7AP6cPkAJ_DMr6WSnRo8DTv5ggxHGG-0GPUylXt4&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 5448,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:09:35Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 33,414 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module.stl",
+          "size": 1670784,
+          "sha256": "5e6003039f3b430011e11084ec29bd04fa03d5103285d830d50adc13df80f04b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/059d8b4a-5546-4376-b081-2cf1d5b30adb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T02%3A01%3A15Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T01%3A00%3A46Z&ske=2026-12-21T02%3A01%3A15Z&sks=b&skv=2018-11-09&sig=TBqxxsPQjstmJGFsXWcidL6RQsaohFeVft2lgoLUJD4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY3NiwibmJmIjoxNzk3ODE1Mzc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O8t7AP6cPkAJ_DMr6WSnRo8DTv5ggxHGG-0GPUylXt4&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1670784,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:09:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module_textures_2k.zip",
+          "size": 5335346,
+          "sha256": "2b3f07594e4258facea477bf63abcb93a193db701cf5b1846f8a8c886e93a478",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/20dd9854-0b78-4bf3-9bc0-685d1ff7f40e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A50Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A40Z&ske=2026-12-21T01%3A56%3A50Z&sks=b&skv=2018-11-09&sig=rHC4e1wUI42d%2FY4z3%2BTO%2BnzkdZI7gAONQcQBZylmDd8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY3NiwibmJmIjoxNzk3ODE1Mzc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O8t7AP6cPkAJ_DMr6WSnRo8DTv5ggxHGG-0GPUylXt4&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5335346,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:09:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module_complete.zip",
+          "size": 16755738,
+          "sha256": "56a99a201a6c9cd78c656c8a148e06f560dc113e1ec20d0cc8453d411a2cf3ae",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/187f7bc2-d5b7-4124-9ca0-7d232d94096f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A29Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A21Z&ske=2026-12-21T01%3A56%3A29Z&sks=b&skv=2018-11-09&sig=lEWJss7SP3vqB9D4mq8Mj%2BQ5MI6xduTIok7VgK5uiYs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNzE3NywibmJmIjoxNzk3ODE1Mzc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.r_wjYo94PoAH88oD_xEDg5klG6aRgIF3qDL4XIQtODU&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 16755738,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:09:36Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 33,414 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module.glb",
+            "size": 6925564,
+            "sha256": "c5ad3f72600a0cd9fab4773bb6bb7aae6a4eb65406f29b6bad80a15673504d38",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/941dbfd9-7352-4a27-9e12-8634ecf0b8f1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A44Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A31Z&ske=2026-12-21T01%3A56%3A44Z&sks=b&skv=2018-11-09&sig=4QkaCLD5eDf%2B7%2B2lnaElWu%2F0Ca2wzPaBSFHz1C2Lji4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY3NCwibmJmIjoxNzk3ODE1Mzc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4rs3JxRBnaQvSiig2rcxRaYr3lHRz6q_BrpJl2IByTg&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6925564,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:09:34Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module_gltf.zip",
+            "size": 5515403,
+            "sha256": "0b20822779d5d50e087fd44e11125cd28c5c1deaee7780def985c1c6c6d5eab8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/13a39c6f-91af-4d3e-88f1-4b2006852f7b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A09Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A26Z&ske=2026-12-21T01%3A57%3A09Z&sks=b&skv=2018-11-09&sig=JktFTGRqbnK726I%2FkhOqU4iRY%2FvaN3GL35BiPg20qcQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY3NCwibmJmIjoxNzk3ODE1Mzc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4rs3JxRBnaQvSiig2rcxRaYr3lHRz6q_BrpJl2IByTg&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5515403,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:09:34Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 33,414 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module.blend",
+            "size": 5393129,
+            "sha256": "886f490b14b93453f823a669a9f3b991ad04539f6488e66723892c5a41459a7e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/38b779c8-dd34-4c0f-98cc-85f0d8269a0a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A04Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A22Z&ske=2026-12-21T01%3A57%3A04Z&sks=b&skv=2018-11-09&sig=zhLG7%2Fu0HZQ%2BEW%2By0vLsJoCbLro%2BQS0%2FMJda2ijoSqs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY3NSwibmJmIjoxNzk3ODE1Mzc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RWcGXRAEV3DyAYm4-S-ZeToIiFdOmQqUJ_XlviU2lts&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5393129,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:09:34Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 33,414 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module.fbx",
+            "size": 1503500,
+            "sha256": "d0307d5ab240559fca84cb918ab9ee8988b6dd801cab70a6d83664c3a415ca0a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e0685fb4-b063-4551-ac66-4427f1fd8feb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A27Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A31Z&ske=2026-12-21T01%3A57%3A27Z&sks=b&skv=2018-11-09&sig=G6zY9cO%2F4WYDJuG9bJaN7iY6Y5s58M6KT6ta3xeAgtg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY3NSwibmJmIjoxNzk3ODE1Mzc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RWcGXRAEV3DyAYm4-S-ZeToIiFdOmQqUJ_XlviU2lts&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1503500,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:09:35Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 33,414 삼각형 · UV/노멀 · mtllib sci-fi-08-sci-fi-warp-core-reactor-control-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module.obj",
+            "size": 2692609,
+            "sha256": "297d80ebc83f6f2fdaea19a3089ad37908a5e70f2316e356e95ef91e145d5244",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5f26cee4-9d38-4ea3-80f8-0dc5a690dc05?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A06Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A55%3A52Z&ske=2026-12-21T01%3A56%3A06Z&sks=b&skv=2018-11-09&sig=8Uc%2FWnnRqeNgPe%2F7smE1wlhMCwwfkURumRlF6XXGD5g%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY3NSwibmJmIjoxNzk3ODE1Mzc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.RWcGXRAEV3DyAYm4-S-ZeToIiFdOmQqUJ_XlviU2lts&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2692609,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:09:35Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module.mtl",
+            "size": 5448,
+            "sha256": "69925d5d5f4bd4d40260a22828e2638ab4d1ef3c9319c94d5d9745101c9418e4",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/dcd85696-0847-4bf0-a8cf-6f5cdd725644?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T02%3A00%3A36Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A59%3A59Z&ske=2026-12-21T02%3A00%3A36Z&sks=b&skv=2018-11-09&sig=TwsVoFT55VAHoEx%2FZ96QWplMzoylUAT9cu5EhvMrbhk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY3NiwibmJmIjoxNzk3ODE1Mzc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O8t7AP6cPkAJ_DMr6WSnRo8DTv5ggxHGG-0GPUylXt4&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 5448,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:09:35Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 33,414 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module.stl",
+            "size": 1670784,
+            "sha256": "5e6003039f3b430011e11084ec29bd04fa03d5103285d830d50adc13df80f04b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/059d8b4a-5546-4376-b081-2cf1d5b30adb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T02%3A01%3A15Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T01%3A00%3A46Z&ske=2026-12-21T02%3A01%3A15Z&sks=b&skv=2018-11-09&sig=TBqxxsPQjstmJGFsXWcidL6RQsaohFeVft2lgoLUJD4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY3NiwibmJmIjoxNzk3ODE1Mzc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O8t7AP6cPkAJ_DMr6WSnRo8DTv5ggxHGG-0GPUylXt4&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1670784,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:09:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module_textures_2k.zip",
+            "size": 5335346,
+            "sha256": "2b3f07594e4258facea477bf63abcb93a193db701cf5b1846f8a8c886e93a478",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/20dd9854-0b78-4bf3-9bc0-685d1ff7f40e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A50Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A40Z&ske=2026-12-21T01%3A56%3A50Z&sks=b&skv=2018-11-09&sig=rHC4e1wUI42d%2FY4z3%2BTO%2BnzkdZI7gAONQcQBZylmDd8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTY3NiwibmJmIjoxNzk3ODE1Mzc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.O8t7AP6cPkAJ_DMr6WSnRo8DTv5ggxHGG-0GPUylXt4&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5335346,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:09:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "sci-fi-08-sci-fi-warp-core-reactor-control-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-08-sci-fi-warp-core-reactor-control-module/sci-fi-08-sci-fi-warp-core-reactor-control-module_complete.zip",
+            "size": 16755738,
+            "sha256": "56a99a201a6c9cd78c656c8a148e06f560dc113e1ec20d0cc8453d411a2cf3ae",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/187f7bc2-d5b7-4124-9ca0-7d232d94096f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A29Z&rscd=attachment%3B+filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A21Z&ske=2026-12-21T01%3A56%3A29Z&sks=b&skv=2018-11-09&sig=lEWJss7SP3vqB9D4mq8Mj%2BQ5MI6xduTIok7VgK5uiYs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNzE3NywibmJmIjoxNzk3ODE1Mzc3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.r_wjYo94PoAH88oD_xEDg5klG6aRgIF3qDL4XIQtODU&response-content-disposition=attachment%3B%20filename%3Dsci-fi-08-sci-fi-warp-core-reactor-control-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 16755738,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:09:36Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T01:09:37Z"
     },
     {
       "id": "five-tier-oak-library-shelf",
