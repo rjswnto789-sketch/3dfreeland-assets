@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:52:10Z",
+  "updated_at": "2026-12-21T08:52:56Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -180209,6 +180209,456 @@
         ]
       },
       "updated_at": "2026-12-21T08:52:10Z"
+    },
+    {
+      "id": "indoor-bowling-alley-four-lane-pinsetter-module",
+      "index": 110,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "실내 볼링장 4레인·자동 핀세터 모듈",
+        "en": "Indoor Bowling Alley Four-Lane and Automatic Pinsetter Module"
+      },
+      "description": "실내 볼링장 4레인·자동 핀세터 모듈(Indoor Bowling Alley Four-Lane and Automatic Pinsetter Module) — Free 3D Model · Free 3D Asset. 8000 x 8026 x 3740 mm(그리드 2 m, 정면 -Y 개방 실내) 실내 볼링장 4레인·자동 핀세터 모듈입니다. 우주 테마 기하 카펫 바닥과 어두운 패널 벽·네온 띠, 메이플 볼링 레인 4개(보드·어프로치 점·조준 화살표·파울 라인·레인 번호판·핀 데크), 거터 5열(바닥·스틸 캡), 볼링핀 40개(레인당 10개·빨간 목 띠), 핀세터 하우징 4기와 마스킹 패널(핑크·퍼플 도트 스트라이프), 스위프 바·상태등·격벽·측벽, 천장 마스킹 빔·네온·「COSMIC BOWL · 4 LANES」 간판, 후드형 볼 리턴 랙 2기(광택 볼링공 10개·핑거 홀·레일), 좌우 소파 베이 2곳(가죽 소파·로우 테이블·음료·스낵볼·스코어 콘솔: ui_bowling·볼링가방), 볼링화 대여 카운터(신발장 20칸·볼링화·데스크·모니터), 벽면 스페어 볼 랙, 레인 조명·스포트·포스터·비상구등이 포함됩니다. 크기 8.000 x 8.026 x 3.740 m · 삼각형 74,390개 · 오브젝트 448개 · 재질 32개 · PBR 텍스처 12세트(ad_poster·bowling_carpet·bowling_lane·bowling_mask·castcrete·chrome·leather·powder_black·steel_brushed·twill·ui_bowling·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-110-indoor-bowling-alley-four-lane-pinsetter-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 볼링장·레저 스포츠 실내 시각화, 아케이드 게임 배경, 나이트 스포츠 디오라마 용도로 사용할 수 있습니다.",
+      "tags": [
+        "볼링장",
+        "볼링",
+        "레인",
+        "핀세터",
+        "핀",
+        "마스킹",
+        "볼링공",
+        "스코어",
+        "소파",
+        "레저",
+        "아케이드",
+        "모듈형",
+        "Bowling Alley",
+        "Bowling",
+        "Lane",
+        "Pinsetter",
+        "Pins",
+        "Masking Unit",
+        "Ball Return",
+        "Score Console",
+        "Shoe Rental",
+        "Arcade",
+        "Modular",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/indoor-bowling-alley-four-lane-pinsetter-module",
+      "previews": [],
+      "specs": {
+        "triangles": 74390,
+        "objects": 448,
+        "materials": 32,
+        "dimensions_mm": [
+          8000,
+          8026,
+          3740
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "ad_poster",
+          "bowling_carpet",
+          "bowling_lane",
+          "bowling_mask",
+          "castcrete",
+          "chrome",
+          "leather",
+          "powder_black",
+          "steel_brushed",
+          "twill",
+          "ui_bowling",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-110-indoor-bowling-alley-four-lane-pinsetter-module",
+        "release_id": 490925954,
+        "title": "실내 볼링장 4레인·자동 핀세터 모듈 (Indoor Bowling Alley Four-Lane and Automatic Pinsetter Module) — 원본 74,390 tris · 2K PBR",
+        "published_at": "2026-12-21T08:52:28Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 74,390 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.glb",
+          "size": 8160212,
+          "sha256": "21c4f997b5090240c4915eae7f53637e89875dd51627a24295b63868ff78d3ac",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/62984b42-9ed5-4ca7-86d0-5f87972ee344?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A38Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A15Z&ske=2026-12-21T09%3A40%3A38Z&sks=b&skv=2018-11-09&sig=1fJuhP7EBivR%2F5FXitJVoNIh1NAPiXyx7J4fbjfvU9s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzQ3MSwibmJmIjoxNzk3ODQzMTcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vZa3l5V4sjW6McLfLCboc448MGnIQAQR6LK5C6iKpwc&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 8160212,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:52:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module_gltf.zip",
+          "size": 6449670,
+          "sha256": "895f6340faa73ad71ce7d09128c3ca81e57a7cbf6f14a40fc36e4defe0c9f546",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2962b89e-e0a8-4d66-80f5-955fa8ded82f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A24Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A42%3A46Z&ske=2026-12-21T09%3A43%3A24Z&sks=b&skv=2018-11-09&sig=Lj09re4ugkTCmEzOMdbUPiuJZ5Y2CqSscmHCAZnM%2BfY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzQ3MiwibmJmIjoxNzk3ODQzMTcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3g2pbmz-TJVNSHmnalEc3c5DosP2HiT61Wdhcn2GCiQ&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6449670,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:52:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 74,390 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.blend",
+          "size": 6325409,
+          "sha256": "1b60f0c8e90e9806bcbc51025fc99d6566c793c668c055feedf6642bac1aac8c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7c8f36e6-2d7f-4f81-949f-c8cdeb92ffcb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A16Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A42%3A54Z&ske=2026-12-21T09%3A43%3A16Z&sks=b&skv=2018-11-09&sig=gW0mOanj2Ni41%2FMLyPgy%2BfnbBIbvUV3DnMWJQ7lC%2BO4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzQ3MywibmJmIjoxNzk3ODQzMTczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2ry6h-uCuzVz26idYSdN_F3N3sboHjp5IOR4eV9kVms&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6325409,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:52:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 74,390 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.fbx",
+          "size": 2346124,
+          "sha256": "61288db576d5f054636091ecf145327b9a6dfc26572077067d38b0ec8a0072ff",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5e11ae83-83e0-40d7-ab0a-0e7d0c5df838?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A46%3A19Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A45%3A23Z&ske=2026-12-21T09%3A46%3A19Z&sks=b&skv=2018-11-09&sig=v0jl86NWaJs15CP7lr6WUOJzY40RF9F9GGyGTsNILTo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzQ3MywibmJmIjoxNzk3ODQzMTczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2ry6h-uCuzVz26idYSdN_F3N3sboHjp5IOR4eV9kVms&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2346124,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:52:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 74,390 삼각형 · UV/노멀 · mtllib arch-110-indoor-bowling-alley-four-lane-pinsetter-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.obj",
+          "size": 5413722,
+          "sha256": "cadcaf9762553cd9ae6a759e77847ce237b9ee22fce04aa7a8e162d565c6c3d3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4b1de1a9-5105-4e7c-a546-fbe9739f9ef6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A52%3A39Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A52%3A27Z&ske=2026-12-21T09%3A52%3A39Z&sks=b&skv=2018-11-09&sig=cuZ3bNlVpMCiP4KVVdP2rSFSSDA%2BC%2Br0k1cS%2BYAQA2Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzQ3NCwibmJmIjoxNzk3ODQzMTc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nrMv-3RLCf3bSara3xFycH533M-4N6XnbjylyjXPZWE&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 5413722,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:52:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.mtl",
+          "size": 6074,
+          "sha256": "8b9f86054e9f260a19a9887e6e0b4d76e747689e4853afdc7f10a9c08b902843",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b7ac6478-d60a-4e57-96c4-07de5b0a22f3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A24Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A39%3A29Z&ske=2026-12-21T09%3A40%3A24Z&sks=b&skv=2018-11-09&sig=jXy%2BGfzVVdqdFzrTT34THCBfdNOz2ihO4O9dMA735uE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzQ3NCwibmJmIjoxNzk3ODQzMTc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nrMv-3RLCf3bSara3xFycH533M-4N6XnbjylyjXPZWE&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6074,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:52:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 74,390 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.stl",
+          "size": 3719584,
+          "sha256": "19d8ba1e84bd85e49b952749f5afa80fdbc23f888bea9e77086968826e046260",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2a35cb8a-db93-4e31-8f42-2c4711c432bb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A27%3A51Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A27%3A42Z&ske=2026-12-21T09%3A27%3A51Z&sks=b&skv=2018-11-09&sig=ItOJz%2FdDQfKtu5t%2B74mLHiNCrL%2BhW9DECTurqpagzFs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzQ3NCwibmJmIjoxNzk3ODQzMTc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nrMv-3RLCf3bSara3xFycH533M-4N6XnbjylyjXPZWE&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3719584,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:52:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module_textures_2k.zip",
+          "size": 6093586,
+          "sha256": "ca4a0407160a2155c527e5344a09228e95967d196b68f10913d1aaec4d9b1ee8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5ea23cc5-cbd8-4c33-94ed-c9e3dbe93350?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A39%3A47Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A39%3A25Z&ske=2026-12-21T09%3A39%3A47Z&sks=b&skv=2018-11-09&sig=5A8M6r1aDXYwciohQhBEo8%2BbIvPtDfwFI2CrYEgv3jc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzQ3NSwibmJmIjoxNzk3ODQzMTc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.87DT2fSHspkGPTtj74nqic_DmlyWFZBziOP0U3DtEzk&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6093586,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:52:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module_complete.zip",
+          "size": 21037758,
+          "sha256": "2d1938fc2c121ba3d83f985bb630a979ae49bb282b5cfa17c5f5e233e34a526e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/af029c57-7f45-4c21-b040-a74739fa1636?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A27%3A46Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A27%3A25Z&ske=2026-12-21T09%3A27%3A46Z&sks=b&skv=2018-11-09&sig=PfGwL57VpLqvNUi8Y8W6qQgAWeSJhMp5t7YeIm1%2Bhr8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDk3NiwibmJmIjoxNzk3ODQzMTc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qxtZHaRyZw_1GHMIojPDyckdK8Art6jz1lkRxYQEj-g&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 21037758,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:52:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 74,390 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.glb",
+            "size": 8160212,
+            "sha256": "21c4f997b5090240c4915eae7f53637e89875dd51627a24295b63868ff78d3ac",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/62984b42-9ed5-4ca7-86d0-5f87972ee344?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A38Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A15Z&ske=2026-12-21T09%3A40%3A38Z&sks=b&skv=2018-11-09&sig=1fJuhP7EBivR%2F5FXitJVoNIh1NAPiXyx7J4fbjfvU9s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzQ3MSwibmJmIjoxNzk3ODQzMTcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vZa3l5V4sjW6McLfLCboc448MGnIQAQR6LK5C6iKpwc&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 8160212,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:52:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module_gltf.zip",
+            "size": 6449670,
+            "sha256": "895f6340faa73ad71ce7d09128c3ca81e57a7cbf6f14a40fc36e4defe0c9f546",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2962b89e-e0a8-4d66-80f5-955fa8ded82f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A24Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A42%3A46Z&ske=2026-12-21T09%3A43%3A24Z&sks=b&skv=2018-11-09&sig=Lj09re4ugkTCmEzOMdbUPiuJZ5Y2CqSscmHCAZnM%2BfY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzQ3MiwibmJmIjoxNzk3ODQzMTcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3g2pbmz-TJVNSHmnalEc3c5DosP2HiT61Wdhcn2GCiQ&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6449670,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:52:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 74,390 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.blend",
+            "size": 6325409,
+            "sha256": "1b60f0c8e90e9806bcbc51025fc99d6566c793c668c055feedf6642bac1aac8c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7c8f36e6-2d7f-4f81-949f-c8cdeb92ffcb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A16Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A42%3A54Z&ske=2026-12-21T09%3A43%3A16Z&sks=b&skv=2018-11-09&sig=gW0mOanj2Ni41%2FMLyPgy%2BfnbBIbvUV3DnMWJQ7lC%2BO4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzQ3MywibmJmIjoxNzk3ODQzMTczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2ry6h-uCuzVz26idYSdN_F3N3sboHjp5IOR4eV9kVms&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6325409,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:52:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 74,390 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.fbx",
+            "size": 2346124,
+            "sha256": "61288db576d5f054636091ecf145327b9a6dfc26572077067d38b0ec8a0072ff",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5e11ae83-83e0-40d7-ab0a-0e7d0c5df838?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A46%3A19Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A45%3A23Z&ske=2026-12-21T09%3A46%3A19Z&sks=b&skv=2018-11-09&sig=v0jl86NWaJs15CP7lr6WUOJzY40RF9F9GGyGTsNILTo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzQ3MywibmJmIjoxNzk3ODQzMTczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2ry6h-uCuzVz26idYSdN_F3N3sboHjp5IOR4eV9kVms&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2346124,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:52:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 74,390 삼각형 · UV/노멀 · mtllib arch-110-indoor-bowling-alley-four-lane-pinsetter-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.obj",
+            "size": 5413722,
+            "sha256": "cadcaf9762553cd9ae6a759e77847ce237b9ee22fce04aa7a8e162d565c6c3d3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4b1de1a9-5105-4e7c-a546-fbe9739f9ef6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A52%3A39Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A52%3A27Z&ske=2026-12-21T09%3A52%3A39Z&sks=b&skv=2018-11-09&sig=cuZ3bNlVpMCiP4KVVdP2rSFSSDA%2BC%2Br0k1cS%2BYAQA2Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzQ3NCwibmJmIjoxNzk3ODQzMTc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nrMv-3RLCf3bSara3xFycH533M-4N6XnbjylyjXPZWE&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 5413722,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:52:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.mtl",
+            "size": 6074,
+            "sha256": "8b9f86054e9f260a19a9887e6e0b4d76e747689e4853afdc7f10a9c08b902843",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b7ac6478-d60a-4e57-96c4-07de5b0a22f3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A24Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A39%3A29Z&ske=2026-12-21T09%3A40%3A24Z&sks=b&skv=2018-11-09&sig=jXy%2BGfzVVdqdFzrTT34THCBfdNOz2ihO4O9dMA735uE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzQ3NCwibmJmIjoxNzk3ODQzMTc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nrMv-3RLCf3bSara3xFycH533M-4N6XnbjylyjXPZWE&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6074,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:52:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 74,390 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module.stl",
+            "size": 3719584,
+            "sha256": "19d8ba1e84bd85e49b952749f5afa80fdbc23f888bea9e77086968826e046260",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2a35cb8a-db93-4e31-8f42-2c4711c432bb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A27%3A51Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A27%3A42Z&ske=2026-12-21T09%3A27%3A51Z&sks=b&skv=2018-11-09&sig=ItOJz%2FdDQfKtu5t%2B74mLHiNCrL%2BhW9DECTurqpagzFs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzQ3NCwibmJmIjoxNzk3ODQzMTc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nrMv-3RLCf3bSara3xFycH533M-4N6XnbjylyjXPZWE&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3719584,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:52:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module_textures_2k.zip",
+            "size": 6093586,
+            "sha256": "ca4a0407160a2155c527e5344a09228e95967d196b68f10913d1aaec4d9b1ee8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5ea23cc5-cbd8-4c33-94ed-c9e3dbe93350?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A39%3A47Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A39%3A25Z&ske=2026-12-21T09%3A39%3A47Z&sks=b&skv=2018-11-09&sig=5A8M6r1aDXYwciohQhBEo8%2BbIvPtDfwFI2CrYEgv3jc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzQ3NSwibmJmIjoxNzk3ODQzMTc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.87DT2fSHspkGPTtj74nqic_DmlyWFZBziOP0U3DtEzk&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6093586,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:52:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-110-indoor-bowling-alley-four-lane-pinsetter-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-110-indoor-bowling-alley-four-lane-pinsetter-module/arch-110-indoor-bowling-alley-four-lane-pinsetter-module_complete.zip",
+            "size": 21037758,
+            "sha256": "2d1938fc2c121ba3d83f985bb630a979ae49bb282b5cfa17c5f5e233e34a526e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/af029c57-7f45-4c21-b040-a74739fa1636?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A27%3A46Z&rscd=attachment%3B+filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A27%3A25Z&ske=2026-12-21T09%3A27%3A46Z&sks=b&skv=2018-11-09&sig=PfGwL57VpLqvNUi8Y8W6qQgAWeSJhMp5t7YeIm1%2Bhr8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDk3NiwibmJmIjoxNzk3ODQzMTc2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qxtZHaRyZw_1GHMIojPDyckdK8Art6jz1lkRxYQEj-g&response-content-disposition=attachment%3B%20filename%3Darch-110-indoor-bowling-alley-four-lane-pinsetter-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 21037758,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:52:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T08:52:56Z"
     }
   ],
   "modular_standard": {
