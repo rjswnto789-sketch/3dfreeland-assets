@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:53:47Z",
+  "updated_at": "2026-12-21T08:54:34Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -52978,6 +52978,454 @@
         ]
       },
       "updated_at": "2026-12-20T07:25:46Z"
+    },
+    {
+      "id": "underground-bunker-diesel-emergency-generator-switchboard-control-room-module",
+      "index": 15,
+      "category": "game-props",
+      "category_ko": "게임 소품",
+      "name": {
+        "ko": "지하 벙커 디젤 비상발전기·배전반 제어실 모듈",
+        "en": "Underground Bunker Diesel Emergency Generator and Switchboard Control Room Module"
+      },
+      "description": "지하 벙커 디젤 비상발전기·배전반 제어실 모듈(Underground Bunker Diesel Emergency Generator and Switchboard Control Room Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 3600 mm(그리드 2 m, 정면 -Y 개방 실내) 지하 벙커 디젤 비상발전기·배전반 제어실 모듈입니다. 어두운 타설 콘크리트 벽·바닥·천장과 벽기둥·들보·케이블 트레이·전선관, 형광등 5기, 220 kVA 디젤 발전기 세트(스키드·방진패드·해저드 경계선, 엔진 블록·밸브커버 6기·인젝터, 배기 매니폴드·터보·배기 스택·머플러, 에어클리너·오일필터·스타터, 플라이휠 하우징·교류발전기·냉각핀·단자함, 라디에이터·팬 셔라우드·냉각팬·그릴, 연료 데이탱크·게이지·배관, 발전기 제어함(ui_bunker), 배터리 2기·시동 케이블·오일팬·명판·경고표지), 배전반 캐비닛 4기(switch_panel 패널·손잡이·표시등·MCC 번호·전선관·브리지·바닥 전선 트렌치), 후벽 대형 모의반(ui_bunker)·운전 콘솔(모니터 2대·키보드·버튼·비상정지·전화기·운전일지·램프)·의자, 방폭문(휠·스포크·경첩·해저드), 제리캔 3개·오일드럼 2개·공구판(스패너·해머)·공구선반·소화기 3기·공구카트·경광등·배수구·실명 간판이 포함됩니다. 크기 8.000 x 8.010 x 3.600 m · 삼각형 46,406개 · 오브젝트 290개 · 재질 31개 · PBR 텍스처 10세트(alu_brushed·bunker_conc·copper·diesel_paint·grate·hazardstripe·steel_brushed·switch_panel·ui_bunker·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 지하 벙커·발전실 게임 배경, 디젤 발전기·배전반 시각화, 산업 인프라·서바이벌 게임 맵 용도로 사용할 수 있습니다.",
+      "tags": [
+        "벙커",
+        "발전기",
+        "디젤",
+        "비상발전기",
+        "배전반",
+        "제어실",
+        "배전실",
+        "콘크리트",
+        "방폭문",
+        "산업",
+        "지하",
+        "모듈형",
+        "Bunker",
+        "Diesel Generator",
+        "Emergency Power",
+        "Switchboard",
+        "Control Room",
+        "Control Panel",
+        "Concrete",
+        "Blast Door",
+        "Industrial",
+        "Underground",
+        "Modular",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/underground-bunker-diesel-emergency-generator-switchboard-control-room-module",
+      "previews": [],
+      "specs": {
+        "triangles": 46406,
+        "objects": 290,
+        "materials": 31,
+        "dimensions_mm": [
+          8000,
+          8010,
+          3600
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "bunker_conc",
+          "copper",
+          "diesel_paint",
+          "grate",
+          "hazardstripe",
+          "steel_brushed",
+          "switch_panel",
+          "ui_bunker",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module",
+        "release_id": 490927695,
+        "title": "지하 벙커 디젤 비상발전기·배전반 제어실 모듈 (Underground Bunker Diesel Emergency Generator and Switchboard Control Room Module) — 원본 46,406 tris · 2K PBR",
+        "published_at": "2026-12-21T08:54:04Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 46,406 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.glb",
+          "size": 6750360,
+          "sha256": "ee681c03e54b4b399b36a31d66a05166aa3f3789642a85d9203116fd2b455827",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6c77d066-1e00-4208-947d-8b7f2fe005d9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A47%3A52Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A46%3A57Z&ske=2026-12-21T09%3A47%3A52Z&sks=b&skv=2018-11-09&sig=JqncsfTWY49f5CfZBZlcpieZc2GGFZhe9CHM9b67SIE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzU2OSwibmJmIjoxNzk3ODQzMjY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mFej1mrY7sni5Cz_yLB2g6GZGwJKvbU4Cc_Ob7yvpbI&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 6750360,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:54:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_gltf.zip",
+          "size": 5257578,
+          "sha256": "be116fe9b22ce7f48a93d50af41662443afca54dc1b47b00acc19d152d72ee80",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7b6e5021-2bae-448e-9c72-a2a063a95a49?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A52%3A31Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A52%3A21Z&ske=2026-12-21T09%3A52%3A31Z&sks=b&skv=2018-11-09&sig=BH8rjRH%2F1DBIJXF%2ByWI1lzUuxln1g%2BpW%2FiTyZFOo3%2FA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzU3MCwibmJmIjoxNzk3ODQzMjcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ho0KYVhF9sAE1SuXwtjM4uhbH2pjU4v7o4zHuy--X20&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5257578,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:54:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 46,406 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.blend",
+          "size": 5273104,
+          "sha256": "5fef11a36f41fe00b3b4f95156209108b3e42f6952078b8f6747a1d74da4c233",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/471ef642-c56c-4c67-b14d-9a42fcb2a2f0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A33%3A23Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A33%3A17Z&ske=2026-12-21T09%3A33%3A23Z&sks=b&skv=2018-11-09&sig=%2F7XSBMhrH7ebQr%2Fa6O9SxRv0a3S5Qxde4EBJsNVexQU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzU3MCwibmJmIjoxNzk3ODQzMjcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ho0KYVhF9sAE1SuXwtjM4uhbH2pjU4v7o4zHuy--X20&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5273104,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:54:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 46,406 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.fbx",
+          "size": 1633148,
+          "sha256": "ad1b31697051d1a6b7890636f1ebb7875a7b3986fb1e6e4d7306171a42d3dc62",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/61a9c16e-1e95-4ed2-ab90-ca97e7bf3257?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A48Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A07Z&ske=2026-12-21T09%3A40%3A48Z&sks=b&skv=2018-11-09&sig=D0HG6O9QwLf8m6pMQra3sNNAEKJeX04FICln%2FBErTVY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzU3MSwibmJmIjoxNzk3ODQzMjcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YIuqJIrcInUupc3RqRcET1E9tNSl3MUbBWfDAdwrDMY&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1633148,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:54:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 46,406 삼각형 · UV/노멀 · mtllib game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.obj",
+          "size": 3597150,
+          "sha256": "fb0560d276dac37ab214a8b89f08d2e9e30f37c6677b3356da2149179d37f3a0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/23bd0423-74c8-4e37-a1cc-aa99b945c478?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A51%3A25Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A50%3A55Z&ske=2026-12-21T09%3A51%3A25Z&sks=b&skv=2018-11-09&sig=48oOxeFEjPUn4nVQrYcmFSLT7kdF31hQTiEl%2By7E7GM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzU3MiwibmJmIjoxNzk3ODQzMjcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QsUV3G_Ml8xd6KR74TR57ky8GVrVCX-7_1MB8ZbtTfg&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3597150,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:54:31Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.mtl",
+          "size": 6137,
+          "sha256": "2a56af979a437ceea82bf09815af97313fde447d7c569045e5a966074608abb9",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e00759f6-bf40-4aa7-8112-65b468a0e551?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A07Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A59Z&ske=2026-12-21T09%3A41%3A07Z&sks=b&skv=2018-11-09&sig=j0jol1GDM%2BcRV9VkG3HpMvV0dQ%2BF%2FlDJ%2BzdQCJ3RNZk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzU3MiwibmJmIjoxNzk3ODQzMjcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QsUV3G_Ml8xd6KR74TR57ky8GVrVCX-7_1MB8ZbtTfg&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6137,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:54:32Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 46,406 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.stl",
+          "size": 2320384,
+          "sha256": "bf77210fbfe8cc96a20540afed9890c30819e5a6b7437748ff29766888ef599a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/06ba68c2-06ac-48db-852b-2a98d9344174?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A54%3A28Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A54%3A18Z&ske=2026-12-21T09%3A54%3A28Z&sks=b&skv=2018-11-09&sig=hzoQQFSij%2F3YO9nHZttfqEP04ntABEd%2BGM75CDd0dhk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzU3MywibmJmIjoxNzk3ODQzMjczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.M08GE6GPW-Do8D1tTmND7J8p-00nve5m_5ut35XQjY4&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2320384,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:54:32Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_textures_2k.zip",
+          "size": 4888014,
+          "sha256": "6b514f93abc940202f1a5046d753ee3b1674ea7f1ca9c07dd1d4fb797f820897",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d29602ba-f555-457b-b86d-398f433bfa92?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A42%3A43Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A42%3A09Z&ske=2026-12-21T09%3A42%3A43Z&sks=b&skv=2018-11-09&sig=81zAdks%2BIbwN6VjuEu2d1YOubWN2uQkH9NeMeyak5vM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzU3MywibmJmIjoxNzk3ODQzMjczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.M08GE6GPW-Do8D1tTmND7J8p-00nve5m_5ut35XQjY4&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 4888014,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:54:33Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_complete.zip",
+          "size": 16720639,
+          "sha256": "fff5fb4f540809b86d46e0ab9f3126570fd4c954e2e0307b726d4d432919eb0e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6ff33570-9df5-4972-bc5d-e6a30acd1ef6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A54Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A49Z&ske=2026-12-21T09%3A43%3A54Z&sks=b&skv=2018-11-09&sig=ydeWf0i8eU9n5IfxZUMi4LsmP0cLlhvL2pCEUKmwyOg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NTA3NCwibmJmIjoxNzk3ODQzMjc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CHvHvMgVF7A-Ma2SgNOCiDXvtt4XmcfeN3z5ho9fr5s&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 16720639,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:54:33Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 46,406 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.glb",
+            "size": 6750360,
+            "sha256": "ee681c03e54b4b399b36a31d66a05166aa3f3789642a85d9203116fd2b455827",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6c77d066-1e00-4208-947d-8b7f2fe005d9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A47%3A52Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A46%3A57Z&ske=2026-12-21T09%3A47%3A52Z&sks=b&skv=2018-11-09&sig=JqncsfTWY49f5CfZBZlcpieZc2GGFZhe9CHM9b67SIE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzU2OSwibmJmIjoxNzk3ODQzMjY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.mFej1mrY7sni5Cz_yLB2g6GZGwJKvbU4Cc_Ob7yvpbI&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 6750360,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:54:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_gltf.zip",
+            "size": 5257578,
+            "sha256": "be116fe9b22ce7f48a93d50af41662443afca54dc1b47b00acc19d152d72ee80",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7b6e5021-2bae-448e-9c72-a2a063a95a49?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A52%3A31Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A52%3A21Z&ske=2026-12-21T09%3A52%3A31Z&sks=b&skv=2018-11-09&sig=BH8rjRH%2F1DBIJXF%2ByWI1lzUuxln1g%2BpW%2FiTyZFOo3%2FA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzU3MCwibmJmIjoxNzk3ODQzMjcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ho0KYVhF9sAE1SuXwtjM4uhbH2pjU4v7o4zHuy--X20&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5257578,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:54:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 46,406 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.blend",
+            "size": 5273104,
+            "sha256": "5fef11a36f41fe00b3b4f95156209108b3e42f6952078b8f6747a1d74da4c233",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/471ef642-c56c-4c67-b14d-9a42fcb2a2f0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A33%3A23Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A33%3A17Z&ske=2026-12-21T09%3A33%3A23Z&sks=b&skv=2018-11-09&sig=%2F7XSBMhrH7ebQr%2Fa6O9SxRv0a3S5Qxde4EBJsNVexQU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzU3MCwibmJmIjoxNzk3ODQzMjcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ho0KYVhF9sAE1SuXwtjM4uhbH2pjU4v7o4zHuy--X20&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5273104,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:54:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 46,406 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.fbx",
+            "size": 1633148,
+            "sha256": "ad1b31697051d1a6b7890636f1ebb7875a7b3986fb1e6e4d7306171a42d3dc62",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/61a9c16e-1e95-4ed2-ab90-ca97e7bf3257?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A48Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A07Z&ske=2026-12-21T09%3A40%3A48Z&sks=b&skv=2018-11-09&sig=D0HG6O9QwLf8m6pMQra3sNNAEKJeX04FICln%2FBErTVY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzU3MSwibmJmIjoxNzk3ODQzMjcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YIuqJIrcInUupc3RqRcET1E9tNSl3MUbBWfDAdwrDMY&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1633148,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:54:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 46,406 삼각형 · UV/노멀 · mtllib game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.obj",
+            "size": 3597150,
+            "sha256": "fb0560d276dac37ab214a8b89f08d2e9e30f37c6677b3356da2149179d37f3a0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/23bd0423-74c8-4e37-a1cc-aa99b945c478?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A51%3A25Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A50%3A55Z&ske=2026-12-21T09%3A51%3A25Z&sks=b&skv=2018-11-09&sig=48oOxeFEjPUn4nVQrYcmFSLT7kdF31hQTiEl%2By7E7GM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzU3MiwibmJmIjoxNzk3ODQzMjcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QsUV3G_Ml8xd6KR74TR57ky8GVrVCX-7_1MB8ZbtTfg&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3597150,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:54:31Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.mtl",
+            "size": 6137,
+            "sha256": "2a56af979a437ceea82bf09815af97313fde447d7c569045e5a966074608abb9",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e00759f6-bf40-4aa7-8112-65b468a0e551?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A07Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A59Z&ske=2026-12-21T09%3A41%3A07Z&sks=b&skv=2018-11-09&sig=j0jol1GDM%2BcRV9VkG3HpMvV0dQ%2BF%2FlDJ%2BzdQCJ3RNZk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzU3MiwibmJmIjoxNzk3ODQzMjcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QsUV3G_Ml8xd6KR74TR57ky8GVrVCX-7_1MB8ZbtTfg&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6137,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:54:32Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 46,406 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.stl",
+            "size": 2320384,
+            "sha256": "bf77210fbfe8cc96a20540afed9890c30819e5a6b7437748ff29766888ef599a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/06ba68c2-06ac-48db-852b-2a98d9344174?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A54%3A28Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A54%3A18Z&ske=2026-12-21T09%3A54%3A28Z&sks=b&skv=2018-11-09&sig=hzoQQFSij%2F3YO9nHZttfqEP04ntABEd%2BGM75CDd0dhk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzU3MywibmJmIjoxNzk3ODQzMjczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.M08GE6GPW-Do8D1tTmND7J8p-00nve5m_5ut35XQjY4&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2320384,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:54:32Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_textures_2k.zip",
+            "size": 4888014,
+            "sha256": "6b514f93abc940202f1a5046d753ee3b1674ea7f1ca9c07dd1d4fb797f820897",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d29602ba-f555-457b-b86d-398f433bfa92?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A42%3A43Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A42%3A09Z&ske=2026-12-21T09%3A42%3A43Z&sks=b&skv=2018-11-09&sig=81zAdks%2BIbwN6VjuEu2d1YOubWN2uQkH9NeMeyak5vM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzU3MywibmJmIjoxNzk3ODQzMjczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.M08GE6GPW-Do8D1tTmND7J8p-00nve5m_5ut35XQjY4&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 4888014,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:54:33Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module/game-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_complete.zip",
+            "size": 16720639,
+            "sha256": "fff5fb4f540809b86d46e0ab9f3126570fd4c954e2e0307b726d4d432919eb0e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6ff33570-9df5-4972-bc5d-e6a30acd1ef6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A54Z&rscd=attachment%3B+filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A49Z&ske=2026-12-21T09%3A43%3A54Z&sks=b&skv=2018-11-09&sig=ydeWf0i8eU9n5IfxZUMi4LsmP0cLlhvL2pCEUKmwyOg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NTA3NCwibmJmIjoxNzk3ODQzMjc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CHvHvMgVF7A-Ma2SgNOCiDXvtt4XmcfeN3z5ho9fr5s&response-content-disposition=attachment%3B%20filename%3Dgame-props-15-underground-bunker-diesel-emergency-generator-switchboard-control-room-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 16720639,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:54:33Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T08:54:34Z"
     },
     {
       "id": "rooftop-solar-panel-inverter",
