@@ -1,0 +1,936 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "sci-fi-spaceship-emergency-medbay-surgical-robot-module",
+ "name": {
+  "ko": "SF 우주선 응급의무실·수술 로봇 베이 모듈",
+  "en": "Sci-Fi Spaceship Emergency Medbay and Surgical Robot Bay Module"
+ },
+ "category": {
+  "id": "sci-fi",
+  "ko": "SF",
+  "en": "Sci-Fi"
+ },
+ "description": {
+  "ko": "SF 우주선 응급의무실·수술 로봇 베이 모듈(Sci-Fi Spaceship Emergency Medbay and Surgical Robot Bay Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 3660 mm(그리드 2 m, 정면 -Y 개방 실내) SF 우주선 응급의무실·수술 로봇 베이 모듈입니다. 흰색 의료 패널 벽(시안 발광 띠·걸레받이)과 무균 바닥(안전선·녹색 무균 구역선), 천장 패널·들보·조명바, 입구 생체 스캔 아치(BIO-SCAN·센서 박스·발광 스트립), 중앙 수술대(승강주·프레임·3분할 매트·머리받침·사이드레일·환자 스트랩), 천장 수술등 링(발광링·렌즈 6개·허브·보조등), 천장 레일 위 다관절 수술 로봇 암 2기(캐리지·상완·전완·손목·수술 기구·집게·카메라·케이블), 기구대 트레이·수술 기구·거즈 용기, 마취 카트(서랍 4개·모니터·화면·인공호흡기·산소 실린더), 수액대(수액 백 2개·인퓨전 펌프), 후면 대형 상태판(심전도·72 BPM·98%·36.6°C), 약품장(유리문·약병 32개), 의료 콘솔·원심분리기·검체 튜브, 방호복 락커 3칸(흰·노랑 방호복·바이저), 산소탱크 3기, 응급카트(제세동기·패들), 시료 냉장고(발광 바이알), 소독 싱크·소독액 디스펜서, 의사 스툴·기구 트롤리·날카로운 폐기물함·AED 함·「MEDBAY 02 응급의무실」 간판·녹십자 표시등이 포함됩니다. 크기 8.000 x 8.010 x 3.660 m · 삼각형 56,942개 · 오브젝트 349개 · 재질 36개 · PBR 텍스처 13세트(alu_brushed·castcrete·grate·hazardstripe·insul_panel·lab_floor·med_pod·polcrete·scifi_panel·screen_vital·steel_brushed·ui_console·ui_medbay). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 SF 우주선·의료시설 게임 배경, 수술실 시나리오, 사이버펑크 병원 연출 용도로 사용할 수 있습니다.",
+  "en": "Sci-Fi Spaceship Emergency Medbay and Surgical Robot Bay Module — free 3D model from 3DFreeland. Category: Sci-Fi. Dimensions: 8.000 × 8.010 × 3.660 m (X width × Y depth × Z height). Triangles: 56,942, 349 meshes. Materials: 34. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-spaceship-emergency-medbay-surgical-robot-module"
+ },
+ "tags": [
+  "우주선",
+  "의무실",
+  "수술실",
+  "수술로봇",
+  "수술등",
+  "메드베이",
+  "모니터",
+  "약품장",
+  "격리",
+  "미래",
+  "모듈형",
+  "SF",
+  "Sci-Fi",
+  "Spaceship",
+  "Medbay",
+  "Surgical Robot",
+  "Operating Light",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"SF 우주선 응급의무실·수술 로봇 베이 모듈 (Sci-Fi Spaceship Emergency Medbay and Surgical Robot Bay Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-spaceship-emergency-medbay-surgical-robot-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.66
+  },
+  "dimensions_mm": [
+   8000,
+   8010,
+   3660
+  ],
+  "polygons": {
+   "triangles": 56942,
+   "vertices": null,
+   "meshes": 349,
+   "materials": 36
+  },
+  "materials": {
+   "count": 36,
+   "pbr": true,
+   "texture_sets": [
+    "alu_brushed",
+    "castcrete",
+    "grate",
+    "hazardstripe",
+    "insul_panel",
+    "lab_floor",
+    "med_pod",
+    "polcrete",
+    "scifi_panel",
+    "screen_vital",
+    "steel_brushed",
+    "ui_console",
+    "ui_medbay"
+   ],
+   "texture_sets_count": 13,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.66
+   ],
+   "position_mm": [
+    0,
+    0,
+    3660
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.005,
+    1.83
+   ],
+   "position_mm": [
+    0,
+    -4005,
+    1830
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.005,
+    1.83
+   ],
+   "position_mm": [
+    0,
+    4005,
+    1830
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    1.83
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    1830
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    1.83
+   ],
+   "position_mm": [
+    4000,
+    0,
+    1830
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "lab_floor",
+   "compatible": [
+    "lab_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    4000,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "lab_floor",
+   "compatible": [
+    "lab_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "medbay_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "medic_flow"
+   ]
+  },
+  {
+   "name": "bio_scan_arch",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -2.9,
+    2.3
+   ],
+   "position_mm": [
+    0,
+    -2900,
+    2300
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "scanner",
+   "compatible": [
+    "body_scan_arch"
+   ]
+  },
+  {
+   "name": "surgical_bed",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.55,
+    0.95
+   ],
+   "position_mm": [
+    0,
+    550,
+    950
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "operating_table",
+   "compatible": [
+    "surgical_table"
+   ]
+  },
+  {
+   "name": "operating_light",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.55,
+    2.15
+   ],
+   "position_mm": [
+    0,
+    550,
+    2150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "surgical_ring_light"
+   ]
+  },
+  {
+   "name": "robot_arm_1",
+   "role": "ceiling",
+   "position_m": [
+    -0.9,
+    1.5,
+    3.3
+   ],
+   "position_mm": [
+    -900,
+    1500,
+    3300
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "robot_mount",
+   "compatible": [
+    "surgical_robot_arm"
+   ]
+  },
+  {
+   "name": "robot_arm_2",
+   "role": "ceiling",
+   "position_m": [
+    0.9,
+    1.5,
+    3.3
+   ],
+   "position_mm": [
+    900,
+    1500,
+    3300
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "robot_mount",
+   "compatible": [
+    "surgical_robot_arm"
+   ]
+  },
+  {
+   "name": "anesthesia_cart",
+   "role": "front",
+   "position_m": [
+    2.35,
+    1.25,
+    1.0
+   ],
+   "position_mm": [
+    2350,
+    1250,
+    1000
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "medical_cart",
+   "compatible": [
+    "anesthesia_cart",
+    "monitor"
+   ]
+  },
+  {
+   "name": "iv_stand",
+   "role": "base",
+   "position_m": [
+    1.35,
+    0.15,
+    0.15
+   ],
+   "position_mm": [
+    1350,
+    150,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "medical_stand",
+   "compatible": [
+    "iv_pole"
+   ]
+  },
+  {
+   "name": "status_screen",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    3.75,
+    2.75
+   ],
+   "position_mm": [
+    0,
+    3750,
+    2750
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "vitals_screen"
+   ]
+  },
+  {
+   "name": "green_cross",
+   "role": "mount",
+   "position_m": [
+    -2.45,
+    3.82,
+    2.6
+   ],
+   "position_mm": [
+    -2450,
+    3820,
+    2600
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "medical_cross"
+   ]
+  },
+  {
+   "name": "medicine_cabinet",
+   "role": "front",
+   "position_m": [
+    2.5,
+    3.6,
+    1.3
+   ],
+   "position_mm": [
+    2500,
+    3600,
+    1300
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "medicine_cabinet"
+   ]
+  },
+  {
+   "name": "lab_console",
+   "role": "front",
+   "position_m": [
+    -2.55,
+    3.5,
+    0.95
+   ],
+   "position_mm": [
+    -2550,
+    3500,
+    950
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "console",
+   "compatible": [
+    "lab_console"
+   ]
+  },
+  {
+   "name": "hazmat_locker",
+   "role": "front",
+   "position_m": [
+    -3.65,
+    0.6,
+    1.0
+   ],
+   "position_mm": [
+    -3650,
+    600,
+    1000
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "locker",
+   "compatible": [
+    "hazmat_suit_locker"
+   ]
+  },
+  {
+   "name": "oxygen_tanks",
+   "role": "base",
+   "position_m": [
+    -3.45,
+    -0.9,
+    0.15
+   ],
+   "position_mm": [
+    -3450,
+    -900,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "gas_storage",
+   "compatible": [
+    "oxygen_tanks"
+   ]
+  },
+  {
+   "name": "crash_cart",
+   "role": "front",
+   "position_m": [
+    2.95,
+    -2.35,
+    0.95
+   ],
+   "position_mm": [
+    2950,
+    -2350,
+    950
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "emergency_cart",
+   "compatible": [
+    "defibrillator_cart"
+   ]
+  },
+  {
+   "name": "sample_fridge",
+   "role": "front",
+   "position_m": [
+    3.55,
+    0.9,
+    1.0
+   ],
+   "position_mm": [
+    3550,
+    900,
+    1000
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "sample_fridge"
+   ]
+  },
+  {
+   "name": "scrub_sink",
+   "role": "front",
+   "position_m": [
+    3.6,
+    -0.9,
+    0.9
+   ],
+   "position_mm": [
+    3600,
+    -900,
+    900
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "sink",
+   "compatible": [
+    "scrub_sink"
+   ]
+  },
+  {
+   "name": "aed_cabinet",
+   "role": "mount",
+   "position_m": [
+    -3.8,
+    -2.6,
+    1.5
+   ],
+   "position_mm": [
+    -3800,
+    -2600,
+    1500
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "mount",
+   "compatible": [
+    "aed_cabinet"
+   ]
+  },
+  {
+   "name": "instrument_trolley",
+   "role": "base",
+   "position_m": [
+    -1.35,
+    -0.45,
+    0.9
+   ],
+   "position_mm": [
+    -1350,
+    -450,
+    900
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "medical_cart",
+   "compatible": [
+    "instrument_trolley"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.01
+  ],
+  "height_m": 3.66,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "medbay_entry",
+   "bio_scan_arch",
+   "surgical_bed",
+   "operating_light",
+   "robot_arm_1",
+   "robot_arm_2",
+   "anesthesia_cart",
+   "iv_stand",
+   "status_screen",
+   "green_cross",
+   "medicine_cabinet",
+   "lab_console",
+   "hazmat_locker",
+   "oxygen_tanks",
+   "crash_cart",
+   "sample_fridge",
+   "scrub_sink",
+   "aed_cabinet",
+   "instrument_trolley"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m SF 우주선 응급의무실·수술 로봇 베이 모듈(-Y 개방 실내): 바닥 z=0.15, 생체 스캔 아치 y=-2.90 (기둥 x=±1.25 · 상부 z≈2.87), 수술대 중심 (0, 0.55) 0.82x2.16 m · 매트 상면 z≈1.04, 수술등 링 (0, 0.55) z≈2.23, 로봇 암 레일 y=1.50 (캐리지 x=±0.90), 마취 카트 (2.35, 1.25), 수액대 (1.35, 0.15), 후면 상태판 (0, 3.76) z 2.19~3.31, 약품장 x 1.75~3.25 / y 3.40~3.82, 콘솔 (-2.55, 3.50), 방호복 락커 x=-3.65 / y -0.15~1.35, 응급카트 (2.95, -2.35), 시료 냉장고 (3.55, 0.90), 소독 싱크 (3.60, -0.90), 부분 천장 z=3.52. edge_west/east에서 X축 8 m 주기로 의무실을 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.66
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.83
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.glb",
+   "bytes": 7345312,
+   "sha256": "6568c59764a5440eae5e12b21ebb084bdc366445a6fc0beac1bd461360b970e5"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/sci-fi-spaceship-emergency-medbay-surgical-robot-module/f-f19314358ef09c4165cef43e52581c438ee069a8799dbaaee9a160293445c4ac",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-spaceship-emergency-medbay-surgical-robot-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-spaceship-emergency-medbay-surgical-robot-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module",
+  "release_title": "SF 우주선 응급의무실·수술 로봇 베이 모듈 (Sci-Fi Spaceship Emergency Medbay and Surgical Robot Bay Module) — 원본 56,942 tris · 2K PBR",
+  "published_at": "2026-12-21T04:46:32Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.glb",
+    "format": "GLB",
+    "bytes": 7345312,
+    "sha256": "6568c59764a5440eae5e12b21ebb084bdc366445a6fc0beac1bd461360b970e5",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.glb",
+    "description": "GLB 단일 파일 · 56,942 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 6596579,
+    "sha256": "d5ed4df44e8a757ef4cad00056c710f7ee6a78a4fa524cc0f46d23c13f7ef87a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.blend",
+    "format": "BLEND",
+    "bytes": 5982139,
+    "sha256": "44761cae4a228293f68424740492669432c50f03f07f331c9bf1becc486dba0b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.blend",
+    "description": "Blender 5.0 · 56,942 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.fbx",
+    "format": "FBX",
+    "bytes": 1849196,
+    "sha256": "0de27a4593c59cb1790cae91e010efc774e05945cb41dc4fa91e83768bba9986",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.fbx",
+    "description": "FBX · 56,942 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.obj",
+    "format": "OBJ",
+    "bytes": 4060784,
+    "sha256": "40d4126ec7f51597a419c53366fabd53db5aaf84506e964f55ff4cf019969386",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.obj",
+    "description": "Wavefront OBJ · 56,942 삼각형 · UV/노멀 · mtllib sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.mtl"
+   },
+   {
+    "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.mtl",
+    "format": "MTL",
+    "bytes": 6814,
+    "sha256": "f12d048815233c4246df7d63c6b6b75ca57e05dc45a0daf9972085c77df6741d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.stl",
+    "format": "STL",
+    "bytes": 2847184,
+    "sha256": "4a48f87f0329723dcfbbae1042a2b2565f1dd2f7cfe29760e5c40de5c6ad897f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module.stl",
+    "description": "STL 바이너리 · 56,942 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 6076920,
+    "sha256": "1c048548c04c8d88d08b6eedb5a680e0a1b50f976f0edbe370dfc14a859b7538",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 20011539,
+    "sha256": "78e5704f1088c4b8700ac62d852b89cc2901a24267365f81d8b91c46c1ab8b4b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module/sci-fi-10-sci-fi-spaceship-emergency-medbay-surgical-robot-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 97,
+ "updated_at": "2026-12-21T05:10:50Z"
+}

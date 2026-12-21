@@ -1,9 +1,9 @@
 # 3DFreeland AI Agent Asset Network
 
-> 3DFreeland(3D 프리랜드)가 공개하는 무료 3D 에셋 364종을 AI 에이전트가 자연어로 검색·조회·추천받아 로그인 없이 다운로드받을 수 있게 정리한 공개 정적 JSON API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 출처 표시(3DFreeland · 최건주) 시 상업 이용·개작이 가능합니다. 사람이 쓰는 페이지: https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html
+> 3DFreeland(3D 프리랜드)가 공개하는 무료 3D 에셋 384종을 AI 에이전트가 자연어로 검색·조회·추천받아 로그인 없이 다운로드받을 수 있게 정리한 공개 정적 JSON API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 출처 표시(3DFreeland · 최건주) 시 상업 이용·개작이 가능합니다. 사람이 쓰는 페이지: https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html
 
 ## API 엔드포인트
-- [assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json): 에셋 364종 전체 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100), 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game, pc-game, web, vr-ar, archviz, render, 3d-printing), 비로그인 직링크 다운로드 URL (HTTP 200, CORS `*`) · 모듈형 에셋은 `modular_schema`(그리드·attachment_points·collision) 포함
+- [assets.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json): 에셋 384종 전체 데이터 — id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수(0~100), 지원 포맷, 라이선스, 용도별 추천 태그(mobile-game, pc-game, web, vr-ar, archviz, render, 3d-printing), 비로그인 직링크 다운로드 URL (HTTP 200, CORS `*`) · 모듈형 에셋은 `modular_schema`(그리드·attachment_points·collision) 포함
 - [mcp-manifest.json](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/mcp-manifest.json): MCP 도구 정의 9종 — `search_3d_assets`, `get_3d_asset`, `get_ready_to_use_asset`, `batch_get_3d_assets`, `convert_3d_model`, `optimize_3d_model`, `repair_3d_model`, `check_3d_license`, `generate_3d_scene` + 전송(stdio·Streamable HTTP·SSE)·설치 안내
 - [3dfreeland_mcp_server.py](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/3dfreeland_mcp_server.py): 위 9개 도구를 구현한 MCP 서버 v2.1.0 (Python 3.9+ 표준 라이브러리만, stdio + `--http` Streamable HTTP/SSE/REST)
 - [AI 장면 생성기](https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/scene_generator): 자연어 → 카탈로그 에셋 자동 배치 + 절차적 환경 → 실제 .glb 엔진(Python·JS) · 브라우저 페이지 https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html
@@ -49,22 +49,22 @@ MCP 서버 (도구 9종, 의존성 0):
 - 다른 AI 설정 파일: `https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/ai-configs` · OpenAPI 3.1: `https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/openapi/openapi.json` · 설치 문서: `https://rjswnto789-sketch.github.io/3dfreeland-assets/`
 
 ## 에셋 데이터 요약
-- 전체 364종 · GitHub Releases 원본 7종 포맷 패키지 210종 · 치수 공개 364종
-- 카테고리: 가구 46, 소품 112, 건축 101, 자연 26, SF 28, 게임 소품 29, 건축·도시 21, 캐릭터·동물 1
-- 용도별 태그: mobile-game 191, pc-game 354, web 318, vr-ar 353, archviz 309, render 335, 3d-printing 210
+- 전체 384종 · GitHub Releases 원본 7종 포맷 패키지 230종 · 치수 공개 384종
+- 카테고리: 건축 116, 가구 46, 소품 112, 자연 26, SF 30, 게임 소품 32, 건축·도시 21, 캐릭터·동물 1
+- 용도별 태그: mobile-game 196, pc-game 374, web 336, vr-ar 373, archviz 327, render 355, 3d-printing 230
 - 품질 점수: PBR 텍스처(30) + 메시 밀도(25) + 텍스처 해상도(20) + 완성도(25) = 0~100점
-- 실제 치수: GLB POSITION bounds 실측 267종, 릴리스 스펙 90종, 설명 표기 4종, 라이브 스펙 3종
-- 모듈형 표준 스키마(modular_schema): 그리드 2/4 m · 원점 floor_center · Z-up/-Y · attachment_points · collision · license — 80종 포함
+- 실제 치수: GLB POSITION bounds 실측 267종, 릴리스 스펙 110종, 설명 표기 4종, 라이브 스펙 3종
+- 모듈형 표준 스키마(modular_schema): 그리드 2/4 m · 원점 floor_center · Z-up/-Y · attachment_points · collision · license — 100종 포함
 
 ## 대표 에셋 (품질 점수 상위)
+- `supermarket-seafood-meat-refrigerated-display-corner-module` — 대형 마트 수산·정육 냉장 쇼케이스 코너 모듈 / Supermarket Seafood and Meat Refrigerated Display Corner Module · 건축 · 170,252 tris · 품질 100 · 8.00×8.00×3.54 m · CC BY 4.0
+- `korean-bbq-charcoal-grill-table-hood-hall-module` — 한식 고깃집 숯불 테이블·환기 후드 홀 모듈 / Korean Charcoal BBQ Grill Table and Exhaust Hood Hall Module · 건축 · 141,488 tris · 품질 100 · 8.00×8.00×3.59 m · CC BY 4.0
 - `wine-cellar-cabinet-oak` — 대형 원목 와인 셀러 & 진열장 / Large Oak Wine Cellar Cabinet & Glass-Door Wine Display · 가구 · 116,974 tris · 품질 97 · 2.50×0.81×2.73 m · CC BY 4.0
 - `charcoal-bbq-grill-cart` — 숯불 바비큐 그릴 / Charcoal BBQ Grill Cart · 소품 · 115,710 tris · 품질 97 · 1.40×0.70×1.24 m · CC BY 4.0
 - `outdoor-concert-stage-led-wall` — 대형 야외 콘서트 레이허 스테이지 & LED 월 / Outdoor Festival Concert Stage with Truss Roof & LED Video Wall · 건축 · 109,862 tris · 품질 97 · 17.43×14.40×9.29 m · CC BY 4.0
 - `greenhouse-hydroponic-rack` — 스마트 온실 하우스 & 수경재배 랙 / Smart Greenhouse with Hydroponic Growing Racks & Nutrient Tank · 건축 · 99,282 tris · 품질 97 · 5.20×3.61×2.85 m · CC BY 4.0
-- `traditional-market-pojangmacha-arcade-module` — 재래시장·포장마차 아케이드 모듈 / Traditional Market and Pojangmacha Arcade Module · 건축 · 90,690 tris · 품질 97 · 8.11×8.00×3.87 m · CC BY 4.0
-- `mountain-timber-suspension-bridge-module` — 산악 목조 현수교 모듈 / Mountain Timber Suspension Bridge Module · 자연 · 87,268 tris · 품질 97 · 12.02×12.00×4.55 m · CC BY 4.0
-- `bamboo-grove-garden-stonewall-path-tile` — 대나무 숲·정원 돌담 산책로 타일 / Bamboo Grove Garden Stone-Wall Path Tile · 자연 · 81,613 tris · 품질 97 · 8.49×8.54×7.47 m · CC BY 4.0
-- `airport-jet-bridge-gate-module` — 공항 탑승교(제트브리지) & 게이트 라운지 모듈 / Airport Jet Bridge & Boarding Gate Lounge Module · 건축 · 80,966 tris · 품질 97 · 12.22×12.10×5.81 m · CC BY 4.0
+- `luxury-department-store-jewelry-watch-counter-module` — 대형 백화점 주얼리·시계 명품 카운터 모듈 / Luxury Department Store Jewelry and Watch Counter Module · 건축 · 95,114 tris · 품질 97 · 8.00×8.01×3.59 m · CC BY 4.0
+- `subway-platform-bench-vending-corner-module` — 지하철 승강장 대기 벤치·자동판매기 코너 모듈 / Subway Platform Bench and Vending Machine Corner Module · 건축 · 93,214 tris · 품질 97 · 8.00×8.00×3.59 m · CC BY 4.0
 
 ## 라이선스 · 출처 표시
 - CC BY 4.0: 출처 표시(3DFreeland · 최건주, https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html) 시 상업 이용·재배포·개작 가능

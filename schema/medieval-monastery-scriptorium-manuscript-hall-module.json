@@ -1,0 +1,966 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "medieval-monastery-scriptorium-manuscript-hall-module",
+ "name": {
+  "ko": "중세 수도원 필사본 서고·필경실 회랑 모듈",
+  "en": "Medieval Monastery Scriptorium and Manuscript Hall Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "중세 수도원 필사본 서고·필경실 회랑 모듈(Medieval Monastery Scriptorium and Manuscript Hall Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 3660 mm(그리드 2 m, 정면 -Y 개방 실내) 중세 수도원 필사본 서고·필경실 회랑 모듈입니다. 편석 바닥과 중앙 통로, 석조 후면 벽과 3연 아치 회랑(교각·주두·홍예석·종석), 스테인드글라스 창(프레임·세로·가로 살·후광), 목조 천장과 들보, 경사 상판 필경 책상 7대(트레슬 다리·양피지 페이지·채색 필사본 화면 2면·잉크병·깃펜·촛대·양초·두루마리·스툴), 대형 렉턴(석기단·선반·대형 성가대 필사본)과 황동 삼지 촛대, 좌측 서가 아치 2개(4단 장정 책 80여 권·금테·책 표지띠), 두루마리 서랙(4단·칸막이·두루마리 40여 개), 천구의(혼천의) 황동 환·받침, 철띠 궤짝, 석의자, 「SCRIPTORIVM」 금박 명판, 철제 샹들리에 촛불, 붉은 배너 3폭, 성수반이 포함됩니다. 크기 8.000 x 8.010 x 3.660 m · 삼각형 59,034개 · 오브젝트 691개 · 재질 31개 · PBR 텍스처 15세트(brass_brushed·castcrete·castle_stone·fieldstone·forgediron·gold·linen·log_siding·parchment·paris_stone·planks·stained_glass·ui_manuscript·walnut_veneer·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-91-medieval-monastery-scriptorium-manuscript-hall-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 중세 수도원·필경실 시각화, 판타지 RPG 서고 배경, 고딕 건축 디오라마 용도로 사용할 수 있습니다.",
+  "en": "Medieval Monastery Scriptorium and Manuscript Hall Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.000 × 8.010 × 3.660 m (X width × Y depth × Z height). Triangles: 59,034, 1 meshes. Materials: 28. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-monastery-scriptorium-manuscript-hall-module"
+ },
+ "tags": [
+  "수도원",
+  "필사본",
+  "필경실",
+  "서고",
+  "회랑",
+  "아치",
+  "스테인드글라스",
+  "양피지",
+  "촛불",
+  "중세",
+  "석조",
+  "모듈형",
+  "Monastery",
+  "Scriptorium",
+  "Manuscript",
+  "Cloister",
+  "Arch",
+  "Stained Glass",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"중세 수도원 필사본 서고·필경실 회랑 모듈 (Medieval Monastery Scriptorium and Manuscript Hall Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-monastery-scriptorium-manuscript-hall-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.66
+  },
+  "dimensions_mm": [
+   8000,
+   8010,
+   3660
+  ],
+  "polygons": {
+   "triangles": 59034,
+   "vertices": null,
+   "meshes": 691,
+   "materials": 31
+  },
+  "materials": {
+   "count": 31,
+   "pbr": true,
+   "texture_sets": [
+    "brass_brushed",
+    "castcrete",
+    "castle_stone",
+    "fieldstone",
+    "forgediron",
+    "gold",
+    "linen",
+    "log_siding",
+    "parchment",
+    "paris_stone",
+    "planks",
+    "stained_glass",
+    "ui_manuscript",
+    "walnut_veneer",
+    "workoak"
+   ],
+   "texture_sets_count": 15,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.66
+   ],
+   "position_mm": [
+    0,
+    0,
+    3660
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.005,
+    1.83
+   ],
+   "position_mm": [
+    0,
+    -4005,
+    1830
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.005,
+    1.83
+   ],
+   "position_mm": [
+    0,
+    4005,
+    1830
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    1.83
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    1830
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    1.83
+   ],
+   "position_mm": [
+    4000,
+    0,
+    1830
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "flagstone",
+   "compatible": [
+    "flagstone",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    4000,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "flagstone",
+   "compatible": [
+    "flagstone",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "hall_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "monk_flow"
+   ]
+  },
+  {
+   "name": "desk_back_1",
+   "role": "front",
+   "position_m": [
+    -2.7,
+    2.35,
+    0.15
+   ],
+   "position_mm": [
+    -2700,
+    2350,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "writing_desk",
+   "compatible": [
+    "scriptorium_desk"
+   ]
+  },
+  {
+   "name": "desk_back_2",
+   "role": "front",
+   "position_m": [
+    -0.9,
+    2.35,
+    0.15
+   ],
+   "position_mm": [
+    -900,
+    2350,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "writing_desk",
+   "compatible": [
+    "scriptorium_desk"
+   ]
+  },
+  {
+   "name": "desk_back_3",
+   "role": "front",
+   "position_m": [
+    0.9,
+    2.35,
+    0.15
+   ],
+   "position_mm": [
+    900,
+    2350,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "writing_desk",
+   "compatible": [
+    "scriptorium_desk"
+   ]
+  },
+  {
+   "name": "desk_back_4",
+   "role": "front",
+   "position_m": [
+    2.7,
+    2.35,
+    0.15
+   ],
+   "position_mm": [
+    2700,
+    2350,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "writing_desk",
+   "compatible": [
+    "scriptorium_desk"
+   ]
+  },
+  {
+   "name": "desk_mid_1",
+   "role": "front",
+   "position_m": [
+    -1.8,
+    0.85,
+    0.15
+   ],
+   "position_mm": [
+    -1800,
+    850,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "writing_desk",
+   "compatible": [
+    "scriptorium_desk"
+   ]
+  },
+  {
+   "name": "desk_mid_2",
+   "role": "front",
+   "position_m": [
+    0.0,
+    0.85,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    850,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "writing_desk",
+   "compatible": [
+    "scriptorium_desk"
+   ]
+  },
+  {
+   "name": "desk_mid_3",
+   "role": "front",
+   "position_m": [
+    1.8,
+    0.85,
+    0.15
+   ],
+   "position_mm": [
+    1800,
+    850,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "writing_desk",
+   "compatible": [
+    "scriptorium_desk"
+   ]
+  },
+  {
+   "name": "lectern",
+   "role": "front",
+   "position_m": [
+    -2.85,
+    -1.75,
+    0.15
+   ],
+   "position_mm": [
+    -2850,
+    -1750,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "lectern",
+   "compatible": [
+    "choir_book_lectern"
+   ]
+  },
+  {
+   "name": "candle_stand",
+   "role": "base",
+   "position_m": [
+    -3.45,
+    -2.3,
+    0.15
+   ],
+   "position_mm": [
+    -3450,
+    -2300,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "candelabra"
+   ]
+  },
+  {
+   "name": "book_niche_1",
+   "role": "front",
+   "position_m": [
+    -3.64,
+    2.1,
+    1.2
+   ],
+   "position_mm": [
+    -3640,
+    2100,
+    1200
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "bookshelf",
+   "compatible": [
+    "book_niche",
+    "manuscripts"
+   ]
+  },
+  {
+   "name": "book_niche_2",
+   "role": "front",
+   "position_m": [
+    -3.64,
+    0.3,
+    1.2
+   ],
+   "position_mm": [
+    -3640,
+    300,
+    1200
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "bookshelf",
+   "compatible": [
+    "book_niche",
+    "manuscripts"
+   ]
+  },
+  {
+   "name": "scroll_rack",
+   "role": "front",
+   "position_m": [
+    3.64,
+    2.5,
+    1.2
+   ],
+   "position_mm": [
+    3640,
+    2500,
+    1200
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "scroll_pigeonholes"
+   ]
+  },
+  {
+   "name": "armillary_sphere",
+   "role": "base",
+   "position_m": [
+    3.1,
+    3.05,
+    0.15
+   ],
+   "position_mm": [
+    3100,
+    3050,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop",
+   "compatible": [
+    "armillary",
+    "brass"
+   ]
+  },
+  {
+   "name": "chest",
+   "role": "front",
+   "position_m": [
+    2.85,
+    -2.1,
+    0.15
+   ],
+   "position_mm": [
+    2850,
+    -2100,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "studded_chest"
+   ]
+  },
+  {
+   "name": "stone_bench",
+   "role": "base",
+   "position_m": [
+    1.6,
+    -3.25,
+    0.5
+   ],
+   "position_mm": [
+    1600,
+    -3250,
+    500
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "stone_bench"
+   ]
+  },
+  {
+   "name": "stained_glass",
+   "role": "mount",
+   "position_m": [
+    0.0,
+    3.8,
+    2.1
+   ],
+   "position_mm": [
+    0,
+    3800,
+    2100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "window",
+   "compatible": [
+    "stained_glass"
+   ]
+  },
+  {
+   "name": "cloister_arcade",
+   "role": "front",
+   "position_m": [
+    0.0,
+    3.66,
+    2.0
+   ],
+   "position_mm": [
+    0,
+    3660,
+    2000
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "arcade",
+   "compatible": [
+    "stone_arcade",
+    "arch"
+   ]
+  },
+  {
+   "name": "chandelier",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.6,
+    2.95
+   ],
+   "position_mm": [
+    0,
+    600,
+    2950
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "iron_chandelier"
+   ]
+  },
+  {
+   "name": "stoup",
+   "role": "base",
+   "position_m": [
+    -1.1,
+    -3.15,
+    0.15
+   ],
+   "position_mm": [
+    -1100,
+    -3150,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop",
+   "compatible": [
+    "stone_basin"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.01
+  ],
+  "height_m": 3.66,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "hall_entry",
+   "desk_back_1",
+   "desk_back_2",
+   "desk_back_3",
+   "desk_back_4",
+   "desk_mid_1",
+   "desk_mid_2",
+   "desk_mid_3",
+   "lectern",
+   "candle_stand",
+   "book_niche_1",
+   "book_niche_2",
+   "scroll_rack",
+   "armillary_sphere",
+   "chest",
+   "stone_bench",
+   "stained_glass",
+   "cloister_arcade",
+   "chandelier",
+   "stoup"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 중세 수도원 필사본 서고·필경실 모듈(-Y 개방 실내): 편석 바닥 z=0.15, 3연 아치 회랑 y=3.66 (교각 폭 0.56 m · 아치 개구 1.82 m · 아치 정점 z≈2.96), 스테인드글라스 창 (0, 3.82) z 1.01~2.96, 필경 책상 뒤줄 y=2.35 · 가운데줄 y=0.85 (상판 z≈0.93), 렉턴 (-2.85, -1.75), 서가 아치 x=-3.64 / y 0.30·2.10, 두루마리 서랙 x=3.64 / y 2.50, 혼천의 (3.10, 3.05), 궤짝 (2.85, -2.10), 석의자 (1.60, -3.25), 목조 천장 z=3.52. edge_west/east에서 X축 8 m 주기로 회랑을 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.66
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.83
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-91-medieval-monastery-scriptorium-manuscript-hall-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-91-medieval-monastery-scriptorium-manuscript-hall-module/arch-91-medieval-monastery-scriptorium-manuscript-hall-module.glb",
+   "bytes": 11252796,
+   "sha256": "1b2604be83dedf3f1f17e6006fc3788541dc0bd174ed92df447113c0ee980c0a"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/medieval-monastery-scriptorium-manuscript-hall-module/f-ef9fcd941246071540bb9fb6348459c8e45563529d74c1609a4054712638ca77",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-monastery-scriptorium-manuscript-hall-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-monastery-scriptorium-manuscript-hall-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-91-medieval-monastery-scriptorium-manuscript-hall-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-91-medieval-monastery-scriptorium-manuscript-hall-module",
+  "release_title": "중세 수도원 필사본 서고·필경실 회랑 모듈 (Medieval Monastery Scriptorium and Manuscript Hall Module) — 원본 59,034 tris · 2K PBR",
+  "published_at": "2026-12-21T04:43:58Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-91-medieval-monastery-scriptorium-manuscript-hall-module.glb",
+    "format": "GLB",
+    "bytes": 11252796,
+    "sha256": "1b2604be83dedf3f1f17e6006fc3788541dc0bd174ed92df447113c0ee980c0a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-91-medieval-monastery-scriptorium-manuscript-hall-module/arch-91-medieval-monastery-scriptorium-manuscript-hall-module.glb",
+    "description": "GLB 단일 파일 · 59,034 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-91-medieval-monastery-scriptorium-manuscript-hall-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 9906495,
+    "sha256": "12bae2a201e968f3adc8a170fca9fb046102427edacad9ddd0ebae22fdf597fe",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-91-medieval-monastery-scriptorium-manuscript-hall-module/arch-91-medieval-monastery-scriptorium-manuscript-hall-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-91-medieval-monastery-scriptorium-manuscript-hall-module.blend",
+    "format": "BLEND",
+    "bytes": 9390602,
+    "sha256": "29b6091629d59941760bb083316264acfc38a5f14df350d89d5fd704c69fef0f",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-91-medieval-monastery-scriptorium-manuscript-hall-module/arch-91-medieval-monastery-scriptorium-manuscript-hall-module.blend",
+    "description": "Blender 5.0 · 59,034 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-91-medieval-monastery-scriptorium-manuscript-hall-module.fbx",
+    "format": "FBX",
+    "bytes": 3037852,
+    "sha256": "4f633c0dae67e0d013c1f17ead642df1795070c0ded799939f36feb803b44235",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-91-medieval-monastery-scriptorium-manuscript-hall-module/arch-91-medieval-monastery-scriptorium-manuscript-hall-module.fbx",
+    "description": "FBX · 59,034 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-91-medieval-monastery-scriptorium-manuscript-hall-module.obj",
+    "format": "OBJ",
+    "bytes": 5447128,
+    "sha256": "60670863372cbd8daabb9ba335fb94f78df96bd642c1c4df0423f9604948275a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-91-medieval-monastery-scriptorium-manuscript-hall-module/arch-91-medieval-monastery-scriptorium-manuscript-hall-module.obj",
+    "description": "Wavefront OBJ · 59,034 삼각형 · UV/노멀 · mtllib arch-91-medieval-monastery-scriptorium-manuscript-hall-module.mtl"
+   },
+   {
+    "filename": "arch-91-medieval-monastery-scriptorium-manuscript-hall-module.mtl",
+    "format": "MTL",
+    "bytes": 5810,
+    "sha256": "eec7cb3803db41d6657b3e4a0b578ad73bb8ae467c9a4dae04c08623c9108100",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-91-medieval-monastery-scriptorium-manuscript-hall-module/arch-91-medieval-monastery-scriptorium-manuscript-hall-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-91-medieval-monastery-scriptorium-manuscript-hall-module.stl",
+    "format": "STL",
+    "bytes": 2951784,
+    "sha256": "c1a04dfad970073500983d42172f227588386da1a1c20a225de131ae43256bab",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-91-medieval-monastery-scriptorium-manuscript-hall-module/arch-91-medieval-monastery-scriptorium-manuscript-hall-module.stl",
+    "description": "STL 바이너리 · 59,034 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-91-medieval-monastery-scriptorium-manuscript-hall-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 9539902,
+    "sha256": "3a7ef7145083f535285db0dda43bad95e43697b3e5385ed34f2aff235dcf1479",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-91-medieval-monastery-scriptorium-manuscript-hall-module/arch-91-medieval-monastery-scriptorium-manuscript-hall-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-91-medieval-monastery-scriptorium-manuscript-hall-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 29970649,
+    "sha256": "8a343df795590b87b74dede6474ca26a09084fd7a801cd3de9d1d8a36ae933ea",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-91-medieval-monastery-scriptorium-manuscript-hall-module/arch-91-medieval-monastery-scriptorium-manuscript-hall-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 97,
+ "updated_at": "2026-12-21T05:10:50Z"
+}

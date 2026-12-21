@@ -1,0 +1,895 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "harbor-lighthouse-keeper-cottage-dock-stairs-module",
+ "name": {
+  "ko": "항구 등대지기 오두막·부두 계단 모듈",
+  "en": "Harbor Lighthouse Keeper Cottage and Dock Stairs Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "항구 등대지기 오두막·부두 계단 모듈(Harbor Lighthouse Keeper Cottage and Dock Stairs Module) — Free 3D Model · Free 3D Asset. 8010 x 8000 x 7770 mm(그리드 2 m, 정면 -Y) 항구 등대지기 오두막·부두 계단 모듈입니다. 석조 부두와 코블 포장, 앞쪽 수조(바닷물·수조 바닥·화강암 코핑), 해안석 기단·회벽 벽체 오두막(슬레이트 박공 지붕·굴뚝·현관 문·어닝·문 손잡이·디딤 계단·행잉 랜턴·창문 2개(따뜻한 불빛·셔터·화분)·「LIGHTHOUSE KEEPER 등대지기 오두막」 간판·구명튜브·닻), 오두막 뒤 모서리의 4각 등대 탑(석재 기단·적색 띠·갤러리·코벨·철제 난간·유리 등탑·발광 렌즈·구리 돔·환기구·피뢰침), 널판 목부두(말뚝·들보·버팀대·계선 볼라드·계류 로프)와 승선 계단·하강 계단·폰툰 부력통, 통발 4개·나무통·목상자·로프 코일·양동이·부표 2개·건조대 그물·낚싯대·가로등·목책·풀숲이 포함됩니다. 크기 8.010 x 8.000 x 7.770 m · 삼각형 35,332개 · 오브젝트 289개 · 재질 30개 · PBR 텍스처 17세트(aqua_water·castcrete·cobble·copper·fieldstone·forgediron·granite·harbor_plank·leaf_dark·plaster·rope·rusty_steel·slate·steel_brushed·turf·walnut_veneer·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 항구·해안 마을 시각화, 등대 게임 배경, 부두 디오라마 용도로 사용할 수 있습니다.",
+  "en": "Harbor Lighthouse Keeper Cottage and Dock Stairs Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.010 × 8.000 × 7.770 m (X width × Y depth × Z height). Triangles: 35,332, 289 meshes. Materials: 30. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/harbor-lighthouse-keeper-cottage-dock-stairs-module"
+ },
+ "tags": [
+  "등대",
+  "등대지기",
+  "오두막",
+  "항구",
+  "부두",
+  "계단",
+  "목부두",
+  "폰툰",
+  "바다",
+  "통발",
+  "닻",
+  "모듈형",
+  "Lighthouse",
+  "Keeper Cottage",
+  "Harbor",
+  "Dock",
+  "Pier",
+  "Stairs",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"항구 등대지기 오두막·부두 계단 모듈 (Harbor Lighthouse Keeper Cottage and Dock Stairs Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/harbor-lighthouse-keeper-cottage-dock-stairs-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.01,
+   "y": 8.0,
+   "z": 7.77
+  },
+  "dimensions_mm": [
+   8010,
+   8000,
+   7770
+  ],
+  "polygons": {
+   "triangles": 35332,
+   "vertices": null,
+   "meshes": 289,
+   "materials": 30
+  },
+  "materials": {
+   "count": 30,
+   "pbr": true,
+   "texture_sets": [
+    "aqua_water",
+    "castcrete",
+    "cobble",
+    "copper",
+    "fieldstone",
+    "forgediron",
+    "granite",
+    "harbor_plank",
+    "leaf_dark",
+    "plaster",
+    "rope",
+    "rusty_steel",
+    "slate",
+    "steel_brushed",
+    "turf",
+    "walnut_veneer",
+    "workoak"
+   ],
+   "texture_sets_count": 17,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    7.77
+   ],
+   "position_mm": [
+    0,
+    0,
+    7770
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    3.885
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    3885
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.0,
+    3.885
+   ],
+   "position_mm": [
+    0,
+    4000,
+    3885
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.005,
+    0.0,
+    3.885
+   ],
+   "position_mm": [
+    -4005,
+    0,
+    3885
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.005,
+    0.0,
+    3.885
+   ],
+   "position_mm": [
+    4005,
+    0,
+    3885
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "cobble_quay",
+   "compatible": [
+    "cobble_quay",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    4000,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "cobble_quay",
+   "compatible": [
+    "cobble_quay",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "dock_entry",
+   "role": "entrance",
+   "position_m": [
+    1.8,
+    -0.56,
+    0.36
+   ],
+   "position_mm": [
+    1800,
+    -560,
+    360
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "dock_step",
+   "compatible": [
+    "gangway",
+    "dock"
+   ]
+  },
+  {
+   "name": "cottage_door",
+   "role": "front",
+   "position_m": [
+    -1.65,
+    0.96,
+    0.15
+   ],
+   "position_mm": [
+    -1650,
+    960,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "door_entry",
+   "compatible": [
+    "keeper_door"
+   ]
+  },
+  {
+   "name": "porch_lantern",
+   "role": "mount",
+   "position_m": [
+    -0.89,
+    0.87,
+    2.05
+   ],
+   "position_mm": [
+    -890,
+    870,
+    2050
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "hanging_lantern"
+   ]
+  },
+  {
+   "name": "tower_door",
+   "role": "front",
+   "position_m": [
+    0.45,
+    2.07,
+    0.15
+   ],
+   "position_mm": [
+    450,
+    2070,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "door_entry",
+   "compatible": [
+    "tower_door"
+   ]
+  },
+  {
+   "name": "tower_lantern",
+   "role": "mount",
+   "position_m": [
+    0.45,
+    2.95,
+    5.6
+   ],
+   "position_mm": [
+    450,
+    2950,
+    5600
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "lighthouse_lens"
+   ]
+  },
+  {
+   "name": "tower_gallery",
+   "role": "mount",
+   "position_m": [
+    0.45,
+    2.95,
+    4.78
+   ],
+   "position_mm": [
+    450,
+    2950,
+    4780
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "gallery",
+   "compatible": [
+    "gallery_deck"
+   ]
+  },
+  {
+   "name": "dock_deck",
+   "role": "base",
+   "position_m": [
+    2.45,
+    -2.07,
+    0.36
+   ],
+   "position_mm": [
+    2450,
+    -2070,
+    360
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "timber_deck",
+   "compatible": [
+    "dock_deck"
+   ]
+  },
+  {
+   "name": "dock_stairs",
+   "role": "front",
+   "position_m": [
+    2.35,
+    -2.8,
+    0.3
+   ],
+   "position_mm": [
+    2350,
+    -2800,
+    300
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "stairs",
+   "compatible": [
+    "descending_stairs"
+   ]
+  },
+  {
+   "name": "pontoon",
+   "role": "base",
+   "position_m": [
+    2.525,
+    -3.5,
+    0.14
+   ],
+   "position_mm": [
+    2525,
+    -3500,
+    140
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "floating_dock",
+   "compatible": [
+    "pontoon"
+   ]
+  },
+  {
+   "name": "bollard_1",
+   "role": "base",
+   "position_m": [
+    1.0,
+    -0.7,
+    0.15
+   ],
+   "position_mm": [
+    1000,
+    -700,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "mooring",
+   "compatible": [
+    "bollard"
+   ]
+  },
+  {
+   "name": "bollard_3",
+   "role": "base",
+   "position_m": [
+    1.0,
+    -2.8,
+    0.15
+   ],
+   "position_mm": [
+    1000,
+    -2800,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "mooring",
+   "compatible": [
+    "bollard"
+   ]
+  },
+  {
+   "name": "net_rack",
+   "role": "base",
+   "position_m": [
+    0.9,
+    2.1,
+    0.15
+   ],
+   "position_mm": [
+    900,
+    2100,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "drying_rack",
+   "compatible": [
+    "fishing_net",
+    "rack"
+   ]
+  },
+  {
+   "name": "lamp_post",
+   "role": "base",
+   "position_m": [
+    2.6,
+    -0.45,
+    0.15
+   ],
+   "position_mm": [
+    2600,
+    -450,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "light_pole",
+   "compatible": [
+    "quay_lamp"
+   ]
+  },
+  {
+   "name": "lobster_traps",
+   "role": "base",
+   "position_m": [
+    -0.15,
+    -2.4,
+    0.15
+   ],
+   "position_mm": [
+    -150,
+    -2400,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop",
+   "compatible": [
+    "lobster_trap"
+   ]
+  },
+  {
+   "name": "crates",
+   "role": "base",
+   "position_m": [
+    -2.9,
+    0.4,
+    0.15
+   ],
+   "position_mm": [
+    -2900,
+    400,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop",
+   "compatible": [
+    "crate_stack"
+   ]
+  },
+  {
+   "name": "water_basin",
+   "role": "base",
+   "position_m": [
+    2.3,
+    -2.1,
+    0.1
+   ],
+   "position_mm": [
+    2300,
+    -2100,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "water",
+   "compatible": [
+    "harbor_water"
+   ]
+  },
+  {
+   "name": "keeper_sign",
+   "role": "mount",
+   "position_m": [
+    -1.65,
+    0.93,
+    2.8
+   ],
+   "position_mm": [
+    -1650,
+    930,
+    2800
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "sign",
+    "lighthouse_keeper"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.01,
+   8.0
+  ],
+  "height_m": 7.77,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "dock_entry",
+   "cottage_door",
+   "porch_lantern",
+   "tower_door",
+   "tower_lantern",
+   "tower_gallery",
+   "dock_deck",
+   "dock_stairs",
+   "pontoon",
+   "bollard_1",
+   "bollard_3",
+   "net_rack",
+   "lamp_post",
+   "lobster_traps",
+   "crates",
+   "water_basin",
+   "keeper_sign"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x",
+   "y"
+  ],
+  "tile_period_m": [
+   8.0,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 항구 등대지기 오두막·부두 계단 모듈(정면 -Y): 부두 상면 z=0.15, 수조 x 0.60~4.00 / y -4.00~-0.20 (수면 z≈0.10), 오두막 x -3.50~-0.40 / y 1.00~3.70 (마루·기단 z 0.15~0.31, 용마루 z≈4.61), 등대 탑 중심 (0.45, 2.95) 1.70x1.70 m · 갤러리 z≈4.80 · 렌즈 z≈5.60 · 돔 상단 z≈7.30 (피뢰침 z=7.77), 목부두 x 1.30~3.60 / y -3.90~-0.24 · 상면 z=0.36, 폰툰 x 1.55~3.50 / y -3.95~-3.05 · 상면 z=0.14, 가로등 (2.60, -0.45). X·Y 8 m 주기로 부두를 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.01,
+   "y": 8.0,
+   "z": 7.77
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   3.885
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module.glb",
+   "bytes": 13632428,
+   "sha256": "cf6bfb1abff006794be593774242ad9a360b0e6bbb94ecf0b3c90033bafb9cfd"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/harbor-lighthouse-keeper-cottage-dock-stairs-module/f-c07958492295fe2370679c8b59fda7b5a23273a135676ae4641353922962d74f",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/harbor-lighthouse-keeper-cottage-dock-stairs-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/harbor-lighthouse-keeper-cottage-dock-stairs-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module",
+  "release_title": "항구 등대지기 오두막·부두 계단 모듈 (Harbor Lighthouse Keeper Cottage and Dock Stairs Module) — 원본 35,332 tris · 2K PBR",
+  "published_at": "2026-12-21T04:44:47Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module.glb",
+    "format": "GLB",
+    "bytes": 13632428,
+    "sha256": "cf6bfb1abff006794be593774242ad9a360b0e6bbb94ecf0b3c90033bafb9cfd",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module.glb",
+    "description": "GLB 단일 파일 · 35,332 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 13681877,
+    "sha256": "39fd245b31655fc5283eb1106cc2d2a29db029078d89be5bf522b5b3151ac3db",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module.blend",
+    "format": "BLEND",
+    "bytes": 13175762,
+    "sha256": "81cb4c31fd89b45ee6b2949b4795a0fb54a5e4999a8bbff5bb6cccd122d7393d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module.blend",
+    "description": "Blender 5.0 · 35,332 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module.fbx",
+    "format": "FBX",
+    "bytes": 1554012,
+    "sha256": "90c187286e20a976c7b4c35c54a962b5d632d0a34b423696a9138b2170818017",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module.fbx",
+    "description": "FBX · 35,332 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module.obj",
+    "format": "OBJ",
+    "bytes": 3018924,
+    "sha256": "bcbf7be51502ea67560851ca7b53d7b0452a2596ff2274aecb2fba9b8eade617",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module.obj",
+    "description": "Wavefront OBJ · 35,332 삼각형 · UV/노멀 · mtllib arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module.mtl"
+   },
+   {
+    "filename": "arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module.mtl",
+    "format": "MTL",
+    "bytes": 6398,
+    "sha256": "b30aaaedd483ecfc701eef4ca23dd1a24a6806bcbbd48ec0052dceec674c9498",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module.stl",
+    "format": "STL",
+    "bytes": 1766684,
+    "sha256": "61209c739178307a299dd751bbf149fe60230c2cbe6337d70f6c52f8b559d034",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module.stl",
+    "description": "STL 바이너리 · 35,332 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 13377659,
+    "sha256": "6e92f14c6d209c6a8b0966e042cb9ae6c7968658f7948af7ab54247748c185f2",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 40053719,
+    "sha256": "a72fbe389970f75aa669b69cd747c1ffb3b1d8a28ce787142c9175195070705a",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module/arch-92-harbor-lighthouse-keeper-cottage-dock-stairs-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 93,
+ "updated_at": "2026-12-21T05:10:50Z"
+}

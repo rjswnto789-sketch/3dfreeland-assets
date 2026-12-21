@@ -1,0 +1,879 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "korean-jjimjilbang-bathhouse-interior-module",
+ "name": {
+  "ko": "한국식 찜질방·목욕탕 내부 모듈",
+  "en": "Korean Jjimjilbang and Public Bathhouse Interior Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "한국식 찜질방·목욕탕 내부 모듈(Korean Jjimjilbang and Public Bathhouse Interior Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 3640 mm(그리드 2 m, 정면 -Y 개방 실내) 한국식 찜질방·목욕탕 내부 모듈입니다. 모자이크 타일 바닥과 배수 트렌치, 모자이크 벽 하부·회벽 상부, 대형 찜질방 온돌 단상(마루 상판·계단)과 돗자리·베개, 대리석 림 온탕·열탕 2기(물·수압관·기포·핸드레일·계단), 냉탕 족욕조, 샤워 부스 4칸(스테인리스 칸막이·샤워 헤드·밸브·호스·스툴·세숫대야·수건 걸이·드레인), 락커 32칸(번호판·손잡이)과 탈의 벤치·수건 더미, 통나무·벽돌 한증막 사우나(유리문·2단 벤치·화로·숯돌·불꽃·「한증막 90°C」 간판), 매점 카운터(식혜병·맥반석 계란·컵라면·수건 선반·POS), 안마의자 2대, 「스파 목욕탕 · 찜질방」 메인 간판과 가격 안내판, 벽등·수건 후크·청소 양동이·미끄럼 주의 입간판·행잉사인이 포함됩니다. 크기 8.000 x 8.010 x 3.640 m · 삼각형 67,658개 · 오브젝트 393개 · 재질 40개 · PBR 텍스처 18세트(ad_poster·alu_brushed·aqua_water·bath_mosaic·castcrete·clay_brick·felt·log_siding·marble·plaster·pool_tile·sauna_stone·steel_brushed·tatami·terrazzo·ui_bath·walnut_veneer·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-89-korean-jjimjilbang-bathhouse-interior-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 한국식 목욕탕·찜질방 실내 시각화, 힐링·일상 게임 배경, 스파 프레젠테이션 용도로 사용할 수 있습니다.",
+  "en": "Korean Jjimjilbang and Public Bathhouse Interior Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.000 × 8.010 × 3.640 m (X width × Y depth × Z height). Triangles: 67,658, 1 meshes. Materials: 37. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/korean-jjimjilbang-bathhouse-interior-module"
+ },
+ "tags": [
+  "찜질방",
+  "목욕탕",
+  "스파",
+  "온탕",
+  "한증막",
+  "사우나",
+  "온돌",
+  "안마의자",
+  "락커",
+  "샤워실",
+  "매점",
+  "모듈형",
+  "Jjimjilbang",
+  "Bathhouse",
+  "Korean Spa",
+  "Sauna",
+  "Hot Tub",
+  "Locker Room",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"한국식 찜질방·목욕탕 내부 모듈 (Korean Jjimjilbang and Public Bathhouse Interior Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/korean-jjimjilbang-bathhouse-interior-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.64
+  },
+  "dimensions_mm": [
+   8000,
+   8010,
+   3640
+  ],
+  "polygons": {
+   "triangles": 67658,
+   "vertices": null,
+   "meshes": 393,
+   "materials": 40
+  },
+  "materials": {
+   "count": 40,
+   "pbr": true,
+   "texture_sets": [
+    "ad_poster",
+    "alu_brushed",
+    "aqua_water",
+    "bath_mosaic",
+    "castcrete",
+    "clay_brick",
+    "felt",
+    "log_siding",
+    "marble",
+    "plaster",
+    "pool_tile",
+    "sauna_stone",
+    "steel_brushed",
+    "tatami",
+    "terrazzo",
+    "ui_bath",
+    "walnut_veneer",
+    "workoak"
+   ],
+   "texture_sets_count": 18,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    3.64
+   ],
+   "position_mm": [
+    0,
+    0,
+    3640
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.005,
+    1.82
+   ],
+   "position_mm": [
+    0,
+    -4005,
+    1820
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.005,
+    1.82
+   ],
+   "position_mm": [
+    0,
+    4005,
+    1820
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    1.82
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    1820
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    1.82
+   ],
+   "position_mm": [
+    4000,
+    0,
+    1820
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    150
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "tile_floor",
+   "compatible": [
+    "tile_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.15
+   ],
+   "position_mm": [
+    4000,
+    0,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "tile_floor",
+   "compatible": [
+    "tile_floor",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "hall_entry",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.0,
+    0.15
+   ],
+   "position_mm": [
+    0,
+    -4000,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "bather_flow"
+   ]
+  },
+  {
+   "name": "hot_tub",
+   "role": "base",
+   "position_m": [
+    -2.25,
+    -1.75,
+    0.15
+   ],
+   "position_mm": [
+    -2250,
+    -1750,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "hot_tub",
+   "compatible": [
+    "bath",
+    "water"
+   ]
+  },
+  {
+   "name": "warm_tub",
+   "role": "base",
+   "position_m": [
+    -2.3,
+    0.45,
+    0.15
+   ],
+   "position_mm": [
+    -2300,
+    450,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "hot_tub",
+   "compatible": [
+    "bath",
+    "water"
+   ]
+  },
+  {
+   "name": "cold_pool",
+   "role": "base",
+   "position_m": [
+    -3.25,
+    -3.15,
+    0.15
+   ],
+   "position_mm": [
+    -3250,
+    -3150,
+    150
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "foot_bath",
+   "compatible": [
+    "cold_pool",
+    "water"
+   ]
+  },
+  {
+   "name": "shower_1",
+   "role": "front",
+   "position_m": [
+    -3.4,
+    0.95,
+    0.15
+   ],
+   "position_mm": [
+    -3400,
+    950,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "shower",
+   "compatible": [
+    "shower_booth"
+   ]
+  },
+  {
+   "name": "shower_4",
+   "role": "front",
+   "position_m": [
+    -3.4,
+    2.87,
+    0.15
+   ],
+   "position_mm": [
+    -3400,
+    2870,
+    150
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "shower",
+   "compatible": [
+    "shower_booth"
+   ]
+  },
+  {
+   "name": "locker_bank",
+   "role": "front",
+   "position_m": [
+    -2.52,
+    3.74,
+    1.0
+   ],
+   "position_mm": [
+    -2520,
+    3740,
+    1000
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "lockers",
+   "compatible": [
+    "locker",
+    "storage"
+   ]
+  },
+  {
+   "name": "dressing_bench",
+   "role": "base",
+   "position_m": [
+    -2.5,
+    3.35,
+    0.6
+   ],
+   "position_mm": [
+    -2500,
+    3350,
+    600
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "bench",
+    "seating"
+   ]
+  },
+  {
+   "name": "ondol_platform",
+   "role": "base",
+   "position_m": [
+    2.0,
+    0.75,
+    0.5
+   ],
+   "position_mm": [
+    2000,
+    750,
+    500
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "jjimjil_floor",
+   "compatible": [
+    "ondol",
+    "resting_area"
+   ]
+  },
+  {
+   "name": "hanjeungmak",
+   "role": "front",
+   "position_m": [
+    2.9,
+    2.28,
+    0.15
+   ],
+   "position_mm": [
+    2900,
+    2280,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "sauna_cabin",
+   "compatible": [
+    "sauna",
+    "hanjeungmak"
+   ]
+  },
+  {
+   "name": "kiosk_counter",
+   "role": "front",
+   "position_m": [
+    3.05,
+    -2.8,
+    0.15
+   ],
+   "position_mm": [
+    3050,
+    -2800,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "service_counter",
+   "compatible": [
+    "snack_kiosk",
+    "pos"
+   ]
+  },
+  {
+   "name": "massage_chair_1",
+   "role": "front",
+   "position_m": [
+    1.5,
+    -2.25,
+    0.15
+   ],
+   "position_mm": [
+    1500,
+    -2250,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "massage_chair"
+   ]
+  },
+  {
+   "name": "massage_chair_2",
+   "role": "front",
+   "position_m": [
+    2.4,
+    -2.25,
+    0.15
+   ],
+   "position_mm": [
+    2400,
+    -2250,
+    150
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "massage_chair"
+   ]
+  },
+  {
+   "name": "main_sign",
+   "role": "mount",
+   "position_m": [
+    -1.15,
+    3.82,
+    3.05
+   ],
+   "position_mm": [
+    -1150,
+    3820,
+    3050
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "sign",
+    "spa"
+   ]
+  },
+  {
+   "name": "price_board",
+   "role": "mount",
+   "position_m": [
+    1.9,
+    3.78,
+    2.63
+   ],
+   "position_mm": [
+    1900,
+    3780,
+    2630
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "price_board",
+    "screen"
+   ]
+  },
+  {
+   "name": "ceiling_light",
+   "role": "ceiling",
+   "position_m": [
+    -2.3,
+    1.4,
+    3.46
+   ],
+   "position_mm": [
+    -2300,
+    1400,
+    3460
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "ceiling_light"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.01
+  ],
+  "height_m": 3.64,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "hall_entry",
+   "hot_tub",
+   "warm_tub",
+   "cold_pool",
+   "shower_1",
+   "shower_4",
+   "locker_bank",
+   "dressing_bench",
+   "ondol_platform",
+   "hanjeungmak",
+   "kiosk_counter",
+   "massage_chair_1",
+   "massage_chair_2",
+   "main_sign",
+   "price_board",
+   "ceiling_light"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x"
+  ],
+  "tile_period_m": [
+   8.0,
+   null
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 한국식 찜질방·목욕탕 내부 모듈(-Y 개방 실내): 타일 바닥 z=0.15, 온탕 (-2.25, -1.75) 2.40x1.50 m, 열탕 (-2.30, 0.45) 1.80x1.30 m, 샤워 부스 x=-3.42 / y 0.95·1.59·2.23·2.87, 락커 은행 x -3.70~-1.35 / y 3.74, 온돌 단상 x 0.25~3.74 / y -0.90~2.40 · 상면 z≈0.49, 한증막 x 2.08~3.72 / y 2.28~3.74, 매점 (3.05, -3.10), 안마의자 (1.50·2.40, -2.25), 부분 천장 z=3.50. edge_west/east에서 X축 8 m 주기로 목욕탕 실내를 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.01,
+   "z": 3.64
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   1.82
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-89-korean-jjimjilbang-bathhouse-interior-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-89-korean-jjimjilbang-bathhouse-interior-module/arch-89-korean-jjimjilbang-bathhouse-interior-module.glb",
+   "bytes": 13017604,
+   "sha256": "2f1693a1db9bb07f6dbfdcb261f6b3bf88954df3c396c26fa09911fb632b68df"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/korean-jjimjilbang-bathhouse-interior-module/f-8d3d61820fa21cfc7058c94a6f13884ff0846fb3bb7d5e644766f67fd3cb7bbb",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/korean-jjimjilbang-bathhouse-interior-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/korean-jjimjilbang-bathhouse-interior-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-89-korean-jjimjilbang-bathhouse-interior-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-89-korean-jjimjilbang-bathhouse-interior-module",
+  "release_title": "한국식 찜질방·목욕탕 내부 모듈 (Korean Jjimjilbang and Public Bathhouse Interior Module) — 원본 67,658 tris · 2K PBR",
+  "published_at": "2026-12-21T04:42:22Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-89-korean-jjimjilbang-bathhouse-interior-module.glb",
+    "format": "GLB",
+    "bytes": 13017604,
+    "sha256": "2f1693a1db9bb07f6dbfdcb261f6b3bf88954df3c396c26fa09911fb632b68df",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-89-korean-jjimjilbang-bathhouse-interior-module/arch-89-korean-jjimjilbang-bathhouse-interior-module.glb",
+    "description": "GLB 단일 파일 · 67,658 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-89-korean-jjimjilbang-bathhouse-interior-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 11432852,
+    "sha256": "2fa1200e2e55ade6494d748e71d5ad3c404a762e2df7b4e01a015305eb645409",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-89-korean-jjimjilbang-bathhouse-interior-module/arch-89-korean-jjimjilbang-bathhouse-interior-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-89-korean-jjimjilbang-bathhouse-interior-module.blend",
+    "format": "BLEND",
+    "bytes": 11112693,
+    "sha256": "c8537d59286166e28eea5111f7d83f2cd9c6c8a5d9f3a26432771f1158721c7b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-89-korean-jjimjilbang-bathhouse-interior-module/arch-89-korean-jjimjilbang-bathhouse-interior-module.blend",
+    "description": "Blender 5.0 · 67,658 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-89-korean-jjimjilbang-bathhouse-interior-module.fbx",
+    "format": "FBX",
+    "bytes": 2303196,
+    "sha256": "15ae28f94ac9cdb8a7e5455756374e8cd74e35e98c4fce762fce800c967cafc6",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-89-korean-jjimjilbang-bathhouse-interior-module/arch-89-korean-jjimjilbang-bathhouse-interior-module.fbx",
+    "description": "FBX · 67,658 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-89-korean-jjimjilbang-bathhouse-interior-module.obj",
+    "format": "OBJ",
+    "bytes": 5280783,
+    "sha256": "40e57f0b43fd6cd390b9b04c932bd8633a8600f99848f7698fc0e989a9214e7b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-89-korean-jjimjilbang-bathhouse-interior-module/arch-89-korean-jjimjilbang-bathhouse-interior-module.obj",
+    "description": "Wavefront OBJ · 67,658 삼각형 · UV/노멀 · mtllib arch-89-korean-jjimjilbang-bathhouse-interior-module.mtl"
+   },
+   {
+    "filename": "arch-89-korean-jjimjilbang-bathhouse-interior-module.mtl",
+    "format": "MTL",
+    "bytes": 7688,
+    "sha256": "b33e13c425170afee8d46d4592718b5ac7212b1baa4e91c95405f07b2b5c40fb",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-89-korean-jjimjilbang-bathhouse-interior-module/arch-89-korean-jjimjilbang-bathhouse-interior-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-89-korean-jjimjilbang-bathhouse-interior-module.stl",
+    "format": "STL",
+    "bytes": 3382984,
+    "sha256": "f5ef5370bdcb547d0554d10cfc99676acb8bf2d28ecaf19f736a997beff86ec6",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-89-korean-jjimjilbang-bathhouse-interior-module/arch-89-korean-jjimjilbang-bathhouse-interior-module.stl",
+    "description": "STL 바이너리 · 67,658 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-89-korean-jjimjilbang-bathhouse-interior-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 10842882,
+    "sha256": "cfddda5e374d7a5f6e70b0ee1816de1580d94fc2922740c35c18d9435ea9bcf2",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-89-korean-jjimjilbang-bathhouse-interior-module/arch-89-korean-jjimjilbang-bathhouse-interior-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-89-korean-jjimjilbang-bathhouse-interior-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 34971207,
+    "sha256": "28293e1bfadd473a09ea29c05c46de7336dc3aadea0b96e9705d2ed46bd76a33",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-89-korean-jjimjilbang-bathhouse-interior-module/arch-89-korean-jjimjilbang-bathhouse-interior-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 97,
+ "updated_at": "2026-12-21T05:10:50Z"
+}

@@ -1,0 +1,902 @@
+{
+ "schema_version": "1.0.0",
+ "asset_schema": "3dfreeland.asset/1.0",
+ "id": "campground-communal-cookhouse-fire-pit-sink-module",
+ "name": {
+  "ko": "야외 캠핑장 공용 취사장·화덕·개수대 모듈",
+  "en": "Outdoor Campground Communal Cookhouse Fire Pit and Sink Module"
+ },
+ "category": {
+  "id": "architecture",
+  "ko": "건축",
+  "en": "Architecture"
+ },
+ "description": {
+  "ko": "야외 캠핑장 공용 취사장·화덕·개수대 모듈(Outdoor Campground Communal Cookhouse Fire Pit and Sink Module) — Free 3D Model · Free 3D Asset. 8000 x 8008 x 4158 mm(그리드 2 m, 정면 -Y) 야외 캠핑장 공용 취사장·화덕·개수대 모듈입니다. 자갈 마당과 잔디·진입로, 목재 기둥 6기·콘크리트 기초·서까래·트러스·골판 지붕의 개방형 쉘터, 스테인리스 2조 개수대(수도꼭지 2기·식기건조대·접시·도마·세제·수세미·조리도구 걸이봉·국자·뒤집개·프라이팬·고무대야·양동이), 석재·내화벽돌 화덕(화구·숯층·그릴 살 12줄·주전자·무쇠솥·후드·굴뚝·장작 8단·부지깽이), 2구 가스버너 조리대(프라이팬·냄비·가스통·호스·하부 선반), 야외 피크닉 테이블 2대(벤치·접시·머그·주전자·과일 그릇·아이스박스), 모닥불 화덕(둘레돌 12개·장작·불꽃·삼각대 주전자·통나무 벤치 2개), 올리브 타프 장작더미·빗물통·분리수거함 3개·전구 스트링·한지 랜턴 4기·「CAMP COOKHOUSE 공용 취사장」 간판·관목이 포함됩니다. 크기 8.000 x 8.008 x 4.158 m · 삼각형 41,674개 · 오브젝트 335개 · 재질 34개 · PBR 텍스처 19세트(aqua_water·castcrete·charcoal_glow·corrug·fieldstone·fire_brick·forgediron·gravel·harbor_plank·leaf_dark·logbark·rope·soil·steel_brushed·tarp_olive·turf·ui_campsign·walnut_veneer·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-93-campground-communal-cookhouse-fire-pit-sink-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 캠핑장·야외 취사장 시각화, 서바이벌·아웃도어 게임 배경, 글램핑 디오라마 용도로 사용할 수 있습니다.",
+  "en": "Outdoor Campground Communal Cookhouse Fire Pit and Sink Module — free 3D model from 3DFreeland. Category: Architecture. Dimensions: 8.000 × 8.008 × 4.158 m (X width × Y depth × Z height). Triangles: 41,674, 1 meshes. Materials: 32. Texture: 2K. Formats: GLB, GLTF, BLEND, FBX, OBJ, STL, TEXTURE_2K. License: CC BY 4.0. Author: 최건주 (3DFreeland). Source: https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/campground-communal-cookhouse-fire-pit-sink-module"
+ },
+ "tags": [
+  "캠핑장",
+  "취사장",
+  "화덕",
+  "개수대",
+  "모닥불",
+  "바비큐",
+  "피크닉",
+  "장작",
+  "가스버너",
+  "쉘터",
+  "야외",
+  "모듈형",
+  "Campground",
+  "Cookhouse",
+  "Fire Pit",
+  "Sink",
+  "Barbecue",
+  "Picnic Table",
+  "Free 3D Model",
+  "Free 3D Asset",
+  "Blender",
+  "SketchUp",
+  "GLB",
+  "GLTF",
+  "FBX",
+  "OBJ",
+  "STL",
+  "PBR",
+  "CC BY 4.0"
+ ],
+ "license": {
+  "id": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "commercial_use": true,
+  "redistribution": true,
+  "modification": true,
+  "attribution_required": true,
+  "attribution_text": "\"야외 캠핑장 공용 취사장·화덕·개수대 모듈 (Outdoor Campground Communal Cookhouse Fire Pit and Sink Module)\" by 최건주 (3DFreeland) — CC BY 4.0 · https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/campground-communal-cookhouse-fire-pit-sink-module",
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "author": "최건주 (3DFreeland)"
+ },
+ "specs": {
+  "units": "m",
+  "dimensions_m": {
+   "x": 8.0,
+   "y": 8.008,
+   "z": 4.158
+  },
+  "dimensions_mm": [
+   8000,
+   8008,
+   4158
+  ],
+  "polygons": {
+   "triangles": 41674,
+   "vertices": null,
+   "meshes": 335,
+   "materials": 34
+  },
+  "materials": {
+   "count": 34,
+   "pbr": true,
+   "texture_sets": [
+    "aqua_water",
+    "castcrete",
+    "charcoal_glow",
+    "corrug",
+    "fieldstone",
+    "fire_brick",
+    "forgediron",
+    "gravel",
+    "harbor_plank",
+    "leaf_dark",
+    "logbark",
+    "rope",
+    "soil",
+    "steel_brushed",
+    "tarp_olive",
+    "turf",
+    "ui_campsign",
+    "walnut_veneer",
+    "workoak"
+   ],
+   "texture_sets_count": 19,
+   "texture_resolution": "2K",
+   "pbr_maps": [
+    "base_color",
+    "normal",
+    "roughness",
+    "metallic",
+    "ao"
+   ],
+   "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+  },
+  "rigged": false,
+  "animations": []
+ },
+ "coordinate_system": {
+  "units": "m",
+  "up_axis": "Z",
+  "forward_axis": "-Y",
+  "right_axis": "+X",
+  "handedness": "right",
+  "gltf_up_axis": "Y",
+  "origin": "floor_center",
+  "origin_m": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "floor_z_m": 0.0,
+  "note": "원점은 바닥(z=0) 중앙입니다. Blender Z-up · 정면 -Y · 오른쪽 +X · 미터 단위이며, GLB/glTF는 Y-up으로 변환되어 저장됩니다. 모듈 그리드 2.0 m 배수에 맞춰 제작되었습니다."
+ },
+ "attachment_points": [
+  {
+   "name": "origin_floor_center",
+   "role": "base",
+   "position_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "position_mm": [
+    0,
+    0,
+    0
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "floor",
+   "compatible": [
+    "floor"
+   ]
+  },
+  {
+   "name": "top_center",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.0,
+    4.158
+   ],
+   "position_mm": [
+    0,
+    0,
+    4158
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "ceiling",
+   "compatible": [
+    "ceiling",
+    "stack_top"
+   ]
+  },
+  {
+   "name": "front_center",
+   "role": "front",
+   "position_m": [
+    0.0,
+    -4.004,
+    2.079
+   ],
+   "position_mm": [
+    0,
+    -4004,
+    2079
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_front"
+   ]
+  },
+  {
+   "name": "back_center",
+   "role": "back",
+   "position_m": [
+    0.0,
+    4.004,
+    2.079
+   ],
+   "position_mm": [
+    0,
+    4004,
+    2079
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "wall_back"
+   ]
+  },
+  {
+   "name": "left_center",
+   "role": "left",
+   "position_m": [
+    -4.0,
+    0.0,
+    2.079
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    2079
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_left"
+   ]
+  },
+  {
+   "name": "right_center",
+   "role": "right",
+   "position_m": [
+    4.0,
+    0.0,
+    2.079
+   ],
+   "position_mm": [
+    4000,
+    0,
+    2079
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "face",
+   "compatible": [
+    "face",
+    "module_right"
+   ]
+  },
+  {
+   "name": "edge_west",
+   "role": "connector",
+   "position_m": [
+    -4.0,
+    0.0,
+    0.1
+   ],
+   "position_mm": [
+    -4000,
+    0,
+    100
+   ],
+   "normal": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "gravel",
+   "compatible": [
+    "gravel",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "edge_east",
+   "role": "connector",
+   "position_m": [
+    4.0,
+    0.0,
+    0.1
+   ],
+   "position_mm": [
+    4000,
+    0,
+    100
+   ],
+   "normal": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "snap": "gravel",
+   "compatible": [
+    "gravel",
+    "module_edge"
+   ]
+  },
+  {
+   "name": "cookhouse_entry",
+   "role": "entrance",
+   "position_m": [
+    0.0,
+    -3.2,
+    0.1
+   ],
+   "position_mm": [
+    0,
+    -3200,
+    100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "entrance",
+   "compatible": [
+    "entrance",
+    "camper_flow"
+   ]
+  },
+  {
+   "name": "sink_counter",
+   "role": "front",
+   "position_m": [
+    -2.1,
+    3.4,
+    0.95
+   ],
+   "position_mm": [
+    -2100,
+    3400,
+    950
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "sink",
+   "compatible": [
+    "double_sink",
+    "dish_rack"
+   ]
+  },
+  {
+   "name": "hearth",
+   "role": "front",
+   "position_m": [
+    2.25,
+    3.35,
+    0.6
+   ],
+   "position_mm": [
+    2250,
+    3350,
+    600
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "hearth",
+   "compatible": [
+    "fire_brick_hearth",
+    "grill"
+   ]
+  },
+  {
+   "name": "stove_table",
+   "role": "front",
+   "position_m": [
+    -0.15,
+    3.4,
+    0.9
+   ],
+   "position_mm": [
+    -150,
+    3400,
+    900
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "cook_table",
+   "compatible": [
+    "gas_burner"
+   ]
+  },
+  {
+   "name": "picnic_table_1",
+   "role": "base",
+   "position_m": [
+    -1.35,
+    1.25,
+    0.85
+   ],
+   "position_mm": [
+    -1350,
+    1250,
+    850
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "picnic_table",
+   "compatible": [
+    "picnic_table",
+    "seating"
+   ]
+  },
+  {
+   "name": "picnic_table_2",
+   "role": "base",
+   "position_m": [
+    1.45,
+    1.15,
+    0.85
+   ],
+   "position_mm": [
+    1450,
+    1150,
+    850
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "picnic_table",
+   "compatible": [
+    "picnic_table",
+    "seating"
+   ]
+  },
+  {
+   "name": "fire_ring",
+   "role": "base",
+   "position_m": [
+    -2.55,
+    -1.8,
+    0.1
+   ],
+   "position_mm": [
+    -2550,
+    -1800,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "fire_pit",
+   "compatible": [
+    "fire_ring",
+    "campfire"
+   ]
+  },
+  {
+   "name": "log_bench_1",
+   "role": "base",
+   "position_m": [
+    -2.55,
+    -2.85,
+    0.1
+   ],
+   "position_mm": [
+    -2550,
+    -2850,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "log_bench"
+   ]
+  },
+  {
+   "name": "log_bench_2",
+   "role": "base",
+   "position_m": [
+    -1.55,
+    -1.76,
+    0.1
+   ],
+   "position_mm": [
+    -1550,
+    -1760,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "seating",
+   "compatible": [
+    "log_bench"
+   ]
+  },
+  {
+   "name": "firewood_stack",
+   "role": "base",
+   "position_m": [
+    -3.45,
+    2.1,
+    0.1
+   ],
+   "position_mm": [
+    -3450,
+    2100,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "storage",
+   "compatible": [
+    "firewood",
+    "tarp"
+   ]
+  },
+  {
+   "name": "rain_barrel",
+   "role": "base",
+   "position_m": [
+    -3.6,
+    3.05,
+    0.1
+   ],
+   "position_mm": [
+    -3600,
+    3050,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "water",
+   "compatible": [
+    "rain_barrel"
+   ]
+  },
+  {
+   "name": "recycle_bins",
+   "role": "base",
+   "position_m": [
+    -1.05,
+    0.62,
+    0.1
+   ],
+   "position_mm": [
+    -1050,
+    620,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "waste",
+   "compatible": [
+    "recycling_bins"
+   ]
+  },
+  {
+   "name": "cooler_box",
+   "role": "base",
+   "position_m": [
+    -2.4,
+    1.29,
+    0.1
+   ],
+   "position_mm": [
+    -2400,
+    1290,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop",
+   "compatible": [
+    "cooler"
+   ]
+  },
+  {
+   "name": "camp_sign",
+   "role": "front",
+   "position_m": [
+    1.1,
+    -2.5,
+    0.1
+   ],
+   "position_mm": [
+    1100,
+    -2500,
+    100
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": "signage",
+   "compatible": [
+    "a_frame_sign",
+    "cookhouse"
+   ]
+  },
+  {
+   "name": "propane_tank",
+   "role": "base",
+   "position_m": [
+    0.65,
+    3.3,
+    0.1
+   ],
+   "position_mm": [
+    650,
+    3300,
+    100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": "prop",
+   "compatible": [
+    "propane"
+   ]
+  },
+  {
+   "name": "hanging_lantern",
+   "role": "ceiling",
+   "position_m": [
+    -2.1,
+    3.4,
+    2.1
+   ],
+   "position_mm": [
+    -2100,
+    3400,
+    2100
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "lantern"
+   ]
+  },
+  {
+   "name": "string_lights",
+   "role": "ceiling",
+   "position_m": [
+    0.0,
+    0.44,
+    2.85
+   ],
+   "position_mm": [
+    0,
+    440,
+    2850
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "snap": "light_mount",
+   "compatible": [
+    "string_lights"
+   ]
+  }
+ ],
+ "modular": {
+  "pivot": "origin_floor_center",
+  "grid_m": 2.0,
+  "footprint_m": [
+   8.0,
+   8.008
+  ],
+  "height_m": 4.158,
+  "snap_point_names": [
+   "origin_floor_center",
+   "top_center",
+   "front_center",
+   "back_center",
+   "left_center",
+   "right_center",
+   "edge_west",
+   "edge_east",
+   "cookhouse_entry",
+   "sink_counter",
+   "hearth",
+   "stove_table",
+   "picnic_table_1",
+   "picnic_table_2",
+   "fire_ring",
+   "log_bench_1",
+   "log_bench_2",
+   "firewood_stack",
+   "rain_barrel",
+   "recycle_bins",
+   "cooler_box",
+   "camp_sign",
+   "propane_tank",
+   "hanging_lantern",
+   "string_lights"
+  ],
+  "custom_point_names": [],
+  "tileable": true,
+  "grid_multiple": true,
+  "tile_axes": [
+   "x",
+   "y"
+  ],
+  "tile_period_m": [
+   8.0,
+   8.0
+  ],
+  "grid_origin": "origin_floor_center (0,0,0)",
+  "note": "2 m 그리드. 8 m x 8 m 야외 캠핑장 공용 취사장·화덕·개수대 모듈(정면 -Y): 자갈 마당 z=0.10, 쉘터 기둥 x -3.60·0·3.60 / y 0.50·3.65 · 지붕 용마루 z≈3.95, 개수대 x -3.45~-0.75 / y 3.12~3.68 · 상판 z≈0.96, 화덕 (2.25, 3.35) · 그릴 z≈0.86 · 굴뚝 상단 z≈3.95, 가스 조리대 (-0.15, 3.40), 피크닉 테이블 (-1.35, 1.25)·(1.45, 1.15), 모닥불 화덕 (-2.55, -1.80), 장작더미 (-3.45, 2.10), 빗물통 (-3.60, 3.05), 분리수거함 (-1.05, 0.62), 입간판 (1.10, -2.50). X·Y 8 m 주기로 캠핑장 마당을 이어 붙입니다.",
+  "standard": "3dfreeland.modular/1.0"
+ },
+ "collision": {
+  "type": "none",
+  "shipped": false,
+  "recommended_shape": "box",
+  "box_dimensions_m": {
+   "x": 8.0,
+   "y": 8.008,
+   "z": 4.158
+  },
+  "box_center_m": [
+   0.0,
+   0.0,
+   2.079
+  ],
+  "recommended_for_engines": [
+   "box",
+   "convex_hull"
+  ],
+  "note": "충돌 메시는 배포 파일에 포함되지 않는 정적 메시입니다. 권장: 박스 충돌(box_dimensions_m, 중심 box_center_m) 또는 컨벡스 헐. 모듈 그리드 2.0 m 기준으로 배치하세요."
+ },
+ "formats": [
+  "GLB",
+  "GLTF",
+  "BLEND",
+  "FBX",
+  "OBJ",
+  "MTL",
+  "STL",
+  "TEXTURE_2K",
+  "COMPLETE"
+ ],
+ "download": {
+  "glb": {
+   "type": "glb",
+   "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.glb",
+   "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.glb",
+   "bytes": 14608288,
+   "sha256": "7d225ab5eb205db286701c2c96d425d295de9bf8decd3c6dc15322f3923eb6c1"
+  },
+  "web_glb_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/media/campground-communal-cookhouse-fire-pit-sink-module/f-92d9daef37cf0409db1822c64e399c49f3dcbf7e7d151b1228a47a15c6b9e3ce",
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/campground-communal-cookhouse-fire-pit-sink-module"
+ },
+ "source": {
+  "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/campground-communal-cookhouse-fire-pit-sink-module",
+  "repo": "https://github.com/rjswnto789-sketch/3dfreeland-assets",
+  "release_tag": "arch-93-campground-communal-cookhouse-fire-pit-sink-module",
+  "release_url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-93-campground-communal-cookhouse-fire-pit-sink-module",
+  "release_title": "야외 캠핑장 공용 취사장·화덕·개수대 모듈 (Outdoor Campground Communal Cookhouse Fire Pit and Sink Module) — 원본 41,674 tris · 2K PBR",
+  "published_at": "2026-12-21T04:45:46Z",
+  "in_catalog": true,
+  "in_api": true,
+  "files": [
+   {
+    "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.glb",
+    "format": "GLB",
+    "bytes": 14608288,
+    "sha256": "7d225ab5eb205db286701c2c96d425d295de9bf8decd3c6dc15322f3923eb6c1",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.glb",
+    "description": "GLB 단일 파일 · 41,674 삼각형 원본 + 2K JPEG PBR 내장"
+   },
+   {
+    "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module_gltf.zip",
+    "format": "GLTF",
+    "bytes": 15575853,
+    "sha256": "067ce24fe0f37519b01a7c9221e99984d97b652fb2fab5ca89c7e168e0ae4ee1",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module_gltf.zip",
+    "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서"
+   },
+   {
+    "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.blend",
+    "format": "BLEND",
+    "bytes": 14052977,
+    "sha256": "0d225322d352362f5ba0b1146b5f8651450fa01e9e80842cb6fe0b11b0cc1d5d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.blend",
+    "description": "Blender 5.0 · 41,674 삼각형 · 2K 텍스처 팩킹"
+   },
+   {
+    "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.fbx",
+    "format": "FBX",
+    "bytes": 1758684,
+    "sha256": "1b3d47064a07ff1d60218ee3a32bd3a297573886cd1fdfb20d343838a87e0beb",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.fbx",
+    "description": "FBX · 41,674 삼각형 · 텍스처 파일 이름 참조"
+   },
+   {
+    "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.obj",
+    "format": "OBJ",
+    "bytes": 3526580,
+    "sha256": "4a93d22d4db9222d4d5c7820a1c5f6cac17b1d13caba19331747fbfa98b2bcb5",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.obj",
+    "description": "Wavefront OBJ · 41,674 삼각형 · UV/노멀 · mtllib arch-93-campground-communal-cookhouse-fire-pit-sink-module.mtl"
+   },
+   {
+    "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.mtl",
+    "format": "MTL",
+    "bytes": 6645,
+    "sha256": "c70ecea4cdd4eb5b30629c20b222eb200c6226f4db4da18fa28824de27567fdd",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.mtl",
+    "description": "OBJ 재질 라이브러리"
+   },
+   {
+    "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.stl",
+    "format": "STL",
+    "bytes": 2083784,
+    "sha256": "243898be9759a62abc0cae3147bff87e9f29175ee30454ff486e16fad301247b",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.stl",
+    "description": "STL 바이너리 · 41,674 삼각형 · 기하 전용"
+   },
+   {
+    "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module_textures_2k.zip",
+    "format": "TEXTURE_2K",
+    "bytes": 15182496,
+    "sha256": "ad5f63304c5ba6443355119537846717660624da6cc6e99f598cc67ab659db6d",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module_textures_2k.zip",
+    "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)"
+   },
+   {
+    "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module_complete.zip",
+    "format": "COMPLETE",
+    "bytes": 44029775,
+    "sha256": "d6a4ded5a7d1b8984b9281d9b2c77617b2657faa1835e17609b9cc25937f8091",
+    "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module_complete.zip",
+    "description": "모든 포맷 + 텍스처 + 문서 통합 키트"
+   }
+  ]
+ },
+ "quality_score": 93,
+ "updated_at": "2026-12-21T05:10:50Z"
+}
