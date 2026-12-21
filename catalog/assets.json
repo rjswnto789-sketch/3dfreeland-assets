@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T03:04:34Z",
+  "updated_at": "2026-12-21T03:05:22Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -36495,6 +36495,458 @@
         ]
       },
       "updated_at": "2026-12-20T02:34:44Z"
+    },
+    {
+      "id": "medieval-castle-gatehouse-drawbridge-module",
+      "index": 10,
+      "category": "game-props",
+      "category_ko": "게임 소품",
+      "name": {
+        "ko": "중세 성채 성문·도개교 방어 모듈",
+        "en": "Medieval Castle Gatehouse and Drawbridge Defense Module"
+      },
+      "description": "중세 성채 성문·도개교 방어 모듈(Medieval Castle Gatehouse and Drawbridge Defense Module) — Free 3D Model · Free 3D Asset. 8000 x 8060 x 7710 mm(그리드 2 m, 정면 -Y) 중세 성채 성문·도개교 방어 모듈입니다. 콘크리트 기초, 해자 수로(수면·안벽·측벽·먼쪽 제방·물가 바위), 화강암 아슬러 성문루(반원 아치 통로·홍예석·볼트석과 금 문장·수직/수평 띠·코벨·흉벽·총안 8기·성벽 통로), 철제 철문(세로 창살 9개·창살끝·가로띠), 안쪽으로 열린 참나무 양문(철띠·못·고리 손잡이), cobble 통로, 쌍둥이 원형 탑(기단·몸통·띠·코벨·흉벽·총안 12기·슬레이트 원뿔 지붕·화살구멍·창·배너·붉은 깃발), 연결 성벽·부벽, 판자·들보·철띠·리벳·측난간·경첩·고리와 철 사슬 2줄로 매단 도개교, 벽 횃불 2기(불꽃), 성문 배너 2점, 통로의 나무통 3개·상자, 먼 제방의 화로(불꽃)·장작·볼라드가 포함됩니다. 크기 8.000 x 8.060 x 7.710 m · 삼각형 37,080개 · 오브젝트 335개 · 재질 20개 · PBR 텍스처 14세트(aqua_water·castcrete·castle_stone·charred·cobble·ember_fire·fieldstone·forgediron·gold·moss·paris_stone·planks·rusty_steel·slate). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-10-medieval-castle-gatehouse-drawbridge-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 중세 판타지 성채 게임 배경, 성문 공성전 디오라마, RPG 성곽 소품 용도로 사용할 수 있습니다.",
+      "tags": [
+        "중세",
+        "성채",
+        "성문",
+        "도개교",
+        "해자",
+        "성탑",
+        "이슬람",
+        "성벽",
+        "철문",
+        "횃불",
+        "배너",
+        "모듈형",
+        "Medieval",
+        "Castle",
+        "Gatehouse",
+        "Drawbridge",
+        "Moat",
+        "Tower",
+        "Portcullis",
+        "Battlement",
+        "Banner",
+        "Knight",
+        "Fortress",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-castle-gatehouse-drawbridge-module",
+      "previews": [],
+      "specs": {
+        "triangles": 37080,
+        "objects": 335,
+        "materials": 20,
+        "dimensions_mm": [
+          8000,
+          8060,
+          7710
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "aqua_water",
+          "castcrete",
+          "castle_stone",
+          "charred",
+          "cobble",
+          "ember_fire",
+          "fieldstone",
+          "forgediron",
+          "gold",
+          "moss",
+          "paris_stone",
+          "planks",
+          "rusty_steel",
+          "slate"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "game-props-10-medieval-castle-gatehouse-drawbridge-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-10-medieval-castle-gatehouse-drawbridge-module",
+        "release_id": 490645791,
+        "title": "중세 성채 성문·도개교 방어 모듈 (Medieval Castle Gatehouse and Drawbridge Defense Module) — 원본 37,080 tris · 2K PBR",
+        "published_at": "2026-12-21T03:04:58Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 37,080 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module.glb",
+          "size": 7856396,
+          "sha256": "6a1a57dae67ea9e6a66caa25c979be1533bb8ef949ce97e9e33ba2688996ed4e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b00247db-8c50-46cf-a047-c72723a5a504?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A43%3A57Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A43%3A48Z&ske=2026-12-21T03%3A43%3A57Z&sks=b&skv=2018-11-09&sig=B3IKawJqJhELoUd8IfGtGl8D418s98tY%2F015glejUUw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjYxOSwibmJmIjoxNzk3ODIyMzE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vmGOqBxpJbxXgvlobBKG6ecFc0jZd_cRUzdGcpUXrGQ&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7856396,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:19Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module_gltf.zip",
+          "size": 9698558,
+          "sha256": "55096980ada8e7c7a35b1b1f9145654734929cf414c784d8706ebb558bf81ec3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/12a31d58-138f-4d6a-b52a-8ee262b35b94?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A55%3A06Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A54%3A58Z&ske=2026-12-21T03%3A55%3A06Z&sks=b&skv=2018-11-09&sig=V1TGKYJi42lW27ueO%2BmgKH5MaRZRS%2FSYVfj%2Ft4pnEeM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjYxOSwibmJmIjoxNzk3ODIyMzE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vmGOqBxpJbxXgvlobBKG6ecFc0jZd_cRUzdGcpUXrGQ&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9698558,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:19Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 37,080 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module.blend",
+          "size": 6865637,
+          "sha256": "74ad3256c9b26d2364cc808e844c8e296d779f3b4065e5f3ff6a70f97c3c58bb",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/40e9bd6a-8e22-44bc-9287-cc32ea11c608?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A03%3A15Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A02%3A51Z&ske=2026-12-21T04%3A03%3A15Z&sks=b&skv=2018-11-09&sig=j2AowyhVCYB3iExKkssRjb9zvCgFs%2FPdaDesbFENczw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjYyMCwibmJmIjoxNzk3ODIyMzIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.a7xEKvpJyxt8735YyVvKNNOMsROGrg5LZh2cY3u5Xo0&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6865637,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:19Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 37,080 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module.fbx",
+          "size": 1722940,
+          "sha256": "d4d023120493c064c55b1e7877ef4d34a1d45ed35295d20b20bd90e326eb8042",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b5ae168a-bd78-4edf-b229-f54fcdb11969?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A02%3A35Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A01%3A53Z&ske=2026-12-21T04%3A02%3A35Z&sks=b&skv=2018-11-09&sig=j%2FmTsAej9cmUL5qGadgTJdD3P8hMTQXIirXAJY9uXAg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjYyMCwibmJmIjoxNzk3ODIyMzIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.a7xEKvpJyxt8735YyVvKNNOMsROGrg5LZh2cY3u5Xo0&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1722940,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:20Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 37,080 삼각형 · UV/노멀 · mtllib game-props-10-medieval-castle-gatehouse-drawbridge-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module.obj",
+          "size": 3515537,
+          "sha256": "401627c9f2339510a96f04ef3af360214c39965a4b9bd276b5647686f04dadf6",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9b6d6151-bd4a-43b8-b201-9fe8858c1b03?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A46%3A14Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A45%3A50Z&ske=2026-12-21T03%3A46%3A14Z&sks=b&skv=2018-11-09&sig=WCwpynzRsJcpK3S7JbLpYETm27E6JN2p%2B1kWGyWRib0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjYyMSwibmJmIjoxNzk3ODIyMzIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fI9KvsqR2f7zSZvEeCvZY-umA37PFwgai9DC0hr1tmg&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3515537,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:20Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module.mtl",
+          "size": 3909,
+          "sha256": "0afaf9ccb42b17770f2869568d8f81a0db97265d83be29e441e25bc90242b433",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e07d5d35-c820-4d28-a2a5-aecfbbd9d755?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A40%3A21Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A39%3A52Z&ske=2026-12-21T03%3A40%3A21Z&sks=b&skv=2018-11-09&sig=fYGvx5zhYtIvKWWRYZ1MhRS9s4BAgit3kPnvSvJ6H4c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjYyMSwibmJmIjoxNzk3ODIyMzIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fI9KvsqR2f7zSZvEeCvZY-umA37PFwgai9DC0hr1tmg&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 3909,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 37,080 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module.stl",
+          "size": 1854084,
+          "sha256": "daa7fad1c9944bebf3e6213375287d699f877f3b7feee7b4ee5e8cdd926ba87e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a097e978-4b9a-4704-9931-d9041bdf7cd8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A53%3A55Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A53%3A29Z&ske=2026-12-21T03%3A53%3A55Z&sks=b&skv=2018-11-09&sig=IW7VoASMxoq%2BlP4WIUZr%2BHnXF7oMhV7z1eQFmcIKOSw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjYyMiwibmJmIjoxNzk3ODIyMzIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._fnaTFK35b5NCGjlXT_UypXUtl-ERBgkkZXF9JnoKdc&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1854084,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module_textures_2k.zip",
+          "size": 9518080,
+          "sha256": "a5c133f8b25e657148001cd408e62da350e52e07882d1d5b4657a751b4cbf962",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7b072444-b364-4cdb-8b80-008520be6b81?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A48%3A37Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A47%3A40Z&ske=2026-12-21T03%3A48%3A37Z&sks=b&skv=2018-11-09&sig=swiD8L%2B1WlyIhzwvk2MwCdrCSnb1HJZylzd8cXsEYKE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjYyMiwibmJmIjoxNzk3ODIyMzIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._fnaTFK35b5NCGjlXT_UypXUtl-ERBgkkZXF9JnoKdc&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9518080,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:21Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module_complete.zip",
+          "size": 23965562,
+          "sha256": "d876ad42293602b08d1101dc11fff1cc9e13ba2cce91057539e26722fb16187c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c9a515f5-36e9-4cc3-9e6f-447e6c5a6a49?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A55%3A05Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A54%3A42Z&ske=2026-12-21T03%3A55%3A05Z&sks=b&skv=2018-11-09&sig=GA%2BToGtS9%2Bsc45pezUAP47ws4c3DmZkfZgNAzlDOp9A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDEyMiwibmJmIjoxNzk3ODIyMzIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.T1kQ8jHYriywZkxyLr6kPpYWyxGhxFT1u6OLwDSsEsg&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 23965562,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 37,080 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module.glb",
+            "size": 7856396,
+            "sha256": "6a1a57dae67ea9e6a66caa25c979be1533bb8ef949ce97e9e33ba2688996ed4e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b00247db-8c50-46cf-a047-c72723a5a504?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A43%3A57Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A43%3A48Z&ske=2026-12-21T03%3A43%3A57Z&sks=b&skv=2018-11-09&sig=B3IKawJqJhELoUd8IfGtGl8D418s98tY%2F015glejUUw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjYxOSwibmJmIjoxNzk3ODIyMzE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vmGOqBxpJbxXgvlobBKG6ecFc0jZd_cRUzdGcpUXrGQ&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7856396,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:19Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module_gltf.zip",
+            "size": 9698558,
+            "sha256": "55096980ada8e7c7a35b1b1f9145654734929cf414c784d8706ebb558bf81ec3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/12a31d58-138f-4d6a-b52a-8ee262b35b94?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A55%3A06Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A54%3A58Z&ske=2026-12-21T03%3A55%3A06Z&sks=b&skv=2018-11-09&sig=V1TGKYJi42lW27ueO%2BmgKH5MaRZRS%2FSYVfj%2Ft4pnEeM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjYxOSwibmJmIjoxNzk3ODIyMzE5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vmGOqBxpJbxXgvlobBKG6ecFc0jZd_cRUzdGcpUXrGQ&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9698558,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:19Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 37,080 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module.blend",
+            "size": 6865637,
+            "sha256": "74ad3256c9b26d2364cc808e844c8e296d779f3b4065e5f3ff6a70f97c3c58bb",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/40e9bd6a-8e22-44bc-9287-cc32ea11c608?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A03%3A15Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A02%3A51Z&ske=2026-12-21T04%3A03%3A15Z&sks=b&skv=2018-11-09&sig=j2AowyhVCYB3iExKkssRjb9zvCgFs%2FPdaDesbFENczw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjYyMCwibmJmIjoxNzk3ODIyMzIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.a7xEKvpJyxt8735YyVvKNNOMsROGrg5LZh2cY3u5Xo0&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6865637,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:19Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 37,080 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module.fbx",
+            "size": 1722940,
+            "sha256": "d4d023120493c064c55b1e7877ef4d34a1d45ed35295d20b20bd90e326eb8042",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b5ae168a-bd78-4edf-b229-f54fcdb11969?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A02%3A35Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A01%3A53Z&ske=2026-12-21T04%3A02%3A35Z&sks=b&skv=2018-11-09&sig=j%2FmTsAej9cmUL5qGadgTJdD3P8hMTQXIirXAJY9uXAg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjYyMCwibmJmIjoxNzk3ODIyMzIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.a7xEKvpJyxt8735YyVvKNNOMsROGrg5LZh2cY3u5Xo0&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1722940,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:20Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 37,080 삼각형 · UV/노멀 · mtllib game-props-10-medieval-castle-gatehouse-drawbridge-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module.obj",
+            "size": 3515537,
+            "sha256": "401627c9f2339510a96f04ef3af360214c39965a4b9bd276b5647686f04dadf6",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9b6d6151-bd4a-43b8-b201-9fe8858c1b03?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A46%3A14Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A45%3A50Z&ske=2026-12-21T03%3A46%3A14Z&sks=b&skv=2018-11-09&sig=WCwpynzRsJcpK3S7JbLpYETm27E6JN2p%2B1kWGyWRib0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjYyMSwibmJmIjoxNzk3ODIyMzIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fI9KvsqR2f7zSZvEeCvZY-umA37PFwgai9DC0hr1tmg&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3515537,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:20Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module.mtl",
+            "size": 3909,
+            "sha256": "0afaf9ccb42b17770f2869568d8f81a0db97265d83be29e441e25bc90242b433",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e07d5d35-c820-4d28-a2a5-aecfbbd9d755?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A40%3A21Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A39%3A52Z&ske=2026-12-21T03%3A40%3A21Z&sks=b&skv=2018-11-09&sig=fYGvx5zhYtIvKWWRYZ1MhRS9s4BAgit3kPnvSvJ6H4c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjYyMSwibmJmIjoxNzk3ODIyMzIxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fI9KvsqR2f7zSZvEeCvZY-umA37PFwgai9DC0hr1tmg&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 3909,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 37,080 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module.stl",
+            "size": 1854084,
+            "sha256": "daa7fad1c9944bebf3e6213375287d699f877f3b7feee7b4ee5e8cdd926ba87e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a097e978-4b9a-4704-9931-d9041bdf7cd8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A53%3A55Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A53%3A29Z&ske=2026-12-21T03%3A53%3A55Z&sks=b&skv=2018-11-09&sig=IW7VoASMxoq%2BlP4WIUZr%2BHnXF7oMhV7z1eQFmcIKOSw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjYyMiwibmJmIjoxNzk3ODIyMzIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._fnaTFK35b5NCGjlXT_UypXUtl-ERBgkkZXF9JnoKdc&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1854084,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module_textures_2k.zip",
+            "size": 9518080,
+            "sha256": "a5c133f8b25e657148001cd408e62da350e52e07882d1d5b4657a751b4cbf962",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7b072444-b364-4cdb-8b80-008520be6b81?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A48%3A37Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A47%3A40Z&ske=2026-12-21T03%3A48%3A37Z&sks=b&skv=2018-11-09&sig=swiD8L%2B1WlyIhzwvk2MwCdrCSnb1HJZylzd8cXsEYKE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjYyMiwibmJmIjoxNzk3ODIyMzIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._fnaTFK35b5NCGjlXT_UypXUtl-ERBgkkZXF9JnoKdc&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9518080,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:21Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "game-props-10-medieval-castle-gatehouse-drawbridge-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-10-medieval-castle-gatehouse-drawbridge-module/game-props-10-medieval-castle-gatehouse-drawbridge-module_complete.zip",
+            "size": 23965562,
+            "sha256": "d876ad42293602b08d1101dc11fff1cc9e13ba2cce91057539e26722fb16187c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c9a515f5-36e9-4cc3-9e6f-447e6c5a6a49?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A55%3A05Z&rscd=attachment%3B+filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A54%3A42Z&ske=2026-12-21T03%3A55%3A05Z&sks=b&skv=2018-11-09&sig=GA%2BToGtS9%2Bsc45pezUAP47ws4c3DmZkfZgNAzlDOp9A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDEyMiwibmJmIjoxNzk3ODIyMzIyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.T1kQ8jHYriywZkxyLr6kPpYWyxGhxFT1u6OLwDSsEsg&response-content-disposition=attachment%3B%20filename%3Dgame-props-10-medieval-castle-gatehouse-drawbridge-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 23965562,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T03:05:22Z"
     },
     {
       "id": "kitchen-induction-range-hood",
