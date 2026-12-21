@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:52:56Z",
+  "updated_at": "2026-12-21T08:53:47Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -180659,6 +180659,464 @@
         ]
       },
       "updated_at": "2026-12-21T08:52:56Z"
+    },
+    {
+      "id": "hanok-ondol-room-agungi-kitchen-module",
+      "index": 111,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "한옥 구들 온돌방·아궁이 부엌 모듈",
+        "en": "Hanok Ondol Room and Agungi Kitchen Module"
+      },
+      "description": "한옥 구들 온돌방·아궁이 부엌 모듈(Hanok Ondol Room and Agungi Kitchen Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 3260 mm(그리드 2 m, 정면 -Y 개방 실내) 한옥 구들 온돌방·아궁이 부엌 모듈입니다. 구들 미장 온돌바닥(올린바닥·문턱)과 부엌 마루, 한옥 기둥 4기·주춧돌·대들보·단청 띠, 창호지 벽·회벽 하부·창살·하방목·후면 창살, 서까래 17본 천장, 온돌방(소반·놋 밥그릇/국그릇·국물·반찬·주전자·촛대, 4색 방석 4개, 반닫이 장·놋 장식·이불 더미, 4폭 병풍, 한지 등, 놋 화로·무쇠 주전자, 바닥 책, 「온돌방」 현판 ui_hanok), 칸막이 벽·미서기문, 아궁이 부엌(내화벽돌 아궁이·아궁 2구·숯불·장작·석재 상판, 무쇠 가마솥 2기·뚜껑·국자, 벽 선반·놋그릇·옹기 단지·걸이 봉·국자, 작업대·도마·배추·식칼·대접·물동이, 장작더미, 풀무, 나무양동이, 걸상), 장독대(기단·마루·옹기 항아리 5개·뚜껑), 천장 매단 말린 약초 다발이 포함됩니다. 크기 8.000 x 8.000 x 3.260 m · 삼각형 29,356개 · 오브젝트 282개 · 재질 36개 · PBR 텍스처 20세트(agungi_brick·brass_brushed·castcrete·ceramic·dancheong·felt·forgediron·giwa·leaf·leather_cognac·linen·machiya_plaster·maru_wood·ondol_floor·pinebark·steel_brushed·ui_hanok·walnut_veneer·washi·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-111-hanok-ondol-room-agungi-kitchen-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 한옥·온돌방·아궁이 부엌 실내 시각화, 전통 한국 게임 배경, 농촌 생활 디오라마 용도로 사용할 수 있습니다.",
+      "tags": [
+        "한옥",
+        "온돌",
+        "구들",
+        "아궁이",
+        "국방",
+        "가마솥",
+        "장독대",
+        "소반",
+        "창호지",
+        "서까래",
+        "전통",
+        "모듈형",
+        "Hanok",
+        "Ondol",
+        "Agungi",
+        "Kitchen",
+        "Gamasot",
+        "Jangdokdae",
+        "Soban",
+        "Hanji",
+        "Traditional",
+        "Korean House",
+        "Modular",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/hanok-ondol-room-agungi-kitchen-module",
+      "previews": [],
+      "specs": {
+        "triangles": 29356,
+        "objects": 282,
+        "materials": 36,
+        "dimensions_mm": [
+          8000,
+          8000,
+          3260
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "agungi_brick",
+          "brass_brushed",
+          "castcrete",
+          "ceramic",
+          "dancheong",
+          "felt",
+          "forgediron",
+          "giwa",
+          "leaf",
+          "leather_cognac",
+          "linen",
+          "machiya_plaster",
+          "maru_wood",
+          "ondol_floor",
+          "pinebark",
+          "steel_brushed",
+          "ui_hanok",
+          "walnut_veneer",
+          "washi",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-111-hanok-ondol-room-agungi-kitchen-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-111-hanok-ondol-room-agungi-kitchen-module",
+        "release_id": 490926875,
+        "title": "한옥 구들 온돌방·아궁이 부엌 모듈 (Hanok Ondol Room and Agungi Kitchen Module) — 원본 29,356 tris · 2K PBR",
+        "published_at": "2026-12-21T08:53:18Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 29,356 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.glb",
+          "size": 12812104,
+          "sha256": "42c3ba94f527e81e48912897e760a552edb97df6a359eff5971662218219d9ac",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ea561043-4544-495c-b1c8-fd33fd84d812?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A53%3A48Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A53%3A19Z&ske=2026-12-21T09%3A53%3A48Z&sks=b&skv=2018-11-09&sig=VgdVWAvP2jcJ%2BVfRxPrliTueUp%2F3gHsF0dmCEsemy2Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NTAyMywibmJmIjoxNzk3ODQzMjIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5k1DXaNjpFkUGvNcPkPWzPZGu6zS2GfuyB9hsmkqzvQ&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 12812104,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:53:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module_gltf.zip",
+          "size": 13454549,
+          "sha256": "719a98028e687637a8b7589bed93d3d27dd344995545f7157fecdeb6ca2d495b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3856eab0-4c6b-4819-8181-f3d9a73edb67?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A27%3A45Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A26%3A57Z&ske=2026-12-21T09%3A27%3A45Z&sks=b&skv=2018-11-09&sig=Qfw2roSzIQofY0z%2BNZAtTXH3yM8Lj57mY%2BODNxUY7oo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NTAyNCwibmJmIjoxNzk3ODQzMjI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.9PeSP23Rk8cF62-vZfNRzak1mu0GdlHNz8WM95rzXz0&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 13454549,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:53:44Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 29,356 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.blend",
+          "size": 12337528,
+          "sha256": "5672b838283f8f5f89e115fef6abd9b0177dc5d8f4c484f8801cf94a29e933b8",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5a2c6d1c-e20a-4a9e-838c-85f4b6df7560?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A43Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A40Z&ske=2026-12-21T09%3A43%3A43Z&sks=b&skv=2018-11-09&sig=XaYERzEdsDAY3ORGvr7AAuXnzTWikv%2BMkOzV4tTcp%2B0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NTAyNCwibmJmIjoxNzk3ODQzMjI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.9PeSP23Rk8cF62-vZfNRzak1mu0GdlHNz8WM95rzXz0&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 12337528,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:53:44Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 29,356 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.fbx",
+          "size": 1473948,
+          "sha256": "daea7c6bb2cbe6063f91e846ca7bdb9b72e407647a441b54a2f444738094162d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/988a43f4-25c3-4f66-9c49-f5e2004ebeb2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A45%3A11Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A44%3A34Z&ske=2026-12-21T09%3A45%3A11Z&sks=b&skv=2018-11-09&sig=NWXzTGursyBIblj%2BCXLuI2cXtdrHYC02TtXG24LjkRw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzUyNSwibmJmIjoxNzk3ODQzMjI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pJnD9KDdib4HdOHn3TSB0FQm4YdOOZK0daQKhrtPPJ0&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1473948,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:53:44Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 29,356 삼각형 · UV/노멀 · mtllib arch-111-hanok-ondol-room-agungi-kitchen-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.obj",
+          "size": 2714989,
+          "sha256": "0aaeada508906f4979dad23a32b672129b454ff98e70e5d15afba1749cfa7565",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0178ad51-1231-444d-87e5-d46c1b8e16e9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A11Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A42%3A35Z&ske=2026-12-21T09%3A43%3A11Z&sks=b&skv=2018-11-09&sig=zYkSA7iDtEy4nugvYyrl42xSbWEARf87TIfk8l2LwFg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzUyNSwibmJmIjoxNzk3ODQzMjI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pJnD9KDdib4HdOHn3TSB0FQm4YdOOZK0daQKhrtPPJ0&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2714989,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:53:45Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.mtl",
+          "size": 6255,
+          "sha256": "2f591d802e8ddbf3c9f9b1598def3a467ec96e51c56e718b10c93afd8bdfc62a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ff1e09d8-3e4d-44a2-bc14-a3b5d8991694?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A45%3A06Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A44%3A19Z&ske=2026-12-21T09%3A45%3A06Z&sks=b&skv=2018-11-09&sig=VJmqpeHZvbBDXc%2FGmzXk0fQtroUjaQ1zUz5vG%2BLbZEo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzUyNSwibmJmIjoxNzk3ODQzMjI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pJnD9KDdib4HdOHn3TSB0FQm4YdOOZK0daQKhrtPPJ0&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6255,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:53:45Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 29,356 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.stl",
+          "size": 1467884,
+          "sha256": "9dbd74fa7daaa48cdc28b21e93dda19d70ab9c81b06617415a5e831bb44fa807",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8603f3e5-ec64-441c-8961-c050ecccd22d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A17Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A41%3A03Z&ske=2026-12-21T09%3A41%3A17Z&sks=b&skv=2018-11-09&sig=Lg%2BCsbN9X%2Bu87o6wdWpe5g9LDptnjNbnpStB2QIvJ%2FU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzUyNiwibmJmIjoxNzk3ODQzMjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lC3-bwfv10dDk9FDOYLuYrXcgGtvhyWYoPOMxK42ksY&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1467884,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:53:45Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module_textures_2k.zip",
+          "size": 13190026,
+          "sha256": "816a358658f50c1a973f02e8ba38b8d46de1a176bc59825f27887d4c1077e008",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/acf93bc4-137f-4ef8-b278-89f13fd39044?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A24Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A51Z&ske=2026-12-21T09%3A41%3A24Z&sks=b&skv=2018-11-09&sig=9Ig2eJCbVWHGd07IoYGZx9Gjcdf%2FOUql9ibd2zEXYkA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NTAyNiwibmJmIjoxNzk3ODQzMjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.s1RGPojC5fQkEWM9Ox52ZvUT2M1uHwwlHTVCO_P0e_I&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 13190026,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:53:46Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module_complete.zip",
+          "size": 38053043,
+          "sha256": "1db792c6539be6c8af38e258a470677f81bbefca2e52ba043416af66399b8560",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a2520861-334d-40c9-8345-a60b7c2cec75?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A36Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A34Z&ske=2026-12-21T09%3A43%3A36Z&sks=b&skv=2018-11-09&sig=kVNXwJJuaI8C0ZSQAPC3gV1qFYwqdEfHgIK748M2L48%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NTAyNiwibmJmIjoxNzk3ODQzMjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.s1RGPojC5fQkEWM9Ox52ZvUT2M1uHwwlHTVCO_P0e_I&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 38053043,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:53:46Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 29,356 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.glb",
+            "size": 12812104,
+            "sha256": "42c3ba94f527e81e48912897e760a552edb97df6a359eff5971662218219d9ac",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ea561043-4544-495c-b1c8-fd33fd84d812?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A53%3A48Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A53%3A19Z&ske=2026-12-21T09%3A53%3A48Z&sks=b&skv=2018-11-09&sig=VgdVWAvP2jcJ%2BVfRxPrliTueUp%2F3gHsF0dmCEsemy2Q%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NTAyMywibmJmIjoxNzk3ODQzMjIzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5k1DXaNjpFkUGvNcPkPWzPZGu6zS2GfuyB9hsmkqzvQ&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 12812104,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:53:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module_gltf.zip",
+            "size": 13454549,
+            "sha256": "719a98028e687637a8b7589bed93d3d27dd344995545f7157fecdeb6ca2d495b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3856eab0-4c6b-4819-8181-f3d9a73edb67?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A27%3A45Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A26%3A57Z&ske=2026-12-21T09%3A27%3A45Z&sks=b&skv=2018-11-09&sig=Qfw2roSzIQofY0z%2BNZAtTXH3yM8Lj57mY%2BODNxUY7oo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NTAyNCwibmJmIjoxNzk3ODQzMjI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.9PeSP23Rk8cF62-vZfNRzak1mu0GdlHNz8WM95rzXz0&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 13454549,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:53:44Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 29,356 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.blend",
+            "size": 12337528,
+            "sha256": "5672b838283f8f5f89e115fef6abd9b0177dc5d8f4c484f8801cf94a29e933b8",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5a2c6d1c-e20a-4a9e-838c-85f4b6df7560?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A43Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A40Z&ske=2026-12-21T09%3A43%3A43Z&sks=b&skv=2018-11-09&sig=XaYERzEdsDAY3ORGvr7AAuXnzTWikv%2BMkOzV4tTcp%2B0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NTAyNCwibmJmIjoxNzk3ODQzMjI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.9PeSP23Rk8cF62-vZfNRzak1mu0GdlHNz8WM95rzXz0&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 12337528,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:53:44Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 29,356 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.fbx",
+            "size": 1473948,
+            "sha256": "daea7c6bb2cbe6063f91e846ca7bdb9b72e407647a441b54a2f444738094162d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/988a43f4-25c3-4f66-9c49-f5e2004ebeb2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A45%3A11Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A44%3A34Z&ske=2026-12-21T09%3A45%3A11Z&sks=b&skv=2018-11-09&sig=NWXzTGursyBIblj%2BCXLuI2cXtdrHYC02TtXG24LjkRw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzUyNSwibmJmIjoxNzk3ODQzMjI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pJnD9KDdib4HdOHn3TSB0FQm4YdOOZK0daQKhrtPPJ0&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1473948,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:53:44Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 29,356 삼각형 · UV/노멀 · mtllib arch-111-hanok-ondol-room-agungi-kitchen-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.obj",
+            "size": 2714989,
+            "sha256": "0aaeada508906f4979dad23a32b672129b454ff98e70e5d15afba1749cfa7565",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0178ad51-1231-444d-87e5-d46c1b8e16e9?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A11Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A42%3A35Z&ske=2026-12-21T09%3A43%3A11Z&sks=b&skv=2018-11-09&sig=zYkSA7iDtEy4nugvYyrl42xSbWEARf87TIfk8l2LwFg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzUyNSwibmJmIjoxNzk3ODQzMjI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pJnD9KDdib4HdOHn3TSB0FQm4YdOOZK0daQKhrtPPJ0&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2714989,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:53:45Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.mtl",
+            "size": 6255,
+            "sha256": "2f591d802e8ddbf3c9f9b1598def3a467ec96e51c56e718b10c93afd8bdfc62a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ff1e09d8-3e4d-44a2-bc14-a3b5d8991694?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A45%3A06Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A44%3A19Z&ske=2026-12-21T09%3A45%3A06Z&sks=b&skv=2018-11-09&sig=VJmqpeHZvbBDXc%2FGmzXk0fQtroUjaQ1zUz5vG%2BLbZEo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzUyNSwibmJmIjoxNzk3ODQzMjI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.pJnD9KDdib4HdOHn3TSB0FQm4YdOOZK0daQKhrtPPJ0&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6255,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:53:45Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 29,356 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module.stl",
+            "size": 1467884,
+            "sha256": "9dbd74fa7daaa48cdc28b21e93dda19d70ab9c81b06617415a5e831bb44fa807",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8603f3e5-ec64-441c-8961-c050ecccd22d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A17Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A41%3A03Z&ske=2026-12-21T09%3A41%3A17Z&sks=b&skv=2018-11-09&sig=Lg%2BCsbN9X%2Bu87o6wdWpe5g9LDptnjNbnpStB2QIvJ%2FU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzUyNiwibmJmIjoxNzk3ODQzMjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lC3-bwfv10dDk9FDOYLuYrXcgGtvhyWYoPOMxK42ksY&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1467884,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:53:45Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module_textures_2k.zip",
+            "size": 13190026,
+            "sha256": "816a358658f50c1a973f02e8ba38b8d46de1a176bc59825f27887d4c1077e008",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/acf93bc4-137f-4ef8-b278-89f13fd39044?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A24Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A51Z&ske=2026-12-21T09%3A41%3A24Z&sks=b&skv=2018-11-09&sig=9Ig2eJCbVWHGd07IoYGZx9Gjcdf%2FOUql9ibd2zEXYkA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NTAyNiwibmJmIjoxNzk3ODQzMjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.s1RGPojC5fQkEWM9Ox52ZvUT2M1uHwwlHTVCO_P0e_I&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 13190026,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:53:46Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-111-hanok-ondol-room-agungi-kitchen-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-111-hanok-ondol-room-agungi-kitchen-module/arch-111-hanok-ondol-room-agungi-kitchen-module_complete.zip",
+            "size": 38053043,
+            "sha256": "1db792c6539be6c8af38e258a470677f81bbefca2e52ba043416af66399b8560",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a2520861-334d-40c9-8345-a60b7c2cec75?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A36Z&rscd=attachment%3B+filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A34Z&ske=2026-12-21T09%3A43%3A36Z&sks=b&skv=2018-11-09&sig=kVNXwJJuaI8C0ZSQAPC3gV1qFYwqdEfHgIK748M2L48%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NTAyNiwibmJmIjoxNzk3ODQzMjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.s1RGPojC5fQkEWM9Ox52ZvUT2M1uHwwlHTVCO_P0e_I&response-content-disposition=attachment%3B%20filename%3Darch-111-hanok-ondol-room-agungi-kitchen-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 38053043,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:53:46Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T08:53:47Z"
     }
   ],
   "modular_standard": {
