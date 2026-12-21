@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:46:46Z",
+  "updated_at": "2026-12-21T08:47:47Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -177487,6 +177487,461 @@
         ]
       },
       "updated_at": "2026-12-21T08:46:46Z"
+    },
+    {
+      "id": "korean-gamasot-gukbap-restaurant-kitchen-hall-module",
+      "index": 106,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "한국식 가마솥 국밥집·주방 홀 모듈",
+        "en": "Korean Gamasot Gukbap Restaurant Kitchen and Hall Module"
+      },
+      "description": "한국식 가마솥 국밥집·주방 홀 모듈(Korean Gamasot Gukbap Restaurant Kitchen and Hall Module) — Free 3D Model · Free 3D Asset. 8000 x 8024 x 3440 mm(그리드 2 m, 정면 -Y 개방 실내) 한국식 가마솥 국밥집·주방 홀 모듈입니다. 회색 사각 타일 바닥과 현관 매트, 흰 서브웨이 타일 하부 벽·회벽 상부·스틸 걸레받이, 내화벽돌 아궁이(아궁 3구·잿불)와 화강암 상판, 무쇠 가마솥 3기(국물·고기·뚜껑·손잡이), 대형 스테인리스 후드와 덕트, 스테인리스 조리대(육수 솥·국자·도마·수육 편·식판·파·놋그릇/백자 그릇 더미), 스틸 패스카운터(주문 쟁반·뚝배기·밥그릇·상판), 좌측 셀프바(김치통 3개·새우젓 단지·그릇·간판·벽 선반 항아리), 음료 냉장고(음료캔 20개·유리문), 후벽 메뉴판(ui_gukbap)과 「가마솥 국밥」 간판, 식탁 5대와 빨간 쿠션 스툴 20개·뚝배기/밥그릇/수저/김치/물병 세팅, 목재 난간 칸막이, 대기 벤치, 펜던트 조명 5기, 포스터·벽시계·CCTV·비상구 유도등·입간판·우산통이 포함됩니다. 크기 8.000 x 8.024 x 3.440 m · 삼각형 83,622개 · 오브젝트 453개 · 재질 36개 · PBR 텍스처 17세트(ad_poster·brass_brushed·castcrete·ceramic·chrome·fire_brick·gamasot_iron·granite·gukbap_floor·leaf·plaster·porcelain·steel_brushed·subwaytile·ui_gukbap·walnut_veneer·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 한식 국밥집·가마솥 전문점 실내 시각화, 일상·요리 게임 배경, 로컬 식당 디오라마 용도로 사용할 수 있습니다.",
+      "tags": [
+        "국밥집",
+        "가마솥",
+        "아궁이",
+        "국밥",
+        "돼지국밥",
+        "주방",
+        "패스카운터",
+        "셀프바",
+        "김치",
+        "식탁",
+        "스툴",
+        "모듈형",
+        "Gukbap",
+        "Gamasot",
+        "Korean Restaurant",
+        "Cauldron",
+        "Hearth",
+        "Kitchen",
+        "Pass Counter",
+        "Self-Bar",
+        "Diner",
+        "Interior",
+        "Modular",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/korean-gamasot-gukbap-restaurant-kitchen-hall-module",
+      "previews": [],
+      "specs": {
+        "triangles": 83622,
+        "objects": 453,
+        "materials": 36,
+        "dimensions_mm": [
+          8000,
+          8024,
+          3440
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "ad_poster",
+          "brass_brushed",
+          "castcrete",
+          "ceramic",
+          "chrome",
+          "fire_brick",
+          "gamasot_iron",
+          "granite",
+          "gukbap_floor",
+          "leaf",
+          "plaster",
+          "porcelain",
+          "steel_brushed",
+          "subwaytile",
+          "ui_gukbap",
+          "walnut_veneer",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module",
+        "release_id": 490919600,
+        "title": "한국식 가마솥 국밥집·주방 홀 모듈 (Korean Gamasot Gukbap Restaurant Kitchen and Hall Module) — 원본 83,622 tris · 2K PBR",
+        "published_at": "2026-12-21T08:47:12Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 83,622 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.glb",
+          "size": 11322332,
+          "sha256": "930998c387058dfb1bca9beb102e49c4d1301313e988a0d7afb0c6b51a75295f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5f91cfd1-f681-4ef1-81a5-cf2da1e1b73e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A44%3A26Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A50Z&ske=2026-12-21T09%3A44%3A26Z&sks=b&skv=2018-11-09&sig=fbpQYI%2Bcex79v0Ey0vjwZHL0QxWCRkcJYJVIdtennRs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDY2MiwibmJmIjoxNzk3ODQyODYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hmyG7YUstHzR_8S68rhOIbONEX-0unrAXZkHKKWqnZs&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 11322332,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:47:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_gltf.zip",
+          "size": 9820666,
+          "sha256": "f80ed49e86e632c869141dbb332877f89feeed68ec2a6b8f3a68d54f794c9821",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1c09d7a1-0779-48d4-8598-344ef9e88227?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A37Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A30Z&ske=2026-12-21T09%3A40%3A37Z&sks=b&skv=2018-11-09&sig=abCwAg6Pzs7JpzmvWlwL2yLB89sCPX7Jx92Qtanmpos%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzE2MywibmJmIjoxNzk3ODQyODYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CBu3u5mzzByym6qqL_5WONQ3zT5ZHtprFZrEkqGxyaA&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9820666,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:47:42Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 83,622 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.blend",
+          "size": 9385904,
+          "sha256": "eb72a31eafa2fd8933618d072d41f14dad7fa078a23d78c178b40befb05fa209",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/82e1f237-525a-458a-8bda-77b6ec5a1029?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A39%3A33Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A38%3A39Z&ske=2026-12-21T09%3A39%3A33Z&sks=b&skv=2018-11-09&sig=4J2PIQbIj5T5qg2O%2FaGlItkQOhU9hfIBwTVSNbANrog%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzE2MywibmJmIjoxNzk3ODQyODYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CBu3u5mzzByym6qqL_5WONQ3zT5ZHtprFZrEkqGxyaA&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 9385904,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:47:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 83,622 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.fbx",
+          "size": 2902748,
+          "sha256": "995a0400e9dda4ac9d8325d6e7378e9c8ac78c55524f451fcbfbfa46b7f9ebb3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b363d7fc-a0b9-49ed-a1cc-306d25899d19?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A27%3A12Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A26%3A49Z&ske=2026-12-21T09%3A27%3A12Z&sks=b&skv=2018-11-09&sig=moHA06wuiwg8tGW3PY%2BvpDRuXbdIY26Vn%2BOHMWoga10%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzE2NCwibmJmIjoxNzk3ODQyODY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CIzP43BW6IV4iyBgsyuiWVZNIg8tftieceOQiOFzxjE&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2902748,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:47:43Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 83,622 삼각형 · UV/노멀 · mtllib arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.obj",
+          "size": 6850801,
+          "sha256": "f6edf04efdecc98e87841dbcda20b0faa447e9b0a9e061ae524d56a72cd3989f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c4135d52-6729-4812-937d-bbd20fe6d2d5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A56Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A44Z&ske=2026-12-21T09%3A43%3A56Z&sks=b&skv=2018-11-09&sig=%2BX%2FbMM3oPEQM4LMw4QqYy1b5RwwdHlUPCa1q4jlgyMg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzE2NCwibmJmIjoxNzk3ODQyODY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CIzP43BW6IV4iyBgsyuiWVZNIg8tftieceOQiOFzxjE&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 6850801,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:47:44Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.mtl",
+          "size": 7010,
+          "sha256": "89a78c7bf3a1a25682b8e8c54ace1b15d1606822e1f2923e190db44c7c35ad1d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1dc7e64d-d032-4da5-8d75-ef0857867ccd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A45%3A27Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A45%3A08Z&ske=2026-12-21T09%3A45%3A27Z&sks=b&skv=2018-11-09&sig=2FEEw4QgjW%2BbGQDAuRPw5bGvF2dtyrJTARxDtOgP8Qo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzE2NCwibmJmIjoxNzk3ODQyODY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CIzP43BW6IV4iyBgsyuiWVZNIg8tftieceOQiOFzxjE&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 7010,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:47:44Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 83,622 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.stl",
+          "size": 4181184,
+          "sha256": "0af6a2f1bbafcae9f143ccc1d6e3c9f3ed9e426071c4ed0200be009d54456838",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7c84f4a8-8c7e-433f-9343-23569ea65a18?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A42%3A39Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A42%3A09Z&ske=2026-12-21T09%3A42%3A39Z&sks=b&skv=2018-11-09&sig=8zBHixSOWctpCv0il3BIuuSqu70GYmf82D3Q9dqqoQ0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzE2NSwibmJmIjoxNzk3ODQyODY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GzsviVEZ6bBYCNC94Sl1t-5s0cnkyICcrqYF9jHkJFo&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 4181184,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:47:45Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_textures_2k.zip",
+          "size": 9010954,
+          "sha256": "b4d4ac2adf583a96790cd9224d8f5c8cd655c6ee5860b142540cf76c57be9a68",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/162a468a-e15e-4e5c-bf0f-ae3aec5a9d8f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A36Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A32Z&ske=2026-12-21T09%3A40%3A36Z&sks=b&skv=2018-11-09&sig=1Uh30MkPJ6HAp1NSNZWGaGYloCX4ZOaPHseo4vJsDOU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzE2NiwibmJmIjoxNzk3ODQyODY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.i2buKNDZtuy0LJzfuA_LCoLJJ8lHdPR0Y8qiWMBXarc&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9010954,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:47:46Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_complete.zip",
+          "size": 31255251,
+          "sha256": "c5239553d637756e3782b1a4bdb449c85d88a656554673afd3d01704f4ab6772",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b7023367-be71-450d-89b7-926b83edbda2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A29%3A40Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A28%3A41Z&ske=2026-12-21T09%3A29%3A40Z&sks=b&skv=2018-11-09&sig=S5axxczr%2BErFEIc%2FfqMOAI%2BaH6pBAJt0ayJuAWCSh9Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDY2NiwibmJmIjoxNzk3ODQyODY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ft-FVqOPwy6vKtMypmIIPW99UtuPbDllgttb-LEiAs0&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 31255251,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:47:46Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 83,622 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.glb",
+            "size": 11322332,
+            "sha256": "930998c387058dfb1bca9beb102e49c4d1301313e988a0d7afb0c6b51a75295f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5f91cfd1-f681-4ef1-81a5-cf2da1e1b73e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A44%3A26Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A50Z&ske=2026-12-21T09%3A44%3A26Z&sks=b&skv=2018-11-09&sig=fbpQYI%2Bcex79v0Ey0vjwZHL0QxWCRkcJYJVIdtennRs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDY2MiwibmJmIjoxNzk3ODQyODYyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hmyG7YUstHzR_8S68rhOIbONEX-0unrAXZkHKKWqnZs&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 11322332,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:47:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_gltf.zip",
+            "size": 9820666,
+            "sha256": "f80ed49e86e632c869141dbb332877f89feeed68ec2a6b8f3a68d54f794c9821",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1c09d7a1-0779-48d4-8598-344ef9e88227?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A37Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A30Z&ske=2026-12-21T09%3A40%3A37Z&sks=b&skv=2018-11-09&sig=abCwAg6Pzs7JpzmvWlwL2yLB89sCPX7Jx92Qtanmpos%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzE2MywibmJmIjoxNzk3ODQyODYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CBu3u5mzzByym6qqL_5WONQ3zT5ZHtprFZrEkqGxyaA&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9820666,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:47:42Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 83,622 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.blend",
+            "size": 9385904,
+            "sha256": "eb72a31eafa2fd8933618d072d41f14dad7fa078a23d78c178b40befb05fa209",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/82e1f237-525a-458a-8bda-77b6ec5a1029?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A39%3A33Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A38%3A39Z&ske=2026-12-21T09%3A39%3A33Z&sks=b&skv=2018-11-09&sig=4J2PIQbIj5T5qg2O%2FaGlItkQOhU9hfIBwTVSNbANrog%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzE2MywibmJmIjoxNzk3ODQyODYzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CBu3u5mzzByym6qqL_5WONQ3zT5ZHtprFZrEkqGxyaA&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 9385904,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:47:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 83,622 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.fbx",
+            "size": 2902748,
+            "sha256": "995a0400e9dda4ac9d8325d6e7378e9c8ac78c55524f451fcbfbfa46b7f9ebb3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b363d7fc-a0b9-49ed-a1cc-306d25899d19?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A27%3A12Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A26%3A49Z&ske=2026-12-21T09%3A27%3A12Z&sks=b&skv=2018-11-09&sig=moHA06wuiwg8tGW3PY%2BvpDRuXbdIY26Vn%2BOHMWoga10%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzE2NCwibmJmIjoxNzk3ODQyODY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CIzP43BW6IV4iyBgsyuiWVZNIg8tftieceOQiOFzxjE&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2902748,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:47:43Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 83,622 삼각형 · UV/노멀 · mtllib arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.obj",
+            "size": 6850801,
+            "sha256": "f6edf04efdecc98e87841dbcda20b0faa447e9b0a9e061ae524d56a72cd3989f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c4135d52-6729-4812-937d-bbd20fe6d2d5?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A56Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A44Z&ske=2026-12-21T09%3A43%3A56Z&sks=b&skv=2018-11-09&sig=%2BX%2FbMM3oPEQM4LMw4QqYy1b5RwwdHlUPCa1q4jlgyMg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzE2NCwibmJmIjoxNzk3ODQyODY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CIzP43BW6IV4iyBgsyuiWVZNIg8tftieceOQiOFzxjE&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 6850801,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:47:44Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.mtl",
+            "size": 7010,
+            "sha256": "89a78c7bf3a1a25682b8e8c54ace1b15d1606822e1f2923e190db44c7c35ad1d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1dc7e64d-d032-4da5-8d75-ef0857867ccd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A45%3A27Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A45%3A08Z&ske=2026-12-21T09%3A45%3A27Z&sks=b&skv=2018-11-09&sig=2FEEw4QgjW%2BbGQDAuRPw5bGvF2dtyrJTARxDtOgP8Qo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzE2NCwibmJmIjoxNzk3ODQyODY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CIzP43BW6IV4iyBgsyuiWVZNIg8tftieceOQiOFzxjE&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 7010,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:47:44Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 83,622 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.stl",
+            "size": 4181184,
+            "sha256": "0af6a2f1bbafcae9f143ccc1d6e3c9f3ed9e426071c4ed0200be009d54456838",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7c84f4a8-8c7e-433f-9343-23569ea65a18?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A42%3A39Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A42%3A09Z&ske=2026-12-21T09%3A42%3A39Z&sks=b&skv=2018-11-09&sig=8zBHixSOWctpCv0il3BIuuSqu70GYmf82D3Q9dqqoQ0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzE2NSwibmJmIjoxNzk3ODQyODY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GzsviVEZ6bBYCNC94Sl1t-5s0cnkyICcrqYF9jHkJFo&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 4181184,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:47:45Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_textures_2k.zip",
+            "size": 9010954,
+            "sha256": "b4d4ac2adf583a96790cd9224d8f5c8cd655c6ee5860b142540cf76c57be9a68",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/162a468a-e15e-4e5c-bf0f-ae3aec5a9d8f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A36Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A32Z&ske=2026-12-21T09%3A40%3A36Z&sks=b&skv=2018-11-09&sig=1Uh30MkPJ6HAp1NSNZWGaGYloCX4ZOaPHseo4vJsDOU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzE2NiwibmJmIjoxNzk3ODQyODY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.i2buKNDZtuy0LJzfuA_LCoLJJ8lHdPR0Y8qiWMBXarc&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9010954,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:47:46Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module/arch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_complete.zip",
+            "size": 31255251,
+            "sha256": "c5239553d637756e3782b1a4bdb449c85d88a656554673afd3d01704f4ab6772",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b7023367-be71-450d-89b7-926b83edbda2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A29%3A40Z&rscd=attachment%3B+filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A28%3A41Z&ske=2026-12-21T09%3A29%3A40Z&sks=b&skv=2018-11-09&sig=S5axxczr%2BErFEIc%2FfqMOAI%2BaH6pBAJt0ayJuAWCSh9Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDY2NiwibmJmIjoxNzk3ODQyODY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ft-FVqOPwy6vKtMypmIIPW99UtuPbDllgttb-LEiAs0&response-content-disposition=attachment%3B%20filename%3Darch-106-korean-gamasot-gukbap-restaurant-kitchen-hall-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 31255251,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:47:46Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T08:47:47Z"
     }
   ],
   "modular_standard": {
