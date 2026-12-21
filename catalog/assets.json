@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T04:45:20Z",
+  "updated_at": "2026-12-21T04:46:15Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -153183,6 +153183,463 @@
         ]
       },
       "updated_at": "2026-12-21T04:45:20Z"
+    },
+    {
+      "id": "campground-communal-cookhouse-fire-pit-sink-module",
+      "index": 93,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "야외 캠핑장 공용 취사장·화덕·개수대 모듈",
+        "en": "Outdoor Campground Communal Cookhouse Fire Pit and Sink Module"
+      },
+      "description": "야외 캠핑장 공용 취사장·화덕·개수대 모듈(Outdoor Campground Communal Cookhouse Fire Pit and Sink Module) — Free 3D Model · Free 3D Asset. 8000 x 8008 x 4158 mm(그리드 2 m, 정면 -Y) 야외 캠핑장 공용 취사장·화덕·개수대 모듈입니다. 자갈 마당과 잔디·진입로, 목재 기둥 6기·콘크리트 기초·서까래·트러스·골판 지붕의 개방형 쉘터, 스테인리스 2조 개수대(수도꼭지 2기·식기건조대·접시·도마·세제·수세미·조리도구 걸이봉·국자·뒤집개·프라이팬·고무대야·양동이), 석재·내화벽돌 화덕(화구·숯층·그릴 살 12줄·주전자·무쇠솥·후드·굴뚝·장작 8단·부지깽이), 2구 가스버너 조리대(프라이팬·냄비·가스통·호스·하부 선반), 야외 피크닉 테이블 2대(벤치·접시·머그·주전자·과일 그릇·아이스박스), 모닥불 화덕(둘레돌 12개·장작·불꽃·삼각대 주전자·통나무 벤치 2개), 올리브 타프 장작더미·빗물통·분리수거함 3개·전구 스트링·한지 랜턴 4기·「CAMP COOKHOUSE 공용 취사장」 간판·관목이 포함됩니다. 크기 8.000 x 8.008 x 4.158 m · 삼각형 41,674개 · 오브젝트 335개 · 재질 34개 · PBR 텍스처 19세트(aqua_water·castcrete·charcoal_glow·corrug·fieldstone·fire_brick·forgediron·gravel·harbor_plank·leaf_dark·logbark·rope·soil·steel_brushed·tarp_olive·turf·ui_campsign·walnut_veneer·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-93-campground-communal-cookhouse-fire-pit-sink-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 캠핑장·야외 취사장 시각화, 서바이벌·아웃도어 게임 배경, 글램핑 디오라마 용도로 사용할 수 있습니다.",
+      "tags": [
+        "캠핑장",
+        "취사장",
+        "화덕",
+        "개수대",
+        "모닥불",
+        "바비큐",
+        "피크닉",
+        "장작",
+        "가스버너",
+        "쉘터",
+        "야외",
+        "모듈형",
+        "Campground",
+        "Cookhouse",
+        "Fire Pit",
+        "Sink",
+        "Barbecue",
+        "Picnic Table",
+        "Campfire",
+        "Firewood",
+        "Shelter",
+        "Outdoor",
+        "Glamping",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/campground-communal-cookhouse-fire-pit-sink-module",
+      "previews": [],
+      "specs": {
+        "triangles": 41674,
+        "objects": 335,
+        "materials": 34,
+        "dimensions_mm": [
+          8000,
+          8008,
+          4158
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "aqua_water",
+          "castcrete",
+          "charcoal_glow",
+          "corrug",
+          "fieldstone",
+          "fire_brick",
+          "forgediron",
+          "gravel",
+          "harbor_plank",
+          "leaf_dark",
+          "logbark",
+          "rope",
+          "soil",
+          "steel_brushed",
+          "tarp_olive",
+          "turf",
+          "ui_campsign",
+          "walnut_veneer",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-93-campground-communal-cookhouse-fire-pit-sink-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-93-campground-communal-cookhouse-fire-pit-sink-module",
+        "release_id": 490714936,
+        "title": "야외 캠핑장 공용 취사장·화덕·개수대 모듈 (Outdoor Campground Communal Cookhouse Fire Pit and Sink Module) — 원본 41,674 tris · 2K PBR",
+        "published_at": "2026-12-21T04:45:46Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 41,674 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.glb",
+          "size": 14608288,
+          "sha256": "7d225ab5eb205db286701c2c96d425d295de9bf8decd3c6dc15322f3923eb6c1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cb45fd1b-e8d3-4566-a174-7ff45c1aafce?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A33%3A02Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A32%3A27Z&ske=2026-12-21T05%3A33%3A02Z&sks=b&skv=2018-11-09&sig=QjrbhfH4ahWzXvx6FaZERkaSSIyvvNFU%2FVJVj%2B2jbWg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzMDE3MiwibmJmIjoxNzk3ODI4MzcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SbS7Uj3nkjt2LOFKTfsly8TgAn5-AQ4Mi80KMM9exZ8&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 14608288,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:11Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module_gltf.zip",
+          "size": 15575853,
+          "sha256": "067ce24fe0f37519b01a7c9221e99984d97b652fb2fab5ca89c7e168e0ae4ee1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cbe155a0-56ba-4445-a983-9169f656acdb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A36%3A41Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A35%3A58Z&ske=2026-12-21T05%3A36%3A41Z&sks=b&skv=2018-11-09&sig=2QGuwwOdn71ZFBqDzxd9DFlPdYuNTLEuObPdh21YXpI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzMDE3MiwibmJmIjoxNzk3ODI4MzcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SbS7Uj3nkjt2LOFKTfsly8TgAn5-AQ4Mi80KMM9exZ8&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 15575853,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:12Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 41,674 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.blend",
+          "size": 14052977,
+          "sha256": "0d225322d352362f5ba0b1146b5f8651450fa01e9e80842cb6fe0b11b0cc1d5d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ed7f5a46-3815-4926-ad3c-9484a4b69827?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A41%3A09Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A40%3A36Z&ske=2026-12-21T05%3A41%3A09Z&sks=b&skv=2018-11-09&sig=SDYG5p23zJbU8dmHWwvKYyxC193Www6BQGJxQYk17dY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzMDE3MiwibmJmIjoxNzk3ODI4MzcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SbS7Uj3nkjt2LOFKTfsly8TgAn5-AQ4Mi80KMM9exZ8&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 14052977,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:12Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 41,674 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.fbx",
+          "size": 1758684,
+          "sha256": "1b3d47064a07ff1d60218ee3a32bd3a297573886cd1fdfb20d343838a87e0beb",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b2f52dc3-77dc-4290-b31a-69071866b989?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A32%3A41Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A31%3A48Z&ske=2026-12-21T05%3A32%3A41Z&sks=b&skv=2018-11-09&sig=Iib9nXL40CnmIClhr84E%2FnzLnxt6xdeIjE75O7xPG1I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODY3MywibmJmIjoxNzk3ODI4MzczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nLAM98jl_YKloeTq3CdIGtvm5WD8J1DynyjqVsdC5UA&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1758684,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:13Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 41,674 삼각형 · UV/노멀 · mtllib arch-93-campground-communal-cookhouse-fire-pit-sink-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.obj",
+          "size": 3526580,
+          "sha256": "4a93d22d4db9222d4d5c7820a1c5f6cac17b1d13caba19331747fbfa98b2bcb5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fd8e7a6b-1523-4440-8fba-eca610b78527?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A33%3A07Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A32%3A21Z&ske=2026-12-21T05%3A33%3A07Z&sks=b&skv=2018-11-09&sig=zEn4dYctHOXnw6QKe5YXVmqQhNpjHA0elEjpfjsm2Xk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODY3MywibmJmIjoxNzk3ODI4MzczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nLAM98jl_YKloeTq3CdIGtvm5WD8J1DynyjqVsdC5UA&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3526580,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:13Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.mtl",
+          "size": 6645,
+          "sha256": "c70ecea4cdd4eb5b30629c20b222eb200c6226f4db4da18fa28824de27567fdd",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/38019794-1a70-46d8-b20e-999b685a5cc3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A41%3A27Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A40%3A43Z&ske=2026-12-21T05%3A41%3A27Z&sks=b&skv=2018-11-09&sig=5HH6XNnGci1LPALy7UiHg9%2FbCXJOLlQ9nlG3hNNkFrw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODY3NCwibmJmIjoxNzk3ODI4Mzc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.H2mZZ2evVLkYOlmzkthjU_82PrcT3SSEYjuIr5RXbEw&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6645,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:13Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 41,674 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.stl",
+          "size": 2083784,
+          "sha256": "243898be9759a62abc0cae3147bff87e9f29175ee30454ff486e16fad301247b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b366f976-0345-4ea8-a4df-fad88f0b26cb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A19%3A19Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A18%3A36Z&ske=2026-12-21T05%3A19%3A19Z&sks=b&skv=2018-11-09&sig=XTEwGl36d46zkSYn1EDWtVUhRsKaLmwffjxUuJFhWGY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODY3NCwibmJmIjoxNzk3ODI4Mzc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.H2mZZ2evVLkYOlmzkthjU_82PrcT3SSEYjuIr5RXbEw&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2083784,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module_textures_2k.zip",
+          "size": 15182496,
+          "sha256": "ad5f63304c5ba6443355119537846717660624da6cc6e99f598cc67ab659db6d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7d614f2f-edaf-4d4c-bd61-cf4bbc62ce44?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A32%3A20Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A31%3A50Z&ske=2026-12-21T05%3A32%3A20Z&sks=b&skv=2018-11-09&sig=3JjxSd0GXuPMRXldHPzMM9v0Uw7BMudxFXeUG74qhys%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzMDE3NCwibmJmIjoxNzk3ODI4Mzc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.aMKm4eJa66HkQwnG42TC6fmY71VQipZRBt9U4jtfqLE&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 15182496,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module_complete.zip",
+          "size": 44029775,
+          "sha256": "d6a4ded5a7d1b8984b9281d9b2c77617b2657faa1835e17609b9cc25937f8091",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9b3bfe55-caab-48d2-8415-d346ad571a9d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A42%3A25Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A42%3A22Z&ske=2026-12-21T05%3A42%3A25Z&sks=b&skv=2018-11-09&sig=UMG1%2FTzF3RNoN2htwE1WTtuL%2BxDkhMKrI5R8R7u9DIA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzMDE3NSwibmJmIjoxNzk3ODI4Mzc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gn8GucLaDwrarEYb0LyRu5pfDTq-BbTdbaSnmu4Qab8&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 44029775,
+            "size_matches": true,
+            "checked_at": "2026-12-21T04:46:14Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 41,674 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.glb",
+            "size": 14608288,
+            "sha256": "7d225ab5eb205db286701c2c96d425d295de9bf8decd3c6dc15322f3923eb6c1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cb45fd1b-e8d3-4566-a174-7ff45c1aafce?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A33%3A02Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A32%3A27Z&ske=2026-12-21T05%3A33%3A02Z&sks=b&skv=2018-11-09&sig=QjrbhfH4ahWzXvx6FaZERkaSSIyvvNFU%2FVJVj%2B2jbWg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzMDE3MiwibmJmIjoxNzk3ODI4MzcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SbS7Uj3nkjt2LOFKTfsly8TgAn5-AQ4Mi80KMM9exZ8&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 14608288,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:11Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module_gltf.zip",
+            "size": 15575853,
+            "sha256": "067ce24fe0f37519b01a7c9221e99984d97b652fb2fab5ca89c7e168e0ae4ee1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/cbe155a0-56ba-4445-a983-9169f656acdb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A36%3A41Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A35%3A58Z&ske=2026-12-21T05%3A36%3A41Z&sks=b&skv=2018-11-09&sig=2QGuwwOdn71ZFBqDzxd9DFlPdYuNTLEuObPdh21YXpI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzMDE3MiwibmJmIjoxNzk3ODI4MzcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SbS7Uj3nkjt2LOFKTfsly8TgAn5-AQ4Mi80KMM9exZ8&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 15575853,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:12Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 41,674 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.blend",
+            "size": 14052977,
+            "sha256": "0d225322d352362f5ba0b1146b5f8651450fa01e9e80842cb6fe0b11b0cc1d5d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ed7f5a46-3815-4926-ad3c-9484a4b69827?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A41%3A09Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A40%3A36Z&ske=2026-12-21T05%3A41%3A09Z&sks=b&skv=2018-11-09&sig=SDYG5p23zJbU8dmHWwvKYyxC193Www6BQGJxQYk17dY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzMDE3MiwibmJmIjoxNzk3ODI4MzcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SbS7Uj3nkjt2LOFKTfsly8TgAn5-AQ4Mi80KMM9exZ8&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 14052977,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:12Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 41,674 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.fbx",
+            "size": 1758684,
+            "sha256": "1b3d47064a07ff1d60218ee3a32bd3a297573886cd1fdfb20d343838a87e0beb",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b2f52dc3-77dc-4290-b31a-69071866b989?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A32%3A41Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A31%3A48Z&ske=2026-12-21T05%3A32%3A41Z&sks=b&skv=2018-11-09&sig=Iib9nXL40CnmIClhr84E%2FnzLnxt6xdeIjE75O7xPG1I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODY3MywibmJmIjoxNzk3ODI4MzczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nLAM98jl_YKloeTq3CdIGtvm5WD8J1DynyjqVsdC5UA&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1758684,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:13Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 41,674 삼각형 · UV/노멀 · mtllib arch-93-campground-communal-cookhouse-fire-pit-sink-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.obj",
+            "size": 3526580,
+            "sha256": "4a93d22d4db9222d4d5c7820a1c5f6cac17b1d13caba19331747fbfa98b2bcb5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/fd8e7a6b-1523-4440-8fba-eca610b78527?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A33%3A07Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A32%3A21Z&ske=2026-12-21T05%3A33%3A07Z&sks=b&skv=2018-11-09&sig=zEn4dYctHOXnw6QKe5YXVmqQhNpjHA0elEjpfjsm2Xk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODY3MywibmJmIjoxNzk3ODI4MzczLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.nLAM98jl_YKloeTq3CdIGtvm5WD8J1DynyjqVsdC5UA&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3526580,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:13Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.mtl",
+            "size": 6645,
+            "sha256": "c70ecea4cdd4eb5b30629c20b222eb200c6226f4db4da18fa28824de27567fdd",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/38019794-1a70-46d8-b20e-999b685a5cc3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A41%3A27Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A40%3A43Z&ske=2026-12-21T05%3A41%3A27Z&sks=b&skv=2018-11-09&sig=5HH6XNnGci1LPALy7UiHg9%2FbCXJOLlQ9nlG3hNNkFrw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODY3NCwibmJmIjoxNzk3ODI4Mzc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.H2mZZ2evVLkYOlmzkthjU_82PrcT3SSEYjuIr5RXbEw&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6645,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:13Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 41,674 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module.stl",
+            "size": 2083784,
+            "sha256": "243898be9759a62abc0cae3147bff87e9f29175ee30454ff486e16fad301247b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b366f976-0345-4ea8-a4df-fad88f0b26cb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A19%3A19Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A18%3A36Z&ske=2026-12-21T05%3A19%3A19Z&sks=b&skv=2018-11-09&sig=XTEwGl36d46zkSYn1EDWtVUhRsKaLmwffjxUuJFhWGY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyODY3NCwibmJmIjoxNzk3ODI4Mzc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.H2mZZ2evVLkYOlmzkthjU_82PrcT3SSEYjuIr5RXbEw&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2083784,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module_textures_2k.zip",
+            "size": 15182496,
+            "sha256": "ad5f63304c5ba6443355119537846717660624da6cc6e99f598cc67ab659db6d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7d614f2f-edaf-4d4c-bd61-cf4bbc62ce44?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A32%3A20Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A31%3A50Z&ske=2026-12-21T05%3A32%3A20Z&sks=b&skv=2018-11-09&sig=3JjxSd0GXuPMRXldHPzMM9v0Uw7BMudxFXeUG74qhys%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzMDE3NCwibmJmIjoxNzk3ODI4Mzc0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.aMKm4eJa66HkQwnG42TC6fmY71VQipZRBt9U4jtfqLE&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 15182496,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-93-campground-communal-cookhouse-fire-pit-sink-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-93-campground-communal-cookhouse-fire-pit-sink-module/arch-93-campground-communal-cookhouse-fire-pit-sink-module_complete.zip",
+            "size": 44029775,
+            "sha256": "d6a4ded5a7d1b8984b9281d9b2c77617b2657faa1835e17609b9cc25937f8091",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9b3bfe55-caab-48d2-8415-d346ad571a9d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T05%3A42%3A25Z&rscd=attachment%3B+filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T04%3A42%3A22Z&ske=2026-12-21T05%3A42%3A25Z&sks=b&skv=2018-11-09&sig=UMG1%2FTzF3RNoN2htwE1WTtuL%2BxDkhMKrI5R8R7u9DIA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzMDE3NSwibmJmIjoxNzk3ODI4Mzc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gn8GucLaDwrarEYb0LyRu5pfDTq-BbTdbaSnmu4Qab8&response-content-disposition=attachment%3B%20filename%3Darch-93-campground-communal-cookhouse-fire-pit-sink-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 44029775,
+              "size_matches": true,
+              "checked_at": "2026-12-21T04:46:14Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T04:46:15Z"
     }
   ],
   "modular_standard": {
