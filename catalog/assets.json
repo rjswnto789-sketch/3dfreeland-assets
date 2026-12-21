@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T03:05:22Z",
+  "updated_at": "2026-12-21T03:05:59Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -35206,6 +35206,462 @@
         ],
         "schema": "schema/steampunk-clocktower-gear-brass-balcony-module.json"
       }
+    },
+    {
+      "id": "sci-fi-spaceship-quarantine-airlock-biometric-scanner-module",
+      "index": 9,
+      "category": "sci-fi",
+      "category_ko": "SF",
+      "name": {
+        "ko": "SF 우주선 격리 에어록·생체 스캐너 모듈",
+        "en": "Sci-Fi Spaceship Quarantine Airlock and Biometric Scanner Module"
+      },
+      "description": "SF 우주선 격리 에어록·생체 스캐너 모듈(Sci-Fi Spaceship Quarantine Airlock and Biometric Scanner Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 3690 mm(그리드 2 m, 정면 -Y 개방 실내) SF 우주선 격리 에어록·생체 스캐너 모듈입니다. SF 패널 바닥·안전띠·디콘 그레이트 워크웨이·드레인, 패널 벽·리브·발광 띠, 천장 패널·들보·LED 바·벽면 파이프, 후면 원형 격리 블래스트 도어(외곽링·안전링·문판·중앙판·보강 리브 8개·잠금 클램프 8기와 표시등·창틀과 유리·핸들휠과 스포크·상태등·키패드 패널·수동해제 박스·\"AIRLOCK 01 격리 에어록\" 사인), 디콘 존(양쪽 디콘 기둥·자외선 발광띠·분사 노즐 6기·오버헤드 분사바·분사 노즐 5기·배관), 생체 스캔 통과 아치(좌측 손바닥 스캐너 페데스탈과 화면·우측 홍채 카메라와 활력 디스플레이·상부 스캔 빔바와 렌즈 9기·\"BIO-SCAN 생체 스캔 통과구역\" 사인·바닥 스캔패드와 녹색 스캔선), 방호복 락커 3대(유리문·황/백 방호복), 관찰창·의약품 캐비닛(적십자)·손소독 스테이션·산소탱크 3기, 시료 격리 포드(유리관·발광 생체시료·모니터), 제어대(POS 화면 3면·키보드·트랙볼)와 조종석, 경고판·경보등·소화기·보급 상자가 포함됩니다. 크기 8.000 x 8.000 x 3.690 m · 삼각형 64,750개 · 오브젝트 327개 · 재질 39개 · PBR 텍스처 18세트(alu_brushed·bio_gel·cyber_sign·cyber_wall·grate·hazardstripe·lab_floor·lab_panel·scifi_floor·scifi_panel·screen_air·screen_vital·steel_brushed·ui_console·ui_cyber·ui_lab·ui_locker·ui_scanner). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 SF 우주선·연구시설 게임 배경, 격리·방역 시나리오, 사이버펑크 공간 연출 용도로 사용할 수 있습니다.",
+      "tags": [
+        "SF",
+        "우주선",
+        "에어록",
+        "격리",
+        "격리문",
+        "생체스캐너",
+        "홍채",
+        "방호복",
+        "디콘",
+        "실험실",
+        "제어대",
+        "모듈형",
+        "Sci-Fi",
+        "Spaceship",
+        "Airlock",
+        "Quarantine",
+        "Biometric Scanner",
+        "Blast Door",
+        "Decon Zone",
+        "Hazmat Suit",
+        "Containment Pod",
+        "Lab",
+        "Futuristic",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/sci-fi-spaceship-quarantine-airlock-biometric-scanner-module",
+      "previews": [],
+      "specs": {
+        "triangles": 64750,
+        "objects": 327,
+        "materials": 39,
+        "dimensions_mm": [
+          8000,
+          8000,
+          3690
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "bio_gel",
+          "cyber_sign",
+          "cyber_wall",
+          "grate",
+          "hazardstripe",
+          "lab_floor",
+          "lab_panel",
+          "scifi_floor",
+          "scifi_panel",
+          "screen_air",
+          "screen_vital",
+          "steel_brushed",
+          "ui_console",
+          "ui_cyber",
+          "ui_lab",
+          "ui_locker",
+          "ui_scanner"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module",
+        "release_id": 490646210,
+        "title": "SF 우주선 격리 에어록·생체 스캐너 모듈 (Sci-Fi Spaceship Quarantine Airlock and Biometric Scanner Module) — 원본 64,750 tris · 2K PBR",
+        "published_at": "2026-12-21T03:05:36Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 64,750 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.glb",
+          "size": 7269356,
+          "sha256": "2dc467ed9c309494d09f3df62d058c425a69603417fe00fd77a4e6c12be9f484",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e1ff3826-7c8d-4a2e-8ba3-99c0a785f111?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A46%3A40Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A45%3A59Z&ske=2026-12-21T03%3A46%3A40Z&sks=b&skv=2018-11-09&sig=7oYFbIklJCHK9b4XoJr3K3IvPOHnZqu3w27NBEIFKRE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjY1NiwibmJmIjoxNzk3ODIyMzU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6Lt3m2_po5D3xTa923k1W-LwzR8nV8CBYOCKIhtUGHM&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 7269356,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_gltf.zip",
+          "size": 5989106,
+          "sha256": "e1fd071bd532dd09330b1324a18fbb65b037d61dc09c15f691f3bec1b1a394b5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/db7fec96-faab-45e3-8f6f-be10d58a651c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A40%3A08Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A39%3A52Z&ske=2026-12-21T03%3A40%3A08Z&sks=b&skv=2018-11-09&sig=FxsHG%2B7zbsY6evMWldwt0ZsSwy4h%2FivLIepCQLTI7lY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjY1NiwibmJmIjoxNzk3ODIyMzU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6Lt3m2_po5D3xTa923k1W-LwzR8nV8CBYOCKIhtUGHM&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5989106,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 64,750 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.blend",
+          "size": 5186572,
+          "sha256": "2039e6540788b35767df7597004e62e189d6fe1f6e66c616079f48b0273ae9f3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/77e8b548-ae5a-4e2b-82db-a57c83a77b8c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A52%3A17Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A52%3A15Z&ske=2026-12-21T03%3A52%3A17Z&sks=b&skv=2018-11-09&sig=PQM6Bo8ML3S5XobZxijm7NQQ%2BSEtPgsKOrw7oVuaFJ8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjY1NywibmJmIjoxNzk3ODIyMzU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SYq36ZhPH_n35t1J4pVBVJHN9w3zioLz6IVOJRUfKKY&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 5186572,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 64,750 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.fbx",
+          "size": 2017132,
+          "sha256": "c1a260e8574ac0e22d17eaa8e675e115178b7a86037bc02177fc238a2c1fbf58",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a3a7a115-bca9-4f5b-afec-e768f065fcf0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A01%3A59Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A01%3A23Z&ske=2026-12-21T04%3A01%3A59Z&sks=b&skv=2018-11-09&sig=Hp1m8nviAGtFT%2BUliX5eE18T5FhD11WZ7WNtLpR0nvw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjY1NywibmJmIjoxNzk3ODIyMzU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SYq36ZhPH_n35t1J4pVBVJHN9w3zioLz6IVOJRUfKKY&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2017132,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 64,750 삼각형 · UV/노멀 · mtllib sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.obj",
+          "size": 4799435,
+          "sha256": "31c9721946764b14aa801328e110ae707812b0f619321a01156902e2ae1452d5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e8a30f71-4986-4483-bd2e-1d13e50fe903?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A02%3A50Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A01%3A53Z&ske=2026-12-21T04%3A02%3A50Z&sks=b&skv=2018-11-09&sig=XvGKY87xoAw6%2FaHRvj%2BoQKHNfdVYj17Ahe3y71O6heQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjY1NywibmJmIjoxNzk3ODIyMzU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SYq36ZhPH_n35t1J4pVBVJHN9w3zioLz6IVOJRUfKKY&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4799435,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.mtl",
+          "size": 6819,
+          "sha256": "de03dbb909722d1564ca4ad196631bff0028118a6643de88bfb6cbfc2b397e7d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d3c7053b-7034-4554-bdfe-21116f4bca02?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A55%3A01Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A55%3A01Z&ske=2026-12-21T03%3A55%3A01Z&sks=b&skv=2018-11-09&sig=jBmGv%2F4hJBHj5D%2F%2FudE8P8RE7mcm8o64ZICAWWZEwOY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjY1OCwibmJmIjoxNzk3ODIyMzU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2RR-d2N7HyIUK8HPadPVy-HhfsHJIux4HLZcWEE7oOQ&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6819,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 64,750 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.stl",
+          "size": 3237584,
+          "sha256": "7b082400d8c2e76a7f33b922ab29801bd5c72afcfe16889734a5156c369dbe75",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9d0a61ea-198f-4da1-9f36-faf2e128ac71?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A46%3A57Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A46%3A39Z&ske=2026-12-21T03%3A46%3A57Z&sks=b&skv=2018-11-09&sig=Om4SoKsmVGaxpoe%2FiO9AlhEnunoL8sra2t2upzhAUrY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjY1OCwibmJmIjoxNzk3ODIyMzU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2RR-d2N7HyIUK8HPadPVy-HhfsHJIux4HLZcWEE7oOQ&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3237584,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_textures_2k.zip",
+          "size": 5399928,
+          "sha256": "f4cd2344ef8149723dff9351f8bfa770d39396d08f845c35854e819228e51883",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/df3c3c4b-9439-4c86-8222-e161da1a3c7b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A47%3A32Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A46%3A44Z&ske=2026-12-21T03%3A47%3A32Z&sks=b&skv=2018-11-09&sig=1M8l235PKRfBHHa034l1FSmEdBlCc96yfIrsL9lUdKo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjY1OSwibmJmIjoxNzk3ODIyMzU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MTTdZosXx5mYAjFs6xxAHd5NnGLo45A_kZa7VZ8T__w&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 5399928,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_complete.zip",
+          "size": 18071698,
+          "sha256": "43992643c650a8b625b0b9d58a61f2628828a76e516f1490ef727f449dec8abe",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/27faac01-bd08-4119-83d1-6d0ab106d3c8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A48%3A29Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A47%3A39Z&ske=2026-12-21T03%3A48%3A29Z&sks=b&skv=2018-11-09&sig=tKTlKrJNjsP8mX3JCoOeDj664bfv76pgtBpWCgXPI7o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDE1OSwibmJmIjoxNzk3ODIyMzU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Gbn6mS2_JTkraZBYzqRdmpVodiObWJucDr0PNcYRyGk&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 18071698,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:05:59Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 64,750 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.glb",
+            "size": 7269356,
+            "sha256": "2dc467ed9c309494d09f3df62d058c425a69603417fe00fd77a4e6c12be9f484",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e1ff3826-7c8d-4a2e-8ba3-99c0a785f111?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A46%3A40Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A45%3A59Z&ske=2026-12-21T03%3A46%3A40Z&sks=b&skv=2018-11-09&sig=7oYFbIklJCHK9b4XoJr3K3IvPOHnZqu3w27NBEIFKRE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjY1NiwibmJmIjoxNzk3ODIyMzU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6Lt3m2_po5D3xTa923k1W-LwzR8nV8CBYOCKIhtUGHM&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 7269356,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_gltf.zip",
+            "size": 5989106,
+            "sha256": "e1fd071bd532dd09330b1324a18fbb65b037d61dc09c15f691f3bec1b1a394b5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/db7fec96-faab-45e3-8f6f-be10d58a651c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A40%3A08Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A39%3A52Z&ske=2026-12-21T03%3A40%3A08Z&sks=b&skv=2018-11-09&sig=FxsHG%2B7zbsY6evMWldwt0ZsSwy4h%2FivLIepCQLTI7lY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjY1NiwibmJmIjoxNzk3ODIyMzU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.6Lt3m2_po5D3xTa923k1W-LwzR8nV8CBYOCKIhtUGHM&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5989106,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 64,750 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.blend",
+            "size": 5186572,
+            "sha256": "2039e6540788b35767df7597004e62e189d6fe1f6e66c616079f48b0273ae9f3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/77e8b548-ae5a-4e2b-82db-a57c83a77b8c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A52%3A17Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A52%3A15Z&ske=2026-12-21T03%3A52%3A17Z&sks=b&skv=2018-11-09&sig=PQM6Bo8ML3S5XobZxijm7NQQ%2BSEtPgsKOrw7oVuaFJ8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjY1NywibmJmIjoxNzk3ODIyMzU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SYq36ZhPH_n35t1J4pVBVJHN9w3zioLz6IVOJRUfKKY&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 5186572,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 64,750 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.fbx",
+            "size": 2017132,
+            "sha256": "c1a260e8574ac0e22d17eaa8e675e115178b7a86037bc02177fc238a2c1fbf58",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a3a7a115-bca9-4f5b-afec-e768f065fcf0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A01%3A59Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A01%3A23Z&ske=2026-12-21T04%3A01%3A59Z&sks=b&skv=2018-11-09&sig=Hp1m8nviAGtFT%2BUliX5eE18T5FhD11WZ7WNtLpR0nvw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjY1NywibmJmIjoxNzk3ODIyMzU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SYq36ZhPH_n35t1J4pVBVJHN9w3zioLz6IVOJRUfKKY&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2017132,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 64,750 삼각형 · UV/노멀 · mtllib sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.obj",
+            "size": 4799435,
+            "sha256": "31c9721946764b14aa801328e110ae707812b0f619321a01156902e2ae1452d5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e8a30f71-4986-4483-bd2e-1d13e50fe903?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A02%3A50Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A01%3A53Z&ske=2026-12-21T04%3A02%3A50Z&sks=b&skv=2018-11-09&sig=XvGKY87xoAw6%2FaHRvj%2BoQKHNfdVYj17Ahe3y71O6heQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjY1NywibmJmIjoxNzk3ODIyMzU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.SYq36ZhPH_n35t1J4pVBVJHN9w3zioLz6IVOJRUfKKY&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4799435,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.mtl",
+            "size": 6819,
+            "sha256": "de03dbb909722d1564ca4ad196631bff0028118a6643de88bfb6cbfc2b397e7d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d3c7053b-7034-4554-bdfe-21116f4bca02?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A55%3A01Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A55%3A01Z&ske=2026-12-21T03%3A55%3A01Z&sks=b&skv=2018-11-09&sig=jBmGv%2F4hJBHj5D%2F%2FudE8P8RE7mcm8o64ZICAWWZEwOY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjY1OCwibmJmIjoxNzk3ODIyMzU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2RR-d2N7HyIUK8HPadPVy-HhfsHJIux4HLZcWEE7oOQ&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6819,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 64,750 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.stl",
+            "size": 3237584,
+            "sha256": "7b082400d8c2e76a7f33b922ab29801bd5c72afcfe16889734a5156c369dbe75",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9d0a61ea-198f-4da1-9f36-faf2e128ac71?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A46%3A57Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A46%3A39Z&ske=2026-12-21T03%3A46%3A57Z&sks=b&skv=2018-11-09&sig=Om4SoKsmVGaxpoe%2FiO9AlhEnunoL8sra2t2upzhAUrY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjY1OCwibmJmIjoxNzk3ODIyMzU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2RR-d2N7HyIUK8HPadPVy-HhfsHJIux4HLZcWEE7oOQ&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3237584,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_textures_2k.zip",
+            "size": 5399928,
+            "sha256": "f4cd2344ef8149723dff9351f8bfa770d39396d08f845c35854e819228e51883",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/df3c3c4b-9439-4c86-8222-e161da1a3c7b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A47%3A32Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A46%3A44Z&ske=2026-12-21T03%3A47%3A32Z&sks=b&skv=2018-11-09&sig=1M8l235PKRfBHHa034l1FSmEdBlCc96yfIrsL9lUdKo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjY1OSwibmJmIjoxNzk3ODIyMzU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MTTdZosXx5mYAjFs6xxAHd5NnGLo45A_kZa7VZ8T__w&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 5399928,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module/sci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_complete.zip",
+            "size": 18071698,
+            "sha256": "43992643c650a8b625b0b9d58a61f2628828a76e516f1490ef727f449dec8abe",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/27faac01-bd08-4119-83d1-6d0ab106d3c8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A48%3A29Z&rscd=attachment%3B+filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A47%3A39Z&ske=2026-12-21T03%3A48%3A29Z&sks=b&skv=2018-11-09&sig=tKTlKrJNjsP8mX3JCoOeDj664bfv76pgtBpWCgXPI7o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDE1OSwibmJmIjoxNzk3ODIyMzU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Gbn6mS2_JTkraZBYzqRdmpVodiObWJucDr0PNcYRyGk&response-content-disposition=attachment%3B%20filename%3Dsci-fi-09-sci-fi-spaceship-quarantine-airlock-biometric-scanner-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 18071698,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:05:59Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T03:05:59Z"
     },
     {
       "id": "three-door-oak-wardrobe",
