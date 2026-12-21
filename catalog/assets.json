@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:48:39Z",
+  "updated_at": "2026-12-21T08:49:31Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -50744,6 +50744,458 @@
         ]
       },
       "updated_at": "2026-12-20T05:46:43Z"
+    },
+    {
+      "id": "medieval-alchemist-tower-lab-distillation-flask-module",
+      "index": 14,
+      "category": "game-props",
+      "category_ko": "게임 소품",
+      "name": {
+        "ko": "중세 연금술사 탑 실험실·증류 플라스크 서고 모듈",
+        "en": "Medieval Alchemist Tower Lab and Distillation Flask Library Module"
+      },
+      "description": "중세 연금술사 탑 실험실·증류 플라스크 서고 모듈(Medieval Alchemist Tower Lab and Distillation Flask Library Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 6732 mm(그리드 2 m, 정면 -Y 개방 단면) 중세 연금술사 탑 실험실·증류 플라스크 서고 모듈입니다. 그을린 석조 원형 탑 벽(14분할)·걸침대·입구 벽기둥, 아치 나무문(철 경첩띠·고리·못), 달빛 스테인드 글라스 창 3개(창틀·창살·선반), 목조 서까래 천장과 링빔·널·중심판·철제 샹들리에(촛불 8기), 나선 석제 계단(중심주 19단·난간대·손잡이), 오크 작업대(서랍 3·화로·숯불·구리 증류기: 구리솥·모자·백조목·냉각통·출구관·수령 플라스크, 레토르트·램프·굽은관, 유리 플라스크 4기, 펼친 책·잉크병·깃펜·황동 저울·절구·두루마리), 벽 선반 2단(책·플라스크), 좌벽 5단 플라스크 서고(책·플라스크·항아리·두루마리함), 우벽 서고 선반 4단, 궤짝·나무통·부대자루, 바닥 마법진(이중 원·6선·촛불 6기)과 중앙 석탁(천체도·수정구·플라스크·고서·촛대), 벽면 연금술 표(ui_alch)·천체도(moon_chart)·현수막 2폭·벽 촛대 3기·천장 매단 약초 다발이 포함됩니다. 크기 8.000 x 8.000 x 6.732 m · 삼각형 62,998개 · 오브젝트 522개 · 재질 32개 · PBR 텍스처 14세트(alch_stone·books·brass_brushed·castcrete·copper·forgediron·leaf·moon_chart·parchment·rug_red·twill·ui_alch·walnut_veneer·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 중세 연금술사 탑·마법 실험실 게임 배경, 판타지 RPG 던전 모듈, 연금술 디오라마 용도로 사용할 수 있습니다.",
+      "tags": [
+        "연금술",
+        "연금술사",
+        "탑",
+        "실험실",
+        "증류기",
+        "플라스크",
+        "서고",
+        "마법진",
+        "석탑",
+        "중세",
+        "판타지",
+        "모듈형",
+        "Alchemist",
+        "Tower",
+        "Laboratory",
+        "Distillation",
+        "Alembic",
+        "Flask",
+        "Library",
+        "Magic Circle",
+        "Medieval",
+        "Fantasy",
+        "Modular",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/medieval-alchemist-tower-lab-distillation-flask-module",
+      "previews": [],
+      "specs": {
+        "triangles": 62998,
+        "objects": 522,
+        "materials": 32,
+        "dimensions_mm": [
+          8000,
+          8000,
+          6732
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alch_stone",
+          "books",
+          "brass_brushed",
+          "castcrete",
+          "copper",
+          "forgediron",
+          "leaf",
+          "moon_chart",
+          "parchment",
+          "rug_red",
+          "twill",
+          "ui_alch",
+          "walnut_veneer",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module",
+        "release_id": 490921519,
+        "title": "중세 연금술사 탑 실험실·증류 플라스크 서고 모듈 (Medieval Alchemist Tower Lab and Distillation Flask Library Module) — 원본 62,998 tris · 2K PBR",
+        "published_at": "2026-12-21T08:48:59Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 62,998 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.glb",
+          "size": 9760688,
+          "sha256": "ab414508a70fb507391bf4badfe5f197262ef068b2337ca660db2523c268c881",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/88d1e872-5a4b-4da8-982a-f71e0943c958?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A49%3A53Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A49%3A13Z&ske=2026-12-21T09%3A49%3A53Z&sks=b&skv=2018-11-09&sig=4fElC3HXG2bPLYBHPftweO%2BxlqEln0Fe32EOet82rS8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzI2NywibmJmIjoxNzk3ODQyOTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Gr0RqyG81Wa1sYkZX3y7SsdpSDsaexbX81IdsePWou0&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 9760688,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:49:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_gltf.zip",
+          "size": 9488221,
+          "sha256": "6055d8f5245bd7b1ac5f3aac28cc57bd2fd2f38f062fa2d27be135412d61cca5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/94a6b919-85a4-4501-b1cb-1149053f1faa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A44%3A26Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A52Z&ske=2026-12-21T09%3A44%3A26Z&sks=b&skv=2018-11-09&sig=67Ee9%2Fyc8yCbqneP99Tbob1vqlyTorhhUiyDF3ejGZM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzI2OCwibmJmIjoxNzk3ODQyOTY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.92zUmr3Q8iXyFvoWOR5izwhjYD5Ij5OdPZuqGUac2WI&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9488221,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:49:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 62,998 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.blend",
+          "size": 8237926,
+          "sha256": "bb92e52bd83dd90a80d16246619e243f44c8c0a04c383ec9878395a3c68efd6c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4b3b36c3-f789-4d78-9761-791af3a5d0bc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A02Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A39%3A58Z&ske=2026-12-21T09%3A40%3A02Z&sks=b&skv=2018-11-09&sig=cOxPK7I%2F89Yxyvvys6RsM8isXxzNbu49opLhaJWR0qo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzI2OCwibmJmIjoxNzk3ODQyOTY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.92zUmr3Q8iXyFvoWOR5izwhjYD5Ij5OdPZuqGUac2WI&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 8237926,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:49:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 62,998 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.fbx",
+          "size": 2606796,
+          "sha256": "a42c2c2af46fcf753d64e038cbf7f7c880e7ce6efbbbeb1a93164651c9552dac",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b8aa4040-3dfe-478e-8af2-5818864e7089?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A30%3A32Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A29%3A33Z&ske=2026-12-21T09%3A30%3A32Z&sks=b&skv=2018-11-09&sig=5Hikr5L7N1XqGbwABJu0b09QtLAutbyloabPW43UYCg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzI2OSwibmJmIjoxNzk3ODQyOTY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3zXvjXyXFxRUB9mx1Gq1EXbCRFR1epI0rK2RNhyhkCQ&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2606796,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:49:28Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 62,998 삼각형 · UV/노멀 · mtllib game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.obj",
+          "size": 5273984,
+          "sha256": "5bf33108b7757fd8f27f5e43594e6aaf100fd2947644d3cc591cc9034aa36a3e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5771b9f3-887f-46b5-a124-683e5a44c2ed?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A44%3A06Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A37Z&ske=2026-12-21T09%3A44%3A06Z&sks=b&skv=2018-11-09&sig=l82lJOZbA%2FVlpvHJ2pycrsyd%2BGa0RoPzIL0QMK9N9sw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzI2OSwibmJmIjoxNzk3ODQyOTY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3zXvjXyXFxRUB9mx1Gq1EXbCRFR1epI0rK2RNhyhkCQ&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 5273984,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:49:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.mtl",
+          "size": 5605,
+          "sha256": "757c6c995b08fa47f08bfc73d5210e93ca2990056d6f9bedc0bc8c0971650ee9",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f4a51d18-38e7-49c2-a40e-bd04665a6447?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A20Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A55Z&ske=2026-12-21T09%3A41%3A20Z&sks=b&skv=2018-11-09&sig=JcyZl2NHYshgzwEffD8ewX7kJBOosA9W08UGW%2BWE6hY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzI2OSwibmJmIjoxNzk3ODQyOTY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3zXvjXyXFxRUB9mx1Gq1EXbCRFR1epI0rK2RNhyhkCQ&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 5605,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:49:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 62,998 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.stl",
+          "size": 3149984,
+          "sha256": "317b0d858b7f7e31a3d200818f8565afa65a95030332a81367d340a343402b75",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e2632b24-414c-41f8-b6c1-c8a1c8cf7266?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A25Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A24Z&ske=2026-12-21T09%3A40%3A25Z&sks=b&skv=2018-11-09&sig=G%2B1Hz7pr5J4fMNUeEwcUmInpz31xtuiF9rbwl2O1mto%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzI3MCwibmJmIjoxNzk3ODQyOTcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QC-iPJ9jToSV6Go7OjSJt2hJ3GgPdDZwltpzA3ZFPKM&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3149984,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:49:29Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_textures_2k.zip",
+          "size": 9064961,
+          "sha256": "bfb9ec0bfa3e38c1b8643b368fba026fa9c5b4c202d409d23c5ed2fc33d8c93a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/76f8e879-198b-405d-b7ce-1f140b2f0fba?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A54Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A54Z&ske=2026-12-21T09%3A40%3A54Z&sks=b&skv=2018-11-09&sig=CaksI358W9rwcMcLJEXnxXKnswS4bdPMOxc%2BHVFbIQg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzI3MCwibmJmIjoxNzk3ODQyOTcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QC-iPJ9jToSV6Go7OjSJt2hJ3GgPdDZwltpzA3ZFPKM&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9064961,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:49:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_complete.zip",
+          "size": 27719612,
+          "sha256": "dfc951a17b8a77502d5bf70a3b83ffb2ccaa502df8a9c611ebccc405b2d1d9d3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/42e1f5ee-4b42-4ee1-aafb-9e54d1b20073?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A25%3A01Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A24%3A17Z&ske=2026-12-21T09%3A25%3A01Z&sks=b&skv=2018-11-09&sig=94AIbZp1Z3ZVRKgeFYV660oK%2BaXhnFhWQpEkMe%2BgkvA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDc3MSwibmJmIjoxNzk3ODQyOTcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BdfUTQnqgUZUXDe8WSVHeK2m85jf0yJZ1WxnBWWQ7-Q&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 27719612,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:49:30Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 62,998 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.glb",
+            "size": 9760688,
+            "sha256": "ab414508a70fb507391bf4badfe5f197262ef068b2337ca660db2523c268c881",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/88d1e872-5a4b-4da8-982a-f71e0943c958?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A49%3A53Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A49%3A13Z&ske=2026-12-21T09%3A49%3A53Z&sks=b&skv=2018-11-09&sig=4fElC3HXG2bPLYBHPftweO%2BxlqEln0Fe32EOet82rS8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzI2NywibmJmIjoxNzk3ODQyOTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Gr0RqyG81Wa1sYkZX3y7SsdpSDsaexbX81IdsePWou0&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 9760688,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:49:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_gltf.zip",
+            "size": 9488221,
+            "sha256": "6055d8f5245bd7b1ac5f3aac28cc57bd2fd2f38f062fa2d27be135412d61cca5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/94a6b919-85a4-4501-b1cb-1149053f1faa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A44%3A26Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A52Z&ske=2026-12-21T09%3A44%3A26Z&sks=b&skv=2018-11-09&sig=67Ee9%2Fyc8yCbqneP99Tbob1vqlyTorhhUiyDF3ejGZM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzI2OCwibmJmIjoxNzk3ODQyOTY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.92zUmr3Q8iXyFvoWOR5izwhjYD5Ij5OdPZuqGUac2WI&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9488221,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:49:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 62,998 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.blend",
+            "size": 8237926,
+            "sha256": "bb92e52bd83dd90a80d16246619e243f44c8c0a04c383ec9878395a3c68efd6c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/4b3b36c3-f789-4d78-9761-791af3a5d0bc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A02Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A39%3A58Z&ske=2026-12-21T09%3A40%3A02Z&sks=b&skv=2018-11-09&sig=cOxPK7I%2F89Yxyvvys6RsM8isXxzNbu49opLhaJWR0qo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzI2OCwibmJmIjoxNzk3ODQyOTY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.92zUmr3Q8iXyFvoWOR5izwhjYD5Ij5OdPZuqGUac2WI&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 8237926,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:49:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 62,998 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.fbx",
+            "size": 2606796,
+            "sha256": "a42c2c2af46fcf753d64e038cbf7f7c880e7ce6efbbbeb1a93164651c9552dac",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b8aa4040-3dfe-478e-8af2-5818864e7089?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A30%3A32Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A29%3A33Z&ske=2026-12-21T09%3A30%3A32Z&sks=b&skv=2018-11-09&sig=5Hikr5L7N1XqGbwABJu0b09QtLAutbyloabPW43UYCg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzI2OSwibmJmIjoxNzk3ODQyOTY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3zXvjXyXFxRUB9mx1Gq1EXbCRFR1epI0rK2RNhyhkCQ&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2606796,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:49:28Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 62,998 삼각형 · UV/노멀 · mtllib game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.obj",
+            "size": 5273984,
+            "sha256": "5bf33108b7757fd8f27f5e43594e6aaf100fd2947644d3cc591cc9034aa36a3e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/5771b9f3-887f-46b5-a124-683e5a44c2ed?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A44%3A06Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A37Z&ske=2026-12-21T09%3A44%3A06Z&sks=b&skv=2018-11-09&sig=l82lJOZbA%2FVlpvHJ2pycrsyd%2BGa0RoPzIL0QMK9N9sw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzI2OSwibmJmIjoxNzk3ODQyOTY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3zXvjXyXFxRUB9mx1Gq1EXbCRFR1epI0rK2RNhyhkCQ&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 5273984,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:49:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.mtl",
+            "size": 5605,
+            "sha256": "757c6c995b08fa47f08bfc73d5210e93ca2990056d6f9bedc0bc8c0971650ee9",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f4a51d18-38e7-49c2-a40e-bd04665a6447?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A20Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A55Z&ske=2026-12-21T09%3A41%3A20Z&sks=b&skv=2018-11-09&sig=JcyZl2NHYshgzwEffD8ewX7kJBOosA9W08UGW%2BWE6hY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzI2OSwibmJmIjoxNzk3ODQyOTY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.3zXvjXyXFxRUB9mx1Gq1EXbCRFR1epI0rK2RNhyhkCQ&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 5605,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:49:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 62,998 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module.stl",
+            "size": 3149984,
+            "sha256": "317b0d858b7f7e31a3d200818f8565afa65a95030332a81367d340a343402b75",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e2632b24-414c-41f8-b6c1-c8a1c8cf7266?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A25Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A24Z&ske=2026-12-21T09%3A40%3A25Z&sks=b&skv=2018-11-09&sig=G%2B1Hz7pr5J4fMNUeEwcUmInpz31xtuiF9rbwl2O1mto%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzI3MCwibmJmIjoxNzk3ODQyOTcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QC-iPJ9jToSV6Go7OjSJt2hJ3GgPdDZwltpzA3ZFPKM&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3149984,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:49:29Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_textures_2k.zip",
+            "size": 9064961,
+            "sha256": "bfb9ec0bfa3e38c1b8643b368fba026fa9c5b4c202d409d23c5ed2fc33d8c93a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/76f8e879-198b-405d-b7ce-1f140b2f0fba?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A54Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A54Z&ske=2026-12-21T09%3A40%3A54Z&sks=b&skv=2018-11-09&sig=CaksI358W9rwcMcLJEXnxXKnswS4bdPMOxc%2BHVFbIQg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzI3MCwibmJmIjoxNzk3ODQyOTcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QC-iPJ9jToSV6Go7OjSJt2hJ3GgPdDZwltpzA3ZFPKM&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9064961,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:49:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module/game-props-14-medieval-alchemist-tower-lab-distillation-flask-module_complete.zip",
+            "size": 27719612,
+            "sha256": "dfc951a17b8a77502d5bf70a3b83ffb2ccaa502df8a9c611ebccc405b2d1d9d3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/42e1f5ee-4b42-4ee1-aafb-9e54d1b20073?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A25%3A01Z&rscd=attachment%3B+filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A24%3A17Z&ske=2026-12-21T09%3A25%3A01Z&sks=b&skv=2018-11-09&sig=94AIbZp1Z3ZVRKgeFYV660oK%2BaXhnFhWQpEkMe%2BgkvA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDc3MSwibmJmIjoxNzk3ODQyOTcxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BdfUTQnqgUZUXDe8WSVHeK2m85jf0yJZ1WxnBWWQ7-Q&response-content-disposition=attachment%3B%20filename%3Dgame-props-14-medieval-alchemist-tower-lab-distillation-flask-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 27719612,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:49:30Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T08:49:31Z"
     },
     {
       "id": "camping-folding-roll-table-lantern",
