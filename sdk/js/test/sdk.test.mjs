@@ -23,14 +23,16 @@ function makeSphere(path) {
   return glb;
 }
 
+const ASSET_COUNT = JSON.parse(fs.readFileSync(ASSETS, 'utf8')).assets.length;
+const ALL_TOOLS = ['search_3d_assets', 'get_3d_asset', 'get_ready_to_use_asset', 'batch_get_3d_assets', 'convert_3d_model', 'optimize_3d_model', 'repair_3d_model', 'check_3d_license', 'generate_3d_scene', 'execute_3d_commands'];
 const df = new Client({ dataUrl: ASSETS });
 const glbPath = path.join(tmp, 'sphere.glb');
 makeSphere(glbPath);
 
 test('meta', async () => {
-  assert.equal(await df.assetCount(), 274);
+  assert.equal(await df.assetCount(), ASSET_COUNT);
   const tools = await df.tools();
-  assert.deepEqual(tools.map((t) => t.name), ['search_3d_assets', 'get_3d_asset', 'get_ready_to_use_asset', 'batch_get_3d_assets', 'convert_3d_model', 'optimize_3d_model', 'repair_3d_model', 'check_3d_license']);
+  assert.deepEqual(tools.map((t) => t.name), ALL_TOOLS);
 });
 
 test('search + filters + fallback', async () => {

@@ -1,0 +1,405 @@
+{
+  "schema": "3dfreeland.freeland/1.0",
+  "name": "primitive-showcase",
+  "created_at": "2026-12-21T12:23:20Z",
+  "engine": {
+    "name": "3DFreeland Command Engine",
+    "version": "1.0.0",
+    "command_schema": "3dfreeland.command-engine/1.0"
+  },
+  "coordinate_system": {
+    "up": "+Y",
+    "forward": "+Z",
+    "unit": "meter",
+    "floor_plane": "y=0 (glTF Y-up; equals Blender z=0)",
+    "rotation": "rotation_deg = [rx, ry, rz] Euler degrees (Y-axis yaw is the common case, e.g. rotation_y)"
+  },
+  "scene": null,
+  "entities": [
+    {
+      "id": "e1",
+      "name": "stage_floor",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "box",
+      "size": [
+        10.0,
+        0.3,
+        10.0
+      ],
+      "radius": null,
+      "height": null,
+      "color": "#2c3e50",
+      "material": {
+        "color": null,
+        "metalness": null,
+        "roughness": null,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        0.0,
+        0.15,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": null,
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {}
+    },
+    {
+      "id": "e2",
+      "name": "pedestal",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "cylinder",
+      "size": null,
+      "radius": 0.9,
+      "height": 0.6,
+      "color": "#ecf0f1",
+      "material": {
+        "color": null,
+        "metalness": null,
+        "roughness": null,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        0.0,
+        0.6,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": null,
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {}
+    },
+    {
+      "id": "e3",
+      "name": "orb",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "sphere",
+      "size": null,
+      "radius": 0.5,
+      "height": null,
+      "color": "#00d2ff",
+      "material": {
+        "color": "#00d2ff",
+        "metalness": 0.9,
+        "roughness": 0.1,
+        "opacity": null,
+        "emissive": "#003a66"
+      },
+      "position": [
+        0.0,
+        1.5,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": null,
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {}
+    },
+    {
+      "id": "e4",
+      "name": "halo",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "torus",
+      "size": null,
+      "radius": 0.75,
+      "height": null,
+      "color": "#f1c40f",
+      "material": {
+        "color": null,
+        "metalness": 0.8,
+        "roughness": 0.25,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        0.0,
+        1.61,
+        0.0
+      ],
+      "rotation_deg": [
+        15.0,
+        0.0,
+        10.0
+      ],
+      "scale": [
+        1.15,
+        1.15,
+        1.15
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": null,
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {}
+    },
+    {
+      "id": "e5",
+      "name": "spire",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "cone",
+      "size": null,
+      "radius": 0.6,
+      "height": 1.4,
+      "color": "#e67e22",
+      "material": {
+        "color": null,
+        "metalness": null,
+        "roughness": null,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        -3.0,
+        1.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": null,
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {}
+    },
+    {
+      "id": "e6",
+      "name": "pillar",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "capsule",
+      "size": null,
+      "radius": 0.25,
+      "height": 1.4,
+      "color": "#9b59b6",
+      "material": {
+        "color": null,
+        "metalness": null,
+        "roughness": null,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        3.0,
+        1.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": null,
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {}
+    },
+    {
+      "id": "e7",
+      "name": "mini_well",
+      "kind": "asset",
+      "asset_id": "fieldstone-well-pulley-roof",
+      "title": "자연석 우물 & 도르래 두레박 지붕",
+      "shape": null,
+      "size": null,
+      "radius": null,
+      "height": null,
+      "color": null,
+      "material": {
+        "color": null,
+        "metalness": null,
+        "roughness": null,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        3.0,
+        0.3,
+        -2.5
+      ],
+      "rotation_deg": [
+        0.0,
+        45.0,
+        0.0
+      ],
+      "scale": [
+        0.35,
+        0.35,
+        0.35
+      ],
+      "dimensions_m": {
+        "x": 4.7,
+        "y": 4.35,
+        "z": 3.319
+      },
+      "license": "CC BY 4.0",
+      "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/fieldstone-well-pulley-roof",
+      "role": null,
+      "visible": true,
+      "optimized": null,
+      "geometry_source": "pack",
+      "extras": {
+        "title_en": "Fieldstone Well Pulley Roof",
+        "category": "architecture"
+      }
+    }
+  ],
+  "commands": [
+    {
+      "index": 0,
+      "op": "create",
+      "ok": true,
+      "summary": "e1 box @ [0.0, 0.15, 0.0]"
+    },
+    {
+      "index": 1,
+      "op": "create",
+      "ok": true,
+      "summary": "e2 cylinder @ [0.0, 0.6, 0.0]"
+    },
+    {
+      "index": 2,
+      "op": "create",
+      "ok": true,
+      "summary": "e3 sphere @ [0.0, 1.4, 0.0]"
+    },
+    {
+      "index": 3,
+      "op": "create",
+      "ok": true,
+      "summary": "e4 torus @ [0.0, 1.61, 0.0]"
+    },
+    {
+      "index": 4,
+      "op": "create",
+      "ok": true,
+      "summary": "e5 cone @ [-3.0, 1.0, 0.0]"
+    },
+    {
+      "index": 5,
+      "op": "create",
+      "ok": true,
+      "summary": "e6 capsule @ [3.0, 1.0, 0.0]"
+    },
+    {
+      "index": 6,
+      "op": "place",
+      "ok": true,
+      "summary": "e7 fieldstone-well-pulley-roof @ [3.0, 0.3, -2.5]"
+    },
+    {
+      "index": 7,
+      "op": "modify",
+      "ok": true,
+      "summary": "e3[position,material]"
+    },
+    {
+      "index": 8,
+      "op": "modify",
+      "ok": true,
+      "summary": "e4[rotation,scale]"
+    },
+    {
+      "index": 9,
+      "op": "export",
+      "ok": true,
+      "summary": "glb 691376 bytes, 6475 tris → /workspace/work/3dfreeland-assets/examples/command_engine/results/primitive-showcase.glb"
+    },
+    {
+      "index": 10,
+      "op": "export",
+      "ok": true,
+      "summary": "stl 323834 bytes, 6475 tris → /workspace/work/3dfreeland-assets/examples/command_engine/results/primitive-showcase.stl"
+    }
+  ],
+  "stats": {
+    "entity_count": 7,
+    "asset_count": 1,
+    "primitive_count": 6
+  },
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "license": "CC BY 4.0 — 3DFreeland (최건주)",
+  "consent": {
+    "publication": "not_requested",
+    "statement": null,
+    "agreed_at": null
+  }
+}

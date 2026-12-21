@@ -1,13 +1,14 @@
-// 3DFreeland core — data, search, 8 MCP tools, license texts, geometry tools.
+// 3DFreeland core — data, search, 10 MCP tools, license texts, geometry tools, Open 3D Command Engine.
 // Platform-neutral (Node 18+, Cloudflare Workers, browsers). No node:* imports.
 import {
   Part, GeoError, PRESETS, ALLOWED_FORMATS, detectFormat, loadPartsBytes, convertBytes, optimizeBytes, repairBytes,
   bytesToBase64, base64ToBytes, textEncoder, textDecoder,
 } from './geometry.mjs';
+import { CommandEngine as DFCommandEngine, COMMAND_ENGINE_VERSION, COMMAND_SCHEMA, OPS as COMMAND_OPS } from '../../command_engine/command_engine.mjs';
 
 export const SERVER_NAME = '3dfreeland-assets';
 export const SERVER_TITLE = '3DFreeland AI Agent Asset Network';
-export const SERVER_VERSION = '2.0.0';
+export const SERVER_VERSION = '2.2.0';
 export const PROTOCOL_VERSION = '2025-06-18';
 export const SUPPORTED_PROTOCOLS = ['2024-11-05', '2025-03-26', '2025-06-18'];
 export const RAW_BASE = 'https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main';
@@ -270,6 +271,8 @@ export class DFCore {
       case 'optimize_3d_model': return await optimizeTool(idx, args, this.io);
       case 'repair_3d_model': return await repairTool(idx, args, this.io);
       case 'check_3d_license': return licenseTool(idx, args);
+      case 'generate_3d_scene': return await generateSceneTool(idx, args, this.io);
+      case 'execute_3d_commands': return await executeCommandsTool(idx, args, this.io);
       default: return { error: 'unknown tool: ' + name, available_tools: buildToolSchemas(idx.data).map((t) => t.name) };
     }
   }
@@ -696,6 +699,176 @@ async function repairTool(idx, args, io) {
   return { ok: true, ...em, source: inp.source, input_format: inp.fmt, output_format: dst, diagnosis_and_repair: report, options: params, note: '원본 파일은 변경하지 않고 새 파일로 저장했습니다.' };
 }
 
+// ---------- Open 3D Command Engine tool (execute_3d_commands) + JS scene generator (generate_3d_scene) ----------
+async function loadPackIndexForCommands() {
+  try {
+    const res = await fetch(RAW_BASE + '/scene_generator/pack/pack.json', { headers: { 'User-Agent': '3dfreeland-mcp/' + SERVER_VERSION } });
+    if (!res.ok) return {};
+    const j = await res.json();
+    const map = {};
+    for (const a of j.assets || []) if (a && a.id) map[a.id] = a;
+    return map;
+  } catch (e) { return {}; }
+}
+
+function commandEngineIO(io) {
+  if (!io || !io.hasFs || !io.writeLocal) return undefined;
+  return {
+    writeLocal: async (p, defaultName, bytes) => io.writeLocal(p || null, defaultName, bytes),
+    readLocalText: io.readLocalText ? (p) => io.readLocalText(p) : undefined,
+    readLocal: io.readLocal ? (p) => io.readLocal(p) : undefined,
+  };
+}
+
+function commandOutDir(io, args) {
+  if (args && args.output_dir) return String(args.output_dir).replace(/[\\/]+$/, '');
+  if (io && io.tmpDir) return io.tmpDir();
+  return null;
+}
+
+function decorateCommandPaths(inp, outDir, emit) {
+  const projName = (inp && !Array.isArray(inp) && typeof inp === 'object' && inp.name) ? String(inp.name) : null;
+  const slugName = (s) => String(s || '3dfreeland_project').toLowerCase().replace(/[^a-z0-9가-힣]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 48) || 'project';
+  const lists = Array.isArray(inp) ? [inp] : (inp && Array.isArray(inp.commands) ? [inp.commands] : []);
+  for (const list of lists) {
+    for (const c of list) {
+      if (!c || typeof c !== 'object') continue;
+      const op = String(c.op || c.cmd || c.command || '').toLowerCase().replace(/[\s-]+/g, '_');
+      if (emit && op === 'export' && !c.path && !c.no_file && outDir) {
+        const fmt = String(c.format || c.output_format || 'glb').toLowerCase();
+        const stem = c.filename ? String(c.filename).replace(/\.[^.]+$/, '') : slugName(projName || c.scene_name || '3dfreeland_scene');
+        c.path = outDir + '/' + stem + '.' + fmt;
+      }
+      if (emit && op === 'save' && outDir) {
+        if (!c.path && !c.no_file) c.path = outDir + '/' + slugName(c.name || projName) + '.freeland';
+        if (c.consent && c.consent.agreed === true && !c.submission_path && !c.no_file) c.submission_path = outDir + '/' + slugName(c.name || projName) + '.submission.json';
+      }
+    }
+  }
+}
+
+function sanitizeCommandResults(res, includeBase64, maxBase64Bytes) {
+  const out = { ...res, results: [] };
+  for (const r of res.results || []) {
+    const rr = { ...r };
+    if (rr.data instanceof Uint8Array) {
+      rr.data_bytes = rr.data.length;
+      if (includeBase64 && rr.data.length <= maxBase64Bytes) rr.output_base64 = bytesToBase64(rr.data);
+      delete rr.data;
+    }
+    if (rr.mtl) { rr.mtl_bytes = typeof rr.mtl === 'string' ? rr.mtl.length : rr.mtl.length; delete rr.mtl; }
+    if (rr.freeland && typeof rr.freeland === 'object') {
+      const f = rr.freeland;
+      rr.freeland_summary = { schema: f.schema, name: f.name, entities: (f.entities || []).length,
+        scene: { prompt: (f.scene || {}).prompt, preset: ((f.scene || {}).preset || {}).id, seed: (f.scene || {}).seed }, consent: f.consent };
+      delete rr.freeland;
+    }
+    if (rr.submission && typeof rr.submission === 'object') {
+      const sub = rr.submission;
+      rr.submission_summary = { schema: sub.schema, title: sub.title, consent: sub.consent, glb: sub.glb,
+        source_assets: (sub.source_assets || []).map((x) => x.id), community_upload_url: (sub.publication || {}).community_upload_url };
+      delete rr.submission;
+    }
+    out.results.push(rr);
+  }
+  return out;
+}
+
+async function executeCommandsTool(idx, args, io) {
+  args = args || {};
+  const keys = ['commands', 'project', 'command', 'instruction', 'prompt', 'text', 'natural'];
+  if (!keys.some((k) => args[k] !== undefined && args[k] !== null && args[k] !== '' && !(Array.isArray(args[k]) && !args[k].length))) {
+    return { ok: false, error: 'execute_3d_commands requires commands[] (JSON command array), project {name, commands[]} or instruction (natural language).',
+      ops: COMMAND_OPS,
+      example: { commands: [{ op: 'build_scene', prompt: '해 질 녘 중세 마을, 우물과 대장간, 나무 4그루', seed: 42 }, { op: 'modify', target: 'last', material: { color: '#cc8844' } }, { op: 'export', format: 'glb' }, { op: 'save', name: 'my-scene' }] },
+      web_page: 'https://hanpan-rest-arcade.blogspot.com/p/ai-3d-command-engine.html' };
+  }
+  let inp;
+  if (args.commands !== undefined) { inp = { commands: args.commands }; if (args.name) inp.name = args.name; }
+  else if (args.project !== undefined) inp = args.project;
+  else if (args.instruction !== undefined || args.text !== undefined) inp = args.instruction !== undefined ? args.instruction : args.text;
+  else if (args.prompt !== undefined) inp = { prompt: args.prompt };
+  else if (args.command !== undefined) inp = args.command;
+  else inp = args.natural;
+
+  const emit = args.emit_files !== false;
+  const outDir = commandOutDir(io, args);
+  decorateCommandPaths(inp, outDir, emit);
+  const packIndex = await ensureCommandPackIndexCached();
+  const engine = new DFCommandEngine({ catalog: idx.data, packIndex, io: commandEngineIO(io) });
+  const t0 = Date.now();
+  let res;
+  try { res = await engine.run(inp, { return_entities: !!args.return_entities, stop_on_error: !!args.stop_on_error }); }
+  catch (e) { return { ok: false, error: 'command engine failed: ' + (e && e.message ? e.message : e) }; }
+  const base64Allowed = (!(io && io.hasFs) || args.emit_files === false);
+  const clean = sanitizeCommandResults(res, base64Allowed && args.include_base64 !== false, 8 * 1024 * 1024);
+  const out = {
+    ok: clean.ok, executed: clean.executed, failed: clean.failed, input_kind: clean.input_kind, schema: clean.schema, engine: clean.engine,
+    results: clean.results, entity_count: clean.state.entity_count, assets: clean.state.assets, primitives: clean.state.primitives,
+    scene: clean.state.scene, outputs: clean.state.outputs, last_export: clean.state.last_export, last_save: clean.state.last_save,
+    web_page: 'https://hanpan-rest-arcade.blogspot.com/p/ai-3d-command-engine.html',
+    elapsed_s: Math.round((Date.now() - t0) / 10) / 100,
+    next_steps: ['브라우저에서 같은 명령을 JSON·postMessage·URL 파라미터로 실행·미리보기: https://hanpan-rest-arcade.blogspot.com/p/ai-3d-command-engine.html',
+      '공개 등록은 사용자 미리보기 + 명시적 동의(consent.agreed=true) 뒤에만 save 명령으로 제출 JSON이 생성됩니다(자동 게시 없음).'],
+  };
+  if (!io || !io.hasFs) out.delivery_note = '원격 서버 모드: export 결과는 output_base64로 반환됩니다(include_base64=false면 생략). 로컬 stdio/HTTP 서버에서는 output_dir 또는 임시 폴더에 파일로 저장됩니다.';
+  if (args.return_state) out.entities = clean.state.entities;
+  return out;
+}
+
+let _cmdPackIndex = null;
+async function ensureCommandPackIndexCached() {
+  if (_cmdPackIndex) return _cmdPackIndex;
+  _cmdPackIndex = await loadPackIndexForCommands();
+  return _cmdPackIndex;
+}
+
+async function generateSceneTool(idx, args, io) {
+  args = args || {};
+  const prompt = String(args.prompt || args.query || '').trim();
+  if (!prompt) return { ok: false, error: 'prompt가 필요합니다. 예: "해 질 녘 중세 마을, 우물과 대장간, 나무 4그루"',
+    presets: ['medieval-village', 'future-city', 'zombie-survival-map', 'space-station', 'forest-river', 'apartment-interior', 'freeform'],
+    web_page: 'https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html' };
+  const includeGlb = args.include_glb !== false && args.mode !== 'plan_only';
+  const mode = String(args.mode || 'auto').toLowerCase();
+  const maxAssets = Math.max(4, Math.min(36, Number(args.max_assets || 18)));
+  const t0 = Date.now();
+  const packIndex = await ensureCommandPackIndexCached();
+  const outDir = commandOutDir(io, args);
+  const seedPart = args.seed !== undefined && args.seed !== null ? args.seed : 'auto';
+  const stem = '3dfreeland_scene_' + (args.preset || 'scene') + '_' + seedPart;
+  const cmds = [{ op: 'build_scene', prompt, preset: args.preset || undefined, seed: args.seed !== undefined && args.seed !== null ? Number(args.seed) : undefined,
+    max_assets: maxAssets, only_pack: args.only_pack !== false, clear: true }];
+  if (includeGlb) cmds.push({ op: 'export', format: 'glb', path: args.output_path || (outDir && io && io.hasFs ? (outDir + '/' + stem + '.glb') : null), filename: stem + '.glb' });
+  const engine = new DFCommandEngine({ catalog: idx.data, packIndex, io: commandEngineIO(io) });
+  let res;
+  try { res = await engine.run(cmds, {}); } catch (e) { return { ok: false, error: 'scene generation failed: ' + (e && e.message ? e.message : e) }; }
+  const b = res.results[0];
+  if (!b.ok) return { ok: false, error: 'scene generation failed: ' + b.error };
+  const presetObj = b.preset || {};
+  const seed = b.seed;
+  const out = {
+    ok: true, executed: true, prompt: b.prompt, preset: presetObj, seed, parsed: b.parsed, stats: b.stats,
+    assets: (b.entities || []).filter((e) => e.kind === 'asset').map((e) => ({ id: e.asset_id, title: null, role: e.role, position: e.position, rotation_y_deg: e.rotation_y_deg, scale: e.scale, geometry_source: 'pack' })),
+    environment: b.environment, coordinate_system: { up: '+Y', forward: '+Z', unit: 'meter', floor_plane: 'y=0' },
+    license: 'CC BY 4.0 — 3DFreeland (최건주)', attribution: '3DFreeland — https://hanpan-rest-arcade.blogspot.com/',
+    web_page: 'https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html', elapsed_s: Math.round((Date.now() - t0) / 10) / 100,
+  };
+  if (includeGlb && res.results[1]) {
+    const e = res.results[1];
+    if (!e.ok) out.glb = { error: e.error };
+    else {
+      out.glb = { format: 'glb', bytes: e.bytes, sha256: e.sha256, triangles: e.triangles, output_path: e.path || null, filename: e.filename };
+      if (!(io && io.hasFs) && e.data instanceof Uint8Array) { out.glb.output_base64 = bytesToBase64(e.data); out.glb.delivery = 'base64'; }
+    }
+  } else { out.glb = null; out.note = 'plan_only — GLB는 생성하지 않았습니다.'; }
+  if (args.include_manifest) out.manifest = { schema: COMMAND_SCHEMA, prompt: b.prompt, preset: presetObj, seed, parsed: b.parsed, environment: b.environment, stats: b.stats, entities: b.entities };
+  out.next_steps = ['브라우저에서 3D 미리보기·다시 내보내기: https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html',
+    '외부 AI가 명령으로 직접 조작: https://hanpan-rest-arcade.blogspot.com/p/ai-3d-command-engine.html',
+    '출처 표기: 3DFreeland — https://hanpan-rest-arcade.blogspot.com/'];
+  return out;
+}
+
 // ---------- tool schemas (mirror of Python server) ----------
 export function buildToolSchemas(data) {
   const ucs = (data?.usecases || []).map((u) => u.id);
@@ -743,6 +916,32 @@ export function buildToolSchemas(data) {
       description: '에셋 라이선스(기본 CC BY 4.0)의 상업적 이용·재배포·개작 가능 여부, 의무 사항, 금지 사항을 판정하고 plain/HTML/Markdown 어트리뷰션 문구와 짧은 크레딧, 개작 시 변경 고지 문구를 자동 생성합니다. 비상업 라이선스 에셋은 경고합니다.',
       inputSchema: { type: 'object', properties: { asset_id: { type: 'string' }, license: { type: 'string' }, title: { type: 'string' }, author: { type: 'string', default: '최건주 (3DFreeland)' }, source_url: { type: 'string' }, use_case: { type: 'string', enum: ['commercial', 'game', 'video', 'web', 'print', 'personal'], default: 'commercial' }, modified: { type: 'boolean', default: false } }, required: [] },
       annotations: { readOnlyHint: true, idempotentHint: true, openWorldHint: false } },
+    { name: 'generate_3d_scene', title: '자연어 3D 장면 생성 · 에셋 자동 배치 · GLB (Generate 3D scene)',
+      description: '자연어 한 줄로 완성된 3D 장면을 만듭니다. 6개 프리셋(medieval-village · future-city · zombie-survival-map · space-station · forest-river · apartment-interior)과 자유 키워드를 해석해 api/v1/assets.json 카탈로그에서 에셋을 자동 선정·충돌 회피 배치(바닥 y=0)하고 절차적 지형·도로·담장·강·플랫폼·방을 더해 실제 .glb(glTF 2.0)와 배치 매니페스트를 저장합니다.',
+      inputSchema: { type: 'object', properties: {
+        prompt: { type: 'string', description: '자연어 장면 설명 (한/영). 예: "해 질 녘 중세 마을, 우물과 대장간, 나무 4그루"' },
+        preset: { type: 'string', enum: ['medieval-village', 'future-city', 'zombie-survival-map', 'space-station', 'forest-river', 'apartment-interior', 'freeform'], description: '프리셋 강제 지정' },
+        seed: { type: 'integer', minimum: 0, description: '배치 난수 시드' },
+        max_assets: { type: 'integer', minimum: 4, maximum: 36, default: 18 },
+        output_path: { type: 'string', description: '출력 .glb 경로 (로컬 서버)' },
+        include_glb: { type: 'boolean', default: true }, include_manifest: { type: 'boolean', default: false },
+        only_pack: { type: 'boolean', default: true }, mode: { type: 'string', enum: ['auto', 'plan_only'], default: 'auto' } },
+        required: ['prompt'] },
+      annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: true } },
+    { name: 'execute_3d_commands', title: '3D 엔진 명령 실행 (Open 3D Command Engine — search/create/place/modify/optimize/build_scene/save/export)',
+      description: '외부 AI 에이전트가 3DFreeland의 실제 3D 엔진을 구조화된 JSON 명령 8종으로 직접 조작합니다: search · create(기본 도형/카탈로그 에셋) · place(자동 배치 포함) · modify(위치·회전·스케일·재질/색상) · optimize(장면 전체 기준 삼각형 최적화) · build_scene(자연어 장면) · save(.freeland + Git 커밋 페이로드 + 명시적 동의 시에만 커뮤니티 제출 JSON) · export(GLb/OBJ/STL). commands 배열, project {name, commands}, 또는 instruction 자연어를 받습니다. 비용 0원·자동 게시 없음.',
+      inputSchema: { type: 'object', properties: {
+        commands: { type: 'array', items: { type: 'object' }, description: '구조화 명령 배열 [{"op":"build_scene","prompt":"..."},{"op":"export","format":"glb"}]' },
+        project: { type: 'object', description: '완성 3D 프로젝트 JSON {name, commands:[...]}' },
+        instruction: { type: 'string', description: '자연어 명령 또는 JSON 명령 문자열' },
+        prompt: { type: 'string', description: '자연어 장면 프롬프트 축약 (build_scene + export glb)' },
+        command: { type: 'object', description: '단일 명령 객체' },
+        output_dir: { type: 'string', description: 'export/save 파일 저장 폴더 (기본: 임시 폴더/3dfreeland_output)' },
+        emit_files: { type: 'boolean', default: true }, return_entities: { type: 'boolean', default: false },
+        include_base64: { type: 'boolean', default: true, description: '원격(Worker) 모드에서 export 결과를 base64로 반환' },
+        stop_on_error: { type: 'boolean', default: false } },
+        required: [] },
+      annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: true } },
   ];
 }
 
@@ -753,6 +952,9 @@ export const PROMPTS = [
   { name: 'clean_3d_model', title: 'Convert, optimize and repair a 3D model', description: 'GLB/OBJ/STL을 변환·최적화·복구하는 워크플로 프롬프트',
     arguments: [{ name: 'file', description: '로컬 파일 경로 또는 asset_id/URL', required: true }, { name: 'target', description: '예: web GLB 3만 트라이 이하', required: true }],
     template: 'Run repair_3d_model(input_path/file) first to diagnose, then optimize_3d_model with the suitable preset, then convert_3d_model to the final format if needed. Summarize before/after triangles, bytes, z_min and watertight.' },
+  { name: 'build_3d_with_commands', title: 'Drive the 3DFreeland 3D engine with JSON commands', description: 'Command Engine로 장면을 만들고 수정·최적화·저장·내보내는 워크플로 프롬프트',
+    arguments: [{ name: 'prompt', description: '예: 해 질 녘 중세 마을, 우물과 대장간, 나무 4그루', required: true }, { name: 'format', description: 'glb | obj | stl', required: false }],
+    template: 'Call execute_3d_commands with commands: [{"op":"build_scene","prompt":"{prompt}"},{"op":"export","format":"{format}"},{"op":"save","name":"my-scene"}]. To adjust entities afterward use modify (position/rotation/scale/material), place (asset_id/query) and optimize (preset/ratio). Never pass consent.agreed=true unless the user explicitly previewed and agreed to publish.' },
 ];
 
 export { GeoError, Part };

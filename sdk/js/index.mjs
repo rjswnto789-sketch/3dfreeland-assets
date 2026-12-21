@@ -11,7 +11,7 @@ import os from 'node:os';
 import crypto from 'node:crypto';
 import { DFCore, DEFAULT_ASSETS_URL, SERVER_VERSION, PROTOCOL_VERSION } from './core.mjs';
 
-export const SDK_VERSION = '2.0.0';
+export const SDK_VERSION = '2.2.0';
 
 export function makeNodeIO() {
   return {
@@ -27,6 +27,7 @@ export function makeNodeIO() {
       if (extra && extra.mtlBytes && /\.obj$/i.test(out)) await fs.writeFile(out.replace(/\.obj$/i, '.mtl'), extra.mtlBytes);
       return out;
     },
+    tmpDir() { return path.join(os.tmpdir(), '3dfreeland_output'); },
   };
 }
 
@@ -69,6 +70,17 @@ export class Client {
   }
   async repair(inputPath, opts = {}) {
     return this.callTool('repair_3d_model', { input_path: inputPath || undefined, ...opts });
+  }
+  async generateScene(prompt, opts = {}) {
+    const args = { prompt, preset: opts.preset, seed: opts.seed, max_assets: opts.maxAssets, output_path: opts.outputPath, include_glb: opts.includeGlb, include_manifest: opts.includeManifest, only_pack: opts.onlyPack, mode: opts.mode };
+    for (const k of Object.keys(args)) if (args[k] === undefined) delete args[k];
+    return this.callTool('generate_3d_scene', args);
+  }
+  /** Open 3D Command Engine: JSON commands / project / natural-language instruction. */
+  async commands(input, opts = {}) {
+    const args = typeof input === 'string' ? { instruction: input } : (Array.isArray(input) ? { commands: input } : { project: input });
+    for (const k of ['output_dir', 'emit_files', 'return_entities', 'include_freeland', 'stop_on_error']) if (opts[k] !== undefined) args[k] = opts[k];
+    return this.callTool('execute_3d_commands', args);
   }
 
   /** Download an asset file (GLB/STL/FBX/OBJ/BLEND/COMPLETE), verify sha256 when present. */

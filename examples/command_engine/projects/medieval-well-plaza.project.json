@@ -1,0 +1,19 @@
+{
+  "name": "medieval-well-plaza",
+  "description": "Command Engine 완성 프로젝트 예제 — 자연어 장면(중세 마을) 위에 AI가 직접 엔티티를 생성·배치·수정·최적화하고 GLB/OBJ와 .freeland로 저장합니다.",
+  "commands": [
+    { "op": "search", "query": "우물", "limit": 3 },
+    { "op": "build_scene", "prompt": "해 질 녘 중세 마을, 우물과 대장간, 나무 4그루", "seed": 42, "max_assets": 8, "only_pack": true },
+    { "op": "modify", "target": "landmark_fieldstone-well-pulley-roof", "rotation_y": 15, "scale": 1.1 },
+    { "op": "place", "query": "모닥불", "position": [5, 0, 5], "rotation_y": 25, "name": "campfire_east" },
+    { "op": "modify", "target": "campfire_east", "material": { "emissive": "#ff7a1a", "roughness": 0.6 } },
+    { "op": "create", "shape": "box", "size": [1.2, 0.8, 0.8], "color": "#8b5a2b", "position": [-5, 0, 6], "name": "supply_crate" },
+    { "op": "create", "shape": "cylinder", "radius": 0.12, "height": 1.6, "color": "#4b5563", "position": [-5, 0, 4.8], "name": "lantern_post" },
+    { "op": "create", "shape": "sphere", "radius": 0.22, "color": "#ffb347", "material": { "emissive": "#ff9d2e", "roughness": 0.4 }, "position": [-5, 1.8, 4.8], "name": "lantern_glow" },
+    { "op": "modify", "target": "supply_crate", "rotation_y": 20 },
+    { "op": "optimize", "target": "all", "preset": "mobile-game" },
+    { "op": "export", "format": "glb", "filename": "medieval-well-plaza.glb" },
+    { "op": "export", "format": "obj", "filename": "medieval-well-plaza.obj" },
+    { "op": "save", "name": "medieval-well-plaza", "git": { "path": "examples/command_engine/projects/medieval-well-plaza", "message": "command-engine: add medieval-well-plaza project (.freeland)" } }
+  ]
+}

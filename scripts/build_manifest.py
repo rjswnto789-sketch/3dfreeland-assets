@@ -72,7 +72,7 @@ def build(assets_path, out_path, llms_path=None):
         'rest_api': {
             'health': '/health', 'tools': '/api/v1/tools', 'search': '/api/v1/search?q={query}&category=&license=&format=&module_spec=&usecase=&max_triangles=&limit=',
             'ready': '/api/v1/ready?q={query}&usecase=&format=', 'asset': '/api/v1/assets/{id}', 'license': '/api/v1/license/{id}',
-            'batch': 'POST /api/v1/batch', 'convert': 'POST /api/v1/convert', 'optimize': 'POST /api/v1/optimize', 'repair': 'POST /api/v1/repair', 'scene': 'POST /api/v1/scene',
+            'batch': 'POST /api/v1/batch', 'convert': 'POST /api/v1/convert', 'optimize': 'POST /api/v1/optimize', 'repair': 'POST /api/v1/repair', 'scene': 'POST /api/v1/scene', 'commands': 'POST /api/v1/commands',
             'openapi': RAW + '/openapi/openapi.json', 'openapi_pages': PAGES + '/openapi.json',
         },
         'install': {
@@ -89,6 +89,8 @@ def build(assets_path, out_path, llms_path=None):
             'sdk_python': RAW + '/sdk/python', 'sdk_js': RAW + '/sdk/js', 'ai_configs': RAW + '/ai-configs', 'examples': RAW + '/examples',
             'scene_generator': RAW + '/scene_generator/scene_generator.py', 'scene_engine_js': RAW + '/scene_generator/scene_generator.mjs',
             'scene_pack': RAW + '/scene_generator/pack/pack.json', 'scene_page': 'https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html',
+            'command_engine_js': RAW + '/command_engine/command_engine.mjs', 'command_engine_py': RAW + '/command_engine/command_engine.py',
+            'command_engine_examples': RAW + '/examples/command_engine', 'command_engine_page': 'https://hanpan-rest-arcade.blogspot.com/p/ai-3d-command-engine.html',
             'live_api': 'https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/api/assets',
         },
         'tools': tools,
@@ -103,6 +105,7 @@ def build(assets_path, out_path, llms_path=None):
             'quality_score_components': assets.get('quality_score_method'),
             'presets': {k: v for k, v in m.PRESETS.items()},
             'module_specs': m.MODULE_SPECS,
+            'command_engine': 'Open 3D Command Engine — 구조화된 명령 8종(search·create·place·modify·optimize·build_scene·save·export) + 자연어. Python(command_engine/command_engine.py)과 JS(command_engine/command_engine.mjs: Node·브라우저·Worker) 트윈, 브라우저 실행기 /p/ai-3d-command-engine.html (URL 파라미터·postMessage·JSON 실행기), MCP 도구 execute_3d_commands. 공개 등록은 미리보기+명시적 동의(consent.agreed=true) 시에만 제출 JSON 생성(자동 게시 없음).',
             'scene_generator': '자연어 → 프리셋 6종 + 자유 키워드 파싱 → api/v1/assets.json 카탈로그 검색·선정 → 실측 치수 기반 충돌 회피 배치(바닥 y=0) → 절차적 지형·도로·담장·강·플랫폼·방 → 실제 GLB(glTF 2.0)+배치 매니페스트. Python 엔진과 JS 트윈(scene_generator.mjs)은 동일 결과(패리티 테스트), 브라우저 페이지에서 Three.js 미리보기·GLB 내보내기. scene LOD 팩 112종(GitHub raw, CORS 공개) 사용.',
             'usecase_ids': [u['id'] for u in assets.get('usecases', [])],
             'category_ids': [c['id'] for c in assets.get('categories', [])],
@@ -120,8 +123,8 @@ def build(assets_path, out_path, llms_path=None):
         skip_mcp = False
         inserted = False
         for ln in lines:
-            if ln.startswith('- [openapi.json](') or ln.startswith('- [SDK]') or ln.startswith('- [AI 연결 설정]('):
-                continue  # idempotent: these three lines are re-inserted after the server line below
+            if ln.startswith('- [openapi.json](') or ln.startswith('- [SDK]') or ln.startswith('- [AI 연결 설정](') or ln.startswith('- [AI 장면 생성기](') or ln.startswith('- [Open 3D Command Engine]('):
+                continue  # idempotent: these lines are re-inserted after the server line below
             if ln.startswith('## MCP 도구'):
                 skip_mcp = True
                 out.append(ln)
@@ -134,6 +137,7 @@ def build(assets_path, out_path, llms_path=None):
                 out.append('- `repair_3d_model` — 퇴화 삼각형·중복 버텍스·노멀·감김·바닥 z=0 진단·복구')
                 out.append('- `check_3d_license` — CC BY 4.0 상업 이용 판정 + plain/HTML/Markdown 출처 표기 자동 생성')
                 out.append('- `generate_3d_scene` — 자연어 한 줄 → 프리셋 6종(중세 마을·미래 도시·좀비 생존게임 맵·우주정거장·숲과 강·아파트 내부)+자유 키워드 → 카탈로그 에셋 자동 배치 + 절차적 환경 → 실제 .glb + 배치 매니페스트 .json')
+                out.append('- `execute_3d_commands` — Open 3D Command Engine: 외부 AI가 JSON 명령 8종(search·create·place·modify·optimize·build_scene·save·export) 또는 자연어로 3D 엔진 직접 조작 → 실제 GLB/OBJ/STL + .freeland (동의 기반 공개 등록 JSON은 consent.agreed=true일 때만)')
                 out.append('')
                 out.append('MCP 서버 (도구 %d종, 의존성 0):' % len(tools))
                 out.append('- Python 단일 파일: `curl -fsSL -o 3dfreeland_mcp_server.py ' + API + '/3dfreeland_mcp_server.py && python3 3dfreeland_mcp_server.py` (stdio) · `--http --port 8787` (Streamable HTTP `/mcp`, SSE `/sse`, REST `/api/v1/*`)')
@@ -149,11 +153,12 @@ def build(assets_path, out_path, llms_path=None):
                 else:
                     continue
             if ln.startswith('- [mcp-manifest.json]('):
-                out.append('- [mcp-manifest.json](' + API + '/mcp-manifest.json): MCP 도구 정의 %d종 — `search_3d_assets`, `get_3d_asset`, `get_ready_to_use_asset`, `batch_get_3d_assets`, `convert_3d_model`, `optimize_3d_model`, `repair_3d_model`, `check_3d_license`, `generate_3d_scene` + 전송(stdio·Streamable HTTP·SSE)·설치 안내' % len(tools))
+                out.append('- [mcp-manifest.json](' + API + '/mcp-manifest.json): MCP 도구 정의 %d종 — `search_3d_assets`, `get_3d_asset`, `get_ready_to_use_asset`, `batch_get_3d_assets`, `convert_3d_model`, `optimize_3d_model`, `repair_3d_model`, `check_3d_license`, `generate_3d_scene`, `execute_3d_commands` + 전송(stdio·Streamable HTTP·SSE)·설치 안내' % len(tools))
                 continue
             if ln.startswith('- [3dfreeland_mcp_server.py]('):
                 out.append('- [3dfreeland_mcp_server.py](' + API + '/3dfreeland_mcp_server.py): 위 %d개 도구를 구현한 MCP 서버 v%s (Python 3.9+ 표준 라이브러리만, stdio + `--http` Streamable HTTP/SSE/REST)' % (len(tools), m.SERVER_VERSION))
                 out.append('- [AI 장면 생성기](' + RAW + '/scene_generator): 자연어 → 카탈로그 에셋 자동 배치 + 절차적 환경 → 실제 .glb 엔진(Python·JS) · 브라우저 페이지 https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html')
+                out.append('- [Open 3D Command Engine](' + RAW + '/command_engine): 명령 8종(search·create·place·modify·optimize·build_scene·save·export) JS·Python 엔진 · 예제 ' + RAW + '/examples/command_engine · 브라우저 JSON 실행기 https://hanpan-rest-arcade.blogspot.com/p/ai-3d-command-engine.html · MCP 도구 execute_3d_commands')
                 if not inserted:
                     inserted = True
                     out.append('- [openapi.json](' + RAW + '/openapi/openapi.json): OpenAPI 3.1.0 명세 (ChatGPT Custom GPT Actions·REST 클라이언트용)')

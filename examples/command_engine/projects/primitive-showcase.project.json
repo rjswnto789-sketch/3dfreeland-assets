@@ -1,0 +1,18 @@
+{
+  "name": "primitive-showcase",
+  "description": "Command Engine 완성 프로젝트 예제 — 기본 도형 생성(create)·배치(place)·재질 수정(modify)으로 무대를 만들고 GLB/STL과 .freeland로 저장합니다.",
+  "commands": [
+    { "op": "create", "shape": "box", "size": [10, 0.3, 10], "color": "#2c3e50", "position": [0, 0, 0], "name": "stage_floor" },
+    { "op": "create", "shape": "cylinder", "radius": 0.9, "height": 0.6, "color": "#ecf0f1", "position": [0, 0.3, 0], "name": "pedestal" },
+    { "op": "create", "shape": "sphere", "radius": 0.5, "color": "#3498db", "material": { "metalness": 0.9, "roughness": 0.1 }, "position": [0, 0.9, 0], "name": "orb" },
+    { "op": "create", "shape": "torus", "radius": 0.75, "tube_radius": 0.06, "color": "#f1c40f", "material": { "metalness": 0.8, "roughness": 0.25 }, "position": [0, 1.55, 0], "name": "halo" },
+    { "op": "create", "shape": "cone", "radius": 0.6, "height": 1.4, "color": "#e67e22", "position": [-3, 0.3, 0], "name": "spire" },
+    { "op": "create", "shape": "capsule", "radius": 0.25, "height": 1.4, "color": "#9b59b6", "position": [3, 0.3, 0], "name": "pillar" },
+    { "op": "place", "asset_id": "fieldstone-well-pulley-roof", "position": [3, 0.3, -2.5], "rotation_y": 45, "scale": 0.35, "name": "mini_well" },
+    { "op": "modify", "target": "orb", "position": [0, 1.5, 0], "material": { "color": "#00d2ff", "emissive": "#003a66" } },
+    { "op": "modify", "target": "halo", "rotation": [15, 0, 10], "scale": 1.15 },
+    { "op": "export", "format": "glb", "filename": "primitive-showcase.glb" },
+    { "op": "export", "format": "stl", "filename": "primitive-showcase.stl" },
+    { "op": "save", "name": "primitive-showcase" }
+  ]
+}

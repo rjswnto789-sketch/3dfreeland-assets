@@ -21,7 +21,7 @@ from socketserver import ThreadingMixIn
 
 SERVER_NAME = '3dfreeland-assets'
 SERVER_TITLE = '3DFreeland AI Agent Asset Network'
-SERVER_VERSION = '2.1.0'
+SERVER_VERSION = '2.2.0'
 PROTOCOL = '2025-06-18'
 SUPPORTED_PROTOCOLS = ('2024-11-05', '2025-03-26', '2025-06-18')
 DEFAULT_ASSETS_URL = 'https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json'
@@ -2760,6 +2760,167 @@ def tool_generate_scene(idx, args):
 
 
 # ---------------------------------------------------------------------------
+# Open 3D Command Engine (command_engine/command_engine.py) — 8 structured ops
+#   search · create · place · modify · optimize · build_scene · save · export
+# ---------------------------------------------------------------------------
+_COMMAND_ENGINE = None
+
+
+def _command_engine_module():
+    """Load command_engine/command_engine.py — local repo copy first, then GitHub raw (single-file installs)."""
+    global _COMMAND_ENGINE
+    if _COMMAND_ENGINE is not None:
+        return _COMMAND_ENGINE
+    import importlib.util as _ilu
+    src_path = _find_repo_subpath(os.path.join('command_engine', 'command_engine.py'))
+    if src_path is None:
+        cache_dir = os.path.join(tempfile.gettempdir(), 'df_command_engine')
+        os.makedirs(cache_dir, exist_ok=True)
+        cache = os.path.join(cache_dir, 'command_engine.py')
+        if not os.path.exists(cache):
+            url = RAW_BASE + '/command_engine/command_engine.py'
+            req = urllib.request.Request(url, headers={'User-Agent': '3dfreeland-mcp/%s' % SERVER_VERSION})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                with open(cache, 'wb') as f:
+                    f.write(r.read())
+        src_path = cache
+    spec = _ilu.spec_from_file_location('df_command_engine', src_path)
+    mod = _ilu.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    _COMMAND_ENGINE = mod
+    return mod
+
+
+def _json_safe_command_result(res):
+    """Strip binary payloads from an engine run result so it is small and JSON-serializable for MCP."""
+    out = dict(res)
+    clean = []
+    for r in res.get('results', []):
+        rr = dict(r)
+        rr.pop('data', None)
+        if r.get('mtl'):
+            rr['mtl_bytes'] = len(r['mtl'].encode('utf-8')) if isinstance(r['mtl'], str) else len(r['mtl'])
+            rr.pop('mtl', None)
+        if 'freeland' in rr and isinstance(rr['freeland'], dict):
+            f = rr['freeland']
+            rr['freeland_summary'] = {'schema': f.get('schema'), 'name': f.get('name'), 'entities': len(f.get('entities', [])),
+                                       'scene': {'prompt': (f.get('scene') or {}).get('prompt'), 'preset': ((f.get('scene') or {}).get('preset') or {}).get('id'), 'seed': (f.get('scene') or {}).get('seed')},
+                                       'consent': f.get('consent')}
+            rr.pop('freeland', None)
+        if 'submission' in rr and isinstance(rr['submission'], dict):
+            sub = rr['submission']
+            rr['submission_summary'] = {'schema': sub.get('schema'), 'title': sub.get('title'), 'consent': sub.get('consent'), 'glb': sub.get('glb'),
+                                        'source_assets': [x.get('id') for x in sub.get('source_assets') or []],
+                                        'community_upload_url': (sub.get('publication') or {}).get('community_upload_url')}
+            rr.pop('submission', None)
+        clean.append(rr)
+    out['results'] = clean
+    return out
+
+
+def tool_execute_commands(idx, args):
+    prompt_keys = ('commands', 'project', 'command', 'instruction', 'prompt', 'text', 'natural', 'json')
+    if not any(args.get(k) not in (None, '', []) for k in prompt_keys):
+        return {'ok': False, 'error': 'execute_3d_commands requires commands[] (JSON command array), project {name, commands[]} or instruction (natural language).',
+                'ops': ['search', 'create', 'place', 'modify', 'optimize', 'build_scene', 'save', 'export'],
+                'example': {'commands': [{'op': 'build_scene', 'prompt': '해 질 녘 중세 마을, 우물과 대장간, 나무 4그루', 'seed': 42},
+                                         {'op': 'modify', 'target': 'last', 'material': {'color': '#cc8844'}},
+                                         {'op': 'export', 'format': 'glb'},
+                                         {'op': 'save', 'name': 'my-scene'}]},
+                'web_page': 'https://hanpan-rest-arcade.blogspot.com/p/ai-3d-command-engine.html'}
+    try:
+        ce = _command_engine_module()
+    except Exception as e:
+        return {'ok': False, 'error': 'command_engine engine을 불러오지 못했습니다: %s' % e,
+                'local_command': 'python3 command_engine/command_engine.py --project project.json --out-dir out/'}
+    # ---- normalize input (commands / project / instruction / single command)
+    inp = None
+    if args.get('commands') is not None:
+        inp = {'commands': args.get('commands')}
+        if args.get('name'):
+            inp['name'] = args['name']
+    elif args.get('project') is not None:
+        inp = args.get('project')
+    elif args.get('instruction') is not None or args.get('text') is not None:
+        inp = args.get('instruction') if args.get('instruction') is not None else args.get('text')
+    elif args.get('prompt') is not None:
+        inp = {'prompt': args.get('prompt')}
+    elif args.get('command') is not None:
+        inp = args.get('command')
+    elif args.get('natural') is not None:
+        inp = args.get('natural')
+
+    out_dir = args.get('output_dir') or os.environ.get('DF_OUTPUT_DIR') or os.path.join(tempfile.gettempdir(), '3dfreeland_commands')
+    emit = args.get('emit_files', True) is not False
+    # ---- give export/save commands concrete output paths (so files land in output_dir)
+    SG = _scene_engine()
+    if isinstance(inp, dict) and isinstance(inp.get('commands'), list):
+        proj_name = inp.get('name')
+        for c in inp['commands']:
+            if not isinstance(c, dict):
+                continue
+            op = str(c.get('op') or c.get('cmd') or c.get('command') or '').lower()
+            if emit and op == 'export' and not c.get('path') and not c.get('no_file'):
+                fmt = str(c.get('format') or c.get('output_format') or 'glb').lower()
+                stem = str(c.get('filename') or '').rsplit('.', 1)[0] if c.get('filename') else None
+                if not stem:
+                    stem = (proj_name or '3dfreeland_scene').lower().replace(' ', '-')
+                c['path'] = os.path.join(out_dir, stem + '.' + fmt)
+            if emit and op == 'save':
+                if not c.get('path') and not c.get('no_file'):
+                    nm = str(c.get('name') or proj_name or '3dfreeland_project')
+                    c['path'] = os.path.join(out_dir, re.sub(r'[^a-z0-9가-힣]+', '-', nm.lower()).strip('-')[:48] + '.freeland')
+                if c.get('consent') and isinstance(c.get('consent'), dict) and c['consent'].get('agreed') is True and not c.get('submission_path'):
+                    nm = str(c.get('name') or proj_name or '3dfreeland_project')
+                    c['submission_path'] = os.path.join(out_dir, re.sub(r'[^a-z0-9가-힣]+', '-', nm.lower()).strip('-')[:48] + '.submission.json')
+    if isinstance(inp, list):
+        proj_name = None
+        for c in inp:
+            if not isinstance(c, dict):
+                continue
+            op = str(c.get('op') or c.get('cmd') or c.get('command') or '').lower()
+            if emit and op == 'export' and not c.get('path') and not c.get('no_file'):
+                fmt = str(c.get('format') or c.get('output_format') or 'glb').lower()
+                c['path'] = os.path.join(out_dir, '3dfreeland_scene.' + fmt)
+            if emit and op == 'save' and not c.get('path') and not c.get('no_file'):
+                nm = str(c.get('name') or '3dfreeland_project')
+                c['path'] = os.path.join(out_dir, re.sub(r'[^a-z0-9가-힣]+', '-', nm.lower()).strip('-')[:48] + '.freeland')
+
+    pack_index, pack_dir = _scene_pack_index(SG)
+    try:
+        engine = ce.CommandEngine(catalog=idx['data'], pack_dir=pack_dir, output_dir=out_dir)
+        t0 = time.time()
+        res = engine.run(inp, {'return_entities': bool(args.get('return_entities')), 'stop_on_error': bool(args.get('stop_on_error'))})
+        res = _json_safe_command_result(res)
+    except Exception as e:
+        return {'ok': False, 'error': 'command engine failed: %s: %s' % (type(e).__name__, e),
+                'local_command': 'python3 command_engine/command_engine.py --project project.json --out-dir out/'}
+    out = {
+        'ok': res.get('ok'), 'executed': res.get('executed'), 'failed': res.get('failed'), 'input_kind': res.get('input_kind'),
+        'schema': res.get('schema'), 'engine': res.get('engine'), 'results': res.get('results'),
+        'entity_count': res['state']['entity_count'], 'assets': res['state']['assets'], 'primitives': res['state']['primitives'],
+        'scene': res['state'].get('scene'), 'outputs': res['state'].get('outputs'),
+        'last_export': res['state'].get('last_export'), 'last_save': res['state'].get('last_save'),
+        'web_page': 'https://hanpan-rest-arcade.blogspot.com/p/ai-3d-command-engine.html',
+        'elapsed_s': round(time.time() - t0, 2),
+        'next_steps': ['브라우저에서 같은 명령을 JSON·postMessage·URL 파라미터로 실행·미리보기: https://hanpan-rest-arcade.blogspot.com/p/ai-3d-command-engine.html',
+                       '공개 등록은 사용자 미리보기 + 명시적 동의(consent.agreed=true) 뒤에만 save 명령으로 제출 JSON이 생성됩니다(자동 게시 없음).'],
+    }
+    if args.get('return_state'):
+        out['entities'] = res['state'].get('entities')
+    if args.get('include_freeland'):
+        # include the saved project JSON when present
+        for r in res.get('results', []):
+            if r.get('op') == 'save' and r.get('path'):
+                try:
+                    with open(r['path'], encoding='utf-8') as f:
+                        out['freeland'] = json.load(f)
+                except Exception:
+                    pass
+    return out
+
+
+# ---------------------------------------------------------------------------
 # Tool registry (schemas)
 # ---------------------------------------------------------------------------
 def _tools(idx=None):
@@ -2956,6 +3117,35 @@ def _tools(idx=None):
             },
             'annotations': {'readOnlyHint': False, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': True},
         },
+        {
+            'name': 'execute_3d_commands',
+            'title': '3D 엔진 명령 실행 (Open 3D Command Engine — search/create/place/modify/optimize/build_scene/save/export)',
+            'description': ('외부 AI 에이전트가 3DFreeland의 실제 3D 엔진을 구조화된 JSON 명령 8종으로 직접 조작합니다: '
+                            'search(카탈로그 검색) · create(기본 도형 box/sphere/cylinder/cone/torus/plane/capsule 또는 카탈로그 에셋 생성) · '
+                            'place(에셋 배치 — 위치 생략 시 충돌 회피 자동 배치) · modify(위치·회전·스케일·재질/색상·이름·표시 변경) · '
+                            'optimize(장면·엔티티 삼각형 최적화 — ratio/target_triangles/preset, scene 전체 기준 비율) · '
+                            'build_scene(자연어 장면 → 카탈로그 에셋+절차적 환경 엔티티) · '
+                            'save(.freeland 프로젝트 JSON + Git 커밋 페이로드 + 명시적 동의(consent.agreed=true) 시에만 커뮤니티 제출 JSON) · '
+                            'export(실제 장면 GLB/OBJ/STL 파일 생성). commands 배열, project {name, commands}, 또는 instruction 자연어("해 질 녘 중세 마을, 우물과 대장간, 나무 4그루, GLB로 내보내기")를 받습니다. '
+                            '예: commands=[{"op":"build_scene","prompt":"해 질 녘 중세 마을, 우물과 대장간, 나무 4그루","seed":42},{"op":"place","query":"모닥불","position":[4,0,4]},{"op":"modify","target":"last","material":{"color":"#cc8844","metalness":0.2}},{"op":"optimize","target":"all","preset":"web"},{"op":"export","format":"glb"},{"op":"save","name":"my-scene"}]. 비용 0원·외부 AI API 없음·자동 게시 없음.'),
+            'inputSchema': {
+                'type': 'object',
+                'properties': {
+                    'commands': {'type': 'array', 'items': {'type': 'object'}, 'description': '구조화 명령 배열. 각 명령은 {"op": "search|create|place|modify|optimize|build_scene|save|export", ...} 형식. 예: [{"op":"build_scene","prompt":"중세 마을, 우물과 대장간","seed":42},{"op":"export","format":"glb"}]'},
+                    'project': {'type': 'object', 'description': '완성 3D 프로젝트 JSON {name, commands:[...]} (또는 명령 배열 자체)'},
+                    'instruction': {'type': 'string', 'description': '자연어 명령 또는 JSON 명령 문자열. 예: "해 질 녘 중세 마을, 우물과 대장간, 나무 4그루, 최적화해서 GLB로 내보내고 저장해"'},
+                    'prompt': {'type': 'string', 'description': '자연어 장면 프롬프트 축약 (build_scene + export glb)'},
+                    'command': {'type': 'object', 'description': '단일 명령 객체'},
+                    'output_dir': {'type': 'string', 'description': 'export/save 파일을 저장할 폴더 (기본: DF_OUTPUT_DIR 또는 임시 폴더/3dfreeland_commands)'},
+                    'emit_files': {'type': 'boolean', 'default': True, 'description': 'false면 export/save 파일을 쓰지 않고 결과만 반환'},
+                    'return_entities': {'type': 'boolean', 'default': False, 'description': 'true면 최종 엔티티 목록 전체 반환'},
+                    'include_freeland': {'type': 'boolean', 'default': False, 'description': 'true면 저장된 .freeland 프로젝트 JSON 전체 포함'},
+                    'stop_on_error': {'type': 'boolean', 'default': False},
+                },
+                'required': [],
+            },
+            'annotations': {'readOnlyHint': False, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': True},
+        },
     ]
 
 
@@ -3005,6 +3195,8 @@ def _call_tool(idx, name, args):
         return tool_license(idx, args)
     if name == 'generate_3d_scene':
         return tool_generate_scene(idx, args)
+    if name == 'execute_3d_commands':
+        return tool_execute_commands(idx, args)
     return {'error': 'unknown tool: %s' % name, 'available_tools': [t['name'] for t in _tools(idx)]}
 
 
@@ -3254,7 +3446,7 @@ def make_handler(srv):
                 return self._sse()
             if path == '/mcp':
                 return self._json(405, {'error': 'Method Not Allowed — Streamable HTTP MCP uses POST /mcp'}, {'Allow': 'POST, OPTIONS'})
-            return self._json(404, {'error': 'not found', 'paths': ['/health', '/mcp (POST)', '/sse (GET)', '/messages (POST)', '/openapi.json', '/api/v1/tools', '/api/v1/search?q=', '/api/v1/ready?q=', '/api/v1/assets/{id}', '/api/v1/license/{id}']})
+            return self._json(404, {'error': 'not found', 'paths': ['/health', '/mcp (POST)', '/sse (GET)', '/messages (POST)', '/openapi.json', '/api/v1/tools', '/api/v1/search?q=', '/api/v1/ready?q=', '/api/v1/assets/{id}', '/api/v1/license/{id}', 'POST /api/v1/commands', 'POST /api/v1/scene']})
 
         def _sse(self):
             sid = uuid.uuid4().hex
@@ -3325,7 +3517,7 @@ def make_handler(srv):
                 self.send_header('Content-Length', '0')
                 self.end_headers()
                 return
-            if path in ('/api/v1/batch', '/api/v1/convert', '/api/v1/optimize', '/api/v1/repair', '/api/v1/license', '/api/v1/search', '/api/v1/scene'):
+            if path in ('/api/v1/batch', '/api/v1/convert', '/api/v1/optimize', '/api/v1/repair', '/api/v1/license', '/api/v1/search', '/api/v1/scene', '/api/v1/commands'):
                 try:
                     args = json.loads(body.decode('utf-8')) if body else {}
                 except Exception:
@@ -3344,6 +3536,8 @@ def make_handler(srv):
                         out = tool_license(idx, args)
                     elif path == '/api/v1/scene':
                         out = tool_generate_scene(idx, args)
+                    elif path == '/api/v1/commands':
+                        out = tool_execute_commands(idx, args)
                     else:
                         out = tool_search(idx, args)
                     return self._json(200, out)

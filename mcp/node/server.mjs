@@ -1,8 +1,9 @@
 #!/usr/bin/env node
-// 3DFreeland MCP server v2.0.0 — Node 18+ (zero dependencies).
+// 3DFreeland MCP server v2.2.0 — Node 18+ (zero dependencies).
 // Transports: stdio (default) · Streamable HTTP POST /mcp · legacy SSE GET /sse + POST /messages · REST /api/v1/*
-// Tools (8): search_3d_assets, get_3d_asset, get_ready_to_use_asset, batch_get_3d_assets,
-//            convert_3d_model, optimize_3d_model, repair_3d_model, check_3d_license
+// Tools (10): search_3d_assets, get_3d_asset, get_ready_to_use_asset, batch_get_3d_assets,
+//            convert_3d_model, optimize_3d_model, repair_3d_model, check_3d_license,
+//            generate_3d_scene, execute_3d_commands (Open 3D Command Engine)
 // Run:  npx -y github:rjswnto789-sketch/3dfreeland-assets            (stdio)
 //       npx -y github:rjswnto789-sketch/3dfreeland-assets --http --port 8787
 import http from 'node:http';
@@ -34,7 +35,7 @@ function makeServer(core) {
         protocolVersion: pv,
         capabilities: { tools: { listChanged: false }, resources: { subscribe: false, listChanged: false }, prompts: { listChanged: false }, logging: {} },
         serverInfo: { name: SERVER_NAME, title: SERVER_TITLE, version: SERVER_VERSION },
-        instructions: '3DFreeland — 무료 3D 에셋 274종(CC BY 4.0). 검색은 search_3d_assets, 한 방에 받기는 get_ready_to_use_asset, 여러 개는 batch_get_3d_assets, 변환/최적화/복구는 convert_3d_model / optimize_3d_model / repair_3d_model, 출처 표기는 check_3d_license를 쓰세요. 모든 다운로드 URL은 로그인이 필요 없습니다.',
+        instructions: '3DFreeland — 무료 3D 에셋 284종(CC BY 4.0). 검색은 search_3d_assets, 한 방에 받기는 get_ready_to_use_asset, 여러 개는 batch_get_3d_assets, 변환/최적화/복구는 convert_3d_model / optimize_3d_model / repair_3d_model, 출처 표기는 check_3d_license, 자연어 장면은 generate_3d_scene, 외부 AI가 3D 엔진을 명령(search/create/place/modify/optimize/build_scene/save/export)으로 직접 조작하려면 execute_3d_commands를 쓰세요. 모든 다운로드 URL은 로그인이 필요 없습니다.',
       } };
     }
     if (method === 'ping') return { jsonrpc: '2.0', id, result: {} };
@@ -149,7 +150,7 @@ function runHttp(core, host = '127.0.0.1', port = 8787) {
           return;
         }
         if (p === '/mcp') return sendJson(res, 405, { error: 'Method Not Allowed — Streamable HTTP MCP uses POST /mcp' }, { Allow: 'POST, OPTIONS' });
-        return sendJson(res, 404, { error: 'not found', paths: ['/health', '/mcp (POST)', '/sse (GET)', '/messages (POST)', '/openapi.json', '/api/v1/tools', '/api/v1/search?q=', '/api/v1/ready?q=', '/api/v1/assets/{id}', '/api/v1/license/{id}'] });
+        return sendJson(res, 404, { error: 'not found', paths: ['/health', '/mcp (POST)', '/sse (GET)', '/messages (POST)', '/openapi.json', '/api/v1/tools', '/api/v1/search?q=', '/api/v1/ready?q=', '/api/v1/assets/{id}', '/api/v1/license/{id}', 'POST /api/v1/commands', 'POST /api/v1/scene'] });
       }
       if (req.method === 'POST') {
         const body = await readBody(req);
@@ -168,7 +169,7 @@ function runHttp(core, host = '127.0.0.1', port = 8787) {
           if (resp !== null) { const arr = Array.isArray(resp) ? resp : [resp]; for (const r of arr) stream.write(`event: message\ndata: ${JSON.stringify(r)}\n\n`); }
           cors(res); res.writeHead(202); res.end(); return;
         }
-        const map = { '/api/v1/batch': 'batch_get_3d_assets', '/api/v1/search': 'search_3d_assets', '/api/v1/convert': 'convert_3d_model', '/api/v1/optimize': 'optimize_3d_model', '/api/v1/repair': 'repair_3d_model', '/api/v1/license': 'check_3d_license' };
+        const map = { '/api/v1/batch': 'batch_get_3d_assets', '/api/v1/search': 'search_3d_assets', '/api/v1/convert': 'convert_3d_model', '/api/v1/optimize': 'optimize_3d_model', '/api/v1/repair': 'repair_3d_model', '/api/v1/license': 'check_3d_license', '/api/v1/scene': 'generate_3d_scene', '/api/v1/commands': 'execute_3d_commands' };
         if (map[p]) {
           let args = {}; try { args = body.length ? JSON.parse(body.toString('utf8')) : {}; } catch { return sendJson(res, 400, { error: 'invalid json body' }); }
           return sendJson(res, 200, await core.callTool(map[p], args));

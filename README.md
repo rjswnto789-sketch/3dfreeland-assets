@@ -141,15 +141,15 @@ https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modern-fabric-3se
 
 ---
 
-## 7. MCP 서버 · SDK · AI 연결 (v2.1.0)
+## 7. MCP 서버 · SDK · AI 연결 (v2.2.0)
 
 [![3DFreeland MCP server on Glama](https://glama.ai/mcp/servers/rjswnto789-sketch/3dfreeland-assets/badges/score.svg)](https://glama.ai/mcp/servers/rjswnto789-sketch/3dfreeland-assets)
 
-3DFreeland 무료 3D 에셋 274종을 AI 에이전트가 **검색 → 바로 사용 → 일괄 다운로드 → 포맷 변환 → 최적화 → 복구 → 라이선스 표기**까지 처리하도록 만든 의존성 0 MCP 서버와 SDK입니다. 모든 다운로드 URL은 로그인 없이 열립니다.
+3DFreeland 무료 3D 에셋 404종을 AI 에이전트가 **검색 → 바로 사용 → 일괄 다운로드 → 포맷 변환 → 최적화 → 복구 → 라이선스 표기**까지 처리하도록 만든 의존성 0 MCP 서버와 SDK입니다. 모든 다운로드 URL은 로그인 없이 열립니다.
 
 - Glama MCP 서버 목록: <https://glama.ai/mcp/servers/rjswnto789-sketch/3dfreeland-assets> — 도구 목록·품질 점수를 브라우저에서 확인하고 [MCP Inspector](https://glama.ai/mcp/inspector)로 온라인 테스트할 수 있습니다.
 
-### 7.1 MCP 도구 9종
+### 7.1 MCP 도구 10종
 
 | # | 도구 | 설명 |
 | --- | --- | --- |
@@ -162,6 +162,7 @@ https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/modern-fabric-3se
 | 7 | `repair_3d_model` | 진단(삼각형·정점·z_min·watertight·경계/비매니폴드 엣지·퇴화 삼각형·노멀·감김)과 복구(퇴화 제거·UV 심 보존 용접·누락/0벡터 노멀 재계산·감김 보정·바닥 z=0·XY 정렬) |
 | 8 | `check_3d_license` | CC BY 4.0 상업 이용·재배포·개작 판정, 의무·금지 사항, plain/HTML/Markdown/짧은 크레딧·개작 고지 문구 자동 생성. 비상업 에셋 경고 |
 | 9 | `generate_3d_scene` | 자연어 한 줄 → 프리셋 6종(중세 마을·미래 도시·좀비 생존게임 맵·우주정거장·숲과 강·실사형 아파트 내부)+자유 키워드 → 카탈로그 에셋 자동 검색·선정 → 실측 치수 기반 충돌 회피 배치(바닥 y=0) + 절차적 지형·도로·담장·강·플랫폼·방 → **실제 `.glb` + 배치 매니페스트 `.json`** 저장 |
+| 10 | `execute_3d_commands` | **Open 3D Command Engine** — 외부 AI가 구조화된 명령 8종(`search`·`create`·`place`·`modify`·`optimize`·`build_scene`·`save`·`export`) 또는 자연어(`instruction`)로 실제 3D 엔진을 직접 조작: 카탈로그 검색·기본 도형 7종/에셋 생성·충돌 회피 자동 배치·위치/회전/스케일/재질(color·metalness·roughness·opacity·emissive) 수정·장면 전체 기준 삼각형 최적화·자연어 장면·`.freeland` 저장(+Git 커밋 페이로드)·GLB/OBJ/STL 내보내기. 공개 등록 JSON은 **미리보기 + 명시적 동의(`consent.agreed=true`)일 때만** 생성(자동 게시 없음) |
 
 ### 7.2 실행 방법 (Python / Node / Docker)
 
@@ -259,11 +260,54 @@ curl -X POST http://127.0.0.1:8787/api/v1/scene -H 'Content-Type: application/js
 - **엔진**: [`scene_generator/scene_generator.py`](scene_generator/scene_generator.py)(Python 표준 라이브러리) · [`scene_generator/scene_generator.mjs`](scene_generator/scene_generator.mjs)(JS 트윈, Node 패리티 테스트 통과) · 브라우저 페이지 <https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html> (Three.js 미리보기 + `GLTFExporter` 원클릭 GLB)
 - **씬 LOD 팩**: `scene_generator/pack/` 112종 (브라우저 raw GitHub CORS 로딩용 파생 LOD ≤ 약 4.8k tris·≤384px 텍스처, 원본 풀퀄은 카탈로그/Release 그대로)
 
+### 7.8 Open 3D Command Engine — `execute_3d_commands`
+
+외부 AI 에이전트가 3DFreeland의 실제 3D 엔진을 **JSON 명령 8종**으로 직접 조작하는 공개 명령 계층입니다. Python(`command_engine/command_engine.py`)과 JS(`command_engine/command_engine.mjs`: Node·브라우저·Cloudflare Worker) 트윈 엔진이 같은 명령을 같은 의미로 실행합니다.
+
+| op | 하는 일 | 주요 파라미터 |
+| --- | --- | --- |
+| `search` | 카탈로그 404종 검색 | `query`, `limit`, `category`, `license`, `format`, `usecase`, `max_triangles`, `sort` |
+| `create` | 기본 도형(`box`·`sphere`·`cylinder`·`cone`·`torus`·`plane`·`capsule`) 또는 카탈로그 에셋 생성 | `shape`, `size`, `radius`, `height`, `color`, `material`, `position`, `rotation_y`, `scale`, `name` / `asset_id`·`query` |
+| `place` | 카탈로그 에셋 배치(위치 생략 시 충돌 회피 자동 배치) · 기존 엔티티 이동 | `query`·`asset_id`, `position`, `rotation_y`, `scale`, `on_ground`, `target` |
+| `modify` | 위치·회전·스케일·재질/색상·표시 변경 | `target`(id/이름/`last`/`all`), `position`, `rotation`·`rotation_y`, `scale`, `material`{color, metalness, roughness, opacity, emissive}, `visible`, `relative` |
+| `optimize` | 장면 전체 기준 삼각형 최적화(버텍스 클러스터링) | `target`, `preset`(mobile-game·web·vr-ar·pc-game·archviz·render·3d-printing), `ratio`, `target_triangles`, `keep_textures` |
+| `build_scene` | 자연어 → 카탈로그 에셋 + 절차적 환경 엔티티 | `prompt`, `preset`, `seed`, `max_assets`, `only_pack`, `clear` |
+| `save` | `.freeland` 프로젝트 JSON + Git 커밋 페이로드 (+ 동의 시에만 커뮤니티 제출 JSON) | `name`, `git`{path, message, branch, repo}, `consent`{agreed:true, statement, confirmed_by}, `title`, `description` |
+| `export` | 장면 GLB(텍스처 포함)·OBJ(+MTL)·STL 생성 | `format`(glb·obj·stl), `filename`, `path` |
+
+```bash
+# MCP 도구 (Python / Node / Worker 공통) — JSON 명령 시퀀스
+execute_3d_commands({
+  "commands": [
+    {"op": "build_scene", "prompt": "해 질 녘 중세 마을, 우물과 대장간, 나무 4그루", "seed": 42, "max_assets": 8},
+    {"op": "place", "query": "모닥불", "position": [5, 0, 5], "name": "campfire_east"},
+    {"op": "modify", "target": "campfire_east", "material": {"emissive": "#ff7a1a"}},
+    {"op": "optimize", "target": "all", "preset": "mobile-game"},
+    {"op": "export", "format": "glb"},
+    {"op": "save", "name": "medieval-well-plaza"}
+  ],
+  "output_dir": "./out"
+})
+
+# 자연어 한 줄 — build_scene → optimize → export → save 자동 변환
+execute_3d_commands({"instruction": "해 질 녘 중세 마을, 우물과 대장간, 나무 4그루, 최적화해서 GLB로 내보내고 저장해"})
+
+# REST (로컬 HTTP 서버)
+curl -X POST http://127.0.0.1:8787/api/v1/commands -H 'Content-Type: application/json' \
+  -d '{"instruction":"해 질 녘 중세 마을, 우물과 대장간, 나무 4그루, GLB로 내보내기","output_dir":"./out"}'
+```
+
+- **브라우저 실행기**: <https://hanpan-rest-arcade.blogspot.com/p/ai-3d-command-engine.html> — JSON 명령 편집기 + Three.js 미리보기 + GLB/OBJ/STL/.freeland 다운로드 + URL 파라미터(`?project=`·`?cmd=`·`?instruction=`) + `postMessage` API(`df:command-engine:run` / `result`) + `window.DFCommandEngine`
+- **엔진**: [`command_engine/command_engine.py`](command_engine/command_engine.py) · [`command_engine/command_engine.mjs`](command_engine/command_engine.mjs) (기존 `sdk/js/geometry.mjs`·`scene_generator/scene_generator.mjs` 재사용) · 문서 [`command_engine/README.md`](command_engine/README.md)
+- **실행 가능한 예제·결과물**: [`examples/command_engine/`](examples/command_engine) — 완성 프로젝트 JSON 2종, Python/Node/MCP 클라이언트 예제, 실행 결과 GLB·OBJ·STL·`.freeland`
+- **동의 기반 공개 순환**: AI가 만든 장면은 3D 미리보기를 본 사용자가 **체크박스 + 확인 버튼**으로 명시 동의했을 때만 제출 JSON(`3dfreeland.submission/1.0`, CC BY 4.0 출처 포함)과 GLB가 준비되어 커뮤니티 업로드(운영자 검토)로 이어지고, 공개된 작품은 `api/v1/assets.json`·MCP 검색(`cm-*`)으로 다시 노출됩니다. postMessage·URL 경로로는 공개 등록이 차단됩니다.
+
 ## 8. AI Agent Asset Network API (`api/v1` · `llms.txt`)
 
-[`api/v1/assets.json`](api/v1/assets.json) 은 에셋 274종 통합 데이터(id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수, 포맷, 라이선스, 용도 태그, 비로그인 직링크)입니다. 정적 JSON은 CORS `*`로 브라우저에서 바로 fetch할 수 있습니다.
+[`api/v1/assets.json`](api/v1/assets.json) 은 에셋 404종 통합 데이터(id, 한/영 제목·설명, 카테고리, 실제 치수 X/Y/Z(m), 삼각형·정점·메시 수, 품질 점수, 포맷, 라이선스, 용도 태그, 비로그인 직링크)입니다. 정적 JSON은 CORS `*`로 브라우저에서 바로 fetch할 수 있습니다.
 
-- MCP 매니페스트: [`api/v1/mcp-manifest.json`](api/v1/mcp-manifest.json) (v2.1.0 · 도구 9종 · 전송·설치·엔드포인트)
+- MCP 매니페스트: [`api/v1/mcp-manifest.json`](api/v1/mcp-manifest.json) (v2.2.0 · 도구 10종 · 전송·설치·엔드포인트)
+- Open 3D Command Engine(브라우저 JSON 명령 실행기): <https://hanpan-rest-arcade.blogspot.com/p/ai-3d-command-engine.html>
 - AI 장면 생성기(브라우저 3D 미리보기 + 원클릭 GLB): <https://hanpan-rest-arcade.blogspot.com/p/ai-scene-generator.html>
 - 서버 단일 파일: [`api/v1/3dfreeland_mcp_server.py`](api/v1/3dfreeland_mcp_server.py) (= `mcp/python/3dfreeland_mcp_server.py`)
 - 사람이 쓰는 페이지: <https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html>
@@ -322,7 +366,7 @@ curl -X POST http://127.0.0.1:8787/api/v1/scene -H 'Content-Type: application/js
 2. 메뉴 **Extensions > 3DFreeland: 무료 3D 에셋 브라우저** (또는 툴바 **3D** 아이콘) → 검색 → 에셋 선택 → **⬇ 원클릭 임포트** (OBJ + MTL + 2K 텍스처 → STL → GLB → 통합 ZIP 자동 폴백, 크기/SHA-256 검증 후 `model.import`, 바닥 z=0·XY 원점 정렬).
 3. GLB 직접 임포트는 SketchUp 2024.0 이상 Pro/Studio에서 동작하며, Releases 원본이 있는 130종은 모든 데스크톱 SketchUp에서 OBJ + MTL + 2K 텍스처로 임포트됩니다.
 
-검증: Ruby 단위 테스트 39/39(293 assertions, 실카탈로그 284종 + 로컬 HTTP 서버 + 가짜 SketchUp 모델) · 브라우저 UI 테스트 11/11(Node) · 정적 검사 82/82(`ruby -c`, `node --check`, JS↔Ruby 콜백·브리지 일치, 비밀정보 스캔, `.rbz` 결정적 빌드·바이트 일치·SHA-256). 자세한 내용은 [`sketchup-extension/dfreeland_assets/README.md`](sketchup-extension/dfreeland_assets/README.md).
+검증: Ruby 단위 테스트 39/39(293 assertions, 실카탈로그 404종 + 로컬 HTTP 서버 + 가짜 SketchUp 모델) · 브라우저 UI 테스트 11/11(Node) · 정적 검사 82/82(`ruby -c`, `node --check`, JS↔Ruby 콜백·브리지 일치, 비밀정보 스캔, `.rbz` 결정적 빌드·바이트 일치·SHA-256). 자세한 내용은 [`sketchup-extension/dfreeland_assets/README.md`](sketchup-extension/dfreeland_assets/README.md).
 
 ### VS Code 확장 프로그램 설치
 
@@ -330,7 +374,7 @@ curl -X POST http://127.0.0.1:8787/api/v1/scene -H 'Content-Type: application/js
 2. **명령 팔레트 `3DFreeland: Open Asset Browser`** 또는 Activity Bar **3DFreeland → 3D Assets** → 검색 → 에셋 선택 → **🧊 3D 미리보기**(three.js) · **⬇ 워크스페이스에 다운로드** · **⌨ 코드 스니펫 삽입**(Three.js / React Three Fiber / Babylon.js / A-Frame / HTML `<model-viewer>`, CC BY 4.0 출처 주석 자동 포함).
 3. 명령 팔레트 **`3DFreeland: Search Assets...`** 로 키워드 → Quick Pick 검색, **`3DFreeland: Refresh Catalog`** 로 카탈로그 갱신.
 
-검증: Node 단위 테스트 27/27(실카탈로그 284종 검색·정렬·요약, 로컬 HTTP 서버 다운로드 200·302·404, 크기/SHA-256 불일치 거부, OBJ+MTL+2K 텍스처 해제, 웹 GLB 해시 기록·변경 감지, 미리보기 캐시, ZIP 경로 이탈 차단, 스니펫 5개 프레임워크 × GLB/OBJ/STL, 가짜 `vscode` 모듈로 웹뷰 HTML/CSP·카탈로그 캐시 폴백·다운로드·상대 경로 스니펫 삽입·Quick Pick·명령 등록) · 정적 검사 + VSIX 검증 144/144(vsce 패키징, 매니페스트, 소스 바이트 일치, SHA-256). 자세한 내용은 [`vscode-extension/README.md`](vscode-extension/README.md).
+검증: Node 단위 테스트 27/27(실카탈로그 404종 검색·정렬·요약, 로컬 HTTP 서버 다운로드 200·302·404, 크기/SHA-256 불일치 거부, OBJ+MTL+2K 텍스처 해제, 웹 GLB 해시 기록·변경 감지, 미리보기 캐시, ZIP 경로 이탈 차단, 스니펫 5개 프레임워크 × GLB/OBJ/STL, 가짜 `vscode` 모듈로 웹뷰 HTML/CSP·카탈로그 캐시 폴백·다운로드·상대 경로 스니펫 삽입·Quick Pick·명령 등록) · 정적 검사 + VSIX 검증 144/144(vsce 패키징, 매니페스트, 소스 바이트 일치, SHA-256). 자세한 내용은 [`vscode-extension/README.md`](vscode-extension/README.md).
 
 ### 자동화 툴킷 빠른 실행
 

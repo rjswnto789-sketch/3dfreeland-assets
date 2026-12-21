@@ -27,10 +27,12 @@ function makeGlb() {
   return p;
 }
 const glbPath = makeGlb();
+const ASSET_COUNT = JSON.parse(fs.readFileSync(ASSETS, 'utf8')).assets.length;
+const ALL_TOOLS = ['search_3d_assets', 'get_3d_asset', 'get_ready_to_use_asset', 'batch_get_3d_assets', 'convert_3d_model', 'optimize_3d_model', 'repair_3d_model', 'check_3d_license', 'generate_3d_scene', 'execute_3d_commands'];
 
 function freePort() { return new Promise((resolve) => { const s = net.createServer(); s.listen(0, '127.0.0.1', () => { const p = s.address().port; s.close(() => resolve(p)); }); }); }
 
-test('stdio transport: initialize, tools/list (8), all 8 tools/call', async () => {
+test('stdio transport: initialize, tools/list (10), all 10 tools/call', async () => {
   const p = spawn(process.execPath, [SERVER], { env, stdio: ['pipe', 'pipe', 'pipe'] });
   const lines = [];
   let buf = '';
@@ -45,7 +47,7 @@ test('stdio transport: initialize, tools/list (8), all 8 tools/call', async () =
     send({ jsonrpc: '2.0', id: 2, method: 'tools/list' });
     const r2 = await waitFor(2);
     const names = r2.result.tools.map((t) => t.name);
-    assert.deepEqual(names, ['search_3d_assets', 'get_3d_asset', 'get_ready_to_use_asset', 'batch_get_3d_assets', 'convert_3d_model', 'optimize_3d_model', 'repair_3d_model', 'check_3d_license']);
+    assert.deepEqual(names, ALL_TOOLS);
     let id = 10;
     const call = async (name, args) => { const my = id++; send({ jsonrpc: '2.0', id: my, method: 'tools/call', params: { name, arguments: args } }); const r = await waitFor(my); return r.result; };
     let r = await call('search_3d_assets', { query: '모바일 게임 주방 가전 5만 트라이 이하 CC BY', limit: 3 });
@@ -67,6 +69,10 @@ test('stdio transport: initialize, tools/list (8), all 8 tools/call', async () =
     assert.equal(r.structuredContent.diagnosis_and_repair.after.floor_at_zero, true);
     r = await call('check_3d_license', { asset_id: 'wine-cellar-cabinet-oak', modified: true });
     assert.ok(r.structuredContent.attribution.plain_en.includes('Changes were made'));
+    r = await call('generate_3d_scene', { prompt: '중세 마을, 우물', seed: 11, max_assets: 6, output_path: path.join(tmp, 'scene.glb') });
+    assert.equal(r.structuredContent.ok, true); assert.equal(r.structuredContent.preset.id, 'medieval-village'); assert.ok(fs.existsSync(path.join(tmp, 'scene.glb')));
+    r = await call('execute_3d_commands', { commands: [{ op: 'create', shape: 'box', size: [2, 1, 2], color: '#ff8800', position: [0, 0, 0], name: 'crate' }, { op: 'modify', target: 'crate', material: { color: '#00ccff' } }, { op: 'export', format: 'glb' }], output_dir: tmp });
+    assert.equal(r.structuredContent.ok, true); assert.equal(r.structuredContent.executed, 3); assert.ok(r.structuredContent.last_export.bytes > 0); assert.ok(fs.existsSync(r.structuredContent.last_export.filename));
   } finally { p.kill(); }
 });
 
@@ -77,7 +83,7 @@ test('HTTP transport: /mcp streamable, REST, legacy SSE', async () => {
   try {
     let health = null;
     for (let i = 0; i < 80; i++) { try { const r = await fetch(base + '/health'); health = await r.json(); break; } catch { await new Promise((r) => setTimeout(r, 100)); } }
-    assert.ok(health, 'server should start'); assert.equal(health.status, 'ok'); assert.equal(health.assets, 274);
+    assert.ok(health, 'server should start'); assert.equal(health.status, 'ok'); assert.equal(health.assets, ASSET_COUNT);
     const post = async (pth, payload) => { const r = await fetch(base + pth, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json, text/event-stream' }, body: JSON.stringify(payload) }); return { status: r.status, headers: r.headers, body: r.status === 202 ? null : await r.json() }; };
     let r = await post('/mcp', { jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 't', version: '1' } } });
     assert.equal(r.status, 200); assert.equal(r.headers.get('access-control-allow-origin'), '*'); assert.equal(r.body.result.protocolVersion, '2025-06-18');
@@ -88,7 +94,7 @@ test('HTTP transport: /mcp streamable, REST, legacy SSE', async () => {
     let res = await fetch(base + '/api/v1/search?q=' + encodeURIComponent('등대') + '&limit=2'); let d = await res.json(); assert.ok(d.count > 0);
     res = await fetch(base + '/api/v1/assets/wine-cellar-cabinet-oak'); d = await res.json(); assert.equal(d.id, 'wine-cellar-cabinet-oak');
     res = await fetch(base + '/api/v1/ready?q=' + encodeURIComponent('소파') + '&usecase=web'); d = await res.json(); assert.equal(d.ready, true);
-    res = await fetch(base + '/api/v1/tools'); d = await res.json(); assert.equal(d.tools.length, 8);
+    res = await fetch(base + '/api/v1/tools'); d = await res.json(); assert.equal(d.tools.length, 10);
     // legacy SSE
     const ac = new AbortController();
     const sseRes = await fetch(base + '/sse', { headers: { Accept: 'text/event-stream' }, signal: ac.signal });

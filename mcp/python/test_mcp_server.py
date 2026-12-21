@@ -20,7 +20,7 @@ m = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(m)
 
 TOOL_NAMES = ['search_3d_assets', 'get_3d_asset', 'get_ready_to_use_asset', 'batch_get_3d_assets',
-              'convert_3d_model', 'optimize_3d_model', 'repair_3d_model', 'check_3d_license', 'generate_3d_scene']
+              'convert_3d_model', 'optimize_3d_model', 'repair_3d_model', 'check_3d_license', 'generate_3d_scene', 'execute_3d_commands']
 
 
 def make_sphere_glb(path):
@@ -72,7 +72,7 @@ class TestData(unittest.TestCase):
         r = self.srv.rpc({'jsonrpc': '2.0', 'id': 2, 'method': 'tools/list'})
         names = [t['name'] for t in r['result']['tools']]
         self.assertEqual(names, TOOL_NAMES)
-        self.assertEqual(len(names), 9)
+        self.assertEqual(len(names), 10)
         for t in r['result']['tools']:
             self.assertIn('inputSchema', t)
             self.assertIn('description', t)
@@ -304,6 +304,35 @@ class TestData(unittest.TestCase):
         self.assertFalse(out4['ok'])
 
 
+    def test_execute_3d_commands(self):
+        out_dir = tempfile.mkdtemp(prefix='df_cmd_')
+        cmds = [
+            {'op': 'search', 'query': '우물', 'limit': 2},
+            {'op': 'create', 'shape': 'cylinder', 'radius': 0.5, 'height': 1.0, 'color': '#8b5a2b', 'position': [2, 0, 2], 'name': 'stump'},
+            {'op': 'modify', 'target': 'stump', 'material': {'color': '#ff8800'}},
+            {'op': 'export', 'format': 'glb'},
+            {'op': 'save', 'name': 'mcp-cmd-test', 'consent': {'agreed': True, 'confirmed_by': 'user', 'statement': 'test consent'}},
+        ]
+        out = self.call('execute_3d_commands', {'commands': cmds, 'output_dir': out_dir})[1]
+        self.assertTrue(out['ok'])
+        self.assertEqual(out['executed'], 5)
+        self.assertEqual(out['results'][0]['results'][0]['id'], 'fieldstone-well-pulley-roof')
+        self.assertGreater(out['last_export']['bytes'], 0)
+        self.assertTrue(os.path.exists(out['last_export']['filename']))
+        self.assertTrue(out['last_save']['published'])
+        self.assertTrue(os.path.exists(os.path.join(out_dir, 'mcp-cmd-test.submission.json')))
+        # consent gate: publishing without explicit consent must fail
+        out2 = self.call('execute_3d_commands', {'commands': [{'op': 'create', 'shape': 'box', 'size': [1, 1, 1]}, {'op': 'save', 'name': 'x', 'publish': True}], 'output_dir': out_dir, 'emit_files': False})[1]
+        self.assertFalse(out2['results'][1]['ok'])
+        self.assertIn('동의', out2['results'][1]['error'])
+        # natural language
+        out3 = self.call('execute_3d_commands', {'instruction': '중세 마을, 우물, GLB로 내보내기', 'output_dir': out_dir, 'emit_files': False})[1]
+        self.assertTrue(out3['ok'])
+        self.assertEqual(out3['input_kind'], 'natural')
+        self.assertEqual(out3['results'][0]['op'], 'build_scene')
+        self.assertEqual(out3['results'][1]['op'], 'export')
+
+
 class TestTransports(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -323,7 +352,7 @@ class TestTransports(unittest.TestCase):
             lines = [json.loads(l) for l in out.splitlines() if l.strip()]
             self.assertEqual(len(lines), 3)
             self.assertEqual(lines[0]['result']['serverInfo']['name'], '3dfreeland-assets')
-            self.assertEqual(len(lines[1]['result']['tools']), 9)
+            self.assertEqual(len(lines[1]['result']['tools']), 10)
             sc = lines[2]['result']['structuredContent']
             self.assertGreater(sc['count'], 0)
         finally:
@@ -346,7 +375,7 @@ class TestTransports(unittest.TestCase):
             else:
                 self.fail('HTTP server did not start: ' + p.stderr.read().decode()[:500])
             self.assertEqual(health['status'], 'ok')
-            self.assertEqual(health['assets'], 274)
+            self.assertEqual(health['assets'], len(json.load(open(ASSETS, encoding='utf-8'))['assets']))
 
             def post(path, payload):
                 req = urllib.request.Request(base + path, data=json.dumps(payload, ensure_ascii=False).encode('utf-8'), headers={'Content-Type': 'application/json', 'Accept': 'application/json, text/event-stream'}, method='POST')
@@ -370,7 +399,7 @@ class TestTransports(unittest.TestCase):
             with urllib.request.urlopen(base + '/api/v1/ready?q=' + urllib.parse.quote('소파') + '&usecase=web', timeout=30) as r:
                 d = json.load(r); self.assertTrue(d['ready'])
             with urllib.request.urlopen(base + '/api/v1/tools', timeout=30) as r:
-                d = json.load(r); self.assertEqual(len(d['tools']), 9)
+                d = json.load(r); self.assertEqual(len(d['tools']), 10)
             # SSE legacy: read endpoint event
             s = socket.create_connection(('127.0.0.1', port), timeout=10)
             s.sendall(b'GET /sse HTTP/1.1\r\nHost: 127.0.0.1\r\nAccept: text/event-stream\r\n\r\n')

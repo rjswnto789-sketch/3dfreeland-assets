@@ -1,6 +1,6 @@
 // 3DFreeland MCP server — Cloudflare Workers (free plan) / edge runtime.
 // Streamable HTTP MCP at POST /mcp, REST at GET /api/v1/*, health at GET /health.
-// Tools: all 8 (search / get / ready / batch / license / convert / optimize / repair).
+// Tools (10): search / get / ready / batch / license / convert / optimize / repair / generate_3d_scene / execute_3d_commands (Open 3D Command Engine).
 // In remote mode convert/optimize/repair accept asset_id or url and return the result as base64,
 // or return a local command when no input is given.
 import { DFCore, buildToolSchemas, PROMPTS, SERVER_NAME, SERVER_TITLE, SERVER_VERSION, PROTOCOL_VERSION, SUPPORTED_PROTOCOLS, DEFAULT_ASSETS_URL, RAW_BASE } from '../../sdk/js/core.mjs';
@@ -31,7 +31,7 @@ async function rpc(core, req) {
       protocolVersion: pv,
       capabilities: { tools: { listChanged: false }, resources: { subscribe: false, listChanged: false }, prompts: { listChanged: false }, logging: {} },
       serverInfo: { name: SERVER_NAME, title: SERVER_TITLE, version: SERVER_VERSION },
-      instructions: '3DFreeland — 무료 3D 에셋 274종(CC BY 4.0). 검색은 search_3d_assets, 한 방에 받기는 get_ready_to_use_asset, 여러 개는 batch_get_3d_assets, 변환/최적화/복구는 convert_3d_model / optimize_3d_model / repair_3d_model, 출처 표기는 check_3d_license를 쓰세요. 모든 다운로드 URL은 로그인이 필요 없습니다.',
+      instructions: '3DFreeland — 무료 3D 에셋 284종(CC BY 4.0). 검색은 search_3d_assets, 한 방에 받기는 get_ready_to_use_asset, 여러 개는 batch_get_3d_assets, 변환/최적화/복구는 convert_3d_model / optimize_3d_model / repair_3d_model, 출처 표기는 check_3d_license, 자연어 장면은 generate_3d_scene, 외부 AI가 3D 엔진을 명령으로 직접 조작하려면 execute_3d_commands를 쓰세요. 모든 다운로드 URL은 로그인이 필요 없습니다.',
     } };
   }
   if (method === 'ping') return { jsonrpc: '2.0', id, result: {} };
@@ -89,7 +89,7 @@ export async function handleRequest(request, env) {
       if (p.startsWith('/api/v1/assets/')) { const id = decodeURIComponent(p.slice('/api/v1/assets/'.length)).replace(/^\/+|\/+$/g, ''); return json(await core.callTool('get_3d_asset', { id, include_similar: q.similar === '1' || q.similar === 'true' })); }
       if (p === '/api/v1/license' || p.startsWith('/api/v1/license/')) { const id = p.startsWith('/api/v1/license/') ? decodeURIComponent(p.slice('/api/v1/license/'.length)) : null; return json(await core.callTool('check_3d_license', id ? { asset_id: id } : { license: q.license || 'CC BY 4.0', title: q.title, modified: q.modified === '1' || q.modified === 'true' })); }
       if (p === '/mcp') return json({ error: 'Method Not Allowed — Streamable HTTP MCP uses POST /mcp' }, 405, { Allow: 'POST, OPTIONS' });
-      return json({ error: 'not found', paths: ['/health', '/mcp (POST)', '/openapi.json', '/api/v1/tools', '/api/v1/search?q=', '/api/v1/ready?q=', '/api/v1/assets/{id}', '/api/v1/license/{id}'] }, 404);
+      return json({ error: 'not found', paths: ['/health', '/mcp (POST)', '/openapi.json', '/api/v1/tools', '/api/v1/search?q=', '/api/v1/ready?q=', '/api/v1/assets/{id}', '/api/v1/license/{id}', 'POST /api/v1/commands', 'POST /api/v1/scene'] }, 404);
     }
     if (request.method === 'POST') {
       if (p === '/mcp') {
@@ -99,7 +99,7 @@ export async function handleRequest(request, env) {
         if (resp === null) return new Response(null, { status: 202, headers: { ...corsHeaders, ...headers } });
         return json(resp, 200, headers);
       }
-      const map = { '/api/v1/batch': 'batch_get_3d_assets', '/api/v1/search': 'search_3d_assets', '/api/v1/convert': 'convert_3d_model', '/api/v1/optimize': 'optimize_3d_model', '/api/v1/repair': 'repair_3d_model', '/api/v1/license': 'check_3d_license' };
+      const map = { '/api/v1/batch': 'batch_get_3d_assets', '/api/v1/search': 'search_3d_assets', '/api/v1/convert': 'convert_3d_model', '/api/v1/optimize': 'optimize_3d_model', '/api/v1/repair': 'repair_3d_model', '/api/v1/license': 'check_3d_license', '/api/v1/scene': 'generate_3d_scene', '/api/v1/commands': 'execute_3d_commands' };
       if (map[p]) {
         let args = {}; try { args = await request.json(); } catch { return json({ error: 'invalid json body' }, 400); }
         return json(await core.callTool(map[p], args));

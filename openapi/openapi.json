@@ -2,9 +2,9 @@
  "openapi": "3.1.0",
  "info": {
   "title": "3DFreeland AI Agent Asset Network API",
-  "version": "2.1.0",
-  "summary": "무료 3D 에셋 274종 검색·바로쓰기·일괄 다운로드·변환·최적화·복구·라이선스·자연어 3D 장면 생성 API (MCP 9 도구의 REST/HTTP 표면)",
-  "description": "3DFreeland(3D 프리랜드)의 무료 3D 에셋 네트워크 API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 로그인 없이 다운로드할 수 있습니다.\n\n- 이 명세는 MCP 서버의 REST 엔드포인트(`/api/v1/*`)와 MCP Streamable HTTP(`POST /mcp`)를 설명합니다.\n- ChatGPT Custom GPT → Actions에 이 OpenAPI를 붙이면 MCP 도구(REST 표면)를 그대로 호출할 수 있습니다. 자연어 3D 장면 생성은 `POST /api/v1/scene`을 쓰세요.\n- 로컬 실행: `python3 3dfreeland_mcp_server.py --http --port 8787` 또는 `node mcp/node/server.mjs --http --port 8787`\n- 원격 배포: `mcp/worker/wrangler.toml` (Cloudflare Workers 무료) — servers의 worker URL을 배포 도메인으로 바꿔 쓰세요.\n- 정적 데이터: https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json",
+  "version": "2.2.0",
+  "summary": "무료 3D 에셋 284종 검색·바로쓰기·일괄 다운로드·변환·최적화·복구·라이선스·자연어 3D 장면 생성·Open 3D Command Engine(명령 8종) API (MCP 10 도구의 REST/HTTP 표면)",
+  "description": "3DFreeland(3D 프리랜드)의 무료 3D 에셋 네트워크 API입니다. 모든 에셋은 CC BY 4.0 등 공개 라이선스이며 로그인 없이 다운로드할 수 있습니다.\n\n- 이 명세는 MCP 서버의 REST 엔드포인트(`/api/v1/*`)와 MCP Streamable HTTP(`POST /mcp`)를 설명합니다.\n- ChatGPT Custom GPT → Actions에 이 OpenAPI를 붙이면 MCP 도구(REST 표면)를 그대로 호출할 수 있습니다. 자연어 3D 장면 생성은 `POST /api/v1/scene`, 외부 AI의 3D 엔진 명령 실행은 `POST /api/v1/commands`를 쓰세요.\n- 로컬 실행: `python3 3dfreeland_mcp_server.py --http --port 8787` 또는 `node mcp/node/server.mjs --http --port 8787`\n- 원격 배포: `mcp/worker/wrangler.toml` (Cloudflare Workers 무료) — servers의 worker URL을 배포 도메인으로 바꿔 쓰세요.\n- 정적 데이터: https://raw.githubusercontent.com/rjswnto789-sketch/3dfreeland-assets/main/api/v1/assets.json",
   "contact": {
    "name": "3DFreeland — 최건주",
    "url": "https://hanpan-rest-arcade.blogspot.com/p/ai-agent-asset-network.html"
@@ -36,6 +36,10 @@
   {
    "name": "Scene",
    "description": "자연어 3D 장면 생성(에셋 자동 배치 + 절차적 환경 → GLB)"
+  },
+  {
+   "name": "Command",
+   "description": "Open 3D Command Engine — 구조화된 명령 8종(search/create/place/modify/optimize/build_scene/save/export)"
   },
   {
    "name": "Geometry",
@@ -635,6 +639,49 @@
     }
    }
   },
+  "/api/v1/commands": {
+   "post": {
+    "operationId": "execute3dCommands",
+    "tags": [
+     "Command",
+     "Scene"
+    ],
+    "summary": "Open 3D Command Engine — 구조화된 명령 8종(search/create/place/modify/optimize/build_scene/save/export) 또는 자연어 실행",
+    "description": "외부 AI 에이전트가 3DFreeland의 실제 3D 엔진을 JSON 명령으로 직접 조작합니다. 요청 본문은 {commands:[...]}, {project:{name, commands:[...]}}, 또는 {instruction:\"자연어 ...\"} 중 하나입니다. 명령: search(카탈로그 검색) · create(기본 도형 box/sphere/cylinder/cone/torus/plane/capsule 또는 카탈로그 에셋) · place(에셋 배치, 위치 생략 시 충돌 회피 자동 배치) · modify(위치·회전·스케일·재질/색상) · optimize(장면 전체 기준 삼각형 최적화) · build_scene(자연어 장면 → 에셋+절차적 환경 엔티티) · save(.freeland 프로젝트 + Git 커밋 페이로드 + 명시적 동의(consent.agreed=true) 시에만 커뮤니티 제출 JSON) · export(GLb/OBJ/STL). export/save는 output_dir(기본 DF_OUTPUT_DIR 또는 임시 폴더)에 실제 파일로 저장됩니다. 자동 게시 없음. 예: {\"commands\":[{\"op\":\"build_scene\",\"prompt\":\"해 질 녘 중세 마을, 우물과 대장간, 나무 4그루\",\"seed\":42},{\"op\":\"export\",\"format\":\"glb\"},{\"op\":\"save\",\"name\":\"my-scene\"}],\"output_dir\":\"./out\"}",
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/CommandRequest"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "명령 실행 결과 (명령별 결과·엔티티·출력 파일)",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/CommandResponse"
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "잘못된 요청",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ErrorResponse"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
   "/mcp": {
    "post": {
     "operationId": "mcpStreamableHttp",
@@ -719,6 +766,128 @@
  },
  "components": {
   "schemas": {
+   "CommandRequest": {
+    "type": "object",
+    "properties": {
+     "commands": {
+      "type": "array",
+      "items": {
+       "type": "object"
+      },
+      "description": "구조화 명령 배열. 예: [{\"op\":\"build_scene\",\"prompt\":\"중세 마을, 우물과 대장간\",\"seed\":42},{\"op\":\"export\",\"format\":\"glb\"}]"
+     },
+     "project": {
+      "type": "object",
+      "description": "완성 3D 프로젝트 JSON {name, commands:[...]}"
+     },
+     "instruction": {
+      "type": "string",
+      "description": "자연어 명령 또는 JSON 명령 문자열"
+     },
+     "prompt": {
+      "type": "string",
+      "description": "자연어 장면 프롬프트 축약 (build_scene + export glb)"
+     },
+     "command": {
+      "type": "object",
+      "description": "단일 명령 객체"
+     },
+     "output_dir": {
+      "type": "string",
+      "description": "export/save 파일 저장 폴더"
+     },
+     "emit_files": {
+      "type": "boolean",
+      "default": true
+     },
+     "return_entities": {
+      "type": "boolean",
+      "default": false
+     },
+     "include_freeland": {
+      "type": "boolean",
+      "default": false
+     },
+     "stop_on_error": {
+      "type": "boolean",
+      "default": false
+     }
+    }
+   },
+   "CommandResponse": {
+    "type": "object",
+    "properties": {
+     "ok": {
+      "type": "boolean"
+     },
+     "executed": {
+      "type": "integer"
+     },
+     "failed": {
+      "type": "integer"
+     },
+     "input_kind": {
+      "type": "string",
+      "enum": [
+       "json",
+       "natural"
+      ]
+     },
+     "schema": {
+      "type": "string",
+      "const": "3dfreeland.command-engine/1.0"
+     },
+     "engine": {
+      "type": "object"
+     },
+     "results": {
+      "type": "array",
+      "items": {
+       "type": "object"
+      },
+      "description": "명령별 결과 (index, op, ok, summary 또는 error)"
+     },
+     "entity_count": {
+      "type": "integer"
+     },
+     "assets": {
+      "type": "integer"
+     },
+     "primitives": {
+      "type": "integer"
+     },
+     "scene": {
+      "type": [
+       "object",
+       "null"
+      ]
+     },
+     "outputs": {
+      "type": "array",
+      "items": {
+       "type": "object"
+      }
+     },
+     "last_export": {
+      "type": [
+       "object",
+       "null"
+      ]
+     },
+     "last_save": {
+      "type": [
+       "object",
+       "null"
+      ]
+     },
+     "web_page": {
+      "type": "string"
+     },
+     "elapsed_s": {
+      "type": "number"
+     }
+    }
+   },
    "ErrorResponse": {
     "type": "object",
     "properties": {

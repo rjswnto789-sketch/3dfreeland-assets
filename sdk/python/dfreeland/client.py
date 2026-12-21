@@ -4,7 +4,7 @@ import os, json, hashlib, urllib.request, urllib.parse, urllib.error
 
 from . import _server
 
-SDK_VERSION = '2.0.0'
+SDK_VERSION = '2.2.0'
 DEFAULT_RAW_BASE = _server.RAW_BASE
 DEFAULT_ASSETS_URL = _server.DEFAULT_ASSETS_URL
 
@@ -63,7 +63,7 @@ class Client:
         return self._idx['data'].get('usecases', [])
 
     def tools(self):
-        """MCP tool definitions (same 8 tools served by the MCP server)."""
+        """MCP tool definitions (same 10 tools served by the MCP server)."""
         return _server._tools(self._idx)
 
     def call_tool(self, name, arguments=None):
@@ -141,6 +141,17 @@ class Client:
                 'manifest_path': manifest_path, 'include_glb': include_glb, 'include_manifest': include_manifest, 'mode': mode}
         args.update(options)
         return _wrap(_server.tool_generate_scene(self._idx, {k: v for k, v in args.items() if v is not None}))
+
+    def commands(self, commands=None, project=None, instruction=None, output_dir=None, emit_files=True, **options):
+        """Open 3D Command Engine — JSON command array / project {name, commands} / natural-language instruction.
+
+        8 ops: search, create, place, modify, optimize, build_scene, save, export.
+        Example: df.commands([{"op": "build_scene", "prompt": "해 질 녘 중세 마을, 우물과 대장간, 나무 4그루", "seed": 42},
+                              {"op": "export", "format": "glb"}, {"op": "save", "name": "my-scene"}], output_dir="./out")
+        """
+        args = {'commands': commands, 'project': project, 'instruction': instruction, 'output_dir': output_dir, 'emit_files': emit_files}
+        args.update(options)
+        return _wrap(_server.tool_execute_commands(self._idx, {k: v for k, v in args.items() if v is not None}))
 
     # ---------- download helper ----------
     def download(self, asset_id, format='GLB', output_path=None, verify_sha256=True, timeout=180):

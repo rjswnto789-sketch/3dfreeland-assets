@@ -1,0 +1,1526 @@
+{
+  "schema": "3dfreeland.freeland/1.0",
+  "name": "medieval-well-plaza",
+  "created_at": "2026-12-21T12:23:26Z",
+  "engine": {
+    "name": "3DFreeland Command Engine",
+    "version": "1.0.0",
+    "command_schema": "3dfreeland.command-engine/1.0"
+  },
+  "coordinate_system": {
+    "up": "+Y",
+    "forward": "+Z",
+    "unit": "meter",
+    "floor_plane": "y=0 (glTF Y-up; equals Blender z=0)",
+    "rotation": "rotation_deg = [rx, ry, rz] Euler degrees (Y-axis yaw is the common case, e.g. rotation_y)"
+  },
+  "scene": {
+    "prompt": "해 질 녘 중세 마을, 우물과 대장간, 나무 4그루",
+    "preset": {
+      "id": "medieval-village",
+      "label": "중세 마을",
+      "label_en": "Medieval Village",
+      "layout": "ring_village"
+    },
+    "seed": 42,
+    "parsed": {
+      "keywords": [
+        {
+          "id": "well",
+          "alias": "우물",
+          "count": 1,
+          "terms": [
+            "우물",
+            "well"
+          ]
+        },
+        {
+          "id": "tree",
+          "alias": "나무",
+          "count": 4,
+          "terms": [
+            "나무",
+            "tree",
+            "참나무",
+            "소나무",
+            "자작나무",
+            "대나무",
+            "전나무",
+            "올리브",
+            "pine",
+            "oak",
+            "birch",
+            "bamboo",
+            "fir",
+            "olive",
+            "고목"
+          ]
+        }
+      ],
+      "modifiers": {
+        "time": "dusk",
+        "weather": null,
+        "scale": "normal",
+        "density": "normal",
+        "biome": null
+      }
+    },
+    "environment": {
+      "sky": "#e9905e",
+      "fog": "#e7a075",
+      "fog_near": 40.0,
+      "fog_far": 140.0,
+      "sun": "#ffd0a0",
+      "sun_intensity": 1.0,
+      "sun_pos": [
+        -24.0,
+        12.0,
+        10.0
+      ],
+      "hemi_sky": "#dbe9ff",
+      "hemi_ground": "#6d7a62",
+      "hemi_intensity": 0.72,
+      "exposure": 1.0,
+      "weather": "clear",
+      "time": "dusk",
+      "biome": null
+    },
+    "stats": {
+      "asset_count": 8,
+      "procedural_count": 14,
+      "triangles_estimate": 37228,
+      "catalog_triangles": 821695,
+      "procedural_triangles": 284,
+      "bounds": {
+        "min": [
+          -22.0,
+          0.0,
+          -22.0
+        ],
+        "max": [
+          22.0,
+          3.619,
+          22.0
+        ]
+      }
+    },
+    "schema": "3dfreeland.scene-generator/1.0",
+    "generator": {
+      "name": "3DFreeland Scene Generator",
+      "version": "1.0.0"
+    }
+  },
+  "entities": [
+    {
+      "id": "e1",
+      "name": "Ground_Grass",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "box",
+      "size": [
+        44.0,
+        0.5,
+        44.0
+      ],
+      "radius": null,
+      "height": null,
+      "color": "#6f9a52",
+      "material": {
+        "color": null,
+        "metalness": 0.0,
+        "roughness": 0.9,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        0.0,
+        -0.25,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": "environment",
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {
+        "procedural": true,
+        "material_preset": "standard"
+      }
+    },
+    {
+      "id": "e2",
+      "name": "Plaza_Cobblestone",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "cylinder",
+      "size": null,
+      "radius": 6.2,
+      "height": 0.08,
+      "color": "#a9a291",
+      "material": {
+        "color": null,
+        "metalness": 0.0,
+        "roughness": 0.9,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": "environment",
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {
+        "procedural": true,
+        "material_preset": "standard"
+      }
+    },
+    {
+      "id": "e3",
+      "name": "Road_Dirt_1",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "box",
+      "size": [
+        3.6,
+        0.06,
+        15.4
+      ],
+      "radius": null,
+      "height": null,
+      "color": "#b08a5e",
+      "material": {
+        "color": null,
+        "metalness": 0.0,
+        "roughness": 0.9,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        0.0,
+        0.015,
+        14.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": "environment",
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {
+        "procedural": true,
+        "material_preset": "standard"
+      }
+    },
+    {
+      "id": "e4",
+      "name": "Road_Dirt_2",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "box",
+      "size": [
+        3.6,
+        0.06,
+        15.4
+      ],
+      "radius": null,
+      "height": null,
+      "color": "#b08a5e",
+      "material": {
+        "color": null,
+        "metalness": 0.0,
+        "roughness": 0.9,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        0.0,
+        0.015,
+        -14.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": "environment",
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {
+        "procedural": true,
+        "material_preset": "standard"
+      }
+    },
+    {
+      "id": "e5",
+      "name": "Road_Dirt_3",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "box",
+      "size": [
+        15.4,
+        0.06,
+        3.6
+      ],
+      "radius": null,
+      "height": null,
+      "color": "#b08a5e",
+      "material": {
+        "color": null,
+        "metalness": 0.0,
+        "roughness": 0.9,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        14.0,
+        0.015,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": "environment",
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {
+        "procedural": true,
+        "material_preset": "standard"
+      }
+    },
+    {
+      "id": "e6",
+      "name": "Road_Dirt_4",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "box",
+      "size": [
+        15.4,
+        0.06,
+        3.6
+      ],
+      "radius": null,
+      "height": null,
+      "color": "#b08a5e",
+      "material": {
+        "color": null,
+        "metalness": 0.0,
+        "roughness": 0.9,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        -14.0,
+        0.015,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": "environment",
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {
+        "procedural": true,
+        "material_preset": "standard"
+      }
+    },
+    {
+      "id": "e7",
+      "name": "Wall_N_W",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "box",
+      "size": [
+        19.6,
+        1.15,
+        0.6
+      ],
+      "radius": null,
+      "height": null,
+      "color": "#8d8a82",
+      "material": {
+        "color": null,
+        "metalness": 0.0,
+        "roughness": 0.9,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        -12.0,
+        0.575,
+        -21.7
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": "environment",
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {
+        "procedural": true,
+        "material_preset": "standard"
+      }
+    },
+    {
+      "id": "e8",
+      "name": "Wall_N_E",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "box",
+      "size": [
+        19.6,
+        1.15,
+        0.6
+      ],
+      "radius": null,
+      "height": null,
+      "color": "#8d8a82",
+      "material": {
+        "color": null,
+        "metalness": 0.0,
+        "roughness": 0.9,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        12.0,
+        0.575,
+        -21.7
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": "environment",
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {
+        "procedural": true,
+        "material_preset": "standard"
+      }
+    },
+    {
+      "id": "e9",
+      "name": "Wall_W_N",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "box",
+      "size": [
+        0.6,
+        1.15,
+        19.6
+      ],
+      "radius": null,
+      "height": null,
+      "color": "#8d8a82",
+      "material": {
+        "color": null,
+        "metalness": 0.0,
+        "roughness": 0.9,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        -21.7,
+        0.575,
+        -12.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": "environment",
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {
+        "procedural": true,
+        "material_preset": "standard"
+      }
+    },
+    {
+      "id": "e10",
+      "name": "Wall_W_S",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "box",
+      "size": [
+        0.6,
+        1.15,
+        19.6
+      ],
+      "radius": null,
+      "height": null,
+      "color": "#8d8a82",
+      "material": {
+        "color": null,
+        "metalness": 0.0,
+        "roughness": 0.9,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        -21.7,
+        0.575,
+        12.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": "environment",
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {
+        "procedural": true,
+        "material_preset": "standard"
+      }
+    },
+    {
+      "id": "e11",
+      "name": "Wall_S_W",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "box",
+      "size": [
+        19.6,
+        1.15,
+        0.6
+      ],
+      "radius": null,
+      "height": null,
+      "color": "#8d8a82",
+      "material": {
+        "color": null,
+        "metalness": 0.0,
+        "roughness": 0.9,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        -12.0,
+        0.575,
+        21.7
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": "environment",
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {
+        "procedural": true,
+        "material_preset": "standard"
+      }
+    },
+    {
+      "id": "e12",
+      "name": "Wall_S_E",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "box",
+      "size": [
+        19.6,
+        1.15,
+        0.6
+      ],
+      "radius": null,
+      "height": null,
+      "color": "#8d8a82",
+      "material": {
+        "color": null,
+        "metalness": 0.0,
+        "roughness": 0.9,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        12.0,
+        0.575,
+        21.7
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": "environment",
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {
+        "procedural": true,
+        "material_preset": "standard"
+      }
+    },
+    {
+      "id": "e13",
+      "name": "Wall_E_N",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "box",
+      "size": [
+        0.6,
+        1.15,
+        19.6
+      ],
+      "radius": null,
+      "height": null,
+      "color": "#8d8a82",
+      "material": {
+        "color": null,
+        "metalness": 0.0,
+        "roughness": 0.9,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        21.7,
+        0.575,
+        -12.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": "environment",
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {
+        "procedural": true,
+        "material_preset": "standard"
+      }
+    },
+    {
+      "id": "e14",
+      "name": "Wall_E_S",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "box",
+      "size": [
+        0.6,
+        1.15,
+        19.6
+      ],
+      "radius": null,
+      "height": null,
+      "color": "#8d8a82",
+      "material": {
+        "color": null,
+        "metalness": 0.0,
+        "roughness": 0.9,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        21.7,
+        0.575,
+        12.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": "environment",
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {
+        "procedural": true,
+        "material_preset": "standard"
+      }
+    },
+    {
+      "id": "e15",
+      "name": "landmark_fieldstone-well-pulley-roof",
+      "kind": "asset",
+      "asset_id": "fieldstone-well-pulley-roof",
+      "title": "자연석 우물 & 도르래 두레박 지붕",
+      "shape": null,
+      "size": null,
+      "radius": null,
+      "height": null,
+      "color": null,
+      "material": {
+        "color": null,
+        "metalness": null,
+        "roughness": null,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        15.0,
+        0.0
+      ],
+      "scale": [
+        1.1,
+        1.1,
+        1.1
+      ],
+      "dimensions_m": {
+        "x": 4.7,
+        "y": 4.35,
+        "z": 3.319
+      },
+      "license": "CC BY 4.0",
+      "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/fieldstone-well-pulley-roof",
+      "role": "landmark",
+      "visible": true,
+      "optimized": {
+        "before_tris": 4591,
+        "after_tris": 1564,
+        "reduction_pct": 65.93,
+        "bytes_before": 633472,
+        "bytes_after": 563408,
+        "ratio": 0.3616,
+        "preset": "mobile-game"
+      },
+      "geometry_source": "optimized",
+      "extras": {
+        "title_en": "Fieldstone Well Pulley Roof",
+        "geometry_source": "pack"
+      }
+    },
+    {
+      "id": "e16",
+      "name": "building_primitive-timber-thatch-shelter",
+      "kind": "asset",
+      "asset_id": "primitive-timber-thatch-shelter",
+      "title": "원시 통나무 & 짚 지붕 쉘터 오두막",
+      "shape": null,
+      "size": null,
+      "radius": null,
+      "height": null,
+      "color": null,
+      "material": {
+        "color": null,
+        "metalness": null,
+        "roughness": null,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        -8.169,
+        0.0,
+        8.095
+      ],
+      "rotation_deg": [
+        0.0,
+        134.738,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": {
+        "x": 4.662,
+        "y": 4.023,
+        "z": 3.191
+      },
+      "license": "CC BY 4.0",
+      "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/primitive-timber-thatch-shelter",
+      "role": "building",
+      "visible": true,
+      "optimized": {
+        "before_tris": 4592,
+        "after_tris": 1613,
+        "reduction_pct": 64.87,
+        "bytes_before": 544392,
+        "bytes_after": 458480,
+        "ratio": 0.3616,
+        "preset": "mobile-game"
+      },
+      "geometry_source": "optimized",
+      "extras": {
+        "title_en": "Primitive Timber Thatch Shelter",
+        "geometry_source": "pack"
+      }
+    },
+    {
+      "id": "e17",
+      "name": "building_clay-pottery-kiln-shelter",
+      "kind": "asset",
+      "asset_id": "clay-pottery-kiln-shelter",
+      "title": "진흙 돔 도자기 가마터 & 작업대",
+      "shape": null,
+      "size": null,
+      "radius": null,
+      "height": null,
+      "color": null,
+      "material": {
+        "color": null,
+        "metalness": null,
+        "roughness": null,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        9.037,
+        0.0,
+        7.113
+      ],
+      "rotation_deg": [
+        0.0,
+        -128.206,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": {
+        "x": 5.24,
+        "y": 4.12,
+        "z": 2.448
+      },
+      "license": "CC BY 4.0",
+      "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/clay-pottery-kiln-shelter",
+      "role": "building",
+      "visible": true,
+      "optimized": {
+        "before_tris": 4610,
+        "after_tris": 1595,
+        "reduction_pct": 65.4,
+        "bytes_before": 872260,
+        "bytes_after": 806376,
+        "ratio": 0.3616,
+        "preset": "mobile-game"
+      },
+      "geometry_source": "optimized",
+      "extras": {
+        "title_en": "Clay Pottery Kiln Shelter",
+        "geometry_source": "pack"
+      }
+    },
+    {
+      "id": "e18",
+      "name": "building_primitive-stone-forge-shelter",
+      "kind": "asset",
+      "asset_id": "primitive-stone-forge-shelter",
+      "title": "야외 석조 대장간 화덕 & 쉼터 지붕",
+      "shape": null,
+      "size": null,
+      "radius": null,
+      "height": null,
+      "color": null,
+      "material": {
+        "color": null,
+        "metalness": null,
+        "roughness": null,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        7.646,
+        0.0,
+        -8.59
+      ],
+      "rotation_deg": [
+        0.0,
+        -41.669,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": {
+        "x": 4.7,
+        "y": 4.3,
+        "z": 3.452
+      },
+      "license": "CC BY 4.0",
+      "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/primitive-stone-forge-shelter",
+      "role": "building",
+      "visible": true,
+      "optimized": {
+        "before_tris": 4624,
+        "after_tris": 1624,
+        "reduction_pct": 64.88,
+        "bytes_before": 881000,
+        "bytes_after": 819868,
+        "ratio": 0.3616,
+        "preset": "mobile-game"
+      },
+      "geometry_source": "optimized",
+      "extras": {
+        "title_en": "Primitive Stone Forge Shelter",
+        "geometry_source": "pack"
+      }
+    },
+    {
+      "id": "e19",
+      "name": "building_timber-smokehouse-drying-rack",
+      "kind": "asset",
+      "asset_id": "timber-smokehouse-drying-rack",
+      "title": "원목 훈제실 & 고기·생선 건조대",
+      "shape": null,
+      "size": null,
+      "radius": null,
+      "height": null,
+      "color": null,
+      "material": {
+        "color": null,
+        "metalness": null,
+        "roughness": null,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        -8.353,
+        0.0,
+        -7.904
+      ],
+      "rotation_deg": [
+        0.0,
+        46.583,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": {
+        "x": 4.7,
+        "y": 4.45,
+        "z": 3.619
+      },
+      "license": "CC BY 4.0",
+      "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/timber-smokehouse-drying-rack",
+      "role": "building",
+      "visible": true,
+      "optimized": {
+        "before_tris": 4604,
+        "after_tris": 1561,
+        "reduction_pct": 66.09,
+        "bytes_before": 807660,
+        "bytes_after": 742248,
+        "ratio": 0.3616,
+        "preset": "mobile-game"
+      },
+      "geometry_source": "optimized",
+      "extras": {
+        "title_en": "Timber Smokehouse Drying Rack",
+        "geometry_source": "pack"
+      }
+    },
+    {
+      "id": "e20",
+      "name": "gate_fieldstone-wall-timber-gate",
+      "kind": "asset",
+      "asset_id": "fieldstone-wall-timber-gate",
+      "title": "자연석 돌담 & 원목 대문 모듈",
+      "shape": null,
+      "size": null,
+      "radius": null,
+      "height": null,
+      "color": null,
+      "material": {
+        "color": null,
+        "metalness": null,
+        "roughness": null,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        0.0,
+        0.0,
+        17.5
+      ],
+      "rotation_deg": [
+        0.0,
+        180.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": {
+        "x": 5.55,
+        "y": 3.56,
+        "z": 2.07
+      },
+      "license": "CC BY 4.0",
+      "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/fieldstone-wall-timber-gate",
+      "role": "gate",
+      "visible": true,
+      "optimized": {
+        "before_tris": 4649,
+        "after_tris": 1597,
+        "reduction_pct": 65.65,
+        "bytes_before": 725212,
+        "bytes_after": 660476,
+        "ratio": 0.3616,
+        "preset": "mobile-game"
+      },
+      "geometry_source": "optimized",
+      "extras": {
+        "title_en": "Fieldstone Wall Timber Gate",
+        "geometry_source": "pack"
+      }
+    },
+    {
+      "id": "e21",
+      "name": "kw-tree_ancient-pine-bonsai-pot",
+      "kind": "asset",
+      "asset_id": "ancient-pine-bonsai-pot",
+      "title": "분재 고목 소나무 & 청자 화분",
+      "shape": null,
+      "size": null,
+      "radius": null,
+      "height": null,
+      "color": null,
+      "material": {
+        "color": null,
+        "metalness": null,
+        "roughness": null,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        -5.375,
+        0.0,
+        -17.92
+      ],
+      "rotation_deg": [
+        0.0,
+        16.697,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": {
+        "x": 0.423,
+        "y": 0.298,
+        "z": 0.402
+      },
+      "license": "CC BY 4.0",
+      "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/ancient-pine-bonsai-pot",
+      "role": "kw-tree",
+      "visible": true,
+      "optimized": {
+        "before_tris": 4611,
+        "after_tris": 1604,
+        "reduction_pct": 65.21,
+        "bytes_before": 378568,
+        "bytes_after": 289864,
+        "ratio": 0.3616,
+        "preset": "mobile-game"
+      },
+      "geometry_source": "optimized",
+      "extras": {
+        "title_en": "Ancient Pine Bonsai Pot",
+        "geometry_source": "pack"
+      }
+    },
+    {
+      "id": "e22",
+      "name": "kw-tree_olive-tree-terracotta-planter",
+      "kind": "asset",
+      "asset_id": "olive-tree-terracotta-planter",
+      "title": "올리브 나무 대형 테라코타 화분",
+      "shape": null,
+      "size": null,
+      "radius": null,
+      "height": null,
+      "color": null,
+      "material": {
+        "color": null,
+        "metalness": null,
+        "roughness": null,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        -8.669,
+        0.0,
+        -14.322
+      ],
+      "rotation_deg": [
+        0.0,
+        31.185,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": {
+        "x": 1.44,
+        "y": 1.238,
+        "z": 2.263
+      },
+      "license": "CC BY 4.0",
+      "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/olive-tree-terracotta-planter",
+      "role": "kw-tree",
+      "visible": true,
+      "optimized": {
+        "before_tris": 4663,
+        "after_tris": 1610,
+        "reduction_pct": 65.47,
+        "bytes_before": 516380,
+        "bytes_after": 445392,
+        "ratio": 0.3616,
+        "preset": "mobile-game"
+      },
+      "geometry_source": "optimized",
+      "extras": {
+        "title_en": "Olive Tree Terracotta Planter",
+        "geometry_source": "pack"
+      }
+    },
+    {
+      "id": "e23",
+      "name": "campfire_east",
+      "kind": "asset",
+      "asset_id": "campfire-iron-tripod-pot",
+      "title": "주철 모닥불 삼각대 & 무쇠 솥 화덕",
+      "shape": null,
+      "size": null,
+      "radius": null,
+      "height": null,
+      "color": null,
+      "material": {
+        "color": null,
+        "metalness": null,
+        "roughness": 0.6,
+        "opacity": null,
+        "emissive": "#ff7a1a"
+      },
+      "position": [
+        5.0,
+        0.0,
+        5.0
+      ],
+      "rotation_deg": [
+        0.0,
+        25.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": {
+        "x": 1.019,
+        "y": 0.95,
+        "z": 1.074
+      },
+      "license": "CC BY 4.0",
+      "page_url": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/campfire-iron-tripod-pot",
+      "role": null,
+      "visible": true,
+      "optimized": {
+        "before_tris": 4544,
+        "after_tris": 1544,
+        "reduction_pct": 66.02,
+        "bytes_before": 507416,
+        "bytes_after": 442160,
+        "ratio": 0.3616,
+        "preset": "mobile-game"
+      },
+      "geometry_source": "optimized",
+      "extras": {
+        "title_en": "Campfire Iron Tripod Pot",
+        "category": "game-props"
+      }
+    },
+    {
+      "id": "e24",
+      "name": "supply_crate",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "box",
+      "size": [
+        1.2,
+        0.8,
+        0.8
+      ],
+      "radius": null,
+      "height": null,
+      "color": "#8b5a2b",
+      "material": {
+        "color": null,
+        "metalness": null,
+        "roughness": null,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        -5.0,
+        0.4,
+        6.0
+      ],
+      "rotation_deg": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": null,
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {}
+    },
+    {
+      "id": "e25",
+      "name": "lantern_post",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "cylinder",
+      "size": null,
+      "radius": 0.12,
+      "height": 1.6,
+      "color": "#4b5563",
+      "material": {
+        "color": null,
+        "metalness": null,
+        "roughness": null,
+        "opacity": null,
+        "emissive": null
+      },
+      "position": [
+        -5.0,
+        0.8,
+        4.8
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": null,
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {}
+    },
+    {
+      "id": "e26",
+      "name": "lantern_glow",
+      "kind": "primitive",
+      "asset_id": null,
+      "title": null,
+      "shape": "sphere",
+      "size": null,
+      "radius": 0.22,
+      "height": null,
+      "color": "#ffb347",
+      "material": {
+        "color": null,
+        "metalness": null,
+        "roughness": 0.4,
+        "opacity": null,
+        "emissive": "#ff9d2e"
+      },
+      "position": [
+        -5.0,
+        2.02,
+        4.8
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions_m": null,
+      "license": "CC BY 4.0",
+      "page_url": null,
+      "role": null,
+      "visible": true,
+      "optimized": null,
+      "geometry_source": null,
+      "extras": {}
+    }
+  ],
+  "commands": [
+    {
+      "index": 0,
+      "op": "search",
+      "ok": true,
+      "summary": "1 results: fieldstone-well-pulley-roof"
+    },
+    {
+      "index": 1,
+      "op": "build_scene",
+      "ok": true,
+      "summary": "medieval-village seed 42, 22 entities, {\"min\": [-22.0, 0.0, -22.0], \"max\": [22.0, 3.619, 22.0]}"
+    },
+    {
+      "index": 2,
+      "op": "modify",
+      "ok": true,
+      "summary": "e15[rotation,scale]"
+    },
+    {
+      "index": 3,
+      "op": "place",
+      "ok": true,
+      "summary": "e23 campfire-iron-tripod-pot @ [5.0, 0.0, 5.0]"
+    },
+    {
+      "index": 4,
+      "op": "modify",
+      "ok": true,
+      "summary": "e23[material]"
+    },
+    {
+      "index": 5,
+      "op": "create",
+      "ok": true,
+      "summary": "e24 box @ [-5.0, 0.4, 6.0]"
+    },
+    {
+      "index": 6,
+      "op": "create",
+      "ok": true,
+      "summary": "e25 cylinder @ [-5.0, 0.8, 4.8]"
+    },
+    {
+      "index": 7,
+      "op": "create",
+      "ok": true,
+      "summary": "e26 sphere @ [-5.0, 2.02, 4.8]"
+    },
+    {
+      "index": 8,
+      "op": "modify",
+      "ok": true,
+      "summary": "e24[rotation]"
+    },
+    {
+      "index": 9,
+      "op": "optimize",
+      "ok": true,
+      "summary": "tris 41488 → 14312 (65.5%)"
+    },
+    {
+      "index": 10,
+      "op": "export",
+      "ok": true,
+      "summary": "glb 5289468 bytes, 15200 tris → /workspace/work/3dfreeland-assets/examples/command_engine/results/medieval-well-plaza.glb"
+    },
+    {
+      "index": 11,
+      "op": "export",
+      "ok": true,
+      "summary": "obj 1922419 bytes, 15200 tris → /workspace/work/3dfreeland-assets/examples/command_engine/results/medieval-well-plaza.obj"
+    }
+  ],
+  "stats": {
+    "entity_count": 26,
+    "asset_count": 9,
+    "primitive_count": 17
+  },
+  "attribution": "3DFreeland — https://hanpan-rest-arcade.blogspot.com/",
+  "license": "CC BY 4.0 — 3DFreeland (최건주)",
+  "consent": {
+    "publication": "not_requested",
+    "statement": null,
+    "agreed_at": null
+  }
+}
