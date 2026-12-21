@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T03:03:14Z",
+  "updated_at": "2026-12-21T03:03:52Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -139769,6 +139769,455 @@
         ]
       },
       "updated_at": "2026-12-21T03:03:14Z"
+    },
+    {
+      "id": "arcade-neon-cabinet-corner-module",
+      "index": 84,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "아케이드 오락실·네온 게임기 코너 모듈",
+        "en": "Arcade Hall and Neon Game Cabinet Corner Module"
+      },
+      "description": "아케이드 오락실·네온 게임기 코너 모듈(Arcade Hall and Neon Game Cabinet Corner Module) — Free 3D Model · Free 3D Asset. 8000 x 8010 x 3490 mm(그리드 2 m, 정면 -Y 개방 실내) 아케이드 오락실·네온 게임기 코너 모듈입니다. 네온 문양 카펫 바닥, 패널 벽과 핑크·시안 네온 스트립, 블랙 천장 패널·들보·네온관·행잉 네온링 2기, 전면 기둥 네온, 대형 \"ARCADE · 오락실 GAME CENTER\" 네온 간판, 벽면 점수판 스크린. 후면 벽면 업라이트 게임기 4대와 좌측 벽면 게임기 2대(캐비닛·사이드 아트·네온·컨트롤 데크·조이스틱·버튼 6개·픽셀 아트 CRT 화면·백라이트 마퀴 제목·동전 도어), 집게 인형뽑기 기계 2대(유리 상자·집게·인형 12개·조이스틱), 에어하키 테이블(라인·골대·말렛 2개·푸크), 핀볼 머신(플레이필드·유리·백박스 점수판·범퍼·플리퍼·런처), 동전교환기, 경품 카운터(인형·상자 경품·티켓 롤·\"PRIZE 경품 교환\" 네온), 스툴, 쓰레기통, INSERT COIN 입간판, 네온 스탠션과 로프가 포함됩니다. 크기 8.000 x 8.010 x 3.490 m · 삼각형 71,056개 · 오브젝트 426개 · 재질 34개 · PBR 텍스처 11세트(alu_brushed·arcade_carpet·arcade_screen·castcrete·cyber_wall·insul_panel·polcrete·powder_black·steel_brushed·ui_arcade·ui_score). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-84-arcade-neon-cabinet-corner-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 아케이드·오락실 게임 배경, 레트로 네온 인테리어 시각화, 엔터테인먼트 공간 연출 용도로 사용할 수 있습니다.",
+      "tags": [
+        "오락실",
+        "아케이드",
+        "네온",
+        "게임기",
+        "집게기계",
+        "에어하키",
+        "핀볼",
+        "인형뽑기",
+        "레트로",
+        "카펫",
+        "경품",
+        "모듈형",
+        "Arcade",
+        "Neon",
+        "Cabinet",
+        "Claw Machine",
+        "Air Hockey",
+        "Pinball",
+        "Retro",
+        "Game Center",
+        "Carpet",
+        "Prize",
+        "Entertainment",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/arcade-neon-cabinet-corner-module",
+      "previews": [],
+      "specs": {
+        "triangles": 71056,
+        "objects": 426,
+        "materials": 34,
+        "dimensions_mm": [
+          8000,
+          8010,
+          3490
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "alu_brushed",
+          "arcade_carpet",
+          "arcade_screen",
+          "castcrete",
+          "cyber_wall",
+          "insul_panel",
+          "polcrete",
+          "powder_black",
+          "steel_brushed",
+          "ui_arcade",
+          "ui_score"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-84-arcade-neon-cabinet-corner-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-84-arcade-neon-cabinet-corner-module",
+        "release_id": 490644738,
+        "title": "아케이드 오락실·네온 게임기 코너 모듈 (Arcade Hall and Neon Game Cabinet Corner Module) — 원본 71,056 tris · 2K PBR",
+        "published_at": "2026-12-21T03:03:28Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-84-arcade-neon-cabinet-corner-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 71,056 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.glb",
+          "size": 8164472,
+          "sha256": "7b847444a0b53b37044cfb44e4253ba723f814372f386549dd9524c1252d4b5d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3963260c-813a-4c8b-8c30-32061e33e576?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A50%3A08Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A49%3A58Z&ske=2026-12-21T03%3A50%3A08Z&sks=b&skv=2018-11-09&sig=uHAZJCsU68hqy%2BdCCaUgCCmYbqvZ2z4Si%2FV04Rp2kKU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjUyOSwibmJmIjoxNzk3ODIyMjI5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.xIR0Rt5MybsQFbuQLOiJDqNGk7lM7Ri8BfofndaW4bs&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 8164472,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:03:49Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-84-arcade-neon-cabinet-corner-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module_gltf.zip",
+          "size": 6689107,
+          "sha256": "d86e50d68abf44da24efd0d32c937200e29659896de24550d237b229a7d1a72c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d65e9637-d21f-4351-8cd8-e2c76f413c1e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A54%3A37Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A54%3A07Z&ske=2026-12-21T03%3A54%3A37Z&sks=b&skv=2018-11-09&sig=DT9U%2FP4gAoqGwxVqj00ideB47K%2BY2k3FPt5I4kaCPJk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjUyOSwibmJmIjoxNzk3ODIyMjI5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.xIR0Rt5MybsQFbuQLOiJDqNGk7lM7Ri8BfofndaW4bs&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6689107,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:03:49Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-84-arcade-neon-cabinet-corner-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 71,056 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.blend",
+          "size": 6561285,
+          "sha256": "bae76bb9302761f52c6dfcd57016e0fa9e99bbebcafb705b2c95c077dac9799d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1574e2b9-35b3-4318-81d4-dc60a71bbfdb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A59%3A27Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A59%3A22Z&ske=2026-12-21T03%3A59%3A27Z&sks=b&skv=2018-11-09&sig=OFxUqRh8m2vtzpMqoC8mjKFlczR5U4IyeruFq1kYKGw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjUzMCwibmJmIjoxNzk3ODIyMjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.D2PzonSMrn4ibks6fThqM57QrIp1-OY7MMZe5hS9Yfg&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 6561285,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:03:49Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-84-arcade-neon-cabinet-corner-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 71,056 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.fbx",
+          "size": 2332780,
+          "sha256": "bebf80225222271285b35c5a45bfb6daf44333e10be5e8363e1b18d0f654c89d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f5c07f11-777f-48c9-8d3b-a453a36a7c84?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A45%3A35Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A45%3A23Z&ske=2026-12-21T03%3A45%3A35Z&sks=b&skv=2018-11-09&sig=Z%2FsWD8Ex7rUD%2Fksq%2BRAomBjJDGpnS6m%2FlFcRThbOkao%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjUzMCwibmJmIjoxNzk3ODIyMjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.D2PzonSMrn4ibks6fThqM57QrIp1-OY7MMZe5hS9Yfg&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2332780,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:03:50Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-84-arcade-neon-cabinet-corner-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 71,056 삼각형 · UV/노멀 · mtllib arch-84-arcade-neon-cabinet-corner-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.obj",
+          "size": 5260257,
+          "sha256": "96aef7b12d3b08b929ef86e9e8359c498709d4213c29d0b539be30e4fca2ba42",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a0e5ebdb-f43c-4eeb-a11d-38b258e56969?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A45%3A22Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A44%3A48Z&ske=2026-12-21T03%3A45%3A22Z&sks=b&skv=2018-11-09&sig=a4m%2BnYYdEoBSxhvIe2LkcfC2AO7BKgHk5J4zYLNEGBg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjUzMCwibmJmIjoxNzk3ODIyMjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.D2PzonSMrn4ibks6fThqM57QrIp1-OY7MMZe5hS9Yfg&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 5260257,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:03:50Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-84-arcade-neon-cabinet-corner-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.mtl",
+          "size": 6375,
+          "sha256": "bc067e49f4d46324992856244523b0e084837f4b71e22457566d409e4812e956",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/93afd7f6-7fe0-4e6e-9a03-83f496793e89?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A42%3A00Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A41%3A01Z&ske=2026-12-21T03%3A42%3A00Z&sks=b&skv=2018-11-09&sig=zjQl2GLvQbKJqB2Vm4qOMx0XQ7RyUCpjnGNrEiiF0Po%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjUzMSwibmJmIjoxNzk3ODIyMjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._qEsGJgTPtb9QuAZkz5C3Ik792YWFhhYkDJDl8BA6Ro&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6375,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:03:50Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-84-arcade-neon-cabinet-corner-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 71,056 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.stl",
+          "size": 3552884,
+          "sha256": "1e0330bca5b50c6c47e7afed46158ab39361da2956bdc3d6e1c3bebab6084e2e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ca9c8f06-3e01-41d9-8760-e18517fc7080?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A57%3A18Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A57%3A07Z&ske=2026-12-21T03%3A57%3A18Z&sks=b&skv=2018-11-09&sig=qgW2rnzXWHWZs56J1Bmc9XbfwUXAarfuCy%2Br8j%2F%2BYLI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjUzMSwibmJmIjoxNzk3ODIyMjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._qEsGJgTPtb9QuAZkz5C3Ik792YWFhhYkDJDl8BA6Ro&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3552884,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:03:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-84-arcade-neon-cabinet-corner-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module_textures_2k.zip",
+          "size": 6079593,
+          "sha256": "e5acc828953c4cc5735b3ece4f31069d44921b758386fc0a88628ee440ffb9fb",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/669a3689-4131-427f-adde-299e85d320da?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A47%3A07Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A46%3A56Z&ske=2026-12-21T03%3A47%3A07Z&sks=b&skv=2018-11-09&sig=eD6ZPMQTy4OPxh2dvwSjN7d%2Brltrv%2BRFWX4LQpy0U7s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjUzMSwibmJmIjoxNzk3ODIyMjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._qEsGJgTPtb9QuAZkz5C3Ik792YWFhhYkDJDl8BA6Ro&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 6079593,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:03:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-84-arcade-neon-cabinet-corner-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module_complete.zip",
+          "size": 21808522,
+          "sha256": "03daa4a5a5dbe478ee7165af6c274a309f13cb62817b004c49dd0f0f67056b78",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d3f99799-f81b-41eb-a713-344899926c89?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A56%3A39Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A56%3A37Z&ske=2026-12-21T03%3A56%3A39Z&sks=b&skv=2018-11-09&sig=aZ3E7bIdOfk3lAqjHy9EoJrXXtnI%2F81ULE2s0WrNF7U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDAzMiwibmJmIjoxNzk3ODIyMjMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KbtcLBu7cIo5WBilkwIR1Acxjid29ul6a_lFkujCVnE&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 21808522,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:03:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-84-arcade-neon-cabinet-corner-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 71,056 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.glb",
+            "size": 8164472,
+            "sha256": "7b847444a0b53b37044cfb44e4253ba723f814372f386549dd9524c1252d4b5d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/3963260c-813a-4c8b-8c30-32061e33e576?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A50%3A08Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A49%3A58Z&ske=2026-12-21T03%3A50%3A08Z&sks=b&skv=2018-11-09&sig=uHAZJCsU68hqy%2BdCCaUgCCmYbqvZ2z4Si%2FV04Rp2kKU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjUyOSwibmJmIjoxNzk3ODIyMjI5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.xIR0Rt5MybsQFbuQLOiJDqNGk7lM7Ri8BfofndaW4bs&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 8164472,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:03:49Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-84-arcade-neon-cabinet-corner-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module_gltf.zip",
+            "size": 6689107,
+            "sha256": "d86e50d68abf44da24efd0d32c937200e29659896de24550d237b229a7d1a72c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d65e9637-d21f-4351-8cd8-e2c76f413c1e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A54%3A37Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A54%3A07Z&ske=2026-12-21T03%3A54%3A37Z&sks=b&skv=2018-11-09&sig=DT9U%2FP4gAoqGwxVqj00ideB47K%2BY2k3FPt5I4kaCPJk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjUyOSwibmJmIjoxNzk3ODIyMjI5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.xIR0Rt5MybsQFbuQLOiJDqNGk7lM7Ri8BfofndaW4bs&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6689107,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:03:49Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-84-arcade-neon-cabinet-corner-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 71,056 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.blend",
+            "size": 6561285,
+            "sha256": "bae76bb9302761f52c6dfcd57016e0fa9e99bbebcafb705b2c95c077dac9799d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/1574e2b9-35b3-4318-81d4-dc60a71bbfdb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A59%3A27Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A59%3A22Z&ske=2026-12-21T03%3A59%3A27Z&sks=b&skv=2018-11-09&sig=OFxUqRh8m2vtzpMqoC8mjKFlczR5U4IyeruFq1kYKGw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjUzMCwibmJmIjoxNzk3ODIyMjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.D2PzonSMrn4ibks6fThqM57QrIp1-OY7MMZe5hS9Yfg&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 6561285,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:03:49Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-84-arcade-neon-cabinet-corner-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 71,056 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.fbx",
+            "size": 2332780,
+            "sha256": "bebf80225222271285b35c5a45bfb6daf44333e10be5e8363e1b18d0f654c89d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f5c07f11-777f-48c9-8d3b-a453a36a7c84?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A45%3A35Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A45%3A23Z&ske=2026-12-21T03%3A45%3A35Z&sks=b&skv=2018-11-09&sig=Z%2FsWD8Ex7rUD%2Fksq%2BRAomBjJDGpnS6m%2FlFcRThbOkao%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjUzMCwibmJmIjoxNzk3ODIyMjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.D2PzonSMrn4ibks6fThqM57QrIp1-OY7MMZe5hS9Yfg&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2332780,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:03:50Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-84-arcade-neon-cabinet-corner-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 71,056 삼각형 · UV/노멀 · mtllib arch-84-arcade-neon-cabinet-corner-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.obj",
+            "size": 5260257,
+            "sha256": "96aef7b12d3b08b929ef86e9e8359c498709d4213c29d0b539be30e4fca2ba42",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a0e5ebdb-f43c-4eeb-a11d-38b258e56969?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A45%3A22Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A44%3A48Z&ske=2026-12-21T03%3A45%3A22Z&sks=b&skv=2018-11-09&sig=a4m%2BnYYdEoBSxhvIe2LkcfC2AO7BKgHk5J4zYLNEGBg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjUzMCwibmJmIjoxNzk3ODIyMjMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.D2PzonSMrn4ibks6fThqM57QrIp1-OY7MMZe5hS9Yfg&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 5260257,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:03:50Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-84-arcade-neon-cabinet-corner-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.mtl",
+            "size": 6375,
+            "sha256": "bc067e49f4d46324992856244523b0e084837f4b71e22457566d409e4812e956",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/93afd7f6-7fe0-4e6e-9a03-83f496793e89?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A42%3A00Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A41%3A01Z&ske=2026-12-21T03%3A42%3A00Z&sks=b&skv=2018-11-09&sig=zjQl2GLvQbKJqB2Vm4qOMx0XQ7RyUCpjnGNrEiiF0Po%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjUzMSwibmJmIjoxNzk3ODIyMjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._qEsGJgTPtb9QuAZkz5C3Ik792YWFhhYkDJDl8BA6Ro&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6375,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:03:50Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-84-arcade-neon-cabinet-corner-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 71,056 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module.stl",
+            "size": 3552884,
+            "sha256": "1e0330bca5b50c6c47e7afed46158ab39361da2956bdc3d6e1c3bebab6084e2e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ca9c8f06-3e01-41d9-8760-e18517fc7080?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A57%3A18Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A57%3A07Z&ske=2026-12-21T03%3A57%3A18Z&sks=b&skv=2018-11-09&sig=qgW2rnzXWHWZs56J1Bmc9XbfwUXAarfuCy%2Br8j%2F%2BYLI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjUzMSwibmJmIjoxNzk3ODIyMjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._qEsGJgTPtb9QuAZkz5C3Ik792YWFhhYkDJDl8BA6Ro&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3552884,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:03:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-84-arcade-neon-cabinet-corner-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module_textures_2k.zip",
+            "size": 6079593,
+            "sha256": "e5acc828953c4cc5735b3ece4f31069d44921b758386fc0a88628ee440ffb9fb",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/669a3689-4131-427f-adde-299e85d320da?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A47%3A07Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A46%3A56Z&ske=2026-12-21T03%3A47%3A07Z&sks=b&skv=2018-11-09&sig=eD6ZPMQTy4OPxh2dvwSjN7d%2Brltrv%2BRFWX4LQpy0U7s%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjUzMSwibmJmIjoxNzk3ODIyMjMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._qEsGJgTPtb9QuAZkz5C3Ik792YWFhhYkDJDl8BA6Ro&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 6079593,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:03:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-84-arcade-neon-cabinet-corner-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-84-arcade-neon-cabinet-corner-module/arch-84-arcade-neon-cabinet-corner-module_complete.zip",
+            "size": 21808522,
+            "sha256": "03daa4a5a5dbe478ee7165af6c274a309f13cb62817b004c49dd0f0f67056b78",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d3f99799-f81b-41eb-a713-344899926c89?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A56%3A39Z&rscd=attachment%3B+filename%3Darch-84-arcade-neon-cabinet-corner-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A56%3A37Z&ske=2026-12-21T03%3A56%3A39Z&sks=b&skv=2018-11-09&sig=aZ3E7bIdOfk3lAqjHy9EoJrXXtnI%2F81ULE2s0WrNF7U%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDAzMiwibmJmIjoxNzk3ODIyMjMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KbtcLBu7cIo5WBilkwIR1Acxjid29ul6a_lFkujCVnE&response-content-disposition=attachment%3B%20filename%3Darch-84-arcade-neon-cabinet-corner-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 21808522,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:03:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T03:03:52Z"
     }
   ],
   "modular_standard": {
