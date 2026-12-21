@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:49:31Z",
+  "updated_at": "2026-12-21T08:50:28Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -178848,6 +178848,462 @@
         ]
       },
       "updated_at": "2026-12-21T08:48:39Z"
+    },
+    {
+      "id": "savanna-safari-timber-observation-deck-telescope-module",
+      "index": 108,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "사바나 사파리 목조 전망대·망원경 데크 모듈",
+        "en": "Savanna Safari Timber Observation Deck and Telescope Module"
+      },
+      "description": "사바나 사파리 목조 전망대·망원경 데크 모듈(Savanna Safari Timber Observation Deck and Telescope Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 5340 mm(그리드 2 m, 정면 -Y) 사바나 사파리 목조 전망대·망원경 데크 모듈입니다. 갈라진 사바나 흙바닥과 흙 패치·바위·마른풀 뭉치, 아카시아 나무 2그루와 흰개미 둔덕, 지상 1.55 m 목조 데크(상판·들보·기둥 9기·콘크리트 기초·X 가새), 목조 계단 9단(디딤판·측판·빔·손잡이·발판석), 난간(기둥·캡·상단/중단 난간·교차 살·수직 살), 초가 박공 지붕(기둥 8기·들보·서까래 10본·초가 패널 2면·용마루 묶음·결속끈·처마·천막 차양), 황동 굴절 망원경(목제 삼각대·헤드·요크·경통·파인더·접안부·손잡이), 받침대 쌍안경, 전망대 안내판(ui_safari·기둥 2기·초가 지붕), 데크 벤치 2개·보급 상자(물통 3개·랜턴)·담요 롤·지도 책상(지도·나침반·쌍안경)·SAFARI 깃발, 지상 입구 사인·화살표 표지·물통·울타리가 포함됩니다. 크기 8.000 x 8.000 x 5.340 m · 삼각형 56,482개 · 오브젝트 374개 · 재질 31개 · PBR 텍스처 18세트(brass_brushed·canvas_white·castcrete·chrome·leaf·leather_cognac·olivebark·oliveleaf·safari_canvas·savanna_sand·searock·soil·steel_brushed·teak_deck·thatch·ui_safari·walnut_veneer·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-108-savanna-safari-timber-observation-deck-telescope-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 사바나 사파리 전망대 시각화, 야외 탐험·관광 게임 배경, 아프리카 디오라마 용도로 사용할 수 있습니다.",
+      "tags": [
+        "사바나",
+        "사파리",
+        "전망대",
+        "망원경",
+        "데크",
+        "초가",
+        "아카시아",
+        "목조",
+        "탐험",
+        "야외",
+        "평원",
+        "모듈형",
+        "Savanna",
+        "Safari",
+        "Lookout",
+        "Observation Deck",
+        "Telescope",
+        "Thatch",
+        "Acacia",
+        "Timber",
+        "Wildlife",
+        "Outdoor",
+        "Modular",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/savanna-safari-timber-observation-deck-telescope-module",
+      "previews": [],
+      "specs": {
+        "triangles": 56482,
+        "objects": 374,
+        "materials": 31,
+        "dimensions_mm": [
+          8000,
+          8000,
+          5340
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "brass_brushed",
+          "canvas_white",
+          "castcrete",
+          "chrome",
+          "leaf",
+          "leather_cognac",
+          "olivebark",
+          "oliveleaf",
+          "safari_canvas",
+          "savanna_sand",
+          "searock",
+          "soil",
+          "steel_brushed",
+          "teak_deck",
+          "thatch",
+          "ui_safari",
+          "walnut_veneer",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-108-savanna-safari-timber-observation-deck-telescope-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-108-savanna-safari-timber-observation-deck-telescope-module",
+        "release_id": 490922880,
+        "title": "사바나 사파리 목조 전망대·망원경 데크 모듈 (Savanna Safari Timber Observation Deck and Telescope Module) — 원본 56,482 tris · 2K PBR",
+        "published_at": "2026-12-21T08:49:53Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 56,482 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module.glb",
+          "size": 13682640,
+          "sha256": "65632e9858e1d5c92d88abb3a1c82ed642db65866e437562cc0263145ac8849b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7dc38446-027c-4ff0-beb2-5fa759f80e11?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A58Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A32Z&ske=2026-12-21T09%3A40%3A58Z&sks=b&skv=2018-11-09&sig=im7YK5jjsVkG%2BX%2FlMF273zcLWY5zvNXAZ4N4JZlYLFI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDgyNCwibmJmIjoxNzk3ODQzMDI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZAzS1HO-77W12lASHzduHDqSx8xJK4S7CAbn1myaEz4&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 13682640,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:50:24Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module_gltf.zip",
+          "size": 13707634,
+          "sha256": "03c1b2b8438f8e2b94d2adff22d4242ca8b5d4110cd5b1725b4c88fa2c047d46",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6b9af9df-9fd9-467b-829b-2ae01f16b5ed?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A59Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A55Z&ske=2026-12-21T09%3A43%3A59Z&sks=b&skv=2018-11-09&sig=ngDeyd%2FyhLXQzyBdt2GZzwuXSsSr2wwSshq0zEs8IgU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDgyNCwibmJmIjoxNzk3ODQzMDI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZAzS1HO-77W12lASHzduHDqSx8xJK4S7CAbn1myaEz4&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 13707634,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:50:24Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 56,482 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module.blend",
+          "size": 12766374,
+          "sha256": "a1e151c234a4a4d9a6aa72cc86daaa4273dd0bf9eda4e176166f12b562600d06",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/75b652fe-d5c2-4319-9b86-d3f69a04e63e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A29%3A56Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A29%3A08Z&ske=2026-12-21T09%3A29%3A56Z&sks=b&skv=2018-11-09&sig=GnCv7uJFTZCu4ifSiC0jR4fXn9%2B1%2BzTdMZ5tZ1DIl%2Fs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDgyNSwibmJmIjoxNzk3ODQzMDI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.xsFdFSdUZOgqMuU0ZcAftXe1S65ymqxHziaqpH7G-x0&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 12766374,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:50:24Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 56,482 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module.fbx",
+          "size": 2352492,
+          "sha256": "a690ce73224c04cd31388dbaa8e4005f5cbb265884c39987b96d6b6f6a5d5d3d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ebe18fb2-8031-4c2b-937b-70ef3987dc75?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A50%3A46Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A50%3A25Z&ske=2026-12-21T09%3A50%3A46Z&sks=b&skv=2018-11-09&sig=Vl2%2FxOjttCaLvnvp0wM0nWJy9ayhdGsCDNjKcsVndYc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzMyNSwibmJmIjoxNzk3ODQzMDI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Bw31yY6J64kz8FqUfAbxZKsUDwyLN7bHIrNAN90v810&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2352492,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:50:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 56,482 삼각형 · UV/노멀 · mtllib arch-108-savanna-safari-timber-observation-deck-telescope-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module.obj",
+          "size": 5351172,
+          "sha256": "a0c5c86b469ab548a85a890893b47faa72e550659efffb09f27a119cd8408b64",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f8568e54-3b47-40ea-b1ac-912aa0673401?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A01Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A31Z&ske=2026-12-21T09%3A41%3A01Z&sks=b&skv=2018-11-09&sig=ZssBxosE2Qe0g1MozKIq6L0NocYvYlRX5Micw%2BgfnY0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzMyNiwibmJmIjoxNzk3ODQzMDI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.U36-E9JfWYALaTzvrhI6U2206EfdYHBXRVImAZSjBAw&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 5351172,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:50:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module.mtl",
+          "size": 4974,
+          "sha256": "b2a0f9e5337996b8cbbb654c728498b4ed197f2b2f00773c1dc9d1152b98e9a0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/901f5872-c5ca-45d8-8f96-359dcf3c30a2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A46%3A29Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A46%3A26Z&ske=2026-12-21T09%3A46%3A29Z&sks=b&skv=2018-11-09&sig=fLyNQ%2Br3Au61u9uTodJrqhImXZaQiiGBU1ySqFalACA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzMyNiwibmJmIjoxNzk3ODQzMDI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.U36-E9JfWYALaTzvrhI6U2206EfdYHBXRVImAZSjBAw&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4974,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:50:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 56,482 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module.stl",
+          "size": 2824184,
+          "sha256": "adfca324fd6f300194039cdc306e93898d03a902fdc2732e67b2d6b7539752c7",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0c7bd9f3-a723-4400-8662-7bc0038cf15a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A34Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A16Z&ske=2026-12-21T09%3A40%3A34Z&sks=b&skv=2018-11-09&sig=1kyM0uSEvUcKSnft%2B5GQ4RzVnhzio6Mtiwf%2B8rLyx6c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzMyNiwibmJmIjoxNzk3ODQzMDI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.U36-E9JfWYALaTzvrhI6U2206EfdYHBXRVImAZSjBAw&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2824184,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:50:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module_textures_2k.zip",
+          "size": 13100101,
+          "sha256": "ac61c2bf3b119c59fb846910b1c83bf1ad14e6180dfb5665b13365eef079675d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b18dc09a-5f87-4853-a6e5-24fc5a765f68?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A49%3A59Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A49%3A37Z&ske=2026-12-21T09%3A49%3A59Z&sks=b&skv=2018-11-09&sig=bD%2BPUdMkSaiPpaEwZoAUFtouTOrhR0wikEVeSzxKDEo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDgyNywibmJmIjoxNzk3ODQzMDI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.V8svGCOkQp2WIAS56mkeCFUGKcSDL7_EbllB9KVe3wE&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 13100101,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:50:26Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module_complete.zip",
+          "size": 40801277,
+          "sha256": "888ead32dbffb023de88b8f4f3c963e22596faab82c6be4e0e07ac10593e36c0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2b6111f2-7ed6-477c-a64b-51bb9776b147?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A09Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A39%3A40Z&ske=2026-12-21T09%3A40%3A09Z&sks=b&skv=2018-11-09&sig=spTT32wwk1XzeBw8GRo44SdAkZJu%2BmMZ0%2B3Gq47Lhpo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDgyNywibmJmIjoxNzk3ODQzMDI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.V8svGCOkQp2WIAS56mkeCFUGKcSDL7_EbllB9KVe3wE&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 40801277,
+            "size_matches": true,
+            "checked_at": "2026-12-21T08:50:27Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 56,482 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module.glb",
+            "size": 13682640,
+            "sha256": "65632e9858e1d5c92d88abb3a1c82ed642db65866e437562cc0263145ac8849b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7dc38446-027c-4ff0-beb2-5fa759f80e11?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A58Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A32Z&ske=2026-12-21T09%3A40%3A58Z&sks=b&skv=2018-11-09&sig=im7YK5jjsVkG%2BX%2FlMF273zcLWY5zvNXAZ4N4JZlYLFI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDgyNCwibmJmIjoxNzk3ODQzMDI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZAzS1HO-77W12lASHzduHDqSx8xJK4S7CAbn1myaEz4&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 13682640,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:50:24Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module_gltf.zip",
+            "size": 13707634,
+            "sha256": "03c1b2b8438f8e2b94d2adff22d4242ca8b5d4110cd5b1725b4c88fa2c047d46",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6b9af9df-9fd9-467b-829b-2ae01f16b5ed?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A43%3A59Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A43%3A55Z&ske=2026-12-21T09%3A43%3A59Z&sks=b&skv=2018-11-09&sig=ngDeyd%2FyhLXQzyBdt2GZzwuXSsSr2wwSshq0zEs8IgU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDgyNCwibmJmIjoxNzk3ODQzMDI0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZAzS1HO-77W12lASHzduHDqSx8xJK4S7CAbn1myaEz4&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 13707634,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:50:24Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 56,482 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module.blend",
+            "size": 12766374,
+            "sha256": "a1e151c234a4a4d9a6aa72cc86daaa4273dd0bf9eda4e176166f12b562600d06",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/75b652fe-d5c2-4319-9b86-d3f69a04e63e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A29%3A56Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A29%3A08Z&ske=2026-12-21T09%3A29%3A56Z&sks=b&skv=2018-11-09&sig=GnCv7uJFTZCu4ifSiC0jR4fXn9%2B1%2BzTdMZ5tZ1DIl%2Fs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDgyNSwibmJmIjoxNzk3ODQzMDI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.xsFdFSdUZOgqMuU0ZcAftXe1S65ymqxHziaqpH7G-x0&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 12766374,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:50:24Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 56,482 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module.fbx",
+            "size": 2352492,
+            "sha256": "a690ce73224c04cd31388dbaa8e4005f5cbb265884c39987b96d6b6f6a5d5d3d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ebe18fb2-8031-4c2b-937b-70ef3987dc75?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A50%3A46Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A50%3A25Z&ske=2026-12-21T09%3A50%3A46Z&sks=b&skv=2018-11-09&sig=Vl2%2FxOjttCaLvnvp0wM0nWJy9ayhdGsCDNjKcsVndYc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzMyNSwibmJmIjoxNzk3ODQzMDI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Bw31yY6J64kz8FqUfAbxZKsUDwyLN7bHIrNAN90v810&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2352492,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:50:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 56,482 삼각형 · UV/노멀 · mtllib arch-108-savanna-safari-timber-observation-deck-telescope-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module.obj",
+            "size": 5351172,
+            "sha256": "a0c5c86b469ab548a85a890893b47faa72e550659efffb09f27a119cd8408b64",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f8568e54-3b47-40ea-b1ac-912aa0673401?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A41%3A01Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A31Z&ske=2026-12-21T09%3A41%3A01Z&sks=b&skv=2018-11-09&sig=ZssBxosE2Qe0g1MozKIq6L0NocYvYlRX5Micw%2BgfnY0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzMyNiwibmJmIjoxNzk3ODQzMDI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.U36-E9JfWYALaTzvrhI6U2206EfdYHBXRVImAZSjBAw&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 5351172,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:50:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module.mtl",
+            "size": 4974,
+            "sha256": "b2a0f9e5337996b8cbbb654c728498b4ed197f2b2f00773c1dc9d1152b98e9a0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/901f5872-c5ca-45d8-8f96-359dcf3c30a2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A46%3A29Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A46%3A26Z&ske=2026-12-21T09%3A46%3A29Z&sks=b&skv=2018-11-09&sig=fLyNQ%2Br3Au61u9uTodJrqhImXZaQiiGBU1ySqFalACA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzMyNiwibmJmIjoxNzk3ODQzMDI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.U36-E9JfWYALaTzvrhI6U2206EfdYHBXRVImAZSjBAw&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4974,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:50:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 56,482 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module.stl",
+            "size": 2824184,
+            "sha256": "adfca324fd6f300194039cdc306e93898d03a902fdc2732e67b2d6b7539752c7",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0c7bd9f3-a723-4400-8662-7bc0038cf15a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A34Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A40%3A16Z&ske=2026-12-21T09%3A40%3A34Z&sks=b&skv=2018-11-09&sig=1kyM0uSEvUcKSnft%2B5GQ4RzVnhzio6Mtiwf%2B8rLyx6c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0MzMyNiwibmJmIjoxNzk3ODQzMDI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.U36-E9JfWYALaTzvrhI6U2206EfdYHBXRVImAZSjBAw&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2824184,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:50:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module_textures_2k.zip",
+            "size": 13100101,
+            "sha256": "ac61c2bf3b119c59fb846910b1c83bf1ad14e6180dfb5665b13365eef079675d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b18dc09a-5f87-4853-a6e5-24fc5a765f68?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A49%3A59Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A49%3A37Z&ske=2026-12-21T09%3A49%3A59Z&sks=b&skv=2018-11-09&sig=bD%2BPUdMkSaiPpaEwZoAUFtouTOrhR0wikEVeSzxKDEo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDgyNywibmJmIjoxNzk3ODQzMDI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.V8svGCOkQp2WIAS56mkeCFUGKcSDL7_EbllB9KVe3wE&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 13100101,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:50:26Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-108-savanna-safari-timber-observation-deck-telescope-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-108-savanna-safari-timber-observation-deck-telescope-module/arch-108-savanna-safari-timber-observation-deck-telescope-module_complete.zip",
+            "size": 40801277,
+            "sha256": "888ead32dbffb023de88b8f4f3c963e22596faab82c6be4e0e07ac10593e36c0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2b6111f2-7ed6-477c-a64b-51bb9776b147?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T09%3A40%3A09Z&rscd=attachment%3B+filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T08%3A39%3A40Z&ske=2026-12-21T09%3A40%3A09Z&sks=b&skv=2018-11-09&sig=spTT32wwk1XzeBw8GRo44SdAkZJu%2BmMZ0%2B3Gq47Lhpo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Nzg0NDgyNywibmJmIjoxNzk3ODQzMDI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.V8svGCOkQp2WIAS56mkeCFUGKcSDL7_EbllB9KVe3wE&response-content-disposition=attachment%3B%20filename%3Darch-108-savanna-safari-timber-observation-deck-telescope-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 40801277,
+              "size_matches": true,
+              "checked_at": "2026-12-21T08:50:27Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T08:50:28Z"
     }
   ],
   "modular_standard": {
