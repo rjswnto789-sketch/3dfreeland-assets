@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:45:14Z",
+  "updated_at": "2026-12-21T06:45:59Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -47472,6 +47472,456 @@
         ]
       },
       "updated_at": "2026-12-20T04:15:12Z"
+    },
+    {
+      "id": "maya-aztec-stepped-pyramid-temple-altar-corner-module",
+      "index": 13,
+      "category": "game-props",
+      "category_ko": "게임 소품",
+      "name": {
+        "ko": "마야·아즈텍 계단식 피라미드 신전 제단 코너 모듈",
+        "en": "Maya and Aztec Stepped Pyramid Temple Altar Corner Module"
+      },
+      "description": "마야·아즈텍 계단식 피라미드 신전 제단 코너 모듈(Maya and Aztec Stepped Pyramid Temple Altar Corner Module) — Free 3D Model · Free 3D Asset. 8085 x 7900 x 5641 mm(그리드 2 m, 정면 -Y) 마야·아즈텍 계단식 피라미드 신전 제단 코너 모듈입니다. 4단 계단식 피라미드(각 단 기단 몰딩·상단 코니스·마야 부조 띠·석판·측면 부조), 20단 중앙 계단과 경사 난간벽·코핑, 난간 끝의 깃털 뱀머리 조각 2기(송곳니·흑요석 눈·청록·적색 깃털·코뿔), 정상 신전(기단·후벽·측벽·전벽·문상인방·문미 부조·벽화 패널·내부 제단·봉헌 그릇 3개·지붕·용마루와 부조·가면 장식·화로 2기), 광장 포장과 둥근 제단석(부조링·성혈·옥 구슬 4개·금 원판 4개), 비석 2기(부조·이끼), 뱀머리 석상 2기, 두개골대(기둥 2개·가로대 3개·두개골 15개·눈구멍), 광장 화로 2기, 유적 벽돌 4개·떨어진 기둥돌 3개, 숲 흙바닥과 풀, 야자수 4그루, 몬스테라·고사리 군락, 이끼 덩어리, 덩굴이 포함됩니다. 크기 8.085 x 7.900 x 5.641 m · 삼각형 42,687개 · 오브젝트 460개 · 재질 23개 · PBR 텍스처 12세트(aqua_water·fern_leaf·leaf_dark·maya_glyph·maya_mural·meso_stone·monstera_leaf·moss·palmbark·palmfrond·soil·turf). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 중남미 고대 유적 게임 배경, 어드벤처·탐험 RPG 맵 모듈, 정글 신전 디오라마 용도로 사용할 수 있습니다.",
+      "tags": [
+        "마야",
+        "아즈텍",
+        "피라미드",
+        "신전",
+        "제단",
+        "계단",
+        "뱀머리",
+        "벽화",
+        "부조",
+        "유적",
+        "정글",
+        "모듈형",
+        "Maya",
+        "Aztec",
+        "Stepped Pyramid",
+        "Temple",
+        "Altar",
+        "Stairs",
+        "Serpent Head",
+        "Mural",
+        "Glyph",
+        "Ruin",
+        "Jungle",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/maya-aztec-stepped-pyramid-temple-altar-corner-module",
+      "previews": [],
+      "specs": {
+        "triangles": 42687,
+        "objects": 460,
+        "materials": 23,
+        "dimensions_mm": [
+          8085,
+          7900,
+          5641
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "aqua_water",
+          "fern_leaf",
+          "leaf_dark",
+          "maya_glyph",
+          "maya_mural",
+          "meso_stone",
+          "monstera_leaf",
+          "moss",
+          "palmbark",
+          "palmfrond",
+          "soil",
+          "turf"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module",
+        "release_id": 490805911,
+        "title": "마야·아즈텍 계단식 피라미드 신전 제단 코너 모듈 (Maya and Aztec Stepped Pyramid Temple Altar Corner Module) — 원본 42,687 tris · 2K PBR",
+        "published_at": "2026-12-21T06:45:31Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 42,687 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.glb",
+          "size": 10171624,
+          "sha256": "0a771ed619020ce8948990196c8d7c7f3dff2259f785a4061dec907b5d726d97",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9f04ee60-23c4-4956-b112-4640ad9324f1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A22%3A29Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A21%3A55Z&ske=2026-12-21T07%3A22%3A29Z&sks=b&skv=2018-11-09&sig=O1DqAaGJbhTZPuAFiVajbIfvFLtP6AGqwPFKDgAjtI0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTg1NSwibmJmIjoxNzk3ODM1NTU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Nbjx0VT3JrQ9Jslpn3Rc7fSe4MfA9KGbg_uzPwNU7pE&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 10171624,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_gltf.zip",
+          "size": 9764406,
+          "sha256": "72da3de992f45078d5fe62cf0c7d3d448bfad87bc7e4833b27d6fa9ee2fe9549",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/43077d38-8bae-4d69-8b51-2fc0aafb82c2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A43%3A48Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A42%3A55Z&ske=2026-12-21T07%3A43%3A48Z&sks=b&skv=2018-11-09&sig=7b4PCWcCJjGmJVDrVIDBAmti7X9bMgJ8qZ9p%2BSPCtE4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTg1NSwibmJmIjoxNzk3ODM1NTU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Nbjx0VT3JrQ9Jslpn3Rc7fSe4MfA9KGbg_uzPwNU7pE&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9764406,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:55Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 42,687 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.blend",
+          "size": 9352593,
+          "sha256": "a1c42ffcc956b44e04df3dba7fb2253527d46548078ae1fc3e6e823bac14c2b1",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ae480385-f529-4e05-9a91-e2b69dbcf291?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A43%3A33Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A42%3A50Z&ske=2026-12-21T07%3A43%3A33Z&sks=b&skv=2018-11-09&sig=x7vk%2BmFfU2D4bGnhAuWQkWHUUFeInVHo0eX8oiti5lc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTg1NiwibmJmIjoxNzk3ODM1NTU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.d3g3P4jzfoDthJxVDf7l7pvrwhjSK6MuEOegfxpM5YY&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 9352593,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 42,687 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.fbx",
+          "size": 2208524,
+          "sha256": "42ecbf8fdd9766c4a54c388a1747f9917b9f8bd217f2b56914071858929f2a4a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b1476c46-c208-477a-9c40-1f4bc03a8c99?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A20%3A33Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A20%3A17Z&ske=2026-12-21T07%3A20%3A33Z&sks=b&skv=2018-11-09&sig=YUI9CJk6PiISpxnarJkmt9aAto4W4W1J8mTcRpsq4Yo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTg1NiwibmJmIjoxNzk3ODM1NTU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.d3g3P4jzfoDthJxVDf7l7pvrwhjSK6MuEOegfxpM5YY&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 2208524,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 42,687 삼각형 · UV/노멀 · mtllib game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.obj",
+          "size": 3968299,
+          "sha256": "45ddc29407432fb96aa46673ae7290f1960803c62fd00db7490a4894b2505edf",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/279cc5d6-a4d2-4234-bd57-aa9e140a4519?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A44%3A30Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A44%3A17Z&ske=2026-12-21T07%3A44%3A30Z&sks=b&skv=2018-11-09&sig=dkdtWON%2BR2k4qiLwVHkqpkcth%2B0GOzFO54WYzozhTtM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTg1NiwibmJmIjoxNzk3ODM1NTU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.d3g3P4jzfoDthJxVDf7l7pvrwhjSK6MuEOegfxpM5YY&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3968299,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:56Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.mtl",
+          "size": 4875,
+          "sha256": "a73f1d12293618c4c6f49a563b64bc5f25824c5c04dd77e5aa5feeaa15487480",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bd800164-6c0e-4629-bf8c-772b893ec4a3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A29%3A18Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A29%3A06Z&ske=2026-12-21T07%3A29%3A18Z&sks=b&skv=2018-11-09&sig=k%2FJL94YrNkWOr2QvyRMjHIKStLdtKQrHp5laXYqw9pk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTg1NywibmJmIjoxNzk3ODM1NTU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._ZHeXPZ6ynJvkXRmKhAd3DIM9bXYMKyUck9oR2bcylc&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4875,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 42,687 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.stl",
+          "size": 2134434,
+          "sha256": "a857a1821755051247e23a136a4025f6f3e6b13bd819ca6d0ede54b5c5ca6a71",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c9e8bf61-44d5-436e-bf05-826219e7810f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A33%3A05Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A33%3A02Z&ske=2026-12-21T07%3A33%3A05Z&sks=b&skv=2018-11-09&sig=05kxJ%2FGulreqqtUKitD8P50J5LrRVw0S2nTPa6o%2FfEA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTg1NywibmJmIjoxNzk3ODM1NTU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._ZHeXPZ6ynJvkXRmKhAd3DIM9bXYMKyUck9oR2bcylc&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2134434,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_textures_2k.zip",
+          "size": 9347418,
+          "sha256": "74f1bf50d049e3a73aa38ca04e4757e8e33c8d45cb45ad30f012e492746fcc8d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/55e8478b-6539-4b45-ab25-abcb5aad85da?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A36%3A12Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A35%3A47Z&ske=2026-12-21T07%3A36%3A12Z&sks=b&skv=2018-11-09&sig=ez5CwHmEMXuIeg4Clo%2FbEwMFgFVgHv%2F%2BcywsF4lOjPQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTg1OCwibmJmIjoxNzk3ODM1NTU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2vz4WWUsTXUIgwOLUYkX4snoGNkwELaexVFTiesw_ME&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 9347418,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:57Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_complete.zip",
+          "size": 29820510,
+          "sha256": "be797196d0bca21a0c794867501d45fc7d77d816a13e0ecc20183f31ed218f5b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/23fe63fa-b56c-43f4-8a39-aaefa5c7503a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A23%3A27Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A23%3A10Z&ske=2026-12-21T07%3A23%3A27Z&sks=b&skv=2018-11-09&sig=em56ALI9we5tJRdaTzlLer6ja1no5B9ZT2l%2FDaKAv8I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNzM1OCwibmJmIjoxNzk3ODM1NTU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TbpuqI_k0Ey2uRDRNBE1N8tcr6DI8UQoUylh1Wikc7E&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 29820510,
+            "size_matches": true,
+            "checked_at": "2026-12-21T06:45:58Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 42,687 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.glb",
+            "size": 10171624,
+            "sha256": "0a771ed619020ce8948990196c8d7c7f3dff2259f785a4061dec907b5d726d97",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/9f04ee60-23c4-4956-b112-4640ad9324f1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A22%3A29Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A21%3A55Z&ske=2026-12-21T07%3A22%3A29Z&sks=b&skv=2018-11-09&sig=O1DqAaGJbhTZPuAFiVajbIfvFLtP6AGqwPFKDgAjtI0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTg1NSwibmJmIjoxNzk3ODM1NTU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Nbjx0VT3JrQ9Jslpn3Rc7fSe4MfA9KGbg_uzPwNU7pE&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 10171624,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_gltf.zip",
+            "size": 9764406,
+            "sha256": "72da3de992f45078d5fe62cf0c7d3d448bfad87bc7e4833b27d6fa9ee2fe9549",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/43077d38-8bae-4d69-8b51-2fc0aafb82c2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A43%3A48Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A42%3A55Z&ske=2026-12-21T07%3A43%3A48Z&sks=b&skv=2018-11-09&sig=7b4PCWcCJjGmJVDrVIDBAmti7X9bMgJ8qZ9p%2BSPCtE4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTg1NSwibmJmIjoxNzk3ODM1NTU1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Nbjx0VT3JrQ9Jslpn3Rc7fSe4MfA9KGbg_uzPwNU7pE&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9764406,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:55Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 42,687 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.blend",
+            "size": 9352593,
+            "sha256": "a1c42ffcc956b44e04df3dba7fb2253527d46548078ae1fc3e6e823bac14c2b1",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/ae480385-f529-4e05-9a91-e2b69dbcf291?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A43%3A33Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A42%3A50Z&ske=2026-12-21T07%3A43%3A33Z&sks=b&skv=2018-11-09&sig=x7vk%2BmFfU2D4bGnhAuWQkWHUUFeInVHo0eX8oiti5lc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTg1NiwibmJmIjoxNzk3ODM1NTU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.d3g3P4jzfoDthJxVDf7l7pvrwhjSK6MuEOegfxpM5YY&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 9352593,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 42,687 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.fbx",
+            "size": 2208524,
+            "sha256": "42ecbf8fdd9766c4a54c388a1747f9917b9f8bd217f2b56914071858929f2a4a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/b1476c46-c208-477a-9c40-1f4bc03a8c99?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A20%3A33Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A20%3A17Z&ske=2026-12-21T07%3A20%3A33Z&sks=b&skv=2018-11-09&sig=YUI9CJk6PiISpxnarJkmt9aAto4W4W1J8mTcRpsq4Yo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTg1NiwibmJmIjoxNzk3ODM1NTU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.d3g3P4jzfoDthJxVDf7l7pvrwhjSK6MuEOegfxpM5YY&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 2208524,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 42,687 삼각형 · UV/노멀 · mtllib game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.obj",
+            "size": 3968299,
+            "sha256": "45ddc29407432fb96aa46673ae7290f1960803c62fd00db7490a4894b2505edf",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/279cc5d6-a4d2-4234-bd57-aa9e140a4519?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A44%3A30Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A44%3A17Z&ske=2026-12-21T07%3A44%3A30Z&sks=b&skv=2018-11-09&sig=dkdtWON%2BR2k4qiLwVHkqpkcth%2B0GOzFO54WYzozhTtM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTg1NiwibmJmIjoxNzk3ODM1NTU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.d3g3P4jzfoDthJxVDf7l7pvrwhjSK6MuEOegfxpM5YY&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3968299,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:56Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.mtl",
+            "size": 4875,
+            "sha256": "a73f1d12293618c4c6f49a563b64bc5f25824c5c04dd77e5aa5feeaa15487480",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bd800164-6c0e-4629-bf8c-772b893ec4a3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A29%3A18Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A29%3A06Z&ske=2026-12-21T07%3A29%3A18Z&sks=b&skv=2018-11-09&sig=k%2FJL94YrNkWOr2QvyRMjHIKStLdtKQrHp5laXYqw9pk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTg1NywibmJmIjoxNzk3ODM1NTU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._ZHeXPZ6ynJvkXRmKhAd3DIM9bXYMKyUck9oR2bcylc&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4875,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 42,687 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.stl",
+            "size": 2134434,
+            "sha256": "a857a1821755051247e23a136a4025f6f3e6b13bd819ca6d0ede54b5c5ca6a71",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c9e8bf61-44d5-436e-bf05-826219e7810f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A33%3A05Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A33%3A02Z&ske=2026-12-21T07%3A33%3A05Z&sks=b&skv=2018-11-09&sig=05kxJ%2FGulreqqtUKitD8P50J5LrRVw0S2nTPa6o%2FfEA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTg1NywibmJmIjoxNzk3ODM1NTU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ._ZHeXPZ6ynJvkXRmKhAd3DIM9bXYMKyUck9oR2bcylc&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2134434,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_textures_2k.zip",
+            "size": 9347418,
+            "sha256": "74f1bf50d049e3a73aa38ca04e4757e8e33c8d45cb45ad30f012e492746fcc8d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/55e8478b-6539-4b45-ab25-abcb5aad85da?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A36%3A12Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A35%3A47Z&ske=2026-12-21T07%3A36%3A12Z&sks=b&skv=2018-11-09&sig=ez5CwHmEMXuIeg4Clo%2FbEwMFgFVgHv%2F%2BcywsF4lOjPQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNTg1OCwibmJmIjoxNzk3ODM1NTU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2vz4WWUsTXUIgwOLUYkX4snoGNkwELaexVFTiesw_ME&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 9347418,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:57Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module/game-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_complete.zip",
+            "size": 29820510,
+            "sha256": "be797196d0bca21a0c794867501d45fc7d77d816a13e0ecc20183f31ed218f5b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/23fe63fa-b56c-43f4-8a39-aaefa5c7503a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T07%3A23%3A27Z&rscd=attachment%3B+filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T06%3A23%3A10Z&ske=2026-12-21T07%3A23%3A27Z&sks=b&skv=2018-11-09&sig=em56ALI9we5tJRdaTzlLer6ja1no5B9ZT2l%2FDaKAv8I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgzNzM1OCwibmJmIjoxNzk3ODM1NTU4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TbpuqI_k0Ey2uRDRNBE1N8tcr6DI8UQoUylh1Wikc7E&response-content-disposition=attachment%3B%20filename%3Dgame-props-13-maya-aztec-stepped-pyramid-temple-altar-corner-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 29820510,
+              "size_matches": true,
+              "checked_at": "2026-12-21T06:45:58Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T06:45:59Z"
     },
     {
       "id": "espresso-grinder-tamping-station",
