@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T01:06:26Z",
+  "updated_at": "2026-12-21T01:07:08Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -126293,6 +126293,463 @@
         ]
       },
       "updated_at": "2026-12-20T10:50:50Z"
+    },
+    {
+      "id": "korean-street-pojangmacha-awning-module",
+      "index": 77,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "한국식 포장마차 천막·골목 어닝 모듈",
+        "en": "Korean Street Pojangmacha Canopy and Alley Awning Module"
+      },
+      "description": "한국식 포장마차 천막·골목 어닝 모듈(Korean Street Pojangmacha Canopy and Alley Awning Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 4584 mm(그리드 2 m, 정면 -Y) 한국식 포장마차 천막·골목 어닝 모듈입니다. 아스팔트 골목과 화강암 연석·보도블록·배수 그레이트·맨홀, 벽돌·회벽 상가 벽(롤 셔터문·온광 진열 창·작은 창·\"김씨네 분식\" 간판·메뉴 라이트박스(food_menu)·포스터 3장·실외기·배관·계량기·벽등), 접이식 홍백 줄무늬 어닝(천막·롤바·발란스·암·브래킷), 포장마차 천막(강철 폴딩 프레임 기둥 6기·주황 비닐 지붕·발란스·투명 비닐 커튼·\"포장마차 / 어묵 · 떡볶이 · 라면\" 문구), 스테인리스 조리대 카트(큰 냄비·김·떡볶이 철판·오뎅 냄비와 꼬치·그릇 더미·국자·소주병·진열장), 매다는 가격 메뉴판, 전구 줄, 가스통, 아이스박스, 원형 접이식 테이블 2개(소주병·잔·떡볶이 접시·물티슈)와 빨강·파랑 플라스틱 의자 6개, A형 입간판 OPEN 24시, 가로등, 라바콘, 맥주 상자·종이 상자·물통, 화분, 쓰레기봉투가 포함됩니다. 크기 8.000 x 8.000 x 4.584 m · 삼각형 66,806개 · 오브젝트 277개 · 재질 43개 · PBR 텍스처 19세트(ad_poster·alu_brushed·asphalt·awning·cardboard·charred·food_menu·granite·grate·leaf·leaf_dark·paver·plaster·pojang_tarp·soil·steel_brushed·terracotta·treadplate·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-77-korean-street-pojangmacha-awning-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 한국 골목·야시장 게임 배경, 길거리 음식 시각화, 도시 디오라마 용도로 사용할 수 있습니다.",
+      "tags": [
+        "포장마차",
+        "천막",
+        "어닝",
+        "골목",
+        "한국",
+        "길거리음식",
+        "떡볶이",
+        "오뎅",
+        "조리대",
+        "야시장",
+        "간판",
+        "모듈형",
+        "Pojangmacha",
+        "Street Food",
+        "Tent",
+        "Canopy",
+        "Awning",
+        "Alley",
+        "Korean",
+        "Food Cart",
+        "Tteokbokki",
+        "Night Market",
+        "Urban",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/korean-street-pojangmacha-awning-module",
+      "previews": [],
+      "specs": {
+        "triangles": 66806,
+        "objects": 277,
+        "materials": 43,
+        "dimensions_mm": [
+          8000,
+          8000,
+          4584
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "ad_poster",
+          "alu_brushed",
+          "asphalt",
+          "awning",
+          "cardboard",
+          "charred",
+          "food_menu",
+          "granite",
+          "grate",
+          "leaf",
+          "leaf_dark",
+          "paver",
+          "plaster",
+          "pojang_tarp",
+          "soil",
+          "steel_brushed",
+          "terracotta",
+          "treadplate",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-77-korean-street-pojangmacha-awning-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-77-korean-street-pojangmacha-awning-module",
+        "release_id": 490566907,
+        "title": "한국식 포장마차 천막·골목 어닝 모듈 (Korean Street Pojangmacha Canopy and Alley Awning Module) — 원본 66,806 tris · 2K PBR",
+        "published_at": "2026-12-21T01:06:42Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-77-korean-street-pojangmacha-awning-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 66,806 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.glb",
+          "size": 12487144,
+          "sha256": "01ac82935d7391ed407f68824ae3293d97190a753949f6785efc871879afd34b",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e98954e5-5300-40ec-96bd-5d5eb9743483?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A19Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A43Z&ske=2026-12-21T01%3A57%3A19Z&sks=b&skv=2018-11-09&sig=HRqt7QLgPpz2HDk41HRfLJ%2F5jEQfp95KQy2g1XewFhQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNzAyNiwibmJmIjoxNzk3ODE1MjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sj59Os0xaHuYJuhfJfic8ZNEcSCi8aukn8u6Sj02Np4&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 12487144,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:07:05Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-77-korean-street-pojangmacha-awning-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module_gltf.zip",
+          "size": 11182521,
+          "sha256": "0e967423e4b97c1b0e14c9b264b44876ae1f773b03a93ad475cdccc1b5205715",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/55d3ac8d-19f2-4755-9aad-b58bb63f4e9a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A28Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A42Z&ske=2026-12-21T01%3A57%3A28Z&sks=b&skv=2018-11-09&sig=RYM%2Femj%2FKD50PE8ZQsrKHRz%2F6BqIJAdzQa3JrKrPhS8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNzAyNiwibmJmIjoxNzk3ODE1MjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sj59Os0xaHuYJuhfJfic8ZNEcSCi8aukn8u6Sj02Np4&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 11182521,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:07:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-77-korean-street-pojangmacha-awning-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 66,806 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.blend",
+          "size": 11064525,
+          "sha256": "29e5cfd8e0d04f6d7f5d3adbcaf978134711c7da98be85ea22ca62f9cc16c7d3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f094e0ed-6042-4f38-9cc6-c00d5ea21008?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A29Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A47Z&ske=2026-12-21T01%3A57%3A29Z&sks=b&skv=2018-11-09&sig=mjUQ%2Bs3uLTGqK0CvvMJlQhLi88eiTETqn%2BUJrVToKPw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNzAyNiwibmJmIjoxNzk3ODE1MjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sj59Os0xaHuYJuhfJfic8ZNEcSCi8aukn8u6Sj02Np4&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 11064525,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:07:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-77-korean-street-pojangmacha-awning-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 66,806 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.fbx",
+          "size": 1936124,
+          "sha256": "6fa3b756e01015c26ee5d9c7a15aff927ec0ad09d502c58db534e847c58d4672",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a64b9f10-ae10-482c-aa05-d69c9ce1d1d6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A34Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A30Z&ske=2026-12-21T01%3A56%3A34Z&sks=b&skv=2018-11-09&sig=YyKrFyPeLkTWTrzMyZqW2kPQt5RfngG8fnlJpJ49tAA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTUyNywibmJmIjoxNzk3ODE1MjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1ud_KhQb55A1YzoAM_R_vX8aTQdsZReKq0qFtIs-zKc&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1936124,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:07:06Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-77-korean-street-pojangmacha-awning-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 66,806 삼각형 · UV/노멀 · mtllib arch-77-korean-street-pojangmacha-awning-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.obj",
+          "size": 4695719,
+          "sha256": "4511a7881b98714dfb09442eca7d9770d1d99e5bce82f14b8a1ef3b69f07aae3",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e77143c2-c176-432a-892d-77f94e155ef2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T02%3A01%3A15Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T01%3A00%3A46Z&ske=2026-12-21T02%3A01%3A15Z&sks=b&skv=2018-11-09&sig=b9YO%2BlRowZFngjfe2Dp601w5nQC2UhNLLZGZzS%2Fzykw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTUyNywibmJmIjoxNzk3ODE1MjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1ud_KhQb55A1YzoAM_R_vX8aTQdsZReKq0qFtIs-zKc&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 4695719,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:07:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-77-korean-street-pojangmacha-awning-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.mtl",
+          "size": 8866,
+          "sha256": "5899847a5d70fdc76a4a9278a85234a5a08139dad1b2a8d741b4d0374b6b37a5",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/817649f8-3695-4a39-93fb-e4580f17843c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A58%3A22Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A57%3A31Z&ske=2026-12-21T01%3A58%3A22Z&sks=b&skv=2018-11-09&sig=Ten6ue8tN2Saf%2FxQw3%2FtFGqcuTHeurkhAWfQifnEgwE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTUyNywibmJmIjoxNzk3ODE1MjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1ud_KhQb55A1YzoAM_R_vX8aTQdsZReKq0qFtIs-zKc&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 8866,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:07:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-77-korean-street-pojangmacha-awning-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 66,806 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.stl",
+          "size": 3340384,
+          "sha256": "2fd69717c1d418b330592854a01ec585840b4004ae95ba580c8cf134ca4ddcfc",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8c147ae2-9c9b-47ac-87f9-7234a30af8ea?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A42Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A38Z&ske=2026-12-21T01%3A56%3A42Z&sks=b&skv=2018-11-09&sig=JIEnGbNadANIR0uEhZP8MbKpcanzlqKOlGWPoK0IgK8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTUyOCwibmJmIjoxNzk3ODE1MjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hP-BXYh2KtvDZ_LMdfxN87Ts0YW4Ofl09wNxX1MdVoA&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 3340384,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:07:07Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-77-korean-street-pojangmacha-awning-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module_textures_2k.zip",
+          "size": 10468024,
+          "sha256": "27d686ce45139711d9585740e962ced52b535fa96af99ec568add549a3e0d50a",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6fe75f85-211d-4a94-8caa-2ad7c7118579?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T02%3A00%3A34Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A59%3A58Z&ske=2026-12-21T02%3A00%3A34Z&sks=b&skv=2018-11-09&sig=eZ0kCtz7BQJs8%2BcXdMy2EhCHNUx%2FUT6cyAwxpxnH85I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTUyOCwibmJmIjoxNzk3ODE1MjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hP-BXYh2KtvDZ_LMdfxN87Ts0YW4Ofl09wNxX1MdVoA&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 10468024,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:07:08Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-77-korean-street-pojangmacha-awning-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module_complete.zip",
+          "size": 34670184,
+          "sha256": "7ef0a99f0928d9d47721297a7b68d561e881fd7aa3f5e22ab369ff363dfd573d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7507627d-e62b-42eb-956b-85dd2c8cbfa0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A59%3A46Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A59%3A37Z&ske=2026-12-21T01%3A59%3A46Z&sks=b&skv=2018-11-09&sig=UQ17gzTNggv%2F%2BuWSKxLBcON3aLbDFS0M6aPENVn8bC0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNzAyOCwibmJmIjoxNzk3ODE1MjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0APx-0v0WPoT4ow9yFtrnUTa3iFmdZnpKkuIxVYjTWk&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 34670184,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:07:08Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-77-korean-street-pojangmacha-awning-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 66,806 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.glb",
+            "size": 12487144,
+            "sha256": "01ac82935d7391ed407f68824ae3293d97190a753949f6785efc871879afd34b",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e98954e5-5300-40ec-96bd-5d5eb9743483?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A19Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A43Z&ske=2026-12-21T01%3A57%3A19Z&sks=b&skv=2018-11-09&sig=HRqt7QLgPpz2HDk41HRfLJ%2F5jEQfp95KQy2g1XewFhQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNzAyNiwibmJmIjoxNzk3ODE1MjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sj59Os0xaHuYJuhfJfic8ZNEcSCi8aukn8u6Sj02Np4&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 12487144,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:07:05Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-77-korean-street-pojangmacha-awning-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module_gltf.zip",
+            "size": 11182521,
+            "sha256": "0e967423e4b97c1b0e14c9b264b44876ae1f773b03a93ad475cdccc1b5205715",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/55d3ac8d-19f2-4755-9aad-b58bb63f4e9a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A28Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A42Z&ske=2026-12-21T01%3A57%3A28Z&sks=b&skv=2018-11-09&sig=RYM%2Femj%2FKD50PE8ZQsrKHRz%2F6BqIJAdzQa3JrKrPhS8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNzAyNiwibmJmIjoxNzk3ODE1MjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sj59Os0xaHuYJuhfJfic8ZNEcSCi8aukn8u6Sj02Np4&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 11182521,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:07:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-77-korean-street-pojangmacha-awning-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 66,806 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.blend",
+            "size": 11064525,
+            "sha256": "29e5cfd8e0d04f6d7f5d3adbcaf978134711c7da98be85ea22ca62f9cc16c7d3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f094e0ed-6042-4f38-9cc6-c00d5ea21008?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A29Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A47Z&ske=2026-12-21T01%3A57%3A29Z&sks=b&skv=2018-11-09&sig=mjUQ%2Bs3uLTGqK0CvvMJlQhLi88eiTETqn%2BUJrVToKPw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNzAyNiwibmJmIjoxNzk3ODE1MjI2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sj59Os0xaHuYJuhfJfic8ZNEcSCi8aukn8u6Sj02Np4&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 11064525,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:07:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-77-korean-street-pojangmacha-awning-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 66,806 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.fbx",
+            "size": 1936124,
+            "sha256": "6fa3b756e01015c26ee5d9c7a15aff927ec0ad09d502c58db534e847c58d4672",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/a64b9f10-ae10-482c-aa05-d69c9ce1d1d6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A34Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A30Z&ske=2026-12-21T01%3A56%3A34Z&sks=b&skv=2018-11-09&sig=YyKrFyPeLkTWTrzMyZqW2kPQt5RfngG8fnlJpJ49tAA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTUyNywibmJmIjoxNzk3ODE1MjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1ud_KhQb55A1YzoAM_R_vX8aTQdsZReKq0qFtIs-zKc&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1936124,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:07:06Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-77-korean-street-pojangmacha-awning-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 66,806 삼각형 · UV/노멀 · mtllib arch-77-korean-street-pojangmacha-awning-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.obj",
+            "size": 4695719,
+            "sha256": "4511a7881b98714dfb09442eca7d9770d1d99e5bce82f14b8a1ef3b69f07aae3",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e77143c2-c176-432a-892d-77f94e155ef2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T02%3A01%3A15Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T01%3A00%3A46Z&ske=2026-12-21T02%3A01%3A15Z&sks=b&skv=2018-11-09&sig=b9YO%2BlRowZFngjfe2Dp601w5nQC2UhNLLZGZzS%2Fzykw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTUyNywibmJmIjoxNzk3ODE1MjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1ud_KhQb55A1YzoAM_R_vX8aTQdsZReKq0qFtIs-zKc&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 4695719,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:07:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-77-korean-street-pojangmacha-awning-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.mtl",
+            "size": 8866,
+            "sha256": "5899847a5d70fdc76a4a9278a85234a5a08139dad1b2a8d741b4d0374b6b37a5",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/817649f8-3695-4a39-93fb-e4580f17843c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A58%3A22Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A57%3A31Z&ske=2026-12-21T01%3A58%3A22Z&sks=b&skv=2018-11-09&sig=Ten6ue8tN2Saf%2FxQw3%2FtFGqcuTHeurkhAWfQifnEgwE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTUyNywibmJmIjoxNzk3ODE1MjI3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.1ud_KhQb55A1YzoAM_R_vX8aTQdsZReKq0qFtIs-zKc&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 8866,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:07:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-77-korean-street-pojangmacha-awning-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 66,806 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module.stl",
+            "size": 3340384,
+            "sha256": "2fd69717c1d418b330592854a01ec585840b4004ae95ba580c8cf134ca4ddcfc",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/8c147ae2-9c9b-47ac-87f9-7234a30af8ea?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A42Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A38Z&ske=2026-12-21T01%3A56%3A42Z&sks=b&skv=2018-11-09&sig=JIEnGbNadANIR0uEhZP8MbKpcanzlqKOlGWPoK0IgK8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTUyOCwibmJmIjoxNzk3ODE1MjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hP-BXYh2KtvDZ_LMdfxN87Ts0YW4Ofl09wNxX1MdVoA&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 3340384,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:07:07Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-77-korean-street-pojangmacha-awning-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module_textures_2k.zip",
+            "size": 10468024,
+            "sha256": "27d686ce45139711d9585740e962ced52b535fa96af99ec568add549a3e0d50a",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/6fe75f85-211d-4a94-8caa-2ad7c7118579?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T02%3A00%3A34Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A59%3A58Z&ske=2026-12-21T02%3A00%3A34Z&sks=b&skv=2018-11-09&sig=eZ0kCtz7BQJs8%2BcXdMy2EhCHNUx%2FUT6cyAwxpxnH85I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTUyOCwibmJmIjoxNzk3ODE1MjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hP-BXYh2KtvDZ_LMdfxN87Ts0YW4Ofl09wNxX1MdVoA&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 10468024,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:07:08Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-77-korean-street-pojangmacha-awning-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-77-korean-street-pojangmacha-awning-module/arch-77-korean-street-pojangmacha-awning-module_complete.zip",
+            "size": 34670184,
+            "sha256": "7ef0a99f0928d9d47721297a7b68d561e881fd7aa3f5e22ab369ff363dfd573d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/7507627d-e62b-42eb-956b-85dd2c8cbfa0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A59%3A46Z&rscd=attachment%3B+filename%3Darch-77-korean-street-pojangmacha-awning-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A59%3A37Z&ske=2026-12-21T01%3A59%3A46Z&sks=b&skv=2018-11-09&sig=UQ17gzTNggv%2F%2BuWSKxLBcON3aLbDFS0M6aPENVn8bC0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNzAyOCwibmJmIjoxNzk3ODE1MjI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0APx-0v0WPoT4ow9yFtrnUTa3iFmdZnpKkuIxVYjTWk&response-content-disposition=attachment%3B%20filename%3Darch-77-korean-street-pojangmacha-awning-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 34670184,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:07:08Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T01:07:08Z"
     },
     {
       "id": "chocolate-tempering-showcase-counter",
