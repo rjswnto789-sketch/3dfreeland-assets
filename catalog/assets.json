@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T03:08:15Z",
+  "updated_at": "2026-12-21T03:08:54Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -38720,6 +38720,459 @@
         ]
       },
       "updated_at": "2026-12-20T02:38:23Z"
+    },
+    {
+      "id": "tropical-jungle-ruin-mossy-stone-altar-tile",
+      "index": 11,
+      "category": "game-props",
+      "category_ko": "게임 소품",
+      "name": {
+        "ko": "열대 정글 유적·이끼 낀 석조 제단 타일",
+        "en": "Tropical Jungle Ruin and Mossy Stone Altar Tile"
+      },
+      "description": "열대 정글 유적·이끼 낀 석조 제단 타일(Tropical Jungle Ruin and Mossy Stone Altar Tile) — Free 3D Model · Free 3D Asset. 8077 x 8000 x 5350 mm(그리드 2 m, 정면 -Y) 열대 정글 유적·이끼 낀 석조 제단 타일입니다. 흙 바닥과 이끼·낙엽·풀 패치, 후면 거대 정글나무(줄기·판근 7개·줄기 이끼·늘어진 덩굴과 잎·수관 잎), 3단 이끼 낀 석조 제단 플랫폼(모서리석·부조 패널·앞 계단·계단 측벽·이끼 쿠션), 제단 상판(석재 다리·부조판) 위 황금 우상(받침·몸·머리·관·팔·옥 장식)과 금 공물 그릇·과일·토기 항아리·잔, 좌우 화로 2기(불꽃), 온전한 홈 기둥 2기(기단·주두·아바커스·이끼·감긴 덩굴), 파손 기둥 2기, 쓰러진 기둥 통 3개, 부조가 있는 정글 유적 문(기둥 2기·부러진 인방·파편·이끼), 무너진 부조 석괴 4개, 몬스테라·고사리 잎 로제트, 덤불 10곳, 풀숲, 이끼 바위가 포함됩니다. 크기 8.077 x 8.000 x 5.350 m · 삼각형 30,404개 · 오브젝트 294개 · 재질 21개 · PBR 텍스처 15세트(charcoal_glow·ember_fire·fern_leaf·fieldstone·gold·leaf·leaf_dark·leafmold·logbark·monstera_leaf·moss·moss_stone·sandstone_relief·soil·turf). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 정글 유적 탐험 게임 배경, 고대 신전 디오라마, 어드벤처 RPG 맵 타일 용도로 사용할 수 있습니다.",
+      "tags": [
+        "정글",
+        "유적",
+        "제단",
+        "이끼",
+        "석조",
+        "황금우상",
+        "고사리",
+        "몬스테라",
+        "덩굴",
+        "화로",
+        "신전",
+        "모듈형",
+        "Jungle",
+        "Ruin",
+        "Altar",
+        "Mossy Stone",
+        "Golden Idol",
+        "Monstera",
+        "Fern",
+        "Brazier",
+        "Liana",
+        "Ancient",
+        "Tropical",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/tropical-jungle-ruin-mossy-stone-altar-tile",
+      "previews": [],
+      "specs": {
+        "triangles": 30404,
+        "objects": 294,
+        "materials": 21,
+        "dimensions_mm": [
+          8077,
+          8000,
+          5350
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "charcoal_glow",
+          "ember_fire",
+          "fern_leaf",
+          "fieldstone",
+          "gold",
+          "leaf",
+          "leaf_dark",
+          "leafmold",
+          "logbark",
+          "monstera_leaf",
+          "moss",
+          "moss_stone",
+          "sandstone_relief",
+          "soil",
+          "turf"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile",
+        "release_id": 490648125,
+        "title": "열대 정글 유적·이끼 낀 석조 제단 타일 (Tropical Jungle Ruin and Mossy Stone Altar Tile) — 원본 30,404 tris · 2K PBR",
+        "published_at": "2026-12-21T03:08:29Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 30,404 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.glb",
+          "size": 10934292,
+          "sha256": "c74430fbaed8d8a35c3e45a77c26ca01e1f3385e9192a9435e4219caaa50f31d",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0d39a021-ad31-4725-82bc-cc9d6bb789fa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A06%3A43Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A06%3A13Z&ske=2026-12-21T04%3A06%3A43Z&sks=b&skv=2018-11-09&sig=Lun5Ct4db3taazsqR7IBrI6thhODu%2FLcV32mIBXxcDw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDMzMSwibmJmIjoxNzk3ODIyNTMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C5LtBsGdzpQAjtxYXp5g8LHoVYNJmivi9GoOEg9Kqak&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 10934292,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:08:50Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_gltf.zip",
+          "size": 12131282,
+          "sha256": "bcafd6df1a86ad8f0d1ab8f816aeb3cb5922aacc293b35e1f59263f9b201d896",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f37d3cae-8c67-403a-8bdd-a92b44de2394?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A07%3A55Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A07%3A45Z&ske=2026-12-21T04%3A07%3A55Z&sks=b&skv=2018-11-09&sig=73Of5YfIb35TLUAl2i3cnBRe1utOIL71tADIswv9LlI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDMzMSwibmJmIjoxNzk3ODIyNTMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C5LtBsGdzpQAjtxYXp5g8LHoVYNJmivi9GoOEg9Kqak&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 12131282,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:08:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 30,404 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.blend",
+          "size": 10641327,
+          "sha256": "789dbfd08f7a16fe0b83d473d1d104656316bd02ff4e0bcc57323c3b2bfeb7ad",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/21896478-93be-4616-bf88-24008ca8b030?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A04%3A03Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A03%3A42Z&ske=2026-12-21T04%3A04%3A03Z&sks=b&skv=2018-11-09&sig=BQ8KVrLwDE%2BQU2XnXWeyVmp5ScqWWGtHXU%2FDxEnsM0M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDMzMiwibmJmIjoxNzk3ODIyNTMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FWz0sARKj-e-YQy6sR_KE-GkWfqPZDZ6mnHXQDTyXRA&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 10641327,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:08:51Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.fbx",
+          "format": "FBX",
+          "description": "FBX · 30,404 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.fbx",
+          "size": 1507580,
+          "sha256": "364114b5c07a43b5b51242914ce6ea476258020d47e3e57c93ad3f319fd42d3f",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bdcda88c-7284-437a-b95d-94896fdb5f7d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A58%3A23Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A58%3A00Z&ske=2026-12-21T03%3A58%3A23Z&sks=b&skv=2018-11-09&sig=SEuoLwM0WPESFlfURiFHSDN6FHrVzxoYIK2nRSt1%2BqI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjgzMiwibmJmIjoxNzk3ODIyNTMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-6qoW9dI2FvZducg-eBydY5lY1FYJGN5tIu2J3jnnVE&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1507580,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:08:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 30,404 삼각형 · UV/노멀 · mtllib game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.obj",
+          "size": 2781605,
+          "sha256": "38affd883d28615c0a7429bbe4a8c1abdc313eafa1a5186bc94b727dfa0e03ce",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d9e38433-aeed-4120-b5b8-4189b2924d5b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A08%3A08Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A07%3A20Z&ske=2026-12-21T04%3A08%3A08Z&sks=b&skv=2018-11-09&sig=81isapWVx4Yj1qbbdKCCYo3rBfA7Sln2k68ZJg1zEVI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjgzMywibmJmIjoxNzk3ODIyNTMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.E3zvQaxcfefhnPGokLKuee0clLEZywwZSivdeVua5Pk&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 2781605,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:08:52Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.mtl",
+          "size": 4133,
+          "sha256": "8c04db97f4250b3afda6bc493eb1bcfed7cc05ff3f6437624b13fb75e691c130",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/660bb778-09ac-409f-a5eb-6a49b828a35d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A50%3A21Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A49%3A43Z&ske=2026-12-21T03%3A50%3A21Z&sks=b&skv=2018-11-09&sig=qvMdd8aYpCsM7tsLzd2PH05fbbLk2MuJT%2BJZF6EjKHw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjgzMywibmJmIjoxNzk3ODIyNTMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.E3zvQaxcfefhnPGokLKuee0clLEZywwZSivdeVua5Pk&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 4133,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:08:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 30,404 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.stl",
+          "size": 1520284,
+          "sha256": "a3a45873b2bb4ab9e7e883c06ed680683d59a7f690570203d934cd47d0733ccf",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e29cd022-07c4-47c1-8f4a-5026a54c50e0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A08%3A37Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A07%3A57Z&ske=2026-12-21T04%3A08%3A37Z&sks=b&skv=2018-11-09&sig=XrDGwyCwhZpB2owfLB1zoje4nmHYtyTkKQVSdhxqquc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjgzMywibmJmIjoxNzk3ODIyNTMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.E3zvQaxcfefhnPGokLKuee0clLEZywwZSivdeVua5Pk&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 1520284,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:08:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_textures_2k.zip",
+          "size": 11739089,
+          "sha256": "4ade81ea7d277abf0cba9999c15c81096cd21c64aff2c6e3ea2ada076a999441",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/87738b59-a69a-4e89-8f5a-3dc5d0bd487f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A59%3A54Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A59%3A30Z&ske=2026-12-21T03%3A59%3A54Z&sks=b&skv=2018-11-09&sig=PdZKT7fz04EWocux2nor0pAyqAgKCzB%2Bv6TiPcwRQ4A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDMzNCwibmJmIjoxNzk3ODIyNTM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.m_GYhvrj2NI6u4XkPhiMJFXMmmOItUMUcrAej1AAxaU&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 11739089,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:08:53Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_complete.zip",
+          "size": 34301514,
+          "sha256": "b789757131ab269f755d569b0a8a1041e056743a68bfe63d668ff61f4f94f451",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f1c3e3d6-4890-42f3-a8b5-c6518c2e5dd4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A50%3A24Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A50%3A12Z&ske=2026-12-21T03%3A50%3A24Z&sks=b&skv=2018-11-09&sig=Mt0gWuNPChFqznwz%2FlVyKZtUzzGdQTnnhiquzye2WM4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDMzNCwibmJmIjoxNzk3ODIyNTM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.m_GYhvrj2NI6u4XkPhiMJFXMmmOItUMUcrAej1AAxaU&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 34301514,
+            "size_matches": true,
+            "checked_at": "2026-12-21T03:08:54Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 30,404 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.glb",
+            "size": 10934292,
+            "sha256": "c74430fbaed8d8a35c3e45a77c26ca01e1f3385e9192a9435e4219caaa50f31d",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0d39a021-ad31-4725-82bc-cc9d6bb789fa?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A06%3A43Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A06%3A13Z&ske=2026-12-21T04%3A06%3A43Z&sks=b&skv=2018-11-09&sig=Lun5Ct4db3taazsqR7IBrI6thhODu%2FLcV32mIBXxcDw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDMzMSwibmJmIjoxNzk3ODIyNTMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C5LtBsGdzpQAjtxYXp5g8LHoVYNJmivi9GoOEg9Kqak&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 10934292,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:08:50Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_gltf.zip",
+            "size": 12131282,
+            "sha256": "bcafd6df1a86ad8f0d1ab8f816aeb3cb5922aacc293b35e1f59263f9b201d896",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f37d3cae-8c67-403a-8bdd-a92b44de2394?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A07%3A55Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A07%3A45Z&ske=2026-12-21T04%3A07%3A55Z&sks=b&skv=2018-11-09&sig=73Of5YfIb35TLUAl2i3cnBRe1utOIL71tADIswv9LlI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDMzMSwibmJmIjoxNzk3ODIyNTMxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.C5LtBsGdzpQAjtxYXp5g8LHoVYNJmivi9GoOEg9Kqak&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 12131282,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:08:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 30,404 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.blend",
+            "size": 10641327,
+            "sha256": "789dbfd08f7a16fe0b83d473d1d104656316bd02ff4e0bcc57323c3b2bfeb7ad",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/21896478-93be-4616-bf88-24008ca8b030?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A04%3A03Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A03%3A42Z&ske=2026-12-21T04%3A04%3A03Z&sks=b&skv=2018-11-09&sig=BQ8KVrLwDE%2BQU2XnXWeyVmp5ScqWWGtHXU%2FDxEnsM0M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDMzMiwibmJmIjoxNzk3ODIyNTMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FWz0sARKj-e-YQy6sR_KE-GkWfqPZDZ6mnHXQDTyXRA&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 10641327,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:08:51Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.fbx",
+            "format": "FBX",
+            "description": "FBX · 30,404 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.fbx",
+            "size": 1507580,
+            "sha256": "364114b5c07a43b5b51242914ce6ea476258020d47e3e57c93ad3f319fd42d3f",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bdcda88c-7284-437a-b95d-94896fdb5f7d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A58%3A23Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A58%3A00Z&ske=2026-12-21T03%3A58%3A23Z&sks=b&skv=2018-11-09&sig=SEuoLwM0WPESFlfURiFHSDN6FHrVzxoYIK2nRSt1%2BqI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjgzMiwibmJmIjoxNzk3ODIyNTMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.-6qoW9dI2FvZducg-eBydY5lY1FYJGN5tIu2J3jnnVE&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1507580,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:08:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 30,404 삼각형 · UV/노멀 · mtllib game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.obj",
+            "size": 2781605,
+            "sha256": "38affd883d28615c0a7429bbe4a8c1abdc313eafa1a5186bc94b727dfa0e03ce",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/d9e38433-aeed-4120-b5b8-4189b2924d5b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A08%3A08Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A07%3A20Z&ske=2026-12-21T04%3A08%3A08Z&sks=b&skv=2018-11-09&sig=81isapWVx4Yj1qbbdKCCYo3rBfA7Sln2k68ZJg1zEVI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjgzMywibmJmIjoxNzk3ODIyNTMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.E3zvQaxcfefhnPGokLKuee0clLEZywwZSivdeVua5Pk&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 2781605,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:08:52Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.mtl",
+            "size": 4133,
+            "sha256": "8c04db97f4250b3afda6bc493eb1bcfed7cc05ff3f6437624b13fb75e691c130",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/660bb778-09ac-409f-a5eb-6a49b828a35d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A50%3A21Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A49%3A43Z&ske=2026-12-21T03%3A50%3A21Z&sks=b&skv=2018-11-09&sig=qvMdd8aYpCsM7tsLzd2PH05fbbLk2MuJT%2BJZF6EjKHw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjgzMywibmJmIjoxNzk3ODIyNTMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.E3zvQaxcfefhnPGokLKuee0clLEZywwZSivdeVua5Pk&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 4133,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:08:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 30,404 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.stl",
+            "size": 1520284,
+            "sha256": "a3a45873b2bb4ab9e7e883c06ed680683d59a7f690570203d934cd47d0733ccf",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/e29cd022-07c4-47c1-8f4a-5026a54c50e0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T04%3A08%3A37Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T03%3A07%3A57Z&ske=2026-12-21T04%3A08%3A37Z&sks=b&skv=2018-11-09&sig=XrDGwyCwhZpB2owfLB1zoje4nmHYtyTkKQVSdhxqquc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyMjgzMywibmJmIjoxNzk3ODIyNTMzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.E3zvQaxcfefhnPGokLKuee0clLEZywwZSivdeVua5Pk&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 1520284,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:08:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_textures_2k.zip",
+            "size": 11739089,
+            "sha256": "4ade81ea7d277abf0cba9999c15c81096cd21c64aff2c6e3ea2ada076a999441",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/87738b59-a69a-4e89-8f5a-3dc5d0bd487f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A59%3A54Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A59%3A30Z&ske=2026-12-21T03%3A59%3A54Z&sks=b&skv=2018-11-09&sig=PdZKT7fz04EWocux2nor0pAyqAgKCzB%2Bv6TiPcwRQ4A%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDMzNCwibmJmIjoxNzk3ODIyNTM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.m_GYhvrj2NI6u4XkPhiMJFXMmmOItUMUcrAej1AAxaU&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 11739089,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:08:53Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile/game-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_complete.zip",
+            "size": 34301514,
+            "sha256": "b789757131ab269f755d569b0a8a1041e056743a68bfe63d668ff61f4f94f451",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/f1c3e3d6-4890-42f3-a8b5-c6518c2e5dd4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T03%3A50%3A24Z&rscd=attachment%3B+filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T02%3A50%3A12Z&ske=2026-12-21T03%3A50%3A24Z&sks=b&skv=2018-11-09&sig=Mt0gWuNPChFqznwz%2FlVyKZtUzzGdQTnnhiquzye2WM4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgyNDMzNCwibmJmIjoxNzk3ODIyNTM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.m_GYhvrj2NI6u4XkPhiMJFXMmmOItUMUcrAej1AAxaU&response-content-disposition=attachment%3B%20filename%3Dgame-props-11-tropical-jungle-ruin-mossy-stone-altar-tile_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 34301514,
+              "size_matches": true,
+              "checked_at": "2026-12-21T03:08:54Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T03:08:54Z"
     },
     {
       "id": "tower-air-purifier-humidifier",
