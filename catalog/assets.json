@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T01:05:40Z",
+  "updated_at": "2026-12-21T01:06:26Z",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "author": "최건주 (3DFreeland)",
@@ -125394,6 +125394,459 @@
         ]
       },
       "updated_at": "2026-12-20T08:48:13Z"
+    },
+    {
+      "id": "urban-subway-ticket-hall-fare-gate-module",
+      "index": 76,
+      "category": "arch",
+      "category_ko": "건축",
+      "name": {
+        "ko": "도심 지하철 개찰구·매표소 홀 모듈",
+        "en": "Urban Subway Fare Gate and Ticket Hall Module"
+      },
+      "description": "도심 지하철 개찰구·매표소 홀 모듈(Urban Subway Fare Gate and Ticket Hall Module) — Free 3D Model · Free 3D Asset. 8000 x 8000 x 3640 mm(그리드 2 m, -Y 개방 실내) 도심 지하철 개찰구·매표소 홀 모듈입니다. 역 타일 바닥과 점자블록 유도선, 흰 타일 후벽·측벽과 청색 띠·화강암 걸레받이, 부분 천장(보·LED 스트립·매다는 조명)·전면 원형 기둥 2기, 스테인리스 개찰구 5기(유리 배리어 플랩·단말 패드(ui_gate)·녹/적 표시등·번호판·측면 패드)와 4개 통로 화살표, 단부함 2기, 발매기 3대(화면 ui_atm·카드/키패드·동전/지폐구·지급구·\"발매기 TICKET\" 헤더), 유리 매표소 부스(카운터·현금 트레이·인터폰·모니터(ui_pos)·프린터·의자·\"매표소 TICKET OFFICE\" 간판·역 번호 2), 독립형 노선도 키오스크(노선 5개·환승역 표시·범례), \"중앙역 CENTRAL STATION ②\" 역명판, 행선 안내 화면(ui_station), 벽시계, 소화기함, 분리수거함 2개, 광고 라이트박스 2개, 대기선 스탠션 4기·벨트, CCTV, 매다는 방향 표지 \"개찰구 ↑ TAP CARD\"·\"매표소 → TICKET OFFICE\"가 포함됩니다. 크기 8.000 x 8.000 x 3.640 m · 삼각형 52,422개 · 오브젝트 335개 · 재질 34개 · PBR 텍스처 15세트(ad_poster·alu_brushed·castcrete·cinema_poster·granite·officewall·station_floor·steel_brushed·subwaytile·tactile_paving·ui_atm·ui_gate·ui_pos·ui_station·workoak). 원본 고밀도 7종 포맷(GLB·GLTF·BLEND·FBX·OBJ·MTL·STL)과 2K PBR 텍스처 ZIP·통합 키트(9개 파일)는 GitHub Releases에서 내려받습니다: https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-76-urban-subway-ticket-hall-fare-gate-module · 라이선스 CC BY 4.0 · 제작 최건주 (3DFreeland). Blender · SketchUp · GLB · GLTF · FBX · OBJ · STL · PBR 워크플로에 바로 쓰는 무료 3D 에셋이며 지하철역·환승센터 실내 아키비즈, 도시 게임 배경, 교통 시각화 용도로 사용할 수 있습니다.",
+      "tags": [
+        "지하철",
+        "개찰구",
+        "매표소",
+        "역사",
+        "발매기",
+        "노선도",
+        "점자블록",
+        "게이트",
+        "타일",
+        "환승",
+        "대합실",
+        "모듈형",
+        "Subway",
+        "Fare Gate",
+        "Ticket Hall",
+        "Turnstile",
+        "Ticket Machine",
+        "Metro Station",
+        "Route Map",
+        "Tactile Paving",
+        "Concourse",
+        "Transit",
+        "Urban",
+        "Free 3D Model",
+        "Free 3D Asset",
+        "Blender",
+        "SketchUp",
+        "GLB",
+        "GLTF",
+        "FBX",
+        "OBJ",
+        "STL",
+        "PBR",
+        "CC BY 4.0"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "최건주 (3DFreeland)",
+      "source_page": "https://hanpan-free-assets.qlxmwhhihpalvhih.chatgpt.site/model/urban-subway-ticket-hall-fare-gate-module",
+      "previews": [],
+      "specs": {
+        "triangles": 52422,
+        "objects": 335,
+        "materials": 34,
+        "dimensions_mm": [
+          8000,
+          8000,
+          3640
+        ],
+        "units": "meters",
+        "texture_sets": [
+          "ad_poster",
+          "alu_brushed",
+          "castcrete",
+          "cinema_poster",
+          "granite",
+          "officewall",
+          "station_floor",
+          "steel_brushed",
+          "subwaytile",
+          "tactile_paving",
+          "ui_atm",
+          "ui_gate",
+          "ui_pos",
+          "ui_station",
+          "workoak"
+        ],
+        "texture_resolution": {
+          "base_color": 2048,
+          "normal": 2048,
+          "roughness": 2048,
+          "metallic": 1024,
+          "ao": 1024
+        },
+        "quality": "original high-density geometry + 2K PBR textures (not decimated)"
+      },
+      "release": {
+        "tag": "arch-76-urban-subway-ticket-hall-fare-gate-module",
+        "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/tag/arch-76-urban-subway-ticket-hall-fare-gate-module",
+        "release_id": 490566479,
+        "title": "도심 지하철 개찰구·매표소 홀 모듈 (Urban Subway Fare Gate and Ticket Hall Module) — 원본 52,422 tris · 2K PBR",
+        "published_at": "2026-12-21T01:06:02Z"
+      },
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "FBX",
+        "OBJ",
+        "MTL",
+        "STL",
+        "TEXTURE_2K",
+        "COMPLETE"
+      ],
+      "files": [
+        {
+          "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.glb",
+          "format": "GLB",
+          "description": "GLB 단일 파일 · 52,422 삼각형 원본 + 2K JPEG PBR 내장",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.glb",
+          "size": 8731916,
+          "sha256": "1dc5f2ebbf3d461f9c173912121950c09eeebf84046bc7aaec5e237c056b98af",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/112e5327-3f25-4404-8966-9a492e2ab337?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A42Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A55%3A49Z&ske=2026-12-21T01%3A56%3A42Z&sks=b&skv=2018-11-09&sig=1OaLmPZnb1Sffob2scXZhdoWOTxoNLMnUgjb4nLoXV8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTQ4MywibmJmIjoxNzk3ODE1MTgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FT_EBdiWGCIPvhk130Zx6a5n2QJ3ln29xj0ASTfKAF4&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.glb&response-content-type=application%2Foctet-stream",
+            "content_length": 8731916,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:06:22Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module_gltf.zip",
+          "format": "GLTF",
+          "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module_gltf.zip",
+          "size": 7484307,
+          "sha256": "9b8bcbff689830579aa8c83a16b04b0d8f257921636ee5957a32509f156c5c62",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2c29c550-ebe8-4ab9-bda5-5e507e2eef25?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T02%3A00%3A24Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A59%3A36Z&ske=2026-12-21T02%3A00%3A24Z&sks=b&skv=2018-11-09&sig=LwNOSHyQpF5H8WFy1qXdLW4AFGySkhKvAofSpsKNRT8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTQ4MywibmJmIjoxNzk3ODE1MTgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FT_EBdiWGCIPvhk130Zx6a5n2QJ3ln29xj0ASTfKAF4&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module_gltf.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7484307,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:06:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.blend",
+          "format": "BLEND",
+          "description": "Blender 5.0 · 52,422 삼각형 · 2K 텍스처 팩킹",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.blend",
+          "size": 7359286,
+          "sha256": "f90a4d9adcfa747d264385afbc034db46f3eb6696a95afd44de4e2f57c5ca46c",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bfd97ff2-2402-4ad7-994d-b53b3e47e1d3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T02%3A00%3A17Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A59%3A57Z&ske=2026-12-21T02%3A00%3A17Z&sks=b&skv=2018-11-09&sig=SO56Dqv4XbhwYunTvtNCHA2n2M4xqABFcpol5CuRhqs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTQ4NCwibmJmIjoxNzk3ODE1MTg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uOR-VjUjoW1bGBiuYfpZCVE_85qVk7l6gEDmSUl2qS8&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.blend&response-content-type=application%2Foctet-stream",
+            "content_length": 7359286,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:06:23Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.fbx",
+          "format": "FBX",
+          "description": "FBX · 52,422 삼각형 · 텍스처 파일 이름 참조",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.fbx",
+          "size": 1745036,
+          "sha256": "a293329703980531f3c3f435bdb24bd42a56bd135e3fcd5fd0fd067cee4b52c0",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/995b033f-2e7d-4a44-aff6-58eddce853fc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A46Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A42Z&ske=2026-12-21T01%3A56%3A46Z&sks=b&skv=2018-11-09&sig=LbARVcG1TKo9tuaIKir0nIXETkJw01K8uX9CWYp6LU0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTQ4NCwibmJmIjoxNzk3ODE1MTg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uOR-VjUjoW1bGBiuYfpZCVE_85qVk7l6gEDmSUl2qS8&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.fbx&response-content-type=application%2Foctet-stream",
+            "content_length": 1745036,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:06:24Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.obj",
+          "format": "OBJ",
+          "description": "Wavefront OBJ · 52,422 삼각형 · UV/노멀 · mtllib arch-76-urban-subway-ticket-hall-fare-gate-module.mtl",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.obj",
+          "size": 3831120,
+          "sha256": "e63d8823143703664bc467e905567248d1ebe5b966bcf562222901208ab76c16",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0f58e194-678b-416b-bbf3-fdcf4485568d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A54Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A49Z&ske=2026-12-21T01%3A56%3A54Z&sks=b&skv=2018-11-09&sig=uiVpoib%2Bt2JN%2BkSNn5s1bdoO9mffGGqMRj22%2FSdBR2M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTQ4NCwibmJmIjoxNzk3ODE1MTg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uOR-VjUjoW1bGBiuYfpZCVE_85qVk7l6gEDmSUl2qS8&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.obj&response-content-type=application%2Foctet-stream",
+            "content_length": 3831120,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:06:24Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.mtl",
+          "format": "MTL",
+          "description": "OBJ 재질 라이브러리",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.mtl",
+          "size": 6721,
+          "sha256": "3b68defac90c539cfb6a6d74e9ec3e42e8481394d02894cd3a9cb35ff0fb6108",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/299eef53-458d-4beb-8f2e-a1344b640197?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A29Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A50Z&ske=2026-12-21T01%3A57%3A29Z&sks=b&skv=2018-11-09&sig=DzFUc629KFE9%2BbfhakuiNggr6HRflNvRW5oZWHH9MD4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTQ4NSwibmJmIjoxNzk3ODE1MTg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QfTxcMal9f0DJ4GJtXZyXG64YivTOVc4yiycx3jI-XI&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.mtl&response-content-type=application%2Foctet-stream",
+            "content_length": 6721,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:06:24Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.stl",
+          "format": "STL",
+          "description": "STL 바이너리 · 52,422 삼각형 · 기하 전용",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.stl",
+          "size": 2621184,
+          "sha256": "0373d0c65d09d11286a06ad9154a360a58b42c408ce1c4daa596bc776b94636e",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c9950903-cda1-4173-a4ba-e09de6723cf0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T02%3A00%3A12Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A59%3A40Z&ske=2026-12-21T02%3A00%3A12Z&sks=b&skv=2018-11-09&sig=jHvQojukkV6iCGSjUsS9iEddUlrcL85paRk9jLwhiPs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTQ4NSwibmJmIjoxNzk3ODE1MTg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QfTxcMal9f0DJ4GJtXZyXG64YivTOVc4yiycx3jI-XI&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.stl&response-content-type=application%2Foctet-stream",
+            "content_length": 2621184,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:06:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module_textures_2k.zip",
+          "format": "TEXTURE_2K",
+          "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module_textures_2k.zip",
+          "size": 7086745,
+          "sha256": "a2d7e16eb6f269b10f21a2529e706b8c1c7647ae0db447674b03070578c75911",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/03568b3b-2071-432a-9ad9-6535692f2553?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A09Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A29Z&ske=2026-12-21T01%3A57%3A09Z&sks=b&skv=2018-11-09&sig=HEX9odcZW6Gp2K7Fx%2BPddXDo2hfj%2FL%2BiCik2Vh%2FpEuE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTQ4NSwibmJmIjoxNzk3ODE1MTg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QfTxcMal9f0DJ4GJtXZyXG64YivTOVc4yiycx3jI-XI&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 7086745,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:06:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        },
+        {
+          "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module_complete.zip",
+          "format": "COMPLETE",
+          "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+          "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module_complete.zip",
+          "size": 23232889,
+          "sha256": "b0b28294d781894b11611a398b6f77500cd1a376da2688bc900450900598fd80",
+          "verified": {
+            "ok": true,
+            "http": 200,
+            "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bd2f50f2-2270-4df8-b3b7-904c8c162a6b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A03Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A21Z&ske=2026-12-21T01%3A57%3A03Z&sks=b&skv=2018-11-09&sig=HwJ2JRi26HyFAT3%2B5F3DXfST5XASs8%2BtLzRcKQMEGOY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNjk4NiwibmJmIjoxNzk3ODE1MTg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.DkbTfuEARz-3FmoTPNsih0j9wv-DxFfJ0ET3vLuEb3Q&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module_complete.zip&response-content-type=application%2Foctet-stream",
+            "content_length": 23232889,
+            "size_matches": true,
+            "checked_at": "2026-12-21T01:06:25Z",
+            "method": "curl -fsSLI",
+            "anonymous": true
+          }
+        }
+      ],
+      "downloads": {
+        "GLB": [
+          {
+            "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.glb",
+            "format": "GLB",
+            "description": "GLB 단일 파일 · 52,422 삼각형 원본 + 2K JPEG PBR 내장",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.glb",
+            "size": 8731916,
+            "sha256": "1dc5f2ebbf3d461f9c173912121950c09eeebf84046bc7aaec5e237c056b98af",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/112e5327-3f25-4404-8966-9a492e2ab337?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A42Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.glb&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A55%3A49Z&ske=2026-12-21T01%3A56%3A42Z&sks=b&skv=2018-11-09&sig=1OaLmPZnb1Sffob2scXZhdoWOTxoNLMnUgjb4nLoXV8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTQ4MywibmJmIjoxNzk3ODE1MTgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FT_EBdiWGCIPvhk130Zx6a5n2QJ3ln29xj0ASTfKAF4&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.glb&response-content-type=application%2Foctet-stream",
+              "content_length": 8731916,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:06:22Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "GLTF": [
+          {
+            "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module_gltf.zip",
+            "format": "GLTF",
+            "description": "glTF 2.0 separate: model.gltf + model.bin + 2K PBR 텍스처 + 문서",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module_gltf.zip",
+            "size": 7484307,
+            "sha256": "9b8bcbff689830579aa8c83a16b04b0d8f257921636ee5957a32509f156c5c62",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/2c29c550-ebe8-4ab9-bda5-5e507e2eef25?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T02%3A00%3A24Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module_gltf.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A59%3A36Z&ske=2026-12-21T02%3A00%3A24Z&sks=b&skv=2018-11-09&sig=LwNOSHyQpF5H8WFy1qXdLW4AFGySkhKvAofSpsKNRT8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTQ4MywibmJmIjoxNzk3ODE1MTgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.FT_EBdiWGCIPvhk130Zx6a5n2QJ3ln29xj0ASTfKAF4&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module_gltf.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7484307,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:06:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "BLEND": [
+          {
+            "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.blend",
+            "format": "BLEND",
+            "description": "Blender 5.0 · 52,422 삼각형 · 2K 텍스처 팩킹",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.blend",
+            "size": 7359286,
+            "sha256": "f90a4d9adcfa747d264385afbc034db46f3eb6696a95afd44de4e2f57c5ca46c",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bfd97ff2-2402-4ad7-994d-b53b3e47e1d3?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T02%3A00%3A17Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.blend&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A59%3A57Z&ske=2026-12-21T02%3A00%3A17Z&sks=b&skv=2018-11-09&sig=SO56Dqv4XbhwYunTvtNCHA2n2M4xqABFcpol5CuRhqs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTQ4NCwibmJmIjoxNzk3ODE1MTg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uOR-VjUjoW1bGBiuYfpZCVE_85qVk7l6gEDmSUl2qS8&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.blend&response-content-type=application%2Foctet-stream",
+              "content_length": 7359286,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:06:23Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "FBX": [
+          {
+            "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.fbx",
+            "format": "FBX",
+            "description": "FBX · 52,422 삼각형 · 텍스처 파일 이름 참조",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.fbx",
+            "size": 1745036,
+            "sha256": "a293329703980531f3c3f435bdb24bd42a56bd135e3fcd5fd0fd067cee4b52c0",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/995b033f-2e7d-4a44-aff6-58eddce853fc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A46Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.fbx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A42Z&ske=2026-12-21T01%3A56%3A46Z&sks=b&skv=2018-11-09&sig=LbARVcG1TKo9tuaIKir0nIXETkJw01K8uX9CWYp6LU0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTQ4NCwibmJmIjoxNzk3ODE1MTg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uOR-VjUjoW1bGBiuYfpZCVE_85qVk7l6gEDmSUl2qS8&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.fbx&response-content-type=application%2Foctet-stream",
+              "content_length": 1745036,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:06:24Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "OBJ": [
+          {
+            "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.obj",
+            "format": "OBJ",
+            "description": "Wavefront OBJ · 52,422 삼각형 · UV/노멀 · mtllib arch-76-urban-subway-ticket-hall-fare-gate-module.mtl",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.obj",
+            "size": 3831120,
+            "sha256": "e63d8823143703664bc467e905567248d1ebe5b966bcf562222901208ab76c16",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/0f58e194-678b-416b-bbf3-fdcf4485568d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A56%3A54Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.obj&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A49Z&ske=2026-12-21T01%3A56%3A54Z&sks=b&skv=2018-11-09&sig=uiVpoib%2Bt2JN%2BkSNn5s1bdoO9mffGGqMRj22%2FSdBR2M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTQ4NCwibmJmIjoxNzk3ODE1MTg0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uOR-VjUjoW1bGBiuYfpZCVE_85qVk7l6gEDmSUl2qS8&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.obj&response-content-type=application%2Foctet-stream",
+              "content_length": 3831120,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:06:24Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "MTL": [
+          {
+            "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.mtl",
+            "format": "MTL",
+            "description": "OBJ 재질 라이브러리",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.mtl",
+            "size": 6721,
+            "sha256": "3b68defac90c539cfb6a6d74e9ec3e42e8481394d02894cd3a9cb35ff0fb6108",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/299eef53-458d-4beb-8f2e-a1344b640197?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A29Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.mtl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A50Z&ske=2026-12-21T01%3A57%3A29Z&sks=b&skv=2018-11-09&sig=DzFUc629KFE9%2BbfhakuiNggr6HRflNvRW5oZWHH9MD4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTQ4NSwibmJmIjoxNzk3ODE1MTg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QfTxcMal9f0DJ4GJtXZyXG64YivTOVc4yiycx3jI-XI&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.mtl&response-content-type=application%2Foctet-stream",
+              "content_length": 6721,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:06:24Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "STL": [
+          {
+            "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module.stl",
+            "format": "STL",
+            "description": "STL 바이너리 · 52,422 삼각형 · 기하 전용",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module.stl",
+            "size": 2621184,
+            "sha256": "0373d0c65d09d11286a06ad9154a360a58b42c408ce1c4daa596bc776b94636e",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/c9950903-cda1-4173-a4ba-e09de6723cf0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T02%3A00%3A12Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.stl&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A59%3A40Z&ske=2026-12-21T02%3A00%3A12Z&sks=b&skv=2018-11-09&sig=jHvQojukkV6iCGSjUsS9iEddUlrcL85paRk9jLwhiPs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTQ4NSwibmJmIjoxNzk3ODE1MTg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QfTxcMal9f0DJ4GJtXZyXG64YivTOVc4yiycx3jI-XI&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module.stl&response-content-type=application%2Foctet-stream",
+              "content_length": 2621184,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:06:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "TEXTURE_2K": [
+          {
+            "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module_textures_2k.zip",
+            "format": "TEXTURE_2K",
+            "description": "2K PBR 텍스처 (alb/nrm/rgh 2048 · met/ao 1024)",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module_textures_2k.zip",
+            "size": 7086745,
+            "sha256": "a2d7e16eb6f269b10f21a2529e706b8c1c7647ae0db447674b03070578c75911",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/03568b3b-2071-432a-9ad9-6535692f2553?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A09Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module_textures_2k.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A29Z&ske=2026-12-21T01%3A57%3A09Z&sks=b&skv=2018-11-09&sig=HEX9odcZW6Gp2K7Fx%2BPddXDo2hfj%2FL%2BiCik2Vh%2FpEuE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNTQ4NSwibmJmIjoxNzk3ODE1MTg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QfTxcMal9f0DJ4GJtXZyXG64YivTOVc4yiycx3jI-XI&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module_textures_2k.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 7086745,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:06:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ],
+        "COMPLETE": [
+          {
+            "filename": "arch-76-urban-subway-ticket-hall-fare-gate-module_complete.zip",
+            "format": "COMPLETE",
+            "description": "모든 포맷 + 텍스처 + 문서 통합 키트",
+            "url": "https://github.com/rjswnto789-sketch/3dfreeland-assets/releases/download/arch-76-urban-subway-ticket-hall-fare-gate-module/arch-76-urban-subway-ticket-hall-fare-gate-module_complete.zip",
+            "size": 23232889,
+            "sha256": "b0b28294d781894b11611a398b6f77500cd1a376da2688bc900450900598fd80",
+            "verified": {
+              "ok": true,
+              "http": 200,
+              "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1502721716/bd2f50f2-2270-4df8-b3b7-904c8c162a6b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-21T01%3A57%3A03Z&rscd=attachment%3B+filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module_complete.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-21T00%3A56%3A21Z&ske=2026-12-21T01%3A57%3A03Z&sks=b&skv=2018-11-09&sig=HwJ2JRi26HyFAT3%2B5F3DXfST5XASs8%2BtLzRcKQMEGOY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzgxNjk4NiwibmJmIjoxNzk3ODE1MTg2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.DkbTfuEARz-3FmoTPNsih0j9wv-DxFfJ0ET3vLuEb3Q&response-content-disposition=attachment%3B%20filename%3Darch-76-urban-subway-ticket-hall-fare-gate-module_complete.zip&response-content-type=application%2Foctet-stream",
+              "content_length": 23232889,
+              "size_matches": true,
+              "checked_at": "2026-12-21T01:06:25Z",
+              "method": "curl -fsSLI",
+              "anonymous": true
+            }
+          }
+        ]
+      },
+      "updated_at": "2026-12-21T01:06:26Z"
     },
     {
       "id": "physical-therapy-traction-ultrasound-station",
